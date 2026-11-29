@@ -131,7 +131,7 @@ $g_{ij}=-K^{2}\delta_{ij}$ 不再是常数，故 $\partial_\mu g_{ij}=-2K\,\part
 $$
 \Gamma^{\rho}{}_{\mu\nu}=\frac{1}{2}g^{\rho\sigma}
 \bigl(\partial_\mu g_{\nu\sigma}+\partial_\nu g_{\mu\sigma}-\partial_\sigma g_{\mu\nu}\bigr).
-$$
+$$ {#eq-isd-gamma-def}
 
 由 @eq-isd-g 得 $\partial_\mu g_{\nu\sigma}=2K(\partial_{\mu}K)\eta_{\nu\sigma}$。代入：
 
@@ -527,7 +527,13 @@ $$ {#eq-isd-example}
 
 其中 $K_0$、$\alpha$ 为常数。
 
-逐项计算。一阶导数：
+逐项计算。先求 $r$ 的偏导数。由 $r^{2}=\sum_{j=1}^{3}x_j^{2}$ 两边对 $x_i$ 求偏导，求和中仅 $j=i$ 项留存：
+
+$$
+2r\,\partial_i r=\partial_i\!\left(\sum_{j=1}^{3}x_j^{2}\right)=2x_i,
+$$
+
+在 $r>0$ 处约去 $2r$，得 $\partial_i r=x_i/r$。一阶导数：
 
 $$
 \partial_iK=-\frac{\alpha}{r^{2}}\cdot\frac{x_i}{r}=-\frac{\alpha\,x_i}{r^{3}},
@@ -537,7 +543,21 @@ $$
 \lvert\nabla K\rvert^{2}=\sum_{i=1}^{3} (\partial_i K)^2=\frac{\alpha^{2}}{r^{6}}\sum_i x_i^{2}=\frac{\alpha^{2}}{r^{4}}.
 $$
 
-二阶导数，利用 $\nabla^{2}(1/r)=0$，$r>0$：
+二阶导数。$r>0$ 时 $\nabla^{2}(1/r)=0$，证明如下。由 $\partial_i r=x_i/r$，取定 $i$ 不求和，
+
+$$
+\partial_i\!\left(\frac{1}{r}\right)=-\frac{x_i}{r^{3}},\qquad
+\partial_i^{2}\!\left(\frac{1}{r}\right)=-\frac{1}{r^{3}}+\frac{3x_i^{2}}{r^{5}},
+$$
+
+对 $i$ 求和，用 $\nabla^{2}=\delta^{ij}\partial_i\partial_j$ 与 $\sum_{i=1}^{3}x_i^{2}=r^{2}$，得
+
+$$
+\nabla^{2}\!\left(\frac{1}{r}\right)=\sum_{i=1}^{3}\partial_i^{2}\!\left(\frac{1}{r}\right)
+=-\frac{3}{r^{3}}+\frac{3r^{2}}{r^{5}}=0.
+$$
+
+$r=0$ 处 $1/r$ 不可微，故上式只在 $r>0$ 成立。于是
 
 $$
 \nabla^{2}K=K_0\nabla^{2}(1)+\alpha\nabla^{2}\!\left(\frac{1}{r}\right)=0.
@@ -590,19 +610,17 @@ $$
 
 ## 闭式的推导结构 {#sec-isd-structure}
 
-前三节对共形度规 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$ 完成了从定义到闭式的逐项代入。本节退回一般度规，说明这条推导链的结构性质：它对任何度规都成立，因而也覆盖后续各章所列的闭式。
+Christoffel 符号、Ricci 张量与 Einstein 张量三节对共形度规 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$ 完成了从定义到闭式的逐项代入。本节退回一般度规，说明这条推导链的结构性质：它对任何度规都成立，因而也覆盖后续各章所列的闭式。
 
-**定义链。** 设 $g_{\mu\nu}$ 为任一光滑度规，$g^{\mu\nu}$ 为其逆。无挠相容联络由
+### 定义链
 
-$$
-\Gamma^{\rho}{}_{\mu\nu}=\frac{1}{2}g^{\rho\sigma}\bigl(\partial_{\mu}g_{\nu\sigma}+\partial_{\nu}g_{\mu\sigma}-\partial_{\sigma}g_{\mu\nu}\bigr),
-$$
-
-唯一确定：右端只含 $g^{\rho\sigma}$ 与 $g_{\alpha\beta}$ 的一阶偏导，是它们的有理式（分母为 $\det g$ 的幂），不含积分，也不含微分算子的逆。按 @sec-isd-ricci 节的曲率约定，$R_{\mu\nu}$ 是 $\Gamma$ 的一阶偏导与 $\Gamma$ 的二次式之和；再经 $R=g^{\mu\nu}R_{\mu\nu}$、$G_{\mu\nu}=R_{\mu\nu}-\tfrac12 g_{\mu\nu}R$，以及把同一组量代入 Weyl 张量的定义，所得都是 $g$、$\partial g$、$\partial^{2}g$ 的有限步代数式。
+设 $g_{\mu\nu}$ 为任一光滑度规，$g^{\mu\nu}$ 为其逆。无挠相容联络由 @eq-isd-gamma-def 唯一确定：其右端只含 $g^{\rho\sigma}$ 与 $g_{\alpha\beta}$ 的一阶偏导，是它们的有理式（分母为 $\det g$ 的幂），不含积分，也不含微分算子的逆。按 @sec-isd-ricci 节的曲率约定，$R_{\mu\nu}$ 是 $\Gamma$ 的一阶偏导与 $\Gamma$ 的二次式之和；再经 $R=g^{\mu\nu}R_{\mu\nu}$、$G_{\mu\nu}=R_{\mu\nu}-\tfrac12 g_{\mu\nu}R$，以及把同一组量代入 Weyl 张量的定义，所得都是 $g$、$\partial g$、$\partial^{2}g$ 的有限步代数式。
 
 于是有一条对各章一律成立的结论：任一曲率闭式都是上述定义经有限次代入与合并同类项所得的恒等式。每一步是定义代入或代数恒等变形，故闭式对度规所含的任意函数及其各阶偏导恒成立；过程中没有截断项，也没有待定的余项。这一结论只依赖各定义的形式，与度规的具体取法无关，@sec-invariant-speed-field-group 章—@sec-flat-space-gravity 章所列闭式都属此列。本章 @sec-isd-christoffel—@sec-isd-einstein 各节即这条链在共形度规下的完整展开，中间只用了对数换元 $u=\ln K$ 的商规则。
 
-**适用范围。** 上面的显式展开针对共形度规。@sec-invariant-speed-geometry 章与 @sec-flat-space-gravity 章采用带剪切与拖曳的度规族（含非对角的时空拖曳项 $g_{0i}\neq0$；前一章并给出其 Weyl 张量非零的证明），不属于共形类。它们的曲率闭式由同一条定义链代入各自的 $g_{\mu\nu}$ 与 $g^{\mu\nu}$ 逐项展开得到，各章正文已按分量列出；此处不重复那批分量展开，是分量数目较多且与正文重复所致，并非推导上有缺口。最后，把 $K$ 取为常数，$u$ 的各阶偏导全为零，$\Gamma^{\rho}{}_{\mu\nu}$、$R_{\mu\nu}$、$R$ 与 $G_{\mu\nu}$ 一并归零，度规退化为常数倍的 Minkowski 度规——这是已证闭式在平直极限的直接推论，而非附加的假设。
+### 适用范围
+
+上面的显式展开针对共形度规。@sec-invariant-speed-geometry 章与 @sec-flat-space-gravity 章采用带剪切与拖曳的度规族（含非对角的时空拖曳项 $g_{0i}\neq0$；前一章并给出其 Weyl 张量非零的证明），不属于共形类。它们的曲率闭式由同一条定义链代入各自的 $g_{\mu\nu}$ 与 $g^{\mu\nu}$ 逐项展开得到，各章正文已按分量列出；此处不重复那批分量展开，是分量数目较多且与正文重复所致，并非推导上有缺口。最后，把 $K$ 取为常数，$u$ 的各阶偏导全为零，$\Gamma^{\rho}{}_{\mu\nu}$、$R_{\mu\nu}$、$R$ 与 $G_{\mu\nu}$ 一并归零，度规退化为常数倍的 Minkowski 度规——这是已证闭式在平直极限的直接推论，而非附加的假设。
 
 ## 存在的局限 {#sec-isd-limit}
 
