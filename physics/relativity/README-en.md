@@ -6,6 +6,7 @@ A book manuscript on **measurement, symmetry, and the structure of physical theo
 - **Version**: 1.4 (revision 2026-11-20)
 - **Typesetting**: Quarto book + XeLaTeX (`ctexbook`), A4, Chinese text
 - **Output**: `_book/理论测量的边界.pdf`
+- **Topics**: theoretical-physics, relativity, lorentz-transformation, galilean-relativity, carroll-limit, invariant-speed, spacetime, general-relativity, differential-geometry, twin-paradox, lie-algebra, lie-algebra-contraction, central-extension, maxwell-equations, schwarzschild-metric, quantum-mechanics, quarto-book, xelatex (full bilingual list: [GITHUB_TOPICS.md](GITHUB_TOPICS.md))
 
 ---
 

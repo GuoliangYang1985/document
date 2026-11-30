@@ -6,6 +6,7 @@
 - **版本**：1.4（修订 2026-11-20）
 - **排版**：Quarto book + XeLaTeX（ctexbook），A4，中文正文
 - **成品**：`_book/理论测量的边界.pdf`
+- **关键词**：理论物理 · 相对论 · 恒速群 $G_K$ · 不变速度 · 洛伦兹变换 · 伽利略变换 · Carroll 极限 · 测量分层 · 配对规则 · 对称双生子实验 · 曲率闭式 · 广义相对论 · 李代数收缩 · 麦克斯韦方程组 · Quarto/XeLaTeX（完整中英文对照见 [GITHUB_TOPICS.md](GITHUB_TOPICS.md)）
 
 ---
 
