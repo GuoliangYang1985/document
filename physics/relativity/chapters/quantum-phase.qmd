@@ -6,7 +6,7 @@
 
 ## 约定与禁令
 
-推导之前先登记约束：本章不得预设哪些对象、哪些内容不出场；用到的记号列在本节末尾。
+推导之前先登记约束。本章不得预设哪些对象、哪些内容不出场；用到的记号列在本节末尾。
 
 ### 三条禁令
 
@@ -36,7 +36,7 @@
 
 ## 第一部分：相态参数 $K\to\infty$ 与 $\nabla K=0$ {#sec-qp-part1}
 
-第一部分取定相态参数：从恒速群出发做 $K\to\infty$ 极限。
+第一部分取定相态参数。从恒速群出发做 $K\to\infty$ 极限。
 
 ### 恒速群的 $K\to\infty$ 极限
 
@@ -134,7 +134,7 @@ $$ {#eq-qp-m2}
 
 ## 第二部分：伽利略代数与中央扩张 {#sec-qp-part2}
 
-第二部分处理代数：把恒速代数收缩到伽利略代数，再走射影表示与中央扩张，定出 $m$ 的代数身份。
+第二部分处理代数。把恒速代数收缩到伽利略代数，再走射影表示与中央扩张，定出 $m$ 的代数身份。
 
 ### 恒速代数的收缩
 
@@ -144,7 +144,7 @@ $$
 [B_i,P_j]=\frac{\delta_{ij}}{K^{2}}H,\qquad [B_i,H]=P_i,\qquad [H,P_i]=0.
 $$
 
-换成 Hermitian 算符（$[\hat X,\hat Y]=i\hbar[X,Y]_{\text{vf}}$）。这里比 $1+1$ 维多一项：三个方向的 boost 彼此不对易，直接对上面的向量场求对易子得 $[B_i,B_j]=\dfrac{1}{K^{2}}\bigl(x_i\partial_j-x_j\partial_i\bigr)$。于是
+换成 Hermitian 算符（$[\hat X,\hat Y]=i\hbar[X,Y]_{\text{vf}}$）。这里比 $1+1$ 维多一项。三个方向的 boost 彼此不对易，直接对上面的向量场求对易子得 $[B_i,B_j]=\dfrac{1}{K^{2}}\bigl(x_i\partial_j-x_j\partial_i\bigr)$。于是
 
 $$
 [\hat B_i,\hat P_j]=\frac{i\hbar}{K^{2}}\delta_{ij}\hat H,\qquad
@@ -326,7 +326,7 @@ $$
 U(g_2)U(g_1)=\omega(g_2,g_1)\,U(g_2g_1),\qquad \lvert\omega\rvert=1,
 $$ {#eq-qp-projective}
 
-即**射影表示**。上同调分类（@thm-qp-extension）告诉我们：$\omega$ 的非平凡部分只有一个参数。
+即**射影表示**。上同调分类（@thm-qp-extension）告诉我们，$\omega$ 的非平凡部分只有一个参数。
 
 **理由二（真表示不够用）**。若坚持 $\omega\equiv1$（真表示），则中央荷 $\hat M=0$，后果有三（见 @sec-qp-ccr）：位置算符无从定义；$\hat H_{\text{nr}}=\lvert\hat{\mathbf P}\rvert^{2}/2\hat M$ 不可定义；且波方程在 boost 下不协变——去掉相位后
 
@@ -380,7 +380,7 @@ $$
 \zeta'=\zeta-\Bigl(\mathbf v\cdot R\mathbf x+\tfrac12\lvert\mathbf v\rvert^{2}t\Bigr)+c.
 $$
 
-复合给出 $c=c_1+c_2-\bigl(\tfrac12\lvert\mathbf v_2\rvert^{2}b_1+\mathbf v_2\cdot R_2\mathbf a_1\bigr)$：这是**真正的群律**（结合律由构造保证），称为 **Bargmann 群** $\widetilde G$。它比伽利略群多一个中心方向 $\zeta$，其李代数正是 @thm-qp-central 的扩张代数。
+复合给出 $c=c_1+c_2-\bigl(\tfrac12\lvert\mathbf v_2\rvert^{2}b_1+\mathbf v_2\cdot R_2\mathbf a_1\bigr)$，这是**真正的群律**，结合律由构造保证，称为 **Bargmann 群** $\widetilde G$。它比伽利略群多一个中心方向 $\zeta$，其李代数正是 @thm-qp-central 的扩张代数。
 
 波函数取等变函数
 
@@ -405,7 +405,7 @@ $$
 \hat C:=\frac{\hat H^{2}}{K^{2}}-\lvert\hat{\mathbf P}\rvert^{2}=m^{2}K^{2}\mathbf 1.
 $$
 
-$\hat C$ 与所有生成元对易，是 Casimir 算符；$m^{2}$ 是它的**本征值**。质量在这里是“由生成元算出来的一个数”：$\hat C$ 由 $\hat H,\hat{\mathbf P}$ 构造，$m$ 由 $\hat C$ 决定。**没有任何中心扩张**（$H^{2}(\mathfrak{iso}(1,3),\mathbb R)=0$，庞加莱群的射影表示等价于其万有覆盖的真表示）。
+$\hat C$ 与所有生成元对易，是 Casimir 算符；$m^{2}$ 是它的**本征值**。质量在这里是“由生成元算出来的一个数”。$\hat C$ 由 $\hat H,\hat{\mathbf P}$ 构造，$m$ 由 $\hat C$ 决定。**没有任何中心扩张**（$H^{2}(\mathfrak{iso}(1,3),\mathbb R)=0$，庞加莱群的射影表示等价于其万有覆盖的真表示）。
 
 **(b) $K\to\infty$**。取极限后 $\hat C=m^{2}K^{2}\to\infty$ 不给出有限值，@eq-qp-casimir-contract 给出存活的 Casimir
 
@@ -462,7 +462,7 @@ $$
 
 ## 第三部分：波动力学方程的生成 {#sec-qp-part3}
 
-第三部分生成波动力学方程：三条路线分别从 Casimir、不变波动方程的极限、德布罗意关系出发，随后核验概率守恒与协变性。
+第三部分生成波动力学方程。三条路线分别从 Casimir、不变波动方程的极限、德布罗意关系出发，随后核验概率守恒与协变性。
 
 ### 路线一：从 Casimir 直接生成
 
@@ -488,7 +488,7 @@ $$
 \left(\frac{1}{K^{2}}\partial_t^{2}-\nabla^{2}+\frac{m^{2}K^{2}}{\hbar^{2}}\right)\psi=0.
 $$ {#eq-qp-KG}
 
-（$K$ 为常数，平直，常系数。）注意 @eq-qp-expE：静能 $mK^{2}\to\infty$，故 $\psi$ 含快变相位。抽取正能支：
+（$K$ 为常数，平直，常系数。）注意 @eq-qp-expE，静能 $mK^{2}\to\infty$，故 $\psi$ 含快变相位。抽取正能支：
 
 $$
 \psi=e^{-\frac{i}{\hbar}mK^{2}t}\,\varphi,\qquad
@@ -570,7 +570,7 @@ $$
 
 故 $\psi$ 满足 @eq-qp-schrodinger。**三条路线给出同一个方程。**
 
-**波速**：群速度 $\nabla_{\mathbf k}\omega=\dfrac{\hbar\mathbf k}{m}=\dfrac{\mathbf p}{m}$（牛顿关系）；相速度 $\dfrac{\omega}{\lvert\mathbf k\rvert}=\dfrac{\hbar\lvert\mathbf k\rvert}{2m}$。**两者不等，且不存在与波源无关的不变波速**——这与第一部分“零锥成为 $t=$ 常数”相呼应：$K=\infty$ 的时空里没有 $K$ 可供波速去等于。
+**波速**：群速度 $\nabla_{\mathbf k}\omega=\dfrac{\hbar\mathbf k}{m}=\dfrac{\mathbf p}{m}$（牛顿关系）；相速度 $\dfrac{\omega}{\lvert\mathbf k\rvert}=\dfrac{\hbar\lvert\mathbf k\rvert}{2m}$。**两者不等，且不存在与波源无关的不变波速**——这与第一部分“零锥成为 $t=$ 常数”相呼应。$K=\infty$ 的时空里没有 $K$ 可供波速去等于。
 
 ### 概率守恒与幺正性
 
@@ -670,7 +670,7 @@ Jacobi 恒等式 $(\hat P_k,\hat B_i,\hat P_j)$ 在 $\hat H\neq0$ 时成立，�
 
 ### 第三层：残留项发散且破坏幺正性
 
-退一步：不顾前两层，直接在 @eq-qp-KG 中把常数 $K$ 换成 $K(\mathbf x)$（这是**最保守**的写法：不引入度规、不引入协变导数，只把常数换成函数），仍取相位 $\psi=e^{-\frac{i}{\hbar}mK(\mathbf x)^{2}t}\varphi$。此时 $\theta=\dfrac{mK(\mathbf x)^{2}t}{\hbar}$ 含 $\mathbf x$，故
+退一步：不顾前两层，直接在 @eq-qp-KG 中把常数 $K$ 换成 $K(\mathbf x)$，这是**最保守**的写法，不引入度规、不引入协变导数，只把常数换成函数；仍取相位 $\psi=e^{-\frac{i}{\hbar}mK(\mathbf x)^{2}t}\varphi$。此时 $\theta=\dfrac{mK(\mathbf x)^{2}t}{\hbar}$ 含 $\mathbf x$，故
 
 $$
 \nabla\theta=\frac{2mtK}{\hbar}\nabla K,\qquad
@@ -715,7 +715,7 @@ $$ {#eq-qp-residual}
 | 第二层 | 生成元对易关系与 Jacobi 恒等式；$\hat K^{-2}$ 作为乘法算符 | 否 |
 | 第三层 | @eq-qp-KG 的具体写法与快变相位的抽取 | 是 |
 
-第三层是在本部分的反证假设下做的计算；它开头写明的最保守写法（不引入度规、不引入协变导数，只把常数换成函数）是这一层的一项输入。换一种方程形式或导数定义，@eq-qp-residual 中三个残留项的形状随之改变；第二层由 @thm-qp-jacobi 给出的条件 $\nabla K=0$ 不随之改变。三层各自给出同一个条件。
+第三层是在本部分的反证假设下做的计算；它开头写明的最保守写法，即不引入度规、不引入协变导数、只把常数换成函数，是这一层的一项输入。换一种方程形式或导数定义，@eq-qp-residual 中三个残留项的形状随之改变；第二层由 @thm-qp-jacobi 给出的条件 $\nabla K=0$ 不随之改变。三层各自给出同一个条件。
 
 ### 黑洞视界处
 
@@ -738,7 +738,7 @@ $$
 | 幺正性 | 保持 | 破坏（残留项反 Hermite） |
 | 典型对象 | 原子、凝聚态、散射 | Schwarzschild 解、黑洞视界 |
 
-两个相态由**相态参数** $(K,\nabla K)$ 的不同区域定义，定义域不相交。在本章这套结构里，$\nabla K\neq0$ 处没有可供求解的对象：@thm-qp-jacobi 要求 $\nabla K=0$，@eq-qp-residual 给出该处的非相对论极限不存在。这个陈述的范围见 @sec-qp-scope-limit。
+两个相态由**相态参数** $(K,\nabla K)$ 的不同区域定义，定义域不相交。在本章这套结构里，$\nabla K\neq0$ 处没有可供求解的对象。@thm-qp-jacobi 要求 $\nabla K=0$，@eq-qp-residual 给出该处的非相对论极限不存在。这个陈述的范围见 @sec-qp-scope-limit。
 
 @fig-qp-phase 给出相态图与静能的分离。
 
@@ -754,7 +754,7 @@ $$
 | (B) 带条件的推论 | 若某个“量子引力”陈述以本章的这套结构为前提，则该陈述在本框架内没有定义域 | (A) 的直接推论，**可证** |
 | (C) 关于世界的断言 | 一般意义上的量子引力不可能，或它本身是范畴错误 | **不可证，本章也不论证** |
 
-第三层要成立，需要外加一条前提：$G_K$ 框架是任何关于量子与引力的理论都必须落到的底层结构。这条前提本章没有给出——它不来自 @thm-qp-jacobi，也不来自 @eq-qp-residual，因为那两条的**输入**就是 $(G_K,\ \nabla K)$ 这一套处置；用它们去推出 (C)，等于用一个结构的成员身份去否认该结构之外成员的存在。
+第三层要成立，需要外加一条前提。$G_K$ 框架是任何关于量子与引力的理论都必须落到的底层结构。这条前提本章没有给出——它不来自 @thm-qp-jacobi，也不来自 @eq-qp-residual，因为那两条的**输入**就是 $(G_K,\ \nabla K)$ 这一套处置；用它们去推出 (C)，等于用一个结构的成员身份去否认该结构之外成员的存在。
 
 本书自己在 @sec-invariant-speed-group 章把恒速群写成一整个参数族 $G_K$，$K=c$ 只是其中一个取值，同一章还列出至少三套自洽的输入（对称、伽利略、洛伦兹）给出不同的答案。既然框架本身是族中的一元，本书就没有据它去宣称“唯一真理”的资格——这一条与前言的立场是同一条。
 
