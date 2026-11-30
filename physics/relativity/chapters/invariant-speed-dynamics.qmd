@@ -648,11 +648,11 @@ $$
 
 ## 波动力学 {#sec-isd-wave-mech}
 
-本节回到波动力学视角，分四小节。第一小节在每一点上恢复恒速群的李代数，并说明群收缩就是参数极限。
+本节回到波动力学视角，依次讨论局域李代数、变系数波动方程、非相对论极限与中央扩张。
 
 ### 局域李代数 {#sec-isd-lie}
 
-#### 逐点的李代数
+把 $K$ 视为时空点 $p$ 的函数，恒速群便随点而变，每一点 $p$ 有其自身的李代数。固定一点时 $K(p)$ 可作为常数处理，生成元仍取向量场形式，李括号逐项可算。参数 $K(p)$ 改变时结构常数随之改变，取 $K\to\infty$ 便得到群收缩。
 
 @sec-invariant-speed-field-group 章在 1+1 维用向量场逐项算出了括号；本节把同一计算推到 3+1 维。$K$ 视为该点的常数 $K(p)$，生成元取向量场
 
@@ -662,9 +662,9 @@ P_i=\partial_i,\qquad
 B_i=-\frac{x^{i}}{K^{2}}\,\partial_t-t\,\partial_i,
 $$ {#eq-isd-generators}
 
-（$B_i$ 是该章 $B=-\frac{x}{K^{2}}\partial_t-t\,\partial_x$ 的逐方向推广：每个空间方向一个 boost。）括号对试验函数 $f$ 取值。
+$B_i$ 是该章生成元 $B=-\frac{x}{K^{2}}\partial_t-t\,\partial_x$ 向三个空间方向的推广，每个方向各对应一个 boost。李括号均作用于试验函数 $f$，逐项求值。
 
-**$[B_i,H]$。**
+**$[B_i,H]$：**
 
 $$
 \begin{aligned}
@@ -674,9 +674,9 @@ H(B_if)&=\partial_t\!\Bigl(-\frac{x^{i}}{K^{2}}\,\partial_tf-t\,\partial_if\Bigr
 \end{aligned}
 $$
 
-两式相减，$[B_i,H]f=\partial_if$，故 $[B_i,H]=P_i$。
+两式相减，$[B_i,H]f=B_i(Hf)-H(B_if)=\partial_if$，故 $[B_i,H]=P_i$。
 
-**$[B_i,P_j]$。**
+**$[B_i,P_j]$：**
 
 $$
 \begin{aligned}
@@ -686,7 +686,9 @@ P_j(B_if)&=\partial_j\!\Bigl(-\frac{x^{i}}{K^{2}}\,\partial_tf-t\,\partial_if\Bi
 \end{aligned}
 $$
 
-两式相减，$[B_i,P_j]f=\frac{\delta_{ij}}{K^{2}}\partial_tf$，故 $[B_i,P_j]=\delta_{ij}\frac{1}{K(p)^{2}}H$。（$K$ 是该点常数，$\partial_j\bigl(x^{i}/K^{2}\bigr)=\delta_{ij}/K^{2}$。）$[H,P_i]=0$。两个常系数平移算子交换，直接验算。
+两式相减，$[B_i,P_j]f=B_i(P_jf)-P_j(B_if)=\frac{\delta_{ij}}{K^{2}}\partial_tf$，故 $[B_i,P_j]=\delta_{ij}\frac{1}{K(p)^{2}}H$。其中$K$ 是该点常数，$\partial_j\bigl(x^{i}/K^{2}\bigr)=\delta_{ij}/K^{2}$。
+
+$[H,P_i]=0$。两个常系数平移算子交换，直接验算。
 
 合并写：
 
@@ -694,7 +696,7 @@ $$
 [B_i,H]=P_i,\qquad [B_i,P_j]=\delta_{ij}\frac{1}{K(p)^{2}}\,H,\qquad [H,P_i]=0.
 $$ {#eq-isd-lie}
 
-**旋转。** 取 $J_{ij}=x^{i}\partial_j-x^{j}\partial_i$（与 $K$ 无关）。逐项验证的样本：
+旋转，取 $J_{ij}=x^{i}\partial_j-x^{j}\partial_i$ 与 $K$ 无关。逐项验证的样本：
 
 $$
 [J_{12},P_1]f
@@ -702,14 +704,30 @@ $$
 =-\partial_2f,
 $$
 
-即 $[J_{12},P_1]=-P_2$；同法得 $[J_{12},B_1]=-B_2$——$B$ 的两段各自按空间指标旋转，$K^{2}$ 是标量不受影响。全部旋转括号归结为 $\mathfrak{so}(3)$ 自身的括号加上 $P_i$、$B_i$ 的三维向量变换规则，结构常数中不含 $K$，不随收缩改变。
+即 $[J_{12},P_1]=-P_2$。
 
-**与 $K$ 有关的只有第二个括号的结构常数 $1/K(p)^{2}$**：
+boost 生成元含两项，逐项作同一计算。固定一点时 $K(p)$ 为常数，$K^{2}$ 可提到导数之外。因 $\partial_2 x^{1}=0$、$\partial_1 x^{2}=0$，乘积法则只在 $\partial_1\bigl(x^{1}/K^{2}\bigr)=1/K^{2}$ 与 $\partial_1 x^{1}=1$ 两处给出额外项。
 
-- $K(p)$ 有限 $\Longrightarrow$ $[B_i,P_j]\neq0$，庞加莱型；
-- $K(p)\to\infty$ $\Longrightarrow$ $[B_i,P_j]\to0$，伽利略型。
+$$
+\begin{aligned}
+J_{12}(B_1f)
+&=\bigl(x^{1}\partial_2-x^{2}\partial_1\bigr)\Bigl(-\frac{x^{1}}{K^{2}}\partial_tf-t\,\partial_1f\Bigr)\\
+&=-\frac{(x^{1})^{2}}{K^{2}}\partial_2\partial_tf-x^{1}t\,\partial_2\partial_1f
++\frac{x^{2}}{K^{2}}\partial_tf+\frac{x^{1}x^{2}}{K^{2}}\partial_1\partial_tf+x^{2}t\,\partial_1^{2}f,\\
+B_1(J_{12}f)
+&=\Bigl(-\frac{x^{1}}{K^{2}}\partial_t-t\,\partial_1\Bigr)\bigl(x^{1}\partial_2f-x^{2}\partial_1f\bigr)\\
+&=-\frac{(x^{1})^{2}}{K^{2}}\partial_t\partial_2f+\frac{x^{1}x^{2}}{K^{2}}\partial_t\partial_1f
+-t\,\partial_2f-x^{1}t\,\partial_1\partial_2f+x^{2}t\,\partial_1^{2}f,
+\end{aligned}
+$$
 
-#### 群收缩即参数极限
+两式相减，各项或相同，或由偏导可交换化为相同，含 $(x^{1})^{2}$、$x^{1}x^{2}$、$x^{1}t$、$x^{2}t$ 的交叉项于是两两抵消，余下
+
+$$
+[J_{12},B_1]f=\frac{x^{2}}{K^{2}}\partial_tf+t\,\partial_2f=-B_2f,
+$$
+
+故 $[J_{12},B_1]=-B_2$。$B_i$ 的两段各自按空间指标旋转，$K^{2}$ 作为标量因子不参与变换。全部旋转括号归结为 $\mathfrak{so}(3)$ 自身的括号加上 $P_i$、$B_i$ 的三维向量变换规则，结构常数中不含 $K$，不随收缩改变。与 $K$ 有关的只有第二个括号的结构常数 $1/K(p)^{2}$：$K(p)$ 有限 $\Longrightarrow$ $[B_i,P_j]\neq0$，庞加莱型；$K(p)\to\infty$ $\Longrightarrow$ $[B_i,P_j]\to0$，伽利略型。
 
 $$
 \frac{1}{K^{2}}\longrightarrow0\qquad (K\to\infty).
