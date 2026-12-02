@@ -580,16 +580,16 @@ $$
 而前一章已严格证明：当 $\nabla K\neq0$ 时，从变系数 Klein–Gordon 方程抽出快变相位 $\theta=-mK^{2}t/\hbar$ 后，残留项
 
 $$
-\frac{4m^{2}t^{2}}{\hbar^{2}}\lvert\nabla K\rvert^{2}\varphi.
+\frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lvert\nabla K\rvert^{2}\varphi.
 $$
 
-在 $K\to\infty$ 的极限下按 $K_0^{2}$ 增长而**发散**，非相对论极限不存在。
+在 $K\to\infty$ 的极限下按 $K_0^{4}$ 增长而**发散**，非相对论极限不存在。
 
 **合起来**：
 
 | 条件 | 结论 |
 |---|---|
-| $\nabla K=0$ | 非相对论极限存在，薛定谔方程严格成立，Bargmann 中央扩张良定义 |
+| $\nabla K=0$ | 非相对论极限存在，薛定谔方程严格成立；$K\to\infty$ 时可取 Bargmann 表示 |
 | $\nabla K\neq0$（一切有引力的情形） | 非相对论极限**不存在**，薛定谔方程不适用 |
 | $r\to r_s$（黑洞视界） | $\lvert\nabla K\rvert\to\infty$，上述发散最严重 |
 

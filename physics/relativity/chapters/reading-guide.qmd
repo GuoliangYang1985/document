@@ -22,7 +22,7 @@
 | 内容 | 出处 |
 |---|---|
 | 把 $K$ 由常数升级为时空上的场 $K(p)$；逐点的 $G_{K(p)}$ 仍成群，跨点复合则不成立 | @sec-invariant-speed-field-group 章 |
-| $\nabla K\neq0$ 时非相对论极限不存在（相位抽取的残留项按 $K_0^{2}$ 发散且非 Hermitian，幺正性与概率守恒不再成立） | @sec-invariant-speed-dynamics 章 |
+| 在 $K=K_0f(\mathbf{x})$、$\nabla f\neq0$ 的相位抽取极限中，残留项按 $K_0$ 的正幂发散，非相对论极限不存在 | @sec-invariant-speed-dynamics 章 |
 | 协变性不蕴含线长由什么决定（同二次型在两支下形式不变，线长一支由路径决定、一支由端点决定） | @sec-twins-comparison 章 |
 | 对称双生子的逐段线长核算与“线长 / 配对”两层的分离 | @sec-twins-comparison、@sec-twins-noninertial 章 |
 
