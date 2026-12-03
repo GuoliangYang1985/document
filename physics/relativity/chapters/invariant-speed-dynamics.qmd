@@ -797,36 +797,53 @@ $$ {#eq-isd-kg}
 
 #### $K$ 为常数时等式严格成立
 
-设 $K$ 为常数 $K_0$。方程为
+设 $K$ 为常数 $K_0$，@eq-isd-kg-local 除以 $K_0^{2}$ 得到：
 
 $$
 \frac{1}{K_0^{2}}\partial_t^{2}\psi-\nabla^{2}\psi+\frac{m^{2}K_0^{2}}{\hbar^{2}}\psi=0.
-$$
+$$ {#eq-isd-kg-const}
 
-即上一节方程除以 $K_0^{2}$。
-
-**第一步：抽出快变相位。** 令
+抽出快变相位，令：
 
 $$
 \psi=e^{i\theta}\varphi,\qquad \theta:=-\frac{mK_0^{2}t}{\hbar}.
 $$
 
-**第二步：逐项代入。**
+将相位变换代入 @eq-isd-kg-const，先求时间导数：
 
 $$
 \partial_t\psi=e^{i\theta}\Bigl(\partial_t\varphi+i(\partial_t\theta)\varphi\Bigr)
 =e^{i\theta}\Bigl(\partial_t\varphi-\frac{imK_0^{2}}{\hbar}\varphi\Bigr),
-$$
+$$ {#eq-isd-dtpsi}
+
+对 @eq-isd-dtpsi 两边再对时间 $t$ 求一次偏导，应用乘积求导法则，将其分为对相位因子 $e^{i\theta}$ 的求导与对括号内部的求导两部分：
 
 $$
-\partial_t^{2}\psi=e^{i\theta}\Bigl(\partial_t^{2}\varphi
+\begin{aligned}
+\partial_t^2 \psi &= \partial_t \left[ e^{i\theta} \left( \partial_t\varphi - \frac{imK_0^2}{\hbar}\varphi \right) \right] \\
+&= \partial_t(e^{i\theta}) \left( \partial_t\varphi - \frac{imK_0^2}{\hbar}\varphi \right) + e^{i\theta} \partial_t \left( \partial_t\varphi - \frac{imK_0^2}{\hbar}\varphi \right).
+\end{aligned}
+$$
+
+由相位对时间的导数 $\partial_t\theta = -\frac{mK_0^2}{\hbar}$，得乘积求导法则第一项中的 $\partial_t(e^{i\theta}) = i(\partial_t\theta)e^{i\theta} = -\frac{imK_0^2}{\hbar}e^{i\theta}$；第二项中对括号内求偏导得 $\partial_t^2\varphi - \frac{imK_0^2}{\hbar}\partial_t\varphi$。代入上式并合并同类项：
+
+$$
+\begin{aligned}
+\partial_t^2 \psi &= -\frac{imK_0^2}{\hbar}e^{i\theta} \left( \partial_t\varphi - \frac{imK_0^2}{\hbar}\varphi \right) + e^{i\theta} \left( \partial_t^2\varphi - \frac{imK_0^2}{\hbar}\partial_t\varphi \right) \\
+&= e^{i\theta} \Bigl[ -\frac{imK_0^2}{\hbar}\partial_t\varphi - \frac{m^2K_0^4}{\hbar^2}\varphi + \partial_t^2\varphi - \frac{imK_0^2}{\hbar}\partial_t\varphi \Bigr] \\
+&= e^{i\theta}\Bigl(\partial_t^{2}\varphi
 -\frac{2imK_0^{2}}{\hbar}\partial_t\varphi
 -\frac{m^{2}K_0^{4}}{\hbar^{2}}\varphi\Bigr).
+\end{aligned}
+$$ {#eq-isd-dt2psi}
+
+$K_0$ 为常数且 $\theta$ 与空间无关，故空间导数为
+
 $$
+\nabla^{2}\psi=e^{i\theta}\nabla^{2}\varphi.
+$$ {#eq-isd-laplacian-psi}
 
-空间导数为 $\nabla^{2}\psi=e^{i\theta}\nabla^{2}\varphi$（$K_0$ 常数，$\theta$ 与空间无关）。
-
-**第三步：代回并消去质量项。**
+将 @eq-isd-dt2psi 与 @eq-isd-laplacian-psi 代入 @eq-isd-kg-const，并消去共同因子 $e^{i\theta}$，得
 
 $$
 \frac{1}{K_0^{2}}\partial_t^{2}\varphi
@@ -842,7 +859,7 @@ $$
 \frac{1}{K_0^{2}}\partial_t^{2}\varphi-\frac{2im}{\hbar}\partial_t\varphi-\nabla^{2}\varphi=0.
 $$
 
-**第四步：取 $K_0\to\infty$。** 第一项 $\to0$：
+取 $K_0\to\infty$，第一项 $\to0$：
 
 $$
 -\frac{2im}{\hbar}\partial_t\varphi-\nabla^{2}\varphi=0
@@ -856,7 +873,7 @@ $$
 \boxed{i\hbar\,\partial_t\varphi=-\frac{\hbar^{2}}{2m}\nabla^{2}\varphi}.
 $$ {#eq-isd-sch}
 
-**薛定谔方程。** 这一步是严格的，未作任何近似。
+**薛定谔方程。** 
 
 #### $\nabla K\neq0$ 时极限不存在
 
