@@ -853,13 +853,13 @@ $$
 +\frac{m^{2}K_0^{2}}{\hbar^{2}}\varphi=0.
 $$
 
-含 $m^{2}K_0^{2}/\hbar^{2}$ 的两项精确抵消：
+含 $m^{2}K_0^{2}/\hbar^{2}$ 的两项精确抵消，得 @eq-isd-kg-const-cancel。
 
 $$
 \frac{1}{K_0^{2}}\partial_t^{2}\varphi-\frac{2im}{\hbar}\partial_t\varphi-\nabla^{2}\varphi=0.
-$$
+$$ {#eq-isd-kg-const-cancel}
 
-取 $K_0\to\infty$，第一项 $\to0$：
+在 @eq-isd-kg-const-cancel 中取 $K_0\to\infty$，第一项趋于零，得
 
 $$
 -\frac{2im}{\hbar}\partial_t\varphi-\nabla^{2}\varphi=0
@@ -873,17 +873,15 @@ $$
 \boxed{i\hbar\,\partial_t\varphi=-\frac{\hbar^{2}}{2m}\nabla^{2}\varphi}.
 $$ {#eq-isd-sch}
 
-**薛定谔方程。** 
+**薛定谔方程。**
 
 #### $\nabla K\neq0$ 时极限不存在
 
-现在问：当 $K$ 依赖位置时，@eq-isd-sch 还成不成立？
-
-仍取静态 $K=K(\mathbf{x})$（$\partial_tK=0$），目的是把空间梯度的效应隔离出来。令
+当 $K$ 依赖位置时，取静态 $K=K(\mathbf{x})$，$\partial_tK=0$，把空间梯度的效应隔离出来。令
 
 $$
 \psi=e^{i\theta}\varphi,\qquad \theta=-\frac{mK^{2}(\mathbf{x})\,t}{\hbar}.
-$$
+$$ {#eq-isd-nr-phase}
 
 此时 $\theta$ 依赖 $\mathbf{x}$，故
 
@@ -892,9 +890,7 @@ $$
 \partial_i\theta=-\frac{2mKt}{\hbar}\,\partial_iK.
 $$ {#eq-isd-theta}
 
-注意 $\partial_i\theta$ **随 $t$ 线性增长**——这一项在常数 $K$ 情形中不存在，是全部麻烦的来源。
-
-**出发点。** @eq-isd-kg 除以 $K^{2}$（与常数情形的出发点同形，多出的一阶项即空间梯度的效应）。静态 $K$ 下 $\partial_tK=0$，时间一阶项消失：
+$\partial_i\theta$ 随 $t$ 线性增长，这一项在常数 $K$ 情形中不存在。把 @eq-isd-kg 除以 $K^{2}$，时间一阶项与空间一阶项的系数分别为 $-K^{-3}\partial_tK$ 与 $-K^{-1}\partial_iK$。静态 $K$ 下 $\partial_tK=0$，前者消失；后者是相对 @eq-isd-kg-const 多出的空间梯度项。于是得到
 
 $$
 \frac{1}{K^{2}}\partial_t^{2}\psi
@@ -903,7 +899,7 @@ $$
 +\frac{m^{2}K^{2}}{\hbar^{2}}\,\psi=0.
 $$ {#eq-isd-nr-start}
 
-**$\theta$ 的二阶空间导数。** 除 @eq-isd-theta 外还需 $\partial_i\partial_i\theta$（对 $i$ 求和）：
+由 @eq-isd-theta 再对 $x^{i}$ 求一次偏导并对 $i$ 求和，得
 
 $$
 \partial_i\partial_i\theta
@@ -911,67 +907,118 @@ $$
 =-\frac{2mt}{\hbar}\Bigl(\lvert\nabla K\rvert^{2}+K\,\nabla^{2}K\Bigr).
 $$ {#eq-isd-theta2}
 
-**三个导数恒等式。** 相位求导（$\theta$ 依赖 $\mathbf{x}$，空间导数不再是纯平移）：
+下面依次求时间二阶导数与空间二阶导数。因 $\theta$ 依赖 $\mathbf{x}$，空间导数不再只是对 $\varphi$ 的平移。
 
 $$
 \partial_t^{2}\psi=e^{i\theta}\Bigl(\partial_t^{2}\varphi-\frac{2imK^{2}}{\hbar}\,\partial_t\varphi-\frac{m^{2}K^{4}}{\hbar^{2}}\,\varphi\Bigr),
-$$
+$$ {#eq-isd-nr-dt2psi}
 
-（$\partial_t\theta$ 只含 $K(\mathbf{x})$ 与常数，$\partial_t^{2}\theta=0$。）
+$\partial_t\theta$ 只含 $K(\mathbf{x})$ 与常数，故 $\partial_t^{2}\theta=0$。@eq-isd-nr-dt2psi 因而与常数情形的 @eq-isd-dt2psi 同形，只需把 $K_0$ 换成 $K(\mathbf{x})$。
 
-$$
-\nabla^{2}\psi=e^{i\theta}\Bigl(\nabla^{2}\varphi+2i\,\partial_i\theta\,\partial_i\varphi-\bigl(\partial_i\theta\bigr)\bigl(\partial_i\theta\bigr)\varphi+i\,\bigl(\partial_i\partial_i\theta\bigr)\varphi\Bigr),
-$$
+由 @eq-isd-nr-phase 计算二阶空间导数 $\nabla^2\psi = \partial_i(\partial_i\psi)$。先对 $\psi$ 求一阶空间偏导，应用乘积求导法则。
 
 $$
-\partial_i\psi=e^{i\theta}\Bigl(\partial_i\varphi+i\,\partial_i\theta\,\varphi\Bigr).
-$$
+\partial_i\psi = (\partial_i e^{i\theta})\varphi + e^{i\theta}(\partial_i\varphi).
+$$ {#eq-isd-nr-dpsi0}
 
-**逐段代入 @eq-isd-nr-start。** 约去公共因子 $e^{i\theta}$，时间段、一阶项、空间段各给出若干项。时间段给出三项：
+由链式法则 $\partial_i e^{i\theta} = i(\partial_i\theta)e^{i\theta}$，代入 @eq-isd-nr-dpsi0 并提取公因子 $e^{i\theta}$，得
+
+$$
+\partial_i\psi = e^{i\theta}\Bigl(\partial_i\varphi + i(\partial_i\theta)\varphi\Bigr).
+$$ {#eq-isd-nr-dpsi}
+
+对 @eq-isd-nr-dpsi 再作用 $\partial_i$ 并对 $i$ 求和，得
+
+$$
+\begin{aligned}
+\nabla^2\psi &= \partial_i(\partial_i\psi) \\
+&= (\partial_i e^{i\theta})\Bigl(\partial_i\varphi + i(\partial_i\theta)\varphi\Bigr) + e^{i\theta}\partial_i\Bigl(\partial_i\varphi + i(\partial_i\theta)\varphi\Bigr) \\
+&= i(\partial_i\theta)e^{i\theta}\Bigl(\partial_i\varphi + i(\partial_i\theta)\varphi\Bigr) + e^{i\theta}\Bigl(\partial_i\partial_i\varphi + i(\partial_i\partial_i\theta)\varphi + i(\partial_i\theta)\partial_i\varphi\Bigr).
+\end{aligned}
+$$ {#eq-isd-nr-lap-product}
+
+将 @eq-isd-nr-lap-product 的第一项展开，注意 $i \cdot i = -1$，并把 $\partial_i\partial_i\varphi$ 记作 $\nabla^2\varphi$，得
+
+$$
+\begin{aligned}
+\nabla^2\psi &= e^{i\theta}\Bigl[ i(\partial_i\theta)\partial_i\varphi - (\partial_i\theta)(\partial_i\theta)\varphi + \nabla^2\varphi + i(\partial_i\partial_i\theta)\varphi + i(\partial_i\theta)\partial_i\varphi \Bigr].
+\end{aligned}
+$$ {#eq-isd-nr-lap-expanded}
+
+在 @eq-isd-nr-lap-expanded 中合并同类项，两个 $i(\partial_i\theta)\partial_i\varphi$ 的系数相加为 $2i$，得
+
+$$
+\nabla^{2}\psi=e^{i\theta}\Bigl(\nabla^{2}\varphi+2i\,\partial_i\theta\,\partial_i\varphi-\bigl(\partial_i\theta\bigr)\bigl(\partial_i\theta\bigr)\varphi+i\,\bigl(\partial_i\partial_i\theta\bigr)\varphi\Bigr).
+$$ {#eq-isd-nr-lappsi}
+
+把 @eq-isd-nr-dt2psi、@eq-isd-nr-dpsi 与 @eq-isd-nr-lappsi 代入 @eq-isd-nr-start，并把 @eq-isd-nr-phase 的公共因子 $e^{i\theta}$ 提出，得 @eq-isd-nr-substitution。
+
+$$
+\begin{aligned}
+0={}& \frac{1}{K^{2}}\partial_t^{2}\psi
+-\frac{1}{K}\,\partial_iK\,\partial_i\psi
+-\nabla^{2}\psi
++\frac{m^{2}K^{2}}{\hbar^{2}}\,\psi\\
+={}& e^{i\theta}\Biggl[
+\biggl(\frac{1}{K^{2}}\partial_t^{2}\varphi
+-\frac{2im}{\hbar}\,\partial_t\varphi
+-\frac{m^{2}K^{2}}{\hbar^{2}}\,\varphi\biggr)\\
+&\quad+\biggl(-\frac{1}{K}\,\partial_iK\,\partial_i\varphi
+-\frac{i}{K}\,\partial_iK\,\partial_i\theta\,\varphi\biggr)\\
+&\quad+\biggl(-\nabla^{2}\varphi
+-2i\,\partial_i\theta\,\partial_i\varphi
++\bigl(\partial_i\theta\bigr)\bigl(\partial_i\theta\bigr)\varphi
+-i\,\partial_i\partial_i\theta\,\varphi\biggr)\\
+&\quad+\frac{m^{2}K^{2}}{\hbar^{2}}\,\varphi
+\Biggr].
+\end{aligned}
+$$ {#eq-isd-nr-substitution}
+
+约去 $e^{i\theta}$ 后，@eq-isd-nr-substitution 中四组项依次来自时间二阶项、空间一阶项、空间二阶项与质量项。前三组分别整理为 @eq-isd-nr-time-seg、@eq-isd-nr-first-seg 与 @eq-isd-nr-space-seg；质量项与时间段末项精确抵消。时间段给出三项，见 @eq-isd-nr-time-seg。
 
 $$
 \frac{1}{K^{2}}\partial_t^{2}\varphi
 -\frac{2im}{\hbar}\,\partial_t\varphi
 -\frac{m^{2}K^{2}}{\hbar^{2}}\,\varphi,
-$$
+$$ {#eq-isd-nr-time-seg}
 
-一阶项给出两项：
+一阶项给出两项，见 @eq-isd-nr-first-seg。
 
 $$
 -\frac{1}{K}\,\partial_iK\,\partial_i\varphi
 -\frac{i}{K}\,\partial_iK\,\partial_i\theta\,\varphi,
-$$
+$$ {#eq-isd-nr-first-seg}
 
-空间段给出四项：
+空间段给出四项，见 @eq-isd-nr-space-seg。
 
 $$
 -\nabla^{2}\varphi
 -2i\,\partial_i\theta\,\partial_i\varphi
 +\bigl(\partial_i\theta\bigr)\bigl(\partial_i\theta\bigr)\varphi
 -i\,\partial_i\partial_i\theta\,\varphi,
-$$
+$$ {#eq-isd-nr-space-seg}
 
-质量段一项 $+\frac{m^{2}K^{2}}{\hbar^{2}}\varphi$，与时间段末项精确抵消。
+质量段一项 $+\frac{m^{2}K^{2}}{\hbar^{2}}\varphi$，与 @eq-isd-nr-time-seg 的末项精确抵消。
 
-**代入 $\theta$ 的导数并合并。** 由 @eq-isd-theta 与 @eq-isd-theta2：
+代入 $\theta$ 的导数并合并。由 @eq-isd-theta 与 @eq-isd-theta2，对 @eq-isd-nr-first-seg 和 @eq-isd-nr-space-seg 中的相位导数逐项代换，得 @eq-isd-nr-theta-sub1 与 @eq-isd-nr-theta-sub2。
 
 $$
 -2i\,\partial_i\theta\,\partial_i\varphi
-=+\frac{4imKt}{\hbar}\,\partial_iK\,\partial_i\varphi,
+=\frac{4imKt}{\hbar}\,\partial_iK\,\partial_i\varphi,
 \qquad
 \bigl(\partial_i\theta\bigr)\bigl(\partial_i\theta\bigr)
 =\frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\,\lvert\nabla K\rvert^{2},
-$$
+$$ {#eq-isd-nr-theta-sub1}
 
 $$
 -i\,\partial_i\partial_i\theta
-=+\frac{2imt}{\hbar}\Bigl(\lvert\nabla K\rvert^{2}+K\,\nabla^{2}K\Bigr),
+=\frac{2imt}{\hbar}\Bigl(\lvert\nabla K\rvert^{2}+K\,\nabla^{2}K\Bigr),
 \qquad
 -\frac{i}{K}\,\partial_iK\,\partial_i\theta
-=+\frac{2imt}{\hbar}\,\lvert\nabla K\rvert^{2}.
-$$
+=\frac{2imt}{\hbar}\,\lvert\nabla K\rvert^{2}.
+$$ {#eq-isd-nr-theta-sub2}
 
-末两式中含 $\lvert\nabla K\rvert^{2}\varphi$ 的系数合并：$\frac{2imt}{\hbar}+\frac{2imt}{\hbar}=\frac{4imt}{\hbar}$。汇总：
+在 @eq-isd-nr-theta-sub2 中，两处含 $\lvert\nabla K\rvert^{2}\varphi$ 的系数合并为 $\frac{2imt}{\hbar}+\frac{2imt}{\hbar}=\frac{4imt}{\hbar}$。把 @eq-isd-nr-time-seg 与经上述代换后的 @eq-isd-nr-first-seg、@eq-isd-nr-space-seg 相加，并计入质量项的抵消，得 @eq-isd-nr-field。
 
 $$
 \begin{aligned}
@@ -985,32 +1032,33 @@ $$
 \end{aligned}
 $$ {#eq-isd-nr-field}
 
-**现在考察 $K\to\infty$ 的极限。** 把 $K$ 写成 $K=K_0f(\mathbf{x})$，$K_0\to\infty$。则
+考察 $K\to\infty$ 的极限，把 $K$ 写成 $K=K_0f(\mathbf{x})$，$K_0\to\infty$。则
 
 $$
 \partial_iK=K_0\,\partial_if,\qquad
 \lvert\nabla K\rvert^{2}=K_0^{2}\lvert\nabla f\rvert^{2},\qquad
 \nabla^{2}K=K_0\nabla^{2}f.
-$$
+$$ {#eq-isd-kn-scaling}
 
-逐项看 @eq-isd-nr-field 在 $K_0\to\infty$ 时的行为：
+由 @eq-isd-kn-scaling 逐项看 @eq-isd-nr-field 在 $K_0\to\infty$ 时的行为，结果列于 @tbl-isd-nr-limit。
 
 | 项 | 用 $f$ 写出 | $K_0\to\infty$ |
 |---|---|---|
 | $\dfrac{1}{K^{2}}\partial_t^{2}\varphi$ | $\dfrac{1}{K_0^{2}f^{2}}\partial_t^{2}\varphi$ | $\to0$ |
-| $-\nabla^{2}\varphi$ | $-\nabla^{2}\varphi$ | 有限（薛定谔动能项） |
+| $-\nabla^{2}\varphi$ | $-\nabla^{2}\varphi$ | 有限，薛定谔动能项 |
 | $-\dfrac{1}{K}(\nabla K)\!\cdot\!(\nabla\varphi)$ | $-\dfrac{1}{f}(\nabla f)\!\cdot\!(\nabla\varphi)$ | **有限、非零** |
 | $\dfrac{4imKt}{\hbar}(\nabla K)\!\cdot\!(\nabla\varphi)$ | $\dfrac{4imt}{\hbar}K_0^{2}f(\nabla f)\!\cdot\!(\nabla\varphi)$ | **发散 $\propto K_0^{2}$** |
 | $\dfrac{2imt}{\hbar}K\nabla^{2}K\,\varphi$ | $\dfrac{2imt}{\hbar}K_0^{2}f\nabla^{2}f\,\varphi$ | **发散 $\propto K_0^{2}$** |
 | $\dfrac{4imt}{\hbar}\lvert\nabla K\rvert^{2}\varphi$ | $\dfrac{4imt}{\hbar}K_0^{2}\lvert\nabla f\rvert^{2}\varphi$ | **发散 $\propto K_0^{2}$** |
 | $\dfrac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lvert\nabla K\rvert^{2}\varphi$ | $\dfrac{4m^{2}t^{2}}{\hbar^{2}}K_0^{4}f^{2}\lvert\nabla f\rvert^{2}\varphi$ | **发散 $\propto K_0^{4}$** |
 
-**结论（严格）**：
+: @eq-isd-nr-field 各项在 $K_0\to\infty$ 下的行为 {#tbl-isd-nr-limit}
 
-- 若 $\nabla K\equiv0$（$K$ 空间均匀），表中所有含 $\nabla f$ 的项恒为零，@eq-isd-nr-field 化为 $\frac{1}{K^{2}}\partial_t^{2}\varphi-\frac{2im}{\hbar}\partial_t\varphi-\nabla^{2}\varphi=0$——与常数情形第三步的方程逐字相同，极限严格存在，得到 @eq-isd-sch；
-- 若 $\nabla K\neq0$，三项按 $K_0^{2}$、末一项按 $K_0^{4}$ 发散，**非相对论极限不存在**。
 
-**这一结论针对上述相位抽取与 $K=K_0f(\mathbf{x})$ 的极限程序**：固定非零的 $\nabla f$ 时，残留项按 $K_0$ 的正幂发散，不能在该程序中得到薛定谔方程。它不表示 $\nabla K\neq0$ 的点上不存在局域恒速群，也不排除其他相位或极限程序；后两者不在本节的计算范围内。
+- 若 $\nabla K\equiv0$，即 $K$ 空间均匀，@tbl-isd-nr-limit 中所有含 $\nabla f$ 的项恒为零。令 $K=K_0$，@eq-isd-nr-field 化为 @eq-isd-kg-const-cancel。取 $K_0\to\infty$ 即得 @eq-isd-sch，极限严格存在；
+- 若 $\nabla K\neq0$，@tbl-isd-nr-limit 中三项按 $K_0^{2}$ 发散，末一项按 $K_0^{4}$ 发散，**非相对论极限不存在**。
+
+上述结论针对 @eq-isd-nr-phase 的相位抽取与 $K=K_0f(\mathbf{x})$ 的极限程序。固定 $\nabla f\neq0$ 时，残留项按 $K_0$ 的正幂发散，不能在该程序中得到 @eq-isd-sch。它不表示 $\nabla K\neq0$ 的点上不存在局域恒速群，也不排除其他相位或极限程序；后两者不在本节的计算范围内。
 
 ### 中央扩张 {#sec-isd-bargmann}
 
