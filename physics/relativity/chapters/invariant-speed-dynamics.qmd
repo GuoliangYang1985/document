@@ -746,7 +746,7 @@ $$
 $$
 \Box_g\psi+\frac{m^{2}K^{2}}{\hbar^{2}}\psi=0,\qquad
 \Box_g:=g^{\mu\nu}\nabla_\mu\nabla_\nu.
-$$
+$$ {#eq-isd-kg-cov}
 
 度规取对角约定（@sec-invariant-speed-field-group 章）：$g_{00}=K^{2}$、$g_{ij}=-\delta_{ij}$，其逆为 $g^{\mu\nu}=\mathrm{diag}(K^{-2},-1,-1,-1)$——@sec-quantum-phase 章的不变算符 $\Box_K$（@eq-qp-box）由同一对角形式给出。$K$ 取常数后度规分量不随点变化，联络分量全为零，$\nabla_\mu=\partial_\mu$，故
 
@@ -758,9 +758,9 @@ $$
 
 $$
 \partial_t^{2}\psi-K^{2}\nabla^{2}\psi+\frac{m^{2}K^{4}}{\hbar^{2}}\psi=0.
-$$
+$$ {#eq-isd-kg-local}
 
-**与标准形式的一致性检验**：取 $K=c$ 并除以 $c^{2}$：
+取 $K=c$ 并除以 $c^{2}$：
 
 $$
 \frac{1}{c^{2}}\partial_t^{2}\psi-\nabla^{2}\psi+\frac{m^{2}c^{2}}{\hbar^{2}}\psi=0,
@@ -770,33 +770,30 @@ $$
 
 #### $K$ 为场时的变系数方程
 
-度规沿用对角约定，$K=K(t,\mathbf{x})$。此时 $\sqrt{-g}=K$（tetrad 约定下为 $K^{4}$，@eq-isd-det），$g^{00}=K^{-2}$、$g^{ij}=-\delta^{ij}$。对标量场用同一恒等式：
-
-$$
-\Box_g\psi=\frac{1}{\sqrt{-g}}\partial_\mu\Bigl(\sqrt{-g}\,g^{\mu\nu}\partial_\nu\psi\Bigr)
-=\frac{1}{K}\Bigl[\partial_t\Bigl(K^{-1}\partial_t\psi\Bigr)-\partial_i\Bigl(K\,\partial_i\psi\Bigr)\Bigr].
-$$
-
-展开（乘积求导，逐项）：
+度规沿用对角约定，$g_{\mu\nu}=\mathrm{diag}\bigl(K^{2},-\delta_{ij}\bigr)$，$K=K(t,\mathbf{x})>0$。空间块的行列式为 $-1$，故 $\det g=-K^{2}$、$\sqrt{-g}=K$；逐块求逆得 $g^{00}=K^{-2}$、$g^{ij}=-\delta^{ij}$、$g^{0i}=0$，从而 $\sqrt{-g}\,g^{00}=K^{-1}$、$\sqrt{-g}\,g^{ij}=-K\,\delta^{ij}$。由 @eq-isd-kg-cov 的 $\Box_g$ 定义出发，度规相容 $\nabla_\mu g^{\mu\nu}=0$ 给出 $\Box_g\psi=\nabla_\mu V^\mu$，其中 $V^\mu=g^{\mu\nu}\partial_\nu\psi$；再用 $\nabla_\mu V^\mu=\frac{1}{\sqrt{-g}}\partial_\mu\bigl(\sqrt{-g}\,V^\mu\bigr)$ 便得散度形式。因 $g^{0i}=0$，$\mu$ 与 $\nu$ 的求和按时间与空间分开，故
 
 $$
 \begin{aligned}
-\Box_g\psi&=\frac{1}{K}\Bigl[-K^{-2}(\partial_tK)\,\partial_t\psi+K^{-1}\partial_t^{2}\psi-(\partial_iK)\,\partial_i\psi-K\,\nabla^{2}\psi\Bigr]\\
+\Box_g\psi&=\frac{1}{\sqrt{-g}}\partial_\mu\Bigl(\sqrt{-g}\,g^{\mu\nu}\partial_\nu\psi\Bigr)\\
+&=\frac{1}{K}\Bigl[\partial_t\Bigl(\sqrt{-g}\,g^{00}\partial_t\psi\Bigr)+\partial_i\Bigl(\sqrt{-g}\,g^{ij}\partial_j\psi\Bigr)\Bigr]\\
+&=\frac{1}{K}\Bigl[\partial_t\Bigl(K^{-1}\partial_t\psi\Bigr)-\partial_i\Bigl(K\,\delta^{ij}\partial_j\psi\Bigr)\Bigr]\\
+&=\frac{1}{K}\Bigl[\partial_t\Bigl(K^{-1}\partial_t\psi\Bigr)-\partial_i\Bigl(K\,\partial_i\psi\Bigr)\Bigr]\\
+&=\frac{1}{K}\Bigl[-K^{-2}(\partial_tK)\,\partial_t\psi+K^{-1}\partial_t^{2}\psi-(\partial_iK)\,\partial_i\psi-K\,\nabla^{2}\psi\Bigr]\\
 &=K^{-2}\partial_t^{2}\psi-K^{-3}(\partial_tK)\,\partial_t\psi-K^{-1}(\partial_iK)\,\partial_i\psi-\nabla^{2}\psi.
 \end{aligned}
 $$
 
-代入方程并乘以 $K^{2}$，得**变系数 Klein–Gordon 方程**：
+代入 @eq-isd-kg-cov 并乘以 $K^{2}$，得变系数 Klein–Gordon 方程：
 
 $$
 \boxed{\partial_t^{2}\psi-K^{2}\nabla^{2}\psi-K^{-1}(\partial_tK)\,\partial_t\psi-K(\partial_iK)\,\partial_i\psi+\frac{m^{2}K^{4}}{\hbar^{2}}\psi=0}.
 $$ {#eq-isd-kg}
 
-两个一阶项是 $K$ 变场带来的附加项；$K$ 常数时它们消失，方程回到上节的标准形式。因此变系数方程与局域方程在同一条链上；二阶主符号的零锥在每一点给出局部特征速度 $K$。
+两个一阶项是 $K$ 变场带来的附加项；$K$ 常数时它们消失，方程回到 @eq-isd-kg-local 的标准形式。因此变系数方程与局域方程在同一条链上；二阶主符号的零锥在每一点给出局部特征速度 $K$。
 
 ### 非相对论极限 {#sec-isd-nr}
 
-第三小节考察非相对论极限。$K$ 为常数时等式严格成立，$\nabla K\neq0$ 时极限不再存在。
+本小节考察非相对论极限。$K$ 为常数时等式严格成立，$\nabla K\neq0$ 时极限不再存在。
 
 #### $K$ 为常数时等式严格成立
 
@@ -806,7 +803,7 @@ $$
 \frac{1}{K_0^{2}}\partial_t^{2}\psi-\nabla^{2}\psi+\frac{m^{2}K_0^{2}}{\hbar^{2}}\psi=0.
 $$
 
-（即上一节方程除以 $K_0^{2}$。）
+即上一节方程除以 $K_0^{2}$。
 
 **第一步：抽出快变相位。** 令
 
