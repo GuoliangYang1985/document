@@ -10,7 +10,6 @@ book:
   downloads: pdf
   chapters:
     - index.qmd
-    - chapters/reading-guide.qmd
     - chapters/transform-derivation.qmd
     - chapters/invariant-speed-group.qmd
     - chapters/invariant-speed-field.qmd
@@ -85,8 +84,6 @@ format:
     toc-depth: 3
     secnumdepth: 3
     number-sections: true
-    lot: true
-    lof: true
     colorlinks: true
     linkcolor: "blue!50!black"
     citecolor: "blue!50!black"

@@ -542,7 +542,7 @@ $\Phi$ 为引力势。在这条路线上，“把引力放进几何”等于“�
 
 从一个化作另一个的操作本身是 Inönü–Wigner 群收缩。Poincaré $\to$ Galilei 就是原文给出的例子 [@inonuwigner1953]；本书只是把同一个收缩写成参数 $K\to\infty$，并保留 $K$ 未定时的一整族。$K\to0$（Carroll 型）端点的原始出处见 [@levyleblond1965carroll]。$K=\infty$ 一端与 Newton–Cartan 几何、Bargmann 结构的对应关系见 [@duval1985]；伽利略群的射线表示与质量作为中央荷的部分见 [@bargmann1954]，@sec-quantum-phase 章会把它整条推导出来。
 
-本章用到的结构到此都在文献之内。本书新增的结果不在本章。它们的清单、以及它们与上述分类定理的分界，登记在全书导览的“借用的与新增的”一节。
+本章用到的结构到此都在文献之内。本书新增的结果分布在后续各章，其前提与上述分类定理不同。
 
 ## 结论 {#sec-isg-conclusion}
 
