@@ -2,7 +2,7 @@
 
 本章把恒速场 $K(x)$ 从“唯一的几何自由度”降为“完备标架中的一个约束参数”，补上拖曳 $\beta^{i}$ 与空间度规 $h_{ij}$，由此得到完整的 $10$ 个自由度，并在此框架下严格算出 Christoffel、Ricci、Einstein、Weyl 全部非零分量，最后给出黑洞视界的条件。全章沿一条链条推进。恒速场 $K(x)$ 定出洛伦兹变换，洛伦兹变换给出完备几何条件，由此写出完整度规，最终接到广义相对论与黑洞。
 
-本章不把量子力学与强引力场合并处理——@sec-isg2-qm 会给出一条**否定的**结论。在 $\nabla K\neq0$ 的背景下，非相对论极限在数学上不成立。记号取 $F:=K^{2}$、$s:=\sin\theta$、$c:=\cos\theta$，撇号表示 $\mathrm{d}/\mathrm{d}r$。
+本章不在强引力背景下使用非相对论量子力学——@sec-isg2-qm 说明本章由非相对论极限导出的那套结构在 $\nabla K\neq0$ 的背景下不能由同一极限程序得到。记号取 $F:=K^{2}$、$s:=\sin\theta$，撇号表示 $\mathrm{d}/\mathrm{d}r$。
 
 ## 为什么共形平坦不满足要求 {#sec-isg2-nogo}
 
@@ -37,13 +37,13 @@ $$
 
 这是共形平坦度规。Weyl 张量在共形变换下不变，而 Minkowski 的 Weyl 张量为零，故 $C^{\rho}{}_{\sigma\mu\nu}\equiv0$。$\quad\square$
 
-**推论**：局部洛伦兹变换（即恒速群 $G_{K(p)}$ 的全部内容）**不携带任何几何信息**。恒定群只固定光锥的形状，不固定尺度，也不固定潮汐效应。若标架只由 $G_{K(p)}$ 生成，得到的必然是 @sec-invariant-speed-dynamics 章那种 Weyl$\equiv0$ 的残缺几何。
+**推论**：局部洛伦兹变换（即恒速群 $G_{K(p)}$ 的全部内容）**不携带任何几何信息**。恒速群只固定光锥的形状，不固定尺度，也不固定潮汐效应。若标架只由 $G_{K(p)}$ 生成，得到的必然是 @sec-invariant-speed-dynamics 章那种 Weyl$\equiv0$ 的共形平坦几何。
 
 **出路**：标架必须含**不在 $SO(1,3)$ 内**的部分——即剪切（各向异性伸缩）与拖曳（时空混合）。
 
 ## 完备性的自由度计数 {#sec-isg2-dof}
 
-要装下真空外解，标架须补上剪切与拖曳；本节用 ADM 分解数出还缺多少自由度，并给出完备几何条件。
+要容纳真空外解，标架须补上剪切与拖曳；本节用 ADM 分解数出还缺多少自由度，并给出完备几何条件。
 
 ### ADM 分解
 
@@ -58,9 +58,9 @@ $$ {#eq-isg2-adm}
 
 **$K$ 的物理角色**：$\beta^{i}=0$、$h_{ij}=\delta_{ij}$ 时，@eq-isg2-adm 化为 $K^{2}\mathrm{d}t^{2}-\lvert\mathrm{d}\mathbf{x}\rvert^{2}$，零锥为 $\lvert\mathrm{d}\mathbf{x}/\mathrm{d}t\rvert=K$。故在这一族里 $K$ 就是局部光速上限，即恒速场。
 
-这里有一处容易混的地方，先分三行说清——一般情形下三个“光速”不是同一个量：
+一般情形下三个“光速”不是同一个量，分三行说明：
 
-- **lapse**：静止钟的读数满足 $\mathrm{d}\tau=K\,\mathrm{d}t$。这是 $K$ 在任何分解里的身份，也是本书称它为恒速场的由来。
+- **lapse**：沿 $x^{i}=$ 常数的曲线线元为 $\mathrm{d}s=K\,\mathrm{d}t$（洛伦兹口径下即静止钟的读数增量）。这是 $K$ 在任何分解里的身份，也是本书称它为恒速场的由来。
 - **坐标光速**：沿 $x^{i}$ 方向为 $K/\sqrt{h_{ii}}$，不是 $K$。本章的球对称族取 $A=1/F$（@eq-isg2-family），径向坐标光速因而是 $K^{2}$ 而非 $K$。
 - **局域光速**：用本地尺与本地钟测得，恒为 $1$，与 $K$ 取什么值无关。
 
@@ -141,7 +141,7 @@ $$ {#eq-isg2-det}
 
 ## $K$ 为常数时回到全局恒速变换 {#sec-isg2-degenerate}
 
-$K$ 为常数时，新度规应给出与前章一致的全局恒速变换；本节做这一检验，并补一个反向自检。
+$K$ 为常数时，新度规应给出与 @sec-invariant-speed-dynamics 章一致的全局恒速变换；本节做这一检验，并补一个反向自检。
 
 ### 检验
 
@@ -162,7 +162,7 @@ $$
 **三条一致性检验同时通过**：
 
 1. **不变量吻合**：其二次型为 $K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，正是恒速群 $G_{K}$ 的不变量 $Q_K$；
-2. **曲率为零**：度规分量为常数或纯坐标因子，全部 Christoffel 符号中除球坐标的惯性项外均为零，Riemann 张量为零 $\Longrightarrow$ $R_{\mu\nu}=0$、$R=0$、$C_{\mu\nu\rho\sigma}=0$；
+2. **曲率为零**：度规分量为常数或纯坐标因子，全部 Christoffel 符号中除球坐标带来的项外均为零，Riemann 张量为零 $\Longrightarrow$ $R_{\mu\nu}=0$、$R=0$、$C_{\mu\nu\rho\sigma}=0$；
 3. **对称群吻合**：保持 $Q_K$ 的线性变换群正是恒速群 $G_K$，即 $K$ 有限时的洛伦兹变换、$K=\infty$ 时的伽利略变换。
 
 **因此链条的前两环成立**：恒速场 $K$ 为常数 $\Longrightarrow$ 几何平坦 $\Longrightarrow$ 对称群成为全局的恒速群（$K=c$ 即洛伦兹变换）。
@@ -217,10 +217,10 @@ $$
 $$
 
 $$
-\Gamma^{2}{}_{00}=-\Omega^{2}sc,\qquad
-\Gamma^{2}{}_{03}=-\Omega\,sc,\qquad
+\Gamma^{2}{}_{00}=-\tfrac12\Omega^{2}\sin 2\theta,\qquad
+\Gamma^{2}{}_{03}=-\tfrac12\Omega\sin 2\theta,\qquad
 \Gamma^{2}{}_{12}=\frac{1}{r},\qquad
-\Gamma^{2}{}_{33}=-sc,
+\Gamma^{2}{}_{33}=-\tfrac12\sin 2\theta,
 $$
 
 $$
@@ -252,14 +252,14 @@ R_{00}=&\ \frac{1}{4rA^{2}F}\Bigl[
 r\bigl(2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'\bigr)F\,A'\Bigr.\\[3pt]
 &+r\bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega\,F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\bigr)A\\[3pt]
 &+2r\bigl(-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}+F''\bigr)AF\\[3pt]
-&\Bigl.+4rA^{2}F\,s^{2}\Omega^{2}\Bigr]+\frac{A'F'}{4A^{2}}+\frac{F'}{rA},
+&\Bigl.+4rA^{2}F\,s^{2}\Omega^{2}\Bigr]+\frac{F'}{rA},
 \end{aligned}
 $$ {#eq-isg2-R00}
 
 $$
 \begin{aligned}
 R_{03}=&\ \frac{s^{2}}{A^{2}F}\Bigl[
--\frac{r^{4}A\Omega\Omega'^{2}}{2}-\frac{r^{2}AF\Omega''}{2}
+-\frac{r^{4}A s^{2}\Omega\Omega'^{2}}{2}-\frac{r^{2}AF\Omega''}{2}
 +\frac{r^{2}A\,F'\Omega'}{4}+\frac{r^{2}F A'\Omega'}{4}\Bigr.\\[3pt]
 &\Bigl.-2rAF\Omega'-\frac{rA\Omega F'}{2}+\frac{rF\Omega A'}{2}+A^{2}F\Omega-AF\Omega\Bigr],
 \end{aligned}
@@ -298,7 +298,7 @@ $$
 +\frac{2}{r^{2}A}}.
 $$ {#eq-isg2-Rscalar}
 
-**注意**：$\Omega$ 只通过 $\Omega'^{2}$ 进入 $R$；拖曳的偶数阶项不出现，这与拖曳是“类磁”效应一致。
+**注意**：$\Omega$ 只通过 $\Omega'^{2}$ 进入 $R$，其本身与二阶导数不出现，这与拖曳是“类磁”效应一致。
 
 ## Einstein 张量的全部非零分量 {#sec-isg2-einstein}
 
@@ -327,7 +327,7 @@ $$ {#eq-isg2-G00}
 $$
 \begin{aligned}
 G_{03}=\frac{r\,s^{2}}{4A^{2}F^{2}}\Bigl[
-&-3r^{3}AF\Omega\,\Omega'^{2}-2rAF^{2}\Omega''+2rAF\Omega F''+rAF\,F'\Omega'\Bigr.\\[3pt]
+&-3r^{3}AF s^{2}\Omega\,\Omega'^{2}-2rAF^{2}\Omega''+2rAF\Omega F''+rAF\,F'\Omega'\Bigr.\\[3pt]
 &-rA\Omega F'^{2}+rF^{2}A'\Omega'-rF\Omega A'F'\\[3pt]
 &\Bigl.-8AF^{2}\Omega'+2AF\Omega F'-2F^{2}\Omega A'\Bigr],
 \end{aligned}
@@ -359,73 +359,112 @@ $$ {#eq-isg2-G33}
 
 $$
 C_{abcd}=R_{abcd}
--\bigl(g_{ac}R_{db}-g_{ad}R_{cb}-g_{bc}R_{da}+g_{bd}R_{ca}\bigr)
+-\frac{1}{2}\bigl(g_{ac}R_{db}-g_{ad}R_{cb}-g_{bc}R_{da}+g_{bd}R_{ca}\bigr)
 +\frac{R}{6}\bigl(g_{ac}g_{db}-g_{ad}g_{cb}\bigr).
 $$
 
 ### 含拖曳的一般族分量
 
+代入 @eq-isg2-gamma 与 Ricci 分量，独立非零分量共 $12$ 个；其余分量由指标对称性与第一比安基恒等式给出：
+
 $$
 \begin{aligned}
-C_{0101}=\frac{1}{6r^{2}AF^{2}}\Bigl[
-&+r^{4}A\Omega^{2}s^{2}F'^{2}+r^{4}F\Omega^{2}s^{2}A'F'\Bigr.\\[3pt]
-&+r^{2}\bigl(4r\Omega^{2}s^{2}-F'\bigr)F^{2}A'\\[3pt]
-&+r^{2}\bigl(r^{4}\Omega^{2}s^{4}\Omega'^{2}-2r^{2}\Omega^{2}s^{2}F''-r\Omega^{2}s^{2}F'-F'^{2}\bigr)AF\\[3pt]
-&+r^{2}\bigl(-r^{2}s^{2}\Omega'^{2}-6r\Omega s^{2}\Omega'+4A\Omega^{2}s^{2}-4\Omega^{2}s^{2}+2F''\bigr)AF^{2}\\[3pt]
-&\Bigl.+4rAF^{2}F'-4rF^{3}A'+2(A-1)AF^{3}\Bigr],
+C_{0101}=\frac{1}{24 r^{2} A F^{2}}\Bigl[- 8 A F^{3} + 8 A^{2} F^{3} - 4 r F^{3} A' \\
+- 4 r^{2} A F^{2} F'' + 2 r^{2} A F {F'}^{2} + 2 r^{2} F^{2} A' F' + 4 r A F^{2} F' + s^{2} r^{4} A \Omega^{2} {F'}^{2} \\
+- 4 s^{2} r^{2} A F^{2} \Omega^{2} - 2 s^{2} r^{3} F^{2} \Omega^{2} A' + 4 s^{2} r^{2} A^{2} F^{2} \Omega^{2} + 8 s^{2} r^{4} A F^{2} {\Omega'}^{2} \\
++ s^{2} r^{4} F \Omega^{2} A' F' - 6 s^{2} r^{4} F^{2} \Omega A' \Omega' - 2 s^{2} r^{4} A F \Omega^{2} F'' + 2 s^{2} r^{3} A F \Omega^{2} F' \\
++ 4 s^{4} r^{6} A F \Omega^{2} {\Omega'}^{2} + 12 s^{2} r^{4} A F^{2} \Omega \Omega'' + 24 s^{2} r^{3} A F^{2} \Omega \Omega' - 6 s^{2} r^{4} A F \Omega F' \Omega'\Bigr],
 \end{aligned}
 $$ {#eq-isg2-C0101}
 
 $$
 \begin{aligned}
-C_{0202}=\frac{1}{12A^{2}F^{2}}\Bigl[
-&-r^{4}A\Omega^{2}s^{2}F'^{2}-r^{4}F\Omega^{2}s^{2}A'F'\Bigr.\\[3pt]
-&+r^{2}\bigl(-7r^{4}\Omega^{2}s^{4}\Omega'^{2}+2r^{2}\Omega^{2}s^{2}F''+6r^{2}\Omega s^{2}F'\Omega'\bigr.\\[3pt]
-&\qquad\bigl.-8r\Omega^{2}s^{2}F'-2F'^{2}\bigr)AF\\[3pt]
-&+2r\bigl(3r^{3}\Omega s^{2}\Omega'+4r^{2}\Omega^{2}s^{2}-rF'-F\bigr)F^{2}A'\\[3pt]
-&+8\bigl(r^{2}\Omega^{2}s^{2}-F\bigr)A^{2}F^{2}\\[3pt]
-&+\bigl(-12r^{4}\Omega s^{2}\Omega''-5r^{4}s^{2}\Omega'^{2}-36r^{3}\Omega s^{2}\Omega'\bigr.\\[3pt]
-&\qquad\Bigl.-8r^{2}\Omega^{2}s^{2}+4r^{2}F''+8rF'+8F\bigr)AF^{2}\Bigr],
+C_{0102}=3 r^{2}\sin\theta\cos\theta\, \Omega \Omega',
 \end{aligned}
-$$ {#eq-isg2-C0202}
-
-$$
-C_{0303}=\frac{s^{2}}{6A^{2}F}\Bigl[
--r^{4}AFs^{2}\Omega'^{2}+2r^{2}AFF''-r^{2}A F'^{2}-r^{2}F A'F',
-$$
-$$
-\qquad\qquad +4rAFF'-rF^{2}A'-4A^{2}F^{2}+4AF^{2}\Bigr],
-$$ {#eq-isg2-C0303}
-
-$$
-C_{1313}=\frac{s^{2}}{6AF^{2}}\Bigl[
-r^{4}AFs^{2}\Omega'^{2}-2r^{2}AFF''+r^{2}A F'^{2}+r^{2}F A'F',
-$$
-$$
-\qquad\qquad -rAFF'+4rF^{2}A'+4A^{2}F^{2}-4AF^{2}\Bigr],
-$$ {#eq-isg2-C1313}
+$$ {#eq-isg2-C0102}
 
 $$
 \begin{aligned}
-C_{0113}=\frac{s^{2}}{6AF^{2}}\Bigl[
-&-r^{4}AF\Omega\,\Omega'^{2}+2r^{2}AF\Omega F''-r^{2}A\Omega F'^{2}-r^{2}F\Omega A'F'\Bigr.\\[3pt]
-&\Bigl.+3rAF^{2}\Omega'+rAF\Omega F'-4rF^{2}\Omega A'-4A^{2}F^{2}\Omega+4AF^{2}\Omega\Bigr],
+C_{0113}=\frac{1}{24 A F^{2}}\Bigl[- 4 s^{2} A^{2} F^{2} \Omega + 4 s^{2} A F^{2} \Omega \\
+- s^{2} r^{2} A \Omega {F'}^{2} - 12 s^{2} r A F^{2} \Omega' - 6 s^{2} r^{2} A F^{2} \Omega'' + 2 s^{2} r F^{2} \Omega A' + 3 s^{2} r^{2} F^{2} A' \Omega' \\
+- s^{2} r^{2} F \Omega A' F' - 4 s^{4} r^{4} A F \Omega {\Omega'}^{2} - 2 s^{2} r A F \Omega F' \\
++ 2 s^{2} r^{2} A F \Omega F'' + 3 s^{2} r^{2} A F F' \Omega'\Bigr],
 \end{aligned}
 $$ {#eq-isg2-C0113}
 
 $$
 \begin{aligned}
-C_{2323}=\frac{r^{2}s^{2}}{12A^{2}F^{2}}\Bigl[
-&-7r^{4}AFs^{2}\Omega'^{2}+2r^{2}AFF''-r^{2}A F'^{2}-r^{2}F A'F'\Bigr.\\[3pt]
-&\Bigl.-8rAFF'+8rF^{2}A'+8A^{2}F^{2}-8AF^{2}\Bigr].
+C_{0123}=- r^{2}\sin\theta\cos\theta\, \Omega',
+\end{aligned}
+$$ {#eq-isg2-C0123}
+
+$$
+\begin{aligned}
+C_{0202}=\frac{1}{24 A^{2} F^{2}}\Bigl[- 4 A^{2} F^{3} + 4 A F^{3} + 2 r F^{3} A' \\
+- r^{2} A F {F'}^{2} - r^{2} F^{2} A' F' - 2 r A F^{2} F' + 2 r^{2} A F^{2} F'' - 8 s^{2} r^{2} A^{2} F^{2} \Omega^{2} \\
+- 4 s^{2} r^{4} A F^{2} {\Omega'}^{2} - 2 s^{2} r^{4} A \Omega^{2} {F'}^{2} + 4 s^{2} r^{3} F^{2} \Omega^{2} A' + 8 s^{2} r^{2} A F^{2} \Omega^{2} \\
+- 24 s^{2} r^{3} A F^{2} \Omega \Omega' - 12 s^{2} r^{4} A F^{2} \Omega \Omega'' - 8 s^{4} r^{6} A F \Omega^{2} {\Omega'}^{2} - 4 s^{2} r^{3} A F \Omega^{2} F' \\
+- 2 s^{2} r^{4} F \Omega^{2} A' F' + 4 s^{2} r^{4} A F \Omega^{2} F'' + 6 s^{2} r^{4} F^{2} \Omega A' \Omega' + 6 s^{2} r^{4} A F \Omega F' \Omega'\Bigr],
+\end{aligned}
+$$ {#eq-isg2-C0202}
+
+$$
+\begin{aligned}
+C_{0213}=- r^{2}\sin\theta\cos\theta\, \Omega',
+\end{aligned}
+$$ {#eq-isg2-C0213}
+
+$$
+\begin{aligned}
+C_{0223}=\frac{1}{24 A^{2} F^{2}}\Bigl[- 8 s^{2} r^{2} A F^{2} \Omega - 4 s^{2} r^{3} F^{2} \Omega A' \\
+- 3 s^{2} r^{4} F^{2} A' \Omega' + 2 s^{2} r^{4} A \Omega {F'}^{2} + 6 s^{2} r^{4} A F^{2} \Omega'' + 8 s^{2} r^{2} A^{2} F^{2} \Omega \\
++ 12 s^{2} r^{3} A F^{2} \Omega' - 4 s^{2} r^{4} A F \Omega F'' - 3 s^{2} r^{4} A F F' \Omega' + 2 s^{2} r^{4} F \Omega A' F' \\
++ 4 s^{2} r^{3} A F \Omega F' + 8 s^{4} r^{6} A F \Omega {\Omega'}^{2}\Bigr],
+\end{aligned}
+$$ {#eq-isg2-C0223}
+
+$$
+\begin{aligned}
+C_{0303}=\frac{1}{24 A^{2} F}\Bigl[- 4 s^{2} A^{2} F^{2} + 4 s^{2} A F^{2} \\
+- s^{2} r^{2} A {F'}^{2} + 2 s^{2} r F^{2} A' - s^{2} r^{2} F A' F' - 2 s^{2} r A F F' \\
++ 2 s^{2} r^{2} A F F'' - 4 s^{4} r^{4} A F {\Omega'}^{2}\Bigr],
+\end{aligned}
+$$ {#eq-isg2-C0303}
+
+$$
+\begin{aligned}
+C_{0312}=r^{2}\sin\theta\cos\theta\, \Omega',
+\end{aligned}
+$$ {#eq-isg2-C0312}
+
+$$
+\begin{aligned}
+C_{1212}=\frac{1}{24 A F^{2}}\Bigl[- 4 A F^{2} + 4 A^{2} F^{2} + r^{2} A {F'}^{2} \\
+- 2 r F^{2} A' + r^{2} F A' F' - 2 r^{2} A F F'' + 2 r A F F' + 4 s^{2} r^{4} A F {\Omega'}^{2}\Bigr],
+\end{aligned}
+$$ {#eq-isg2-C1212}
+
+$$
+\begin{aligned}
+C_{1313}=\frac{1}{24 A F^{2}}\Bigl[- 4 s^{2} A F^{2} + 4 s^{2} A^{2} F^{2} \\
++ s^{2} r^{2} A {F'}^{2} - 2 s^{2} r F^{2} A' + s^{2} r^{2} F A' F' - 2 s^{2} r^{2} A F F'' \\
++ 2 s^{2} r A F F' + 4 s^{4} r^{4} A F {\Omega'}^{2}\Bigr],
+\end{aligned}
+$$ {#eq-isg2-C1313}
+
+$$
+\begin{aligned}
+C_{2323}=\frac{1}{12 A^{2} F^{2}}\Bigl[- s^{2} r^{4} A {F'}^{2} - 4 s^{2} r^{2} A^{2} F^{2} \\
++ 2 s^{2} r^{3} F^{2} A' + 4 s^{2} r^{2} A F^{2} - s^{2} r^{4} F A' F' - 2 s^{2} r^{3} A F F' \\
++ 2 s^{2} r^{4} A F F'' - 4 s^{4} r^{6} A F {\Omega'}^{2}\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C2323}
 
 **这些分量一般非零。** 例如取 $A=1$、$\Omega=0$、$F$ 非常数，由 @eq-isg2-C0303：
 
 $$
-C_{0303}=\frac{s^{2}}{6F}\Bigl[2r^{2}FF''-r^{2}F'^{2}+4rFF'-4F^{2}+4F^{2}\Bigr]
-=\frac{s^{2}}{6F}\Bigl[2r^{2}FF''-r^{2}F'^{2}+4rFF'\Bigr].
+C_{0303}=\frac{1}{24F}\Bigl[2r^{2}FF''-r^{2}F'^{2}-2rFF'\Bigr]
+=\frac{r}{24F}\Bigl(2rFF''-rF'^{2}-2FF'\Bigr).
 $$
 
 只要 $F$ 非常数，此式一般不为零。
@@ -448,6 +487,10 @@ $$
 
 由 $R_{\mu\nu}=0$ 缩并得 $R=g^{\mu\nu}R_{\mu\nu}=0$，代入定义又有 $G_{\mu\nu}=R_{\mu\nu}-\tfrac12 g_{\mu\nu}R=0$。这是**真空解**，Einstein 方程 $G_{\mu\nu}=0$ 成立（$T_{\mu\nu}=0$）；所用曲率约定见书末“符号与约定”附录，闭式的一般推导链见 @sec-invariant-speed-dynamics 章 @sec-isd-structure 节。
 
+```{=latex}
+\newpage
+```
+
 **Weyl 分量的显式值：**
 
 $$
@@ -468,7 +511,7 @@ $$
 \boxed{C_{abcd}C^{abcd}=\frac{48M^{2}}{r^{6}}\neq0}.
 $$ {#eq-isg2-I}
 
-**结论（这就是要的证明）**：本框架的 Weyl 张量严格非零，故能容纳潮汐力与真实的黑洞真空解。这与 @sec-invariant-speed-dynamics 章（Weyl$\equiv0$）形成对照——差别**只在于**是否释放 $\beta^{i}$ 与 $h_{ij}$。
+**结论**：本框架的 Weyl 张量严格非零，故能容纳潮汐力与真实的黑洞真空解。这与 @sec-invariant-speed-dynamics 章（Weyl$\equiv0$）形成对照——差别**只在于**是否释放 $\beta^{i}$ 与 $h_{ij}$。
 
 @fig-isg2-horizon 给出 $K(r)$、$g_{00}$ 与视界位置。
 
@@ -526,7 +569,7 @@ $$ {#eq-isg2-rs}
 
 ### 从 $K$ 直接导出 Schwarzschild
 
-真空条件 + $A=1/F$（即 $g^{rr}=-F$ 的静态球对称真空形式）$\Longrightarrow$ 由 @eq-isg2-R22：
+真空条件 + $A=1/F$（静态球对称真空解取这一形式）$\Longrightarrow$ 由 @eq-isg2-R22：
 
 $$
 R_{22}=-\frac{rF'}{2AF}+\frac{rA'}{2A^{2}}+1-\frac{1}{A}.
@@ -551,13 +594,13 @@ $$
 rF=r+C\quad\Longrightarrow\quad F=1+\frac{C}{r}.
 $$
 
-取 $C=-2M$（使 $r\to\infty$ 时 $F\to1$，即渐近处 $K\to1$）：
+积分常数记作 $C=-2M$（$r\to\infty$ 时 $F\to1$，与 $C$ 无关，即渐近处 $K\to1$）：
 
 $$
 \boxed{F=K^{2}=1-\frac{2M}{r}}.
 $$ {#eq-isg2-derive}
 
-**链条闭合**：恒速场 $K$ 的真空方程 $\Longrightarrow$ $K^{2}=1-\frac{2M}{r}$ $\Longrightarrow$ 视界 $K=0$ $\Longrightarrow$ $r_s=2M$。
+**链条闭合**：真空方程（取 $A=1/F$）$\Longrightarrow$ $K^{2}=1-\frac{2M}{r}$ $\Longrightarrow$ 视界 $K=0$ $\Longrightarrow$ $r_s=2M$。
 
 ### 视界处的梯度
 
@@ -577,25 +620,25 @@ $$
 \nabla K\neq0,\qquad \text{且在 } r\to r_s \text{ 处 } \lvert\nabla K\rvert\to\infty,
 $$
 
-而前一章已严格证明：当 $\nabla K\neq0$ 时，从变系数 Klein–Gordon 方程抽出快变相位 $\theta=-mK^{2}t/\hbar$ 后，残留项
+而 @sec-wave-mechanics 章已严格证明：当 $\nabla K\neq0$ 时，从变系数 Klein–Gordon 方程抽出快变相位 $\theta=-mK^{2}t/\hbar$ 后，@eq-isd-nr-field 的末项
 
 $$
 \frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lvert\nabla K\rvert^{2}\varphi.
 $$
 
-在 $K\to\infty$ 的极限下按 $K_0^{4}$ 增长而**发散**，非相对论极限不存在。
+在 $K=K_0f$、$K_0\to\infty$ 的极限程序下按 $K_0^{4}$ 增长而**发散**，该程序不收敛。
 
 **合起来**：
 
 | 条件 | 结论 |
 |---|---|
 | $\nabla K=0$ | 非相对论极限存在，薛定谔方程严格成立；$K\to\infty$ 时可取 Bargmann 表示 |
-| $\nabla K\neq0$（一切有引力的情形） | 非相对论极限**不存在**，薛定谔方程不适用 |
-| $r\to r_s$（黑洞视界） | $\lvert\nabla K\rvert\to\infty$，上述发散最严重 |
+| $\nabla K\neq0$ | 所用极限程序下非相对论极限**不收敛**，薛定谔方程不由该程序得到 |
+| $r\to r_s$（黑洞视界） | $\lvert\nabla K\rvert\to\infty$，上述发散在该处无界 |
 
-**因此**：在黑洞或任何 $K$ 不均匀的引力背景下，量子力学——此处专指本书所推导的、作为非相对论极限产物的那套结构——在数学上不能由本框架的构造直接适用。这句话的主语是有范围的。它否定的是“把这套薛定谔结构搬到 $\nabla K\neq0$ 上”，不是一般意义上的“量子理论处理引力”。弯曲时空上的量子场论不以非相对论极限为前提，本结论不触及它。
+**因此**：在黑洞或任何 $K$ 不均匀的引力背景下，量子力学——此处专指本书所推导的、作为非相对论极限产物的那套结构——不能由本框架的构造直接适用。这一结论的范围是限定的。它否定的是“把这套薛定谔结构搬到 $\nabla K\neq0$ 上”，不是一般意义上的“量子理论处理引力”。弯曲时空上的量子场论不以非相对论极限为前提，本结论不触及它。
 
-在这个范围内，它不是需要修补的困难，而是两个相态的分界：$K$ 均匀且取 $\infty$ 的一端是量子力学的相，$K$ 不均匀的一端是引力的相，二者由不同的参数区域刻画；本框架不在同一个非均匀背景上把它们强行耦合。这条边界到底覆盖哪些陈述、不覆盖哪些陈述，见 @sec-qp-scope-limit 的三层区分。
+在这个范围内，它不是需要修补的困难，而是两个相态的分界：$K$ 均匀且取 $\infty$ 的一端是量子力学的相，$K$ 不均匀的一端是引力的相，二者由不同的参数区域刻画；本框架不在同一个非均匀背景上把二者耦合。这条边界覆盖哪些陈述、不覆盖哪些陈述，见 @sec-qp-scope-limit 的三层区分。
 
 ## 结论 {#sec-isg2-conclusion}
 
@@ -613,9 +656,9 @@ $$
 | Schwarzschild：$R_{\mu\nu}=0$、$G_{\mu\nu}=0$、$C_{abcd}C^{abcd}=48M^{2}/r^{6}$ | @eq-isg2-I |
 | 静止限 $\lvert\beta\rvert_h=K$；事件视界 $A^{-1}=0$ | @eq-isg2-staticlimit、@eq-isg2-eventhorizon |
 | 真空 $\Longrightarrow$ $K^{2}=1-\frac{2M}{r}$，视界 $K=0$ $\Longrightarrow$ $r_s=2M$ | @eq-isg2-derive、@eq-isg2-rs |
-| $\nabla K\neq0$ $\Longrightarrow$ 非相对论极限不存在 | @sec-isg2-qm |
+| $\nabla K\neq0$ $\Longrightarrow$ 所用极限程序下非相对论极限不存在 | @sec-isg2-qm |
 
 : 本章各命题及其依据 {#tbl-isg2-conclusion}
 
-恒速场 $K$ 本身只给出 $1$ 个自由度，只能得到 Weyl$\equiv0$ 的共形几何；把标架完备化（补上拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，$1+3+6=10$）后，Weyl 张量严格非零（Schwarzschild 处 $C_{abcd}C^{abcd}=48M^{2}/r^{6}$），并且真空方程直接给出 $K^{2}=1-\frac{2M}{r}$、视界由 $K=0$ 定出为 $r_s=2M$；在同一背景下 $\nabla K\neq0$，非相对论极限不存在，量子力学不适用。本章是同一底座上两条派生路线中引力路线的那一端，与量子路线的逐项对照见全书导览。
+恒速场 $K$ 本身只给出 $1$ 个自由度，只能得到 Weyl$\equiv0$ 的共形几何；把标架完备化（补上拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，$1+3+6=10$）后，Weyl 张量严格非零（Schwarzschild 处 $C_{abcd}C^{abcd}=48M^{2}/r^{6}$），并且真空方程直接给出 $K^{2}=1-\frac{2M}{r}$、视界由 $K=0$ 定出为 $r_s=2M$；在同一背景下 $\nabla K\neq0$，本章由非相对论极限导出的那套薛定谔结构不能由同一极限程序得到。本章是同一底座上两条派生路线中引力路线的那一端，与量子路线的逐项对照见全书导览。
 

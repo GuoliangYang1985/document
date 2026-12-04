@@ -1,0 +1,436 @@
+# 恒速场上的波动力学 {#sec-wave-mechanics}
+
+本章把恒速场 $K(p)$ 放到物质场一侧，考察波动力学方程如何随 $K$ 取值。全章只用对角约定 $g_{\mu\nu}=\mathrm{diag}(K^{2},-\delta_{ij})$，与 @sec-invariant-speed-field-group 章相同；@sec-invariant-speed-dynamics 章的曲率与 Einstein 张量则采用 tetrad 约定 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$。每章单一约定，不在同一条推导里混用。对角约定下的波动算符见 @eq-isd-box-diag，其二阶主符号逐点给出特征速度 $K$；两种约定在这一点上的差别见 @sec-isd-wave。
+
+@sec-ifg-qm 节以三张表登记了中央扩张、方程的对位与协变性来源，本章给出这些登记的逐项推导：先在 3+1 维写出逐点李代数，再写变系数 Klein–Gordon 方程及其非相对论极限，最后回到中央扩张。@sec-quantum-phase 章另取定相态参数 $K\to\infty$、$\nabla K=0$，从代数一侧生成非相对论量子力学的骨架；那一章不设弯曲度规，本章则在 $K$ 可为场的对角约定上写方程，两章的处置与结论范围不同。
+
+## 局域李代数 {#sec-isd-lie}
+
+把 $K$ 视为时空点 $p$ 的函数，恒速群便随点而变，每一点 $p$ 有其自身的李代数。固定一点时 $K(p)$ 可作为常数处理，生成元仍取向量场形式，李括号逐项可算。参数 $K(p)$ 改变时结构常数随之改变，取 $K\to\infty$ 便得到群收缩。
+
+@sec-invariant-speed-field-group 章在 1+1 维用向量场逐项算出了括号；本节把同一计算推到 3+1 维。$K$ 视为该点的常数 $K(p)$，生成元取向量场
+
+$$
+H=\partial_t,\qquad
+P_i=\partial_i,\qquad
+B_i=-\frac{x^{i}}{K^{2}}\,\partial_t-t\,\partial_i,
+$$ {#eq-isd-generators}
+
+$B_i$ 是 @sec-invariant-speed-field-group 章 @eq-ifg-generators 的 1+1 维生成元向三个空间方向的推广，每个方向各对应一个 boost。李括号均作用于试验函数 $f$，逐项求值。
+
+**$[B_i,H]$：**
+
+$$
+\begin{aligned}
+B_i(Hf)&=-\frac{x^{i}}{K^{2}}\,\partial_t^{2}f-t\,\partial_i\partial_t f,\\
+H(B_if)&=\partial_t\!\Bigl(-\frac{x^{i}}{K^{2}}\,\partial_tf-t\,\partial_if\Bigr)
+=-\frac{x^{i}}{K^{2}}\,\partial_t^{2}f-\partial_if-t\,\partial_t\partial_if,
+\end{aligned}
+$$
+
+两式相减，$[B_i,H]f=B_i(Hf)-H(B_if)=\partial_if$，故 $[B_i,H]=P_i$。
+
+**$[B_i,P_j]$：**
+
+$$
+\begin{aligned}
+B_i(P_jf)&=-\frac{x^{i}}{K^{2}}\,\partial_j\partial_tf-t\,\partial_j\partial_if,\\
+P_j(B_if)&=\partial_j\!\Bigl(-\frac{x^{i}}{K^{2}}\,\partial_tf-t\,\partial_if\Bigr)
+=-\frac{\delta_{ij}}{K^{2}}\,\partial_tf-\frac{x^{i}}{K^{2}}\,\partial_j\partial_tf-t\,\partial_j\partial_if,
+\end{aligned}
+$$
+
+两式相减，$[B_i,P_j]f=B_i(P_jf)-P_j(B_if)=\frac{\delta_{ij}}{K^{2}}\partial_tf$，故 $[B_i,P_j]=\delta_{ij}\frac{1}{K(p)^{2}}H$。其中 $K$ 是该点常数，$\partial_j\bigl(x^{i}/K^{2}\bigr)=\delta_{ij}/K^{2}$。
+
+$[H,P_i]=0$。两个常系数平移算子交换，直接验算。
+
+合并写：
+
+$$
+[B_i,H]=P_i,\qquad [B_i,P_j]=\delta_{ij}\frac{1}{K(p)^{2}}\,H,\qquad [H,P_i]=0.
+$$ {#eq-isd-lie}
+
+旋转生成元取 $J_{ij}=x^{i}\partial_j-x^{j}\partial_i$，与 $K$ 无关。逐项验证的样本：
+
+$$
+[J_{12},P_1]f
+=x^{1}\,\partial_2(\partial_1f)-x^{2}\,\partial_1(\partial_1f)-\partial_1\bigl(x^{1}\partial_2f-x^{2}\partial_1f\bigr)
+=-\partial_2f,
+$$
+
+即 $[J_{12},P_1]=-P_2$。
+
+boost 生成元含两项，逐项作同一计算。固定一点时 $K(p)$ 为常数，$K^{2}$ 可提到导数之外。因 $\partial_2 x^{1}=0$、$\partial_1 x^{2}=0$，乘积法则只在 $\partial_1\bigl(x^{1}/K^{2}\bigr)=1/K^{2}$ 与 $\partial_1 x^{1}=1$ 两处给出额外项。
+
+$$
+\begin{aligned}
+J_{12}(B_1f)
+&=\bigl(x^{1}\partial_2-x^{2}\partial_1\bigr)\Bigl(-\frac{x^{1}}{K^{2}}\partial_tf-t\,\partial_1f\Bigr)\\
+&=-\frac{(x^{1})^{2}}{K^{2}}\partial_2\partial_tf-x^{1}t\,\partial_2\partial_1f
++\frac{x^{2}}{K^{2}}\partial_tf+\frac{x^{1}x^{2}}{K^{2}}\partial_1\partial_tf+x^{2}t\,\partial_1^{2}f,\\
+B_1(J_{12}f)
+&=\Bigl(-\frac{x^{1}}{K^{2}}\partial_t-t\,\partial_1\Bigr)\bigl(x^{1}\partial_2f-x^{2}\partial_1f\bigr)\\
+&=-\frac{(x^{1})^{2}}{K^{2}}\partial_t\partial_2f+\frac{x^{1}x^{2}}{K^{2}}\partial_t\partial_1f
+-t\,\partial_2f-x^{1}t\,\partial_1\partial_2f+x^{2}t\,\partial_1^{2}f,
+\end{aligned}
+$$
+
+两式相减，各项或相同，或由偏导可交换化为相同，含 $(x^{1})^{2}$、$x^{1}x^{2}$、$x^{1}t$、$x^{2}t$ 的交叉项于是两两抵消，余下
+
+$$
+[J_{12},B_1]f=\frac{x^{2}}{K^{2}}\partial_tf+t\,\partial_2f=-B_2f,
+$$
+
+故 $[J_{12},B_1]=-B_2$。$B_i$ 的两段各自按空间指标旋转，$K^{2}$ 作为标量因子不参与变换。全部旋转括号归结为 $\mathfrak{so}(3)$ 自身的括号加上 $P_i$、$B_i$ 的三维向量变换规则，结构常数中不含 $K$，不随收缩改变。与 $K$ 有关的只有第二个括号的结构常数 $1/K(p)^{2}$：$K(p)$ 有限 $\Longrightarrow$ $[B_i,P_j]\neq0$，庞加莱型；$K(p)\to\infty$ $\Longrightarrow$ $[B_i,P_j]\to0$，伽利略型。
+
+$$
+\frac{1}{K^{2}}\longrightarrow0\qquad (K\to\infty).
+$$
+
+收缩在这一步归结为一条极限。这仍是 @sec-invariant-speed-field-group 章的结论，此处只补上 3+1 维的显式括号。
+
+## 变系数波动方程 {#sec-isd-wave}
+
+把波动方程从常数 $K$ 推广到 $K$ 场，先写局域方程，再写变系数方程。
+
+### 局域方程
+
+在 $p$ 点的邻域取 $K=K(p)$ 为常数，协变的 Klein–Gordon 方程为
+
+$$
+\Box_g\psi+\frac{m^{2}K^{2}}{\hbar^{2}}\psi=0,\qquad
+\Box_g:=g^{\mu\nu}\nabla_\mu\nabla_\nu.
+$$ {#eq-isd-kg-cov}
+
+度规取对角约定（@sec-invariant-speed-field-group 章）：$g_{00}=K^{2}$、$g_{ij}=-\delta_{ij}$，其逆为 $g^{\mu\nu}=\mathrm{diag}(K^{-2},-1,-1,-1)$——@sec-quantum-phase 章的不变算符 $\Box_K$（@eq-qp-box）由同一对角形式给出。$K$ 取常数后度规分量不随点变化，联络分量全为零，$\nabla_\mu=\partial_\mu$，故
+
+$$
+\Box_g=K^{-2}\partial_t^{2}-\nabla^{2},
+$$ {#eq-isd-box-diag}
+
+方程化为
+
+$$
+\partial_t^{2}\psi-K^{2}\nabla^{2}\psi+\frac{m^{2}K^{4}}{\hbar^{2}}\psi=0.
+$$ {#eq-isd-kg-local}
+
+取 $K=c$ 并除以 $c^{2}$：
+
+$$
+\frac{1}{c^{2}}\partial_t^{2}\psi-\nabla^{2}\psi+\frac{m^{2}c^{2}}{\hbar^{2}}\psi=0,
+$$
+
+即标准 Klein–Gordon 方程，特征速度为 $K$。若改用 @sec-invariant-speed-dynamics 章的 tetrad 约定（$g^{\mu\nu}=K^{-2}\eta^{\mu\nu}$），则 $\Box_g=K^{-2}(\partial_t^{2}-\nabla^{2})$，代入后 $\nabla^{2}$ 项不带 $K^{2}$，特征速度为 $1$ 而非 $K$。波动力学一侧因此取对角约定。
+
+### $K$ 为场时的变系数方程
+
+度规沿用对角约定，$g_{\mu\nu}=\mathrm{diag}\bigl(K^{2},-\delta_{ij}\bigr)$，$K=K(t,\mathbf{x})>0$。空间块的行列式为 $-1$，故 $\det g=-K^{2}$、$\sqrt{-g}=K$；逐块求逆得 $g^{00}=K^{-2}$、$g^{ij}=-\delta^{ij}$、$g^{0i}=0$，从而 $\sqrt{-g}\,g^{00}=K^{-1}$、$\sqrt{-g}\,g^{ij}=-K\,\delta^{ij}$。由 @eq-isd-kg-cov 的 $\Box_g$ 定义出发，度规相容 $\nabla_\mu g^{\mu\nu}=0$ 给出 $\Box_g\psi=\nabla_\mu V^\mu$，其中 $V^\mu=g^{\mu\nu}\partial_\nu\psi$；再用 $\nabla_\mu V^\mu=\frac{1}{\sqrt{-g}}\partial_\mu\bigl(\sqrt{-g}\,V^\mu\bigr)$ 便得散度形式。因 $g^{0i}=0$，$\mu$ 与 $\nu$ 的求和按时间与空间分开，故
+
+$$
+\begin{aligned}
+\Box_g\psi&=\frac{1}{\sqrt{-g}}\partial_\mu\Bigl(\sqrt{-g}\,g^{\mu\nu}\partial_\nu\psi\Bigr)\\
+&=\frac{1}{K}\Bigl[\partial_t\Bigl(\sqrt{-g}\,g^{00}\partial_t\psi\Bigr)+\partial_i\Bigl(\sqrt{-g}\,g^{ij}\partial_j\psi\Bigr)\Bigr]\\
+&=\frac{1}{K}\Bigl[\partial_t\Bigl(K^{-1}\partial_t\psi\Bigr)-\partial_i\Bigl(K\,\delta^{ij}\partial_j\psi\Bigr)\Bigr]\\
+&=\frac{1}{K}\Bigl[\partial_t\Bigl(K^{-1}\partial_t\psi\Bigr)-\partial_i\Bigl(K\,\partial_i\psi\Bigr)\Bigr]\\
+&=\frac{1}{K}\Bigl[-K^{-2}(\partial_tK)\,\partial_t\psi+K^{-1}\partial_t^{2}\psi-(\partial_iK)\,\partial_i\psi-K\,\nabla^{2}\psi\Bigr]\\
+&=K^{-2}\partial_t^{2}\psi-K^{-3}(\partial_tK)\,\partial_t\psi-K^{-1}(\partial_iK)\,\partial_i\psi-\nabla^{2}\psi.
+\end{aligned}
+$$
+
+代入 @eq-isd-kg-cov 并乘以 $K^{2}$，得变系数 Klein–Gordon 方程：
+
+$$
+\boxed{\partial_t^{2}\psi-K^{2}\nabla^{2}\psi-K^{-1}(\partial_tK)\,\partial_t\psi-K(\partial_iK)\,\partial_i\psi+\frac{m^{2}K^{4}}{\hbar^{2}}\psi=0}.
+$$ {#eq-isd-kg}
+
+两个一阶项是 $K$ 变场带来的附加项；$K$ 常数时它们消失，方程回到 @eq-isd-kg-local 的标准形式。因此变系数方程与局域方程由同一条代入链给出；二阶主符号的零锥在每一点给出局部特征速度 $K$。
+
+## 非相对论极限 {#sec-isd-nr}
+
+本节考察非相对论极限。$K$ 为常数时极限严格存在，$\nabla K\neq0$ 时所用极限程序不收敛。
+
+### $K$ 为常数时极限严格存在
+
+设 $K$ 为常数 $K_0$，@eq-isd-kg-local 除以 $K_0^{2}$ 得到：
+
+$$
+\frac{1}{K_0^{2}}\partial_t^{2}\psi-\nabla^{2}\psi+\frac{m^{2}K_0^{2}}{\hbar^{2}}\psi=0.
+$$ {#eq-isd-kg-const}
+
+抽出快变相位，令：
+
+$$
+\psi=e^{i\theta}\varphi,\qquad \theta:=-\frac{mK_0^{2}t}{\hbar}.
+$$
+
+将相位变换代入 @eq-isd-kg-const，先求时间导数：
+
+$$
+\partial_t\psi=e^{i\theta}\Bigl(\partial_t\varphi+i(\partial_t\theta)\varphi\Bigr)
+=e^{i\theta}\Bigl(\partial_t\varphi-\frac{imK_0^{2}}{\hbar}\varphi\Bigr),
+$$ {#eq-isd-dtpsi}
+
+对 @eq-isd-dtpsi 两边再对时间 $t$ 求一次偏导，应用乘积求导法则，将其分为对相位因子 $e^{i\theta}$ 的求导与对括号内部的求导两部分：
+
+$$
+\begin{aligned}
+\partial_t^2 \psi &= \partial_t \left[ e^{i\theta} \left( \partial_t\varphi - \frac{imK_0^2}{\hbar}\varphi \right) \right] \\
+&= \partial_t(e^{i\theta}) \left( \partial_t\varphi - \frac{imK_0^2}{\hbar}\varphi \right) + e^{i\theta} \partial_t \left( \partial_t\varphi - \frac{imK_0^2}{\hbar}\varphi \right).
+\end{aligned}
+$$
+
+由相位对时间的导数 $\partial_t\theta = -\frac{mK_0^2}{\hbar}$，得乘积求导法则第一项中的 $\partial_t(e^{i\theta}) = i(\partial_t\theta)e^{i\theta} = -\frac{imK_0^2}{\hbar}e^{i\theta}$；第二项中对括号内求偏导得 $\partial_t^2\varphi - \frac{imK_0^2}{\hbar}\partial_t\varphi$。代入上式并合并同类项：
+
+$$
+\begin{aligned}
+\partial_t^2 \psi &= -\frac{imK_0^2}{\hbar}e^{i\theta} \left( \partial_t\varphi - \frac{imK_0^2}{\hbar}\varphi \right) + e^{i\theta} \left( \partial_t^2\varphi - \frac{imK_0^2}{\hbar}\partial_t\varphi \right) \\
+&= e^{i\theta} \Bigl[ -\frac{imK_0^2}{\hbar}\partial_t\varphi - \frac{m^2K_0^4}{\hbar^2}\varphi + \partial_t^2\varphi - \frac{imK_0^2}{\hbar}\partial_t\varphi \Bigr] \\
+&= e^{i\theta}\Bigl(\partial_t^{2}\varphi
+-\frac{2imK_0^{2}}{\hbar}\partial_t\varphi
+-\frac{m^{2}K_0^{4}}{\hbar^{2}}\varphi\Bigr).
+\end{aligned}
+$$ {#eq-isd-dt2psi}
+
+$K_0$ 为常数且 $\theta$ 与空间无关，故空间导数为
+
+$$
+\nabla^{2}\psi=e^{i\theta}\nabla^{2}\varphi.
+$$ {#eq-isd-laplacian-psi}
+
+将 @eq-isd-dt2psi 与 @eq-isd-laplacian-psi 代入 @eq-isd-kg-const，并消去共同因子 $e^{i\theta}$，得
+
+$$
+\frac{1}{K_0^{2}}\partial_t^{2}\varphi
+-\frac{2im}{\hbar}\partial_t\varphi
+-\frac{m^{2}K_0^{2}}{\hbar^{2}}\varphi
+-\nabla^{2}\varphi
++\frac{m^{2}K_0^{2}}{\hbar^{2}}\varphi=0.
+$$
+
+含 $m^{2}K_0^{2}/\hbar^{2}$ 的两项精确抵消，得 @eq-isd-kg-const-cancel。
+
+$$
+\frac{1}{K_0^{2}}\partial_t^{2}\varphi-\frac{2im}{\hbar}\partial_t\varphi-\nabla^{2}\varphi=0.
+$$ {#eq-isd-kg-const-cancel}
+
+在 @eq-isd-kg-const-cancel 中取 $K_0\to\infty$，第一项趋于零，得
+
+$$
+-\frac{2im}{\hbar}\partial_t\varphi-\nabla^{2}\varphi=0
+\quad\Longrightarrow\quad
+\partial_t\varphi=\frac{i\hbar}{2m}\nabla^{2}\varphi,
+$$
+
+即
+
+$$
+\boxed{i\hbar\,\partial_t\varphi=-\frac{\hbar^{2}}{2m}\nabla^{2}\varphi}.
+$$ {#eq-isd-sch}
+
+**薛定谔方程。**
+
+### $\nabla K\neq0$ 时所用极限程序不收敛
+
+当 $K$ 依赖位置时，取静态 $K=K(\mathbf{x})$，$\partial_tK=0$，把空间梯度的效应隔离出来。令
+
+$$
+\psi=e^{i\theta}\varphi,\qquad \theta=-\frac{mK^{2}(\mathbf{x})\,t}{\hbar}.
+$$ {#eq-isd-nr-phase}
+
+此时 $\theta$ 依赖 $\mathbf{x}$，故
+
+$$
+\partial_t\theta=-\frac{mK^{2}}{\hbar},\qquad
+\partial_i\theta=-\frac{2mKt}{\hbar}\,\partial_iK.
+$$ {#eq-isd-theta}
+
+$\partial_i\theta$ 随 $t$ 线性增长，这一项在常数 $K$ 情形中不存在。把 @eq-isd-kg 除以 $K^{2}$，时间一阶项与空间一阶项的系数分别为 $-K^{-3}\partial_tK$ 与 $-K^{-1}\partial_iK$。静态 $K$ 下 $\partial_tK=0$，前者消失；后者是相对 @eq-isd-kg-const 多出的空间梯度项。于是得到
+
+$$
+\frac{1}{K^{2}}\partial_t^{2}\psi
+-\frac{1}{K}\,\partial_iK\,\partial_i\psi
+-\nabla^{2}\psi
++\frac{m^{2}K^{2}}{\hbar^{2}}\,\psi=0.
+$$ {#eq-isd-nr-start}
+
+由 @eq-isd-theta 再对 $x^{i}$ 求一次偏导并对 $i$ 求和，得
+
+$$
+\partial_i\partial_i\theta
+=-\frac{2mt}{\hbar}\,\partial_i\bigl(K\,\partial_iK\bigr)
+=-\frac{2mt}{\hbar}\Bigl(\lvert\nabla K\rvert^{2}+K\,\nabla^{2}K\Bigr).
+$$ {#eq-isd-theta2}
+
+下面依次求时间二阶导数与空间二阶导数。因 $\theta$ 依赖 $\mathbf{x}$，空间导数不再只是把相位因子原样提出。
+
+$$
+\partial_t^{2}\psi=e^{i\theta}\Bigl(\partial_t^{2}\varphi-\frac{2imK^{2}}{\hbar}\,\partial_t\varphi-\frac{m^{2}K^{4}}{\hbar^{2}}\,\varphi\Bigr),
+$$ {#eq-isd-nr-dt2psi}
+
+$\partial_t\theta$ 只含 $K(\mathbf{x})$ 与常数，故 $\partial_t^{2}\theta=0$。@eq-isd-nr-dt2psi 因而与常数情形的 @eq-isd-dt2psi 同形，只需把 $K_0$ 换成 $K(\mathbf{x})$。
+
+由 @eq-isd-nr-phase 计算二阶空间导数 $\nabla^2\psi = \partial_i(\partial_i\psi)$。先对 $\psi$ 求一阶空间偏导，应用乘积求导法则。
+
+$$
+\partial_i\psi = (\partial_i e^{i\theta})\varphi + e^{i\theta}(\partial_i\varphi).
+$$ {#eq-isd-nr-dpsi0}
+
+由链式法则 $\partial_i e^{i\theta} = i(\partial_i\theta)e^{i\theta}$，代入 @eq-isd-nr-dpsi0 并提取公因子 $e^{i\theta}$，得
+
+$$
+\partial_i\psi = e^{i\theta}\Bigl(\partial_i\varphi + i(\partial_i\theta)\varphi\Bigr).
+$$ {#eq-isd-nr-dpsi}
+
+对 @eq-isd-nr-dpsi 再作用 $\partial_i$ 并对 $i$ 求和，得
+
+$$
+\begin{aligned}
+\nabla^2\psi &= \partial_i(\partial_i\psi) \\
+&= (\partial_i e^{i\theta})\Bigl(\partial_i\varphi + i(\partial_i\theta)\varphi\Bigr) + e^{i\theta}\partial_i\Bigl(\partial_i\varphi + i(\partial_i\theta)\varphi\Bigr) \\
+&= i(\partial_i\theta)e^{i\theta}\Bigl(\partial_i\varphi + i(\partial_i\theta)\varphi\Bigr) + e^{i\theta}\Bigl(\partial_i\partial_i\varphi + i(\partial_i\partial_i\theta)\varphi + i(\partial_i\theta)\partial_i\varphi\Bigr).
+\end{aligned}
+$$ {#eq-isd-nr-lap-product}
+
+将 @eq-isd-nr-lap-product 的第一项展开，注意 $i \cdot i = -1$，并把 $\partial_i\partial_i\varphi$ 记作 $\nabla^2\varphi$，得
+
+$$
+\begin{aligned}
+\nabla^2\psi &= e^{i\theta}\Bigl[ i(\partial_i\theta)\partial_i\varphi - (\partial_i\theta)(\partial_i\theta)\varphi + \nabla^2\varphi + i(\partial_i\partial_i\theta)\varphi + i(\partial_i\theta)\partial_i\varphi \Bigr].
+\end{aligned}
+$$ {#eq-isd-nr-lap-expanded}
+
+在 @eq-isd-nr-lap-expanded 中合并同类项，两个 $i(\partial_i\theta)\partial_i\varphi$ 的系数相加为 $2i$，得
+
+$$
+\nabla^{2}\psi=e^{i\theta}\Bigl(\nabla^{2}\varphi+2i\,\partial_i\theta\,\partial_i\varphi-\bigl(\partial_i\theta\bigr)\bigl(\partial_i\theta\bigr)\varphi+i\,\bigl(\partial_i\partial_i\theta\bigr)\varphi\Bigr).
+$$ {#eq-isd-nr-lappsi}
+
+把 @eq-isd-nr-dt2psi、@eq-isd-nr-dpsi 与 @eq-isd-nr-lappsi 代入 @eq-isd-nr-start，并把 @eq-isd-nr-phase 的公共因子 $e^{i\theta}$ 提出，得 @eq-isd-nr-substitution。
+
+$$
+\begin{aligned}
+0={}& \frac{1}{K^{2}}\partial_t^{2}\psi
+-\frac{1}{K}\,\partial_iK\,\partial_i\psi
+-\nabla^{2}\psi
++\frac{m^{2}K^{2}}{\hbar^{2}}\,\psi\\
+={}& e^{i\theta}\Biggl[
+\biggl(\frac{1}{K^{2}}\partial_t^{2}\varphi
+-\frac{2im}{\hbar}\,\partial_t\varphi
+-\frac{m^{2}K^{2}}{\hbar^{2}}\,\varphi\biggr)\\
+&\quad+\biggl(-\frac{1}{K}\,\partial_iK\,\partial_i\varphi
+-\frac{i}{K}\,\partial_iK\,\partial_i\theta\,\varphi\biggr)\\
+&\quad+\biggl(-\nabla^{2}\varphi
+-2i\,\partial_i\theta\,\partial_i\varphi
++\bigl(\partial_i\theta\bigr)\bigl(\partial_i\theta\bigr)\varphi
+-i\,\partial_i\partial_i\theta\,\varphi\biggr)\\
+&\quad+\frac{m^{2}K^{2}}{\hbar^{2}}\,\varphi
+\Biggr].
+\end{aligned}
+$$ {#eq-isd-nr-substitution}
+
+约去 $e^{i\theta}$ 后，@eq-isd-nr-substitution 中四组项依次来自时间二阶项、空间一阶项、空间二阶项与质量项。以下把 @eq-isd-nr-substitution 方括号内的三个圆括号依次称为**时间段**、**一阶段**与**空间段**；第四组为质量项，它与时间段末项精确抵消。
+
+代入 $\theta$ 的导数并合并。由 @eq-isd-theta 与 @eq-isd-theta2，对一阶段和空间段中的相位导数逐项代换，得 @eq-isd-nr-theta-sub1 与 @eq-isd-nr-theta-sub2。
+
+$$
+-2i\,\partial_i\theta\,\partial_i\varphi
+=\frac{4imKt}{\hbar}\,\partial_iK\,\partial_i\varphi,
+\qquad
+\bigl(\partial_i\theta\bigr)\bigl(\partial_i\theta\bigr)
+=\frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\,\lvert\nabla K\rvert^{2},
+$$ {#eq-isd-nr-theta-sub1}
+
+$$
+-i\,\partial_i\partial_i\theta
+=\frac{2imt}{\hbar}\Bigl(\lvert\nabla K\rvert^{2}+K\,\nabla^{2}K\Bigr),
+\qquad
+-\frac{i}{K}\,\partial_iK\,\partial_i\theta
+=\frac{2imt}{\hbar}\,\lvert\nabla K\rvert^{2}.
+$$ {#eq-isd-nr-theta-sub2}
+
+在 @eq-isd-nr-theta-sub2 中，两处含 $\lvert\nabla K\rvert^{2}\varphi$ 的系数合并为 $\frac{2imt}{\hbar}+\frac{2imt}{\hbar}=\frac{4imt}{\hbar}$。把时间段与经上述代换后的一阶段、空间段相加，并计入质量项的抵消，得 @eq-isd-nr-field。
+
+$$
+\begin{aligned}
+&\frac{1}{K^{2}}\partial_t^{2}\varphi
+-\frac{2im}{\hbar}\partial_t\varphi
+-\nabla^{2}\varphi
++\Bigl(-\frac{1}{K}+\frac{4imKt}{\hbar}\Bigr)(\nabla K)\!\cdot\!(\nabla\varphi)\\[4pt]
+&\quad+\frac{2imt}{\hbar}\,K\nabla^{2}K\,\varphi
++\frac{4imt}{\hbar}\lvert\nabla K\rvert^{2}\varphi
++\frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lvert\nabla K\rvert^{2}\varphi=0.
+\end{aligned}
+$$ {#eq-isd-nr-field}
+
+考察 $K\to\infty$ 的极限，把 $K$ 写成 $K=K_0f(\mathbf{x})$，$K_0\to\infty$。则 $K$ 的各阶导数按 @eq-isd-kn-scaling 标度：
+
+$$
+\partial_iK=K_0\,\partial_if,\qquad
+\lvert\nabla K\rvert^{2}=K_0^{2}\lvert\nabla f\rvert^{2},\qquad
+\nabla^{2}K=K_0\nabla^{2}f.
+$$ {#eq-isd-kn-scaling}
+
+由 @eq-isd-kn-scaling 逐项看 @eq-isd-nr-field 在 $K_0\to\infty$ 时的行为，结果列于 @tbl-isd-nr-limit。
+
+| 项 | 用 $f$ 写出 | $K_0\to\infty$ |
+|---|---|---|
+| $\dfrac{1}{K^{2}}\partial_t^{2}\varphi$ | $\dfrac{1}{K_0^{2}f^{2}}\partial_t^{2}\varphi$ | $\to0$ |
+| $-\nabla^{2}\varphi$ | $-\nabla^{2}\varphi$ | 有限，薛定谔动能项 |
+| $-\dfrac{1}{K}(\nabla K)\!\cdot\!(\nabla\varphi)$ | $-\dfrac{1}{f}(\nabla f)\!\cdot\!(\nabla\varphi)$ | **有限、非零** |
+| $\dfrac{4imKt}{\hbar}(\nabla K)\!\cdot\!(\nabla\varphi)$ | $\dfrac{4imt}{\hbar}K_0^{2}f(\nabla f)\!\cdot\!(\nabla\varphi)$ | **发散 $\propto K_0^{2}$** |
+| $\dfrac{2imt}{\hbar}K\nabla^{2}K\,\varphi$ | $\dfrac{2imt}{\hbar}K_0^{2}f\nabla^{2}f\,\varphi$ | **发散 $\propto K_0^{2}$** |
+| $\dfrac{4imt}{\hbar}\lvert\nabla K\rvert^{2}\varphi$ | $\dfrac{4imt}{\hbar}K_0^{2}\lvert\nabla f\rvert^{2}\varphi$ | **发散 $\propto K_0^{2}$** |
+| $\dfrac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lvert\nabla K\rvert^{2}\varphi$ | $\dfrac{4m^{2}t^{2}}{\hbar^{2}}K_0^{4}f^{2}\lvert\nabla f\rvert^{2}\varphi$ | **发散 $\propto K_0^{4}$** |
+
+: @eq-isd-nr-field 各项在 $K_0\to\infty$ 下的行为 {#tbl-isd-nr-limit}
+
+
+- 若 $\nabla K\equiv0$，即 $K$ 空间均匀，@tbl-isd-nr-limit 中所有含 $\nabla f$ 的项恒为零。令 $K=K_0$，@eq-isd-nr-field 化为 @eq-isd-kg-const-cancel。取 $K_0\to\infty$ 即得 @eq-isd-sch，极限严格存在；
+- 若 $\nabla K\neq0$，@tbl-isd-nr-limit 中三项按 $K_0^{2}$ 发散，末一项按 $K_0^{4}$ 发散，**非相对论极限不存在**。
+
+上述结论针对 @eq-isd-nr-phase 的相位抽取与 $K=K_0f(\mathbf{x})$ 的极限程序。固定 $\nabla f\neq0$ 时，残留项按 $K_0$ 的正幂发散，不能在该程序中得到 @eq-isd-sch。它不表示 $\nabla K\neq0$ 的点上不存在局域恒速群，也不排除其他相位或极限程序；后两者不在本节的计算范围内。
+
+## 中央扩张 {#sec-isd-bargmann}
+
+本节补上中央扩张，说明两端在质量参数上的身份差异、它与上一节极限结论的关系，以及方程层面的对应。
+
+### 两端的不同身份
+
+李代数的中央扩张由二阶上同调分类：
+
+| $K$ | 李代数 | 中央扩张 | 质量的身份 |
+|---|---|---|---|
+| $\infty$ | 伽利略代数 | **有**，一维（Bargmann 群） | 中央荷，出现在 $[B_i,P_j]=m\,\delta_{ij}$ |
+| 有限 | 庞加莱型 | 无（$H^{2}=0$） | Casimir 算符 $P^{\mu}P_{\mu}$ 的本征值 |
+
+“质量是中央荷”这件事只在 $K=\infty$ 一端成立。
+
+### 与上一节极限结论的关系
+
+@sec-isd-lie 中的局域李代数在每一点由 $K(p)$ 确定，与 $\nabla K$ 是否为零无关。由 @sec-isd-nr，受 $\nabla K$ 限制的是从变系数波动方程抽取快变相位后取非相对论极限的程序。因此须区分两件事：
+
+逐点的有限 $K(p)$ 李代数处处良定义；Bargmann 中央扩张所对应的 $K\to\infty$ 表示结构要求空间均匀。在 $\nabla K\neq0$ 处，前者仍存在，但本章采用的相位抽取程序不给出薛定谔方程。这不是局域群失去定义，而是波动方程的极限与逐点代数不再衔接。
+
+### 方程层面的对位
+
+| $K(p)$ 的取值 | 方程 | 非相对论极限（本章程序） |
+|---|---|---|
+| $K$ 为常数（含 $K=c$） | Klein–Gordon 方程 @eq-isd-kg-local | $K\to\infty$ 时给出薛定谔方程 @eq-isd-sch |
+| $K=K(\mathbf{x})$，$\nabla K=0$ | 同上，逐点成立 | 同上；Bargmann 表示结构要求空间均匀 |
+| $K=K(\mathbf{x})$，$\nabla K\neq0$ | 变系数方程 @eq-isd-kg | 不收敛（@tbl-isd-nr-limit） |
+
+
+## 结论 {#sec-wm-conclusion}
+
+| 命题 | 依据 |
+|---|---|
+| 逐点李代数的 3+1 维括号 $[B_i,H]=P_i$、$[B_i,P_j]=\delta_{ij}H/K(p)^{2}$ | @eq-isd-lie |
+| 对角约定下 $\Box_g=K^{-2}\partial_t^{2}-\nabla^{2}$，特征速度为 $K$ | @eq-isd-kg-cov |
+| 变系数波动方程为 $\partial_t^{2}\psi-K^{2}\nabla^{2}\psi-K^{-1}(\partial_tK)\,\partial_t\psi-K(\partial_iK)\,\partial_i\psi+\frac{m^2K^4}{\hbar^2}\psi=0$ | @eq-isd-kg |
+| 局域（$K$ 常数）非相对论极限严格给出薛定谔方程 | @eq-isd-sch |
+| 上述相位抽取程序中 $\nabla K\neq0$ 时非相对论极限不存在 | @eq-isd-nr-field 三项 $\propto K_0^{2}$、末项 $\propto K_0^{4}$ 发散 |
+| 局域李代数逐点良定义；Bargmann 表示结构要求 $K\to\infty$ 且空间均匀 | @sec-isd-bargmann |
+
+: 本章各命题及其依据 {#tbl-wm-conclusion}
+
+本章在对角约定上写出变系数 Klein–Gordon 方程（@eq-isd-kg），其两个一阶项由 $K$ 变场带来，二阶主符号逐点给出特征速度 $K$。局域（$K$ 常数）时抽出快变相位并取 $K\to\infty$，等式严格给出薛定谔方程；$K=K_0f(\mathbf{x})$、固定 $\nabla f\neq0$ 时，同一相位抽取程序的残留项按 $K_0$ 的正幂发散，非相对论极限不存在。逐点的有限 $K(p)$ 李代数在每点良定义，不受 $\nabla K$ 是否为零影响；受限制的是所采用的极限程序，以及要求 $K\to\infty$ 且空间均匀的 Bargmann 表示结构。这两项不是同一件事，不能由后者反推前者失去定义。

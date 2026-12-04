@@ -1,22 +1,22 @@
 # 量子相态的代数生成 {#sec-quantum-phase}
 
-取定相态参数（$K\to\infty$ 且 $\nabla K=0$），从恒速群 $G_K$ 出发，经李代数收缩、射影表示与中央扩张，把非相对论量子力学的代数结构（质量作为中央荷、$[q_i,p_j]=i\hbar\delta_{ij}$、薛定谔方程）逐项推导出来；最后用反证法证明这套结构在 $\nabla K\neq0$ 处不能存在。
+取定相态参数（$K\to\infty$ 且 $\nabla K=0$），从恒速群 $G_K$ 出发，经李代数收缩、射影表示与中央扩张，把非相对论量子力学的代数结构（质量作为中央荷、$[q_i,p_j]=i\hbar\delta_{ij}$、薛定谔方程）逐项推导出来；最后用反证法说明这套结构的定义域条件：在 $\nabla K\neq0$ 处，本章所用的极限程序不收敛。
 
 链条是：恒速群 $G_K$ 经 $K\to\infty$、$\nabla K=0$ 的相态参数到达伽利略群，再经射影表示与中央扩张得到 Bargmann 代数，末端落在波动力学与量子力学骨架。
 
-## 约定与禁令
+## 约定与范围
 
-推导之前先登记约束。本章不得预设哪些对象、哪些内容不出场；用到的记号列在本节末尾。
+推导之前先交代本章的范围与各对象的首现位置；用到的记号列在本节末尾。
 
-### 三条禁令
+### 三条范围限定
 
 1. **不出现弯曲度规**。本章全程 $K$ 为常数，只用恒速群的不变二次型 $Q_K=K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$ 及其对偶算符；不用任何 $g_{\mu\nu}(x)$、不用 Christoffel 符号、不做度规量子化。
 2. **不出现引力**。$\nabla K\neq0$ 只在第四部分作为**反证法的假设**出现，且立即导致矛盾。
 3. **不出现“量子引力”**。本章不构造任何“引力的量子理论”。第四部分的结论恰恰是：那样的对象在本框架内没有定义域。这一结论的范围限定见 @sec-qp-scope-limit。
 
-### 禁止预设清单
+### 各对象的首现位置
 
-以下内容在本章出现的**位置**被严格规定，此前不得使用：
+以下对象在推导中首次出现的位置规定如下，此前不使用：
 
 | 对象 | 首次出现 |
 |---|---|
@@ -60,7 +60,7 @@ $$
 
 **证明**：$\sqrt{1-v^{2}/K^{2}}\to1$；$\dfrac{vx}{K^{2}}\to0$。故 $t'\to t$、$x'\to x-vt$。
 
-在向量场层面取 $K\to\infty$，boost 生成元 $B=-\dfrac{x}{K^{2}}\partial_t-t\partial_x$ 趋于 $-t\partial_x$，且 $[B,P]$ 的极限为 $(0,0)$。$\quad\square$
+在向量场层面取 $K\to\infty$，boost 生成元 $B=-\dfrac{x}{K^{2}}\partial_t-t\partial_x$ 趋于 $-t\partial_x$，且 $[B,P]$ 与 $\partial_t/K^{2}$ 同阶，$K\to\infty$ 时趋于零。$\quad\square$
 
 ### 不变量个数从 $1$ 个到 $2$ 个
 
@@ -79,10 +79,10 @@ $$
 所以极限结构不再由**一个**二次型给出，而由**两个**独立的不变量给出：
 
 $$
-\boxed{\Delta t\ \text{不变},\qquad \lvert\Delta\mathbf{x}\rvert\ \text{不变}}.
+\boxed{\Delta t\ \text{不变},\qquad \lvert\Delta\mathbf{x}\rvert\ \text{不变（同时事件）}}.
 $$ {#eq-qp-two-invariants}
 
-**这就是“绝对时间 + 绝对空间”的严格含义**：时空不再是带单一度规的整体，而是 $\mathbb{R}\times\mathbb{R}^{3}$ 上分别带时间尺度与欧氏尺度的一对结构。@eq-qp-two-invariants 是本章全部推导的几何输入。
+**这就是“绝对时间 + 绝对空间”的严格含义**：时空不再是带单一度规的整体，而是 $\mathbb{R}\times\mathbb{R}^{3}$ 上分别带时间尺度与欧氏尺度的一对结构。其中空间距离的不变性只对同时事件成立；对非同时事件，$\Delta\mathbf{x}'=\Delta\mathbf{x}-\mathbf v\,\Delta t$。@eq-qp-two-invariants 是本章全部推导的几何输入。
 
 ### 零锥的形状
 
@@ -153,7 +153,7 @@ $$
 [\hat B_i,\hat B_j]=-\frac{i\hbar}{K^{2}}\hat J_{ij}.
 $$ {#eq-qp-algK}
 
-其中 $\hat J_{ij}=\hat q_i\hat P_j-\hat q_j\hat P_i$。**最后一项不能省**：两族 boost 的复合差一个转动，系数与 $[\hat B_i,\hat P_j]$ 同阶，都是 $1/K^{2}$。去掉它，$(B,B,P)$ 三元组的 Jacobi 恒等式也不闭合。$K$ 有限时 @eq-qp-algK 是洛伦兹—庞加莱型的代数；$K\to\infty$ 时这两项一同消失，才落到伽利略型。
+其中 $\hat J_{ij}=\hat q_i\hat P_j-\hat q_j\hat P_i$。**最后一项不能省**：沿不同方向的两次 boost，其复合与一次 boost 差一个转动，系数与 $[\hat B_i,\hat P_j]$ 同阶，都是 $1/K^{2}$。去掉它，$(B,B,P)$ 三元组的 Jacobi 恒等式也不闭合。$K$ 有限时 @eq-qp-algK 是洛伦兹—庞加莱型的代数；$K\to\infty$ 时这两项一同消失，才落到伽利略型。
 
 全部结构常数中 $K$ 只以 $1/K^{2}$ 出现（@sec-invariant-speed-group 章的结论）。
 
@@ -173,7 +173,7 @@ $$
 $$ {#eq-qp-gal}
 :::
 
-**但这是一个陷阱。** 在质量壳 @eq-qp-m2 上，$\hat H$ 的谱为
+**但这一极限丢掉了 $\hat H$ 的发散部分。** 在质量壳 @eq-qp-m2 上，$\hat H$ 的谱为
 
 $$
 E=\sqrt{m^{2}K^{4}+\lvert\mathbf{p}\rvert^{2}K^{2}}
@@ -210,7 +210,7 @@ $$
 所得的代数**不是** @eq-qp-gal，而是带中央扩张的 **Bargmann 代数**。
 :::
 
-**出处**：伽利略群的射线表示、质量以中央荷的身份出现、以及由此而来的质量超选择规则，原始处理见 Bargmann 1954 [@bargmann1954]；本章用 (M1)—(M4) 重做这条链，目的是把它的**定义域条件**（$K\to\infty$ 且 $\nabla K=0$）显式写出来，见 @sec-qp-scope-limit。
+**出处**：伽利略群的射线表示、质量以中央荷的身份出现、以及由此而来的质量超选择规则，原始处理见 Bargmann 1954 [@bargmann1954]；本章用恒速群 $G_K$ 的收缩重做这条链，目的是把它的**定义域条件**（$K\to\infty$ 且 $\nabla K=0$）显式写出来，见 @sec-qp-scope-limit。
 
 **证明**：第一式用 $\hat H=mK^{2}\mathbf 1+\hat H_{\text{nr}}$ 代入 @eq-qp-algK；第二式用 $[mK^{2}\mathbf 1,\cdot]=0$。极限中 $\hat H_{\text{nr}}/K^{2}\to0$。$\quad\square$
 
@@ -246,7 +246,7 @@ $$
 \boxed{\{K_i,p_j\}=m\,\delta_{ij}\neq0}.
 $$ {#eq-qp-poisson}
 
-**这是关键的一步**：伽利略群在**经典**相空间上的实现，其 boost 生成元与动量的括号**已经非零**，数值就是 $m$。换言之，**经典理论早就活在中央扩张里**，只是没有人这样叫它。量子化映射 $[\ ,\ ]=i\hbar\{\ ,\ \}$ 于是直接给出
+**这是关键的一步**：伽利略群在**经典**相空间上的实现，其 boost 生成元与动量的括号**已经非零**，数值就是 $m$。换言之，**经典相空间上的伽利略实现本身就是中央扩张代数的表示**。量子化映射 $[\ ,\ ]=i\hbar\{\ ,\ \}$ 于是直接给出
 
 $$
 [\hat B_i,\hat P_j]=i\hbar\delta_{ij}m\,\mathbf 1,
@@ -328,14 +328,14 @@ $$ {#eq-qp-projective}
 
 即**射影表示**。上同调分类（@thm-qp-extension）告诉我们，$\omega$ 的非平凡部分只有一个参数。
 
-**理由二（真表示不够用）**。若坚持 $\omega\equiv1$（真表示），则中央荷 $\hat M=0$，后果有三（见 @sec-qp-ccr）：位置算符无从定义；$\hat H_{\text{nr}}=\lvert\hat{\mathbf P}\rvert^{2}/2\hat M$ 不可定义；且波方程在 boost 下不协变——去掉相位后
+**理由二（真表示不够用）**。若坚持 $\omega\equiv1$（真表示），则中央荷 $\hat M=0$，后果有三（见 @sec-qp-ccr）：位置算符无从定义；$\hat H_{\text{nr}}=\lvert\hat{\mathbf P}\rvert^{2}/2\hat M$ 不可定义；且波方程在 boost 下不协变——去掉相位后，记 $\Phi(x,t):=\psi(x-vt,t)$（$1+1$ 维），则
 
 $$
 i\hbar\partial_t\Phi+\frac{\hbar^{2}}{2m}\partial_x^{2}\Phi
 =i\hbar\partial_t\psi+\frac{\hbar^{2}}{2m}\partial_x^{2}\psi-i\hbar v\,\partial_x\psi.
 $$
 
-残留项 $-i\hbar v\,\partial_x\psi\neq0$。**故相位不是装饰，而是协变性的必要条件。**
+右端各项在 $(x,t)$ 处取值，残留项 $-i\hbar v\,\partial_x\psi\neq0$。**故相位不是装饰，而是协变性的必要条件。**
 
 **理由三（经典理论已经如此）**。@eq-qp-poisson 表明经典实现本身就带 $m$；量子化不能把一个非零的括号变成零。
 
@@ -388,7 +388,7 @@ $$
 \widetilde\psi(\mathbf x,t,\zeta)=e^{\frac{i}{\hbar}m\zeta}\,\psi(\mathbf x,t).
 $$
 
-由 $\widetilde\psi(gP)=\widetilde\psi(P)$ 反解，恰好回到 @eq-qp-Ug。**故“带相位的量子波函数”=“Bargmann 群中心方向上的等变函数”**，中央荷 $m$ 就是该中心方向的本征值。
+要求 $\widetilde\psi$ 在 $\widetilde G$ 的作用下不变，即 $\widetilde\psi(gP)=\widetilde\psi(P)$（$P$ 记点 $(\mathbf x,t,\zeta)$）；取 $c=0$ 反解 $\psi$，恰好回到 @eq-qp-Ug。**故“带相位的量子波函数”=“Bargmann 群中心方向上的等变函数”**，中央荷 $m$ 就是该中心方向的本征值。
 
 ### 质量的身份是中心元而非本征值 {#sec-qp-mass}
 
@@ -405,7 +405,7 @@ $$
 \hat C:=\frac{\hat H^{2}}{K^{2}}-\lvert\hat{\mathbf P}\rvert^{2}=m^{2}K^{2}\mathbf 1.
 $$
 
-$\hat C$ 与所有生成元对易，是 Casimir 算符；$m^{2}$ 是它的**本征值**。质量在这里是“由生成元算出来的一个数”。$\hat C$ 由 $\hat H,\hat{\mathbf P}$ 构造，$m$ 由 $\hat C$ 决定。**没有任何中心扩张**（$H^{2}(\mathfrak{iso}(1,3),\mathbb R)=0$，庞加莱群的射影表示等价于其万有覆盖的真表示）。
+$\hat C$ 与所有生成元对易，是 Casimir 算符；$m^{2}$ 是它的**本征值**。质量在这里是“由生成元算出来的一个数”。$\hat C$ 由 $\hat H,\hat{\mathbf P}$ 构造，$m$ 由 $\hat C$ 决定。**没有任何中心扩张**（$H^{2}(\mathfrak{iso}(3,1),\mathbb R)=0$，庞加莱群的射影表示等价于其万有覆盖的真表示）。
 
 **(b) $K\to\infty$**。取极限后 $\hat C=m^{2}K^{2}\to\infty$ 不给出有限值，@eq-qp-casimir-contract 给出存活的 Casimir
 
@@ -413,11 +413,11 @@ $$
 \hat C_{\text{G}}:=2\hat M\hat H_{\text{nr}}-\lvert\hat{\mathbf P}\rvert^{2}=2m\,\hat E_{\text{int}}.
 $$ {#eq-qp-casimirG}
 
-（校核：$[\hat B_l,\hat C_{\text{G}}]=2\hat M[\hat B_l,\hat H_{\text{nr}}]-[\hat B_l,\lvert\hat{\mathbf P}\rvert^{2}]=2\hat M(i\hbar\hat P_l)-2i\hbar\hat M\hat P_l=0$。）
+其中内能算符 $\hat E_{\text{int}}:=\hat H_{\text{nr}}-\lvert\hat{\mathbf P}\rvert^{2}/(2\hat M)$。（校核：$[\hat B_l,\hat C_{\text{G}}]=2\hat M[\hat B_l,\hat H_{\text{nr}}]-[\hat B_l,\lvert\hat{\mathbf P}\rvert^{2}]=2\hat M(i\hbar\hat P_l)-2i\hbar\hat M\hat P_l=0$。）
 
 此时 **$\hat M$ 本身是中心元素，不是任何算符的函数**：它不能由 $\hat H,\hat P_i,\hat B_i,\hat J_i$ 表出（@thm-qp-extension 的第四步），而是代数的一个独立方向。真正作为“本征值”出现的量换成了**内能** $\hat E_{\text{int}}$。
 
-**推论（Bargmann 超选择规则）**。$\hat M$ 中心 $\Rightarrow$ 由 Schur 引理，在不可约表示上 $\hat M=m\mathbf 1$；不同 $m$ 的表示之间不存在把它们耦合起来的代数元素，故**不同质量的态不能相干叠加**——这是质量作为中央荷的可检验后果。相反，在 (a) 中 $m$ 只是 Casimir 本征值，不同质量的态可以叠加。**“质量是中央荷”不是措辞，是有判别力的命题。**
+**推论（Bargmann 超选择规则）**。$\hat M$ 中心 $\Rightarrow$ 由 Schur 引理，在不可约表示上 $\hat M=m\mathbf 1$；不同 $m$ 的表示之间不存在把它们耦合起来的代数元素，故**不同质量的态不能相干叠加**——这是质量作为中央荷在表示结构上的后果。相反，在 (a) 中 $m$ 只是 Casimir 本征值，不同质量的态可以叠加。**“质量是中央荷”是对表示结构的断言，不只是措辞。**
 
 | 相态 | $m$ 的代数身份 | 可否叠加不同 $m$ |
 |---|---|---|
@@ -456,7 +456,7 @@ $$
 
 取 $\hat B=mx+i\hbar t\partial_x$、$\hat P=-i\hbar\partial_x$、$\hat q=x$ 作用于任意波函数 $f$，直接计算得 $[\hat B,\hat P]f=i\hbar m\,f$、$[\hat q,\hat P]f=i\hbar\,f$，与 @eq-qp-ccr 一致。
 
-**反之，若中央荷为零**（@thm-qp-contraction 的朴素收缩）：$[\hat B_i,\hat P_j]=0$，于是 $[\hat q_i,\hat P_j]=0$。此时 $\hat q$ 与 $\hat P$ 可同时对角化：**没有不确定性原理，没有不可对易的观测量，量子化无从谈起**。这正是“伽利略代数本身 $[x,p]=0$、无法支撑量子化”的严格形式——缺的不是某个技巧，缺的是中央扩张。
+**反之，若中央荷为零**（@thm-qp-contraction 的朴素收缩）：$[\hat B_i,\hat P_j]=0$，于是 $[\hat q_i,\hat P_j]=0$。此时 $\hat q$ 与 $\hat P$ 可同时对角化：**没有不确定性原理，没有不可对易的观测量，量子化无从谈起**。这正是“伽利略代数本身 $[x,p]=0$、无法支撑量子化”的严格形式——缺少的是中央扩张。
 
 **推论（不确定性）**：由 @eq-qp-ccr 与 Cauchy–Schwarz，$\Delta q_i\,\Delta P_i\geq\dfrac{\hbar}{2}$。$\hbar$ 在此第一次以“不可对易性的尺度”出现。
 
@@ -565,7 +565,7 @@ $$
 $$
 -\frac{\hbar^{2}}{2m}\nabla^{2}\psi
 =-\frac{\hbar^{2}}{2m}\int(-\lvert\mathbf k\rvert^{2})a(\mathbf k)e^{i(\cdots)}\mathrm{d}^{3}k
-=\text{同一表达式}.
+=\int\frac{\hbar^{2}\lvert\mathbf k\rvert^{2}}{2m}a(\mathbf k)e^{i(\cdots)}\mathrm{d}^{3}k.
 $$
 
 故 $\psi$ 满足 @eq-qp-schrodinger。**三条路线给出同一个方程。**
@@ -582,7 +582,7 @@ $$
 \mathbf j=\frac{\hbar}{m}\,\mathrm{Im}\!\left(\psi^{*}\nabla\psi\right).
 $$
 
-故 $\int\lvert\psi\rvert^{2}\mathrm{d}^{3}x$ 守恒，演化酉。这与第二部分的出发点完全一致：**正是“概率守恒 $\Rightarrow$ 态是射线 $\Rightarrow$ 射影表示 $\Rightarrow$ 中央扩张”这条链，把 $m$ 送进了代数。**
+故 $\int\lvert\psi\rvert^{2}\mathrm{d}^{3}x$ 守恒，演化酉。这与第二部分的出发点相容：第二部分由态是射线出发，经射影表示与中央扩张把 $m$ 送进代数；这里由所得的方程反过来得到 $\lvert\psi\rvert^{2}$ 的守恒，态的射线结构得以保持。
 
 ### 协变性校核
 
@@ -604,13 +604,13 @@ $$
 =e^{\frac{i}{\hbar}S}\Bigl[i\hbar\partial_t\psi+\frac{\hbar^{2}}{2m}\nabla^{2}\psi\Bigr].
 $$
 
-方括号内恰为 $i\hbar\partial_t\psi+\dfrac{\hbar^{2}}{2m}\nabla^{2}\psi$；代回原方程后方括号内化为零。
+代回原方程，左端方括号内化为零。
 
 **故 $\psi$ 满足方程 $\Leftrightarrow$ $\psi'$ 满足方程**，且相位使 $\lvert\psi'\rvert^{2}=\lvert\psi\rvert^{2}$（Born 规则不变）。去掉相位则残留 $-i\hbar\mathbf v\cdot\nabla\psi\neq0$（见 @sec-qp-part2 理由二）。**中央扩张与协变性是同一件事。**
 
 ## 第四部分：相态边界的反证 {#sec-qp-part4}
 
-**命题**：量子力学（第二部分与第三部分的全部结构）只在 $\nabla K=0$ 的相态中存在。
+**命题**：由 $G_K$ 导出的这套量子力学结构（第二部分与第三部分的全部对象）只在 $\nabla K=0$ 的相态中有定义。
 
 **反证假设**：$K\to\infty$ 的量子相态与 $\nabla K\neq0$ 的引力背景共存。
 
@@ -624,7 +624,7 @@ $$
 \nabla K\neq0\ \Longrightarrow\ \text{无全局群}\ \Longrightarrow\ \text{第二部分的对象不存在}.
 $$
 
-**这不是“算不出来”，而是“没有对象可算”。**
+**这里不是算不出来，而是全局群及其表示这些对象本身不存在。**
 
 ### 第二层：Jacobi 恒等式强制 $\nabla K=0$
 
@@ -668,7 +668,7 @@ Jacobi 恒等式 $(\hat P_k,\hat B_i,\hat P_j)$ 在 $\hat H\neq0$ 时成立，�
 
 **即：中央扩张（第二部分的全部内容）与“恒速场不均匀”互斥。** 质量作为中央荷的存在条件，正好是 $\nabla K=0$。
 
-### 第三层：残留项发散且破坏幺正性
+### 第三层：残留项发散
 
 退一步：不顾前两层，直接在 @eq-qp-KG 中把常数 $K$ 换成 $K(\mathbf x)$，这是**最保守**的写法，不引入度规、不引入协变导数，只把常数换成函数；仍取相位 $\psi=e^{-\frac{i}{\hbar}mK(\mathbf x)^{2}t}\varphi$。此时 $\theta=\dfrac{mK(\mathbf x)^{2}t}{\hbar}$ 含 $\mathbf x$，故
 
@@ -694,16 +694,16 @@ $$ {#eq-qp-residual}
 
 | 项 | 量级 | 性质 |
 |---|---|---|
-| 残留项 A | $\sim K_0$ | 一阶导数、系数纯虚 $\Longrightarrow$ **反 Hermite** |
-| 残留项 B | $\sim K_0$ | 零阶、系数纯虚 $\Longrightarrow$ **反 Hermite** |
+| 残留项 A | $\sim K_0$ | 一阶导数、系数纯虚；单独既非 Hermite 也非反 Hermite |
+| 残留项 B | $\sim K_0$ | 零阶、系数纯虚 $\Longrightarrow$ 反 Hermite |
 | 残留项 C | $\sim K_0^{2}$ | 零阶、实系数 $\Longrightarrow$ Hermite，但**发散** |
 
 **结论**：
 
-1. 残留项 C 按 $K_0^{2}$ 增长，**极限不存在**——非相对论极限在 $\nabla K\neq0$ 处没有定义；
-2. 残留项 A、B 是反 Hermite 的，$\hat H_{\text{nr}}$ 不再是自伴算符 $\Longrightarrow$ **幺正性丧失** $\Longrightarrow$ $\int\lvert\varphi\rvert^{2}$ 不再守恒 $\Longrightarrow$ **概率解释崩溃**。
+1. 残留项 C 按 $K_0^{2}$ 增长，右端的算子**没有极限**——本章所用的非相对论极限程序在 $\nabla K\neq0$ 处不收敛；
+2. 残留项 A 与 B 合起来是 Hermite 的（$A$ 的形式伴随为 $A+2B$，$B$ 的形式伴随为 $-B$），故该式在形式上保持 $\int\lvert\varphi\rvert^{2}$；但算子显含 $t$（系数按 $t$ 与 $t^{2}$ 增长），且 C 项随 $K_0$ 发散，$K_0\to\infty$ 时得不到与时间无关的自伴 Hamilton 算符，也就没有由它生成的酉演化。
 
-而概率守恒正是第二部分引入射影表示的**唯一理由**。于是论证闭合：**迫使中央扩张出现的那个条件，在 $\nabla K\neq0$ 时先被破坏。**
+第二部分的全部结构（射影表示、中央扩张、@eq-qp-schrodinger）都以与时间无关的 $\hat H_{\text{nr}}$ 的存在为前提。于是论证闭合：**在这个极限程序下，$\nabla K\neq0$ 处先失去的是这个算子本身。**
 
 ### 三层各自的输入
 
@@ -725,7 +725,7 @@ $$
 K\to0,\qquad \lvert\nabla K\rvert=\frac{M}{r^{2}\sqrt{1-\frac{2M}{r}}}\to\infty.
 $$
 
-此时残留项 C 不仅随 $K_0$ 发散，还因 $\lvert\nabla K\rvert\to\infty$ 而**双重发散**。量子力学的代数框架在此不是“遇到困难”，而是**没有定义的对象**：没有群、没有中央荷、没有自伴的 Hamiltonian、没有概率守恒。
+视界处的相态参数既不满足 $K\to\infty$，也不满足 $\nabla K=0$，属于引力相态的区域。本部分的极限程序以 $K_0\to\infty$ 为前提，在视界处不适用，@eq-qp-residual 的三个残留项不能直接搬到视界附近读取。第一、二层不依赖这一极限程序，它们给出的条件 $\nabla K=0$ 在此处同样不满足：量子相态的代数结构（全局群、中央扩张）在视界处没有定义。
 
 ### 相态对偶表
 
@@ -734,11 +734,11 @@ $$
 | 参数 | $K\to\infty$，$\nabla K=0$ | $K$ 有限或 $\nabla K\neq0$ |
 | 对称结构 | 全局伽利略群（Bargmann 群） | 逐点 $G_{K(p)}$，**跨点不成群** |
 | $m$ 的身份 | **中心元素** $\hat M$（超选择） | Casimir 本征值 / 不成立 |
-| 波方程 | 薛定谔方程（一阶 $t$） | 变系数方程，非相对论极限不存在 |
-| 幺正性 | 保持 | 破坏（残留项反 Hermite） |
+| 波方程 | 薛定谔方程（一阶 $t$） | 变系数方程，极限程序不收敛 |
+| Hamilton 算符 | 与时间无关、自伴 | 极限算子不存在（残留项 C 发散） |
 | 典型对象 | 原子、凝聚态、散射 | Schwarzschild 解、黑洞视界 |
 
-两个相态由**相态参数** $(K,\nabla K)$ 的不同区域定义，定义域不相交。在本章这套结构里，$\nabla K\neq0$ 处没有可供求解的对象。@thm-qp-jacobi 要求 $\nabla K=0$，@eq-qp-residual 给出该处的非相对论极限不存在。这个陈述的范围见 @sec-qp-scope-limit。
+两个相态由**相态参数** $(K,\nabla K)$ 的不同区域定义，定义域不相交。在本章这套结构里，$\nabla K\neq0$ 处没有可供求解的对象。@thm-qp-jacobi 要求 $\nabla K=0$，@eq-qp-residual 给出本章所用的极限程序在该处不收敛。这个陈述的范围见 @sec-qp-scope-limit。
 
 @fig-qp-phase 给出相态图与静能的分离。
 
@@ -754,20 +754,20 @@ $$
 | (B) 带条件的推论 | 若某个“量子引力”陈述以本章的这套结构为前提，则该陈述在本框架内没有定义域 | (A) 的直接推论，**可证** |
 | (C) 关于世界的断言 | 一般意义上的量子引力不可能，或它本身是范畴错误 | **不可证，本章也不论证** |
 
-第三层要成立，需要外加一条前提。$G_K$ 框架是任何关于量子与引力的理论都必须落到的底层结构。这条前提本章没有给出——它不来自 @thm-qp-jacobi，也不来自 @eq-qp-residual，因为那两条的**输入**就是 $(G_K,\ \nabla K)$ 这一套处置；用它们去推出 (C)，等于用一个结构的成员身份去否认该结构之外成员的存在。
+(C) 行的断言要成立，需要外加一条前提：$G_K$ 框架是任何关于量子与引力的理论都必须落在其上的底层结构。这条前提本章没有给出——它不来自 @thm-qp-jacobi，也不来自 @eq-qp-residual，因为那两条的**输入**就是 $(G_K,\ \nabla K)$ 这一套处置；用它们去推出 (C)，等于以一个结构的成员身份去否认该结构之外的结构。
 
-本书自己在 @sec-invariant-speed-group 章把恒速群写成一整个参数族 $G_K$，$K=c$ 只是其中一个取值，同一章还列出至少三套自洽的输入（对称、伽利略、洛伦兹）给出不同的答案。既然框架本身是族中的一元，本书就没有据它去宣称“唯一真理”的资格——这一条与前言的立场是同一条。
+本书自己在 @sec-invariant-speed-group 章把恒速群写成一个参数族 $G_K$，$K=c$ 只是其中一个取值；@sec-twins-comparison 章又列出三组自洽的输入（对称、洛伦兹、伽利略），对同一实验给出不同的数。$G_K$ 的框架本身只是可能结构中的一族，本书不据它宣称“唯一真理”——这一条与前言的立场是同一条。
 
-具体地说，以下进路**不以 (A) 的前提为出发点**，因此本节的结论对它们既不支持也不反对：弯曲时空上的量子场论（不以非相对论极限为前提，也不输出薛定谔方程）、半经典引力 $G_{\mu\nu}=8\pi G\,\langle T_{\mu\nu}\rangle$、广义相对论的有效场论处理、弦论、圈量子引力。@sec-invariant-speed-group 章 @sec-isg-newton-cartan 的固定背景量子理论同属此类：它不取极限，直接在弯曲背景上定义。它们是否成立是与本节不同的问题；本框架没有裁判它们所需要的术语，也没有裁判它们所需要的结论。
+具体地说，以下进路**不以 (A) 的前提为出发点**，因此本节的结论对它们既不支持也不反对：弯曲时空上的量子场论（不以非相对论极限为前提，也不输出薛定谔方程）、半经典引力 $G_{\mu\nu}=8\pi G\,\langle T_{\mu\nu}\rangle$、广义相对论的有效场论处理、弦论、圈量子引力。@sec-invariant-speed-group 章 @sec-isg-newton-cartan 的固定背景量子理论同属此类：它不取极限，直接在弯曲背景上定义。它们是否成立是另一个问题；本节的输入不足以对它们作出判断。
 
-所以本节做的是把**这套**量子力学的边界画准，而不是给“量子引力”下一个判决。边界写得准，(A) 才站得住——这一层限制不是让步。
+所以本节做的是把**这套**量子力学的边界画准，而不是给“量子引力”下一个判决。边界写得准，(A) 行的断言才成立。
 
 ## 结论 {#sec-qp-conclusion}
 
 | 命题 | 依据 |
 |---|---|
 | $K\to\infty$ 逐项给出伽利略变换 | @prp-qp-galileo |
-| 不变量成为 $\Delta t$ 与 $\lvert\Delta\mathbf{x}\rvert$ 两个 | @eq-qp-two-invariants |
+| 不变量成为 $\Delta t$ 与同时事件的 $\lvert\Delta\mathbf{x}\rvert$ 两个 | @eq-qp-two-invariants |
 | 零锥成为 $t=$ 常数 | @sec-qp-part1 |
 | 恒速代数 $[\hat B_i,\hat P_j]=\frac{i\hbar}{K^{2}}\delta_{ij}\hat H$ 的收缩 | @eq-qp-algK、@thm-qp-contraction |
 | 静能 $mK^{2}$ 发散与 $1/K^{2}$ 相抵 $\Longrightarrow$ 中央荷 $\hat M=m\mathbf 1$ | @thm-qp-central |
@@ -780,9 +780,9 @@ $$
 | 静能项严格相消，余项 $O(K^{-2})$ | @eq-qp-preSch |
 | 协变性当且仅当带 $m$ 相位 | @eq-qp-boost |
 | 中央扩张 $\Longleftrightarrow\nabla K=0$（Jacobi） | @thm-qp-jacobi |
-| $\nabla K\neq0$ $\Longrightarrow$ 残留项 $\sim K_0^{2}$ 发散 + 反 Hermite | @eq-qp-residual |
+| $\nabla K\neq0$ $\Longrightarrow$ 残留项 C $\sim K_0^{2}$ 发散，极限算子不存在 | @eq-qp-residual |
 
 : 本章各命题及其依据 {#tbl-qp-conclusion}
 
-取定相态参数 $K\to\infty$、$\nabla K=0$ 后，恒速群的李代数经重整化收缩（静能发散与结构常数消失相抵）产生唯一的中央扩张，中央荷即质量 $m$；由此解出 $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$，并由 Casimir 或德布罗意色散关系生成薛定谔方程；而 Jacobi 恒等式反过来要求 $\nabla K=0$——量子力学与引力是两个不相交的相态，二者的强行耦合在本框架内无定义。本章是同一底座上两条派生路线中量子路线的那一端，与引力路线的逐项对照见全书导览。
+取定相态参数 $K\to\infty$、$\nabla K=0$ 后，恒速群的李代数经重整化收缩（静能发散与结构常数消失相抵）产生唯一的中央扩张，中央荷即质量 $m$；由此解出 $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$，并由 Casimir 或德布罗意色散关系生成薛定谔方程；而 Jacobi 恒等式反过来要求 $\nabla K=0$——在本章这套结构里，量子相态与引力相态的定义域不相交，没有二者共有的定义域。本章是同一底座上两条派生路线中量子路线的那一端，与引力路线的逐项对照见全书导览。
 

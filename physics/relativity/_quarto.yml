@@ -6,7 +6,7 @@ project:
 book:
   title: "理论测量的边界"
   author: "杨国梁"
-  version: "1.5"
+  version: "1.6"
   downloads: pdf
   chapters:
     - index.qmd
@@ -15,6 +15,7 @@ book:
     - chapters/invariant-speed-group.qmd
     - chapters/invariant-speed-field.qmd
     - chapters/invariant-speed-dynamics.qmd
+    - chapters/wave-mechanics.qmd
     - chapters/invariant-speed-geometry.qmd
     - chapters/quantum-phase.qmd
     - chapters/maxwell-equations.qmd

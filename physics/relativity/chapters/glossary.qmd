@@ -6,7 +6,7 @@
 
 | 术语 | 含义 | 主要出现章 |
 |------|------|------|
-| 恒速 $K$ | 由公理引入的不变速度参数，$K\in(0,\infty]$；取值 $K=c$ 与 $K=\infty$ 是同一族参数的两个端点 | @sec-transform-derivation 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
+| 恒速 $K$ | 由公理引入的不变速度参数，$K\in(0,\infty]$；取值 $K=c$ 与 $K=\infty$ 是同一族参数的两个取值 | @sec-transform-derivation 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
 | 恒速群 $G_K$ | 以 $K$ 为参数的一族群；同一组公式，不同 $K$ 给出不同的群律 | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
 | 恒速场 | 定义在流形上的函数 $K:M\to(0,\infty]$，逐点指定该点的跨系恒速 | @sec-invariant-speed-field-group 章 |
 | 恒速群丛 | 由恒速场 $K(p)$ 逐点给出的群丛；纤维是群，整体不是群 | @sec-invariant-speed-field-group 章 |
@@ -14,11 +14,11 @@
 | 纤维 | 群丛在底流形一点上的一份结构；每根纤维上是一个作用于该点切空间 $T_pM$ 的群 $G_{K(p)}$ | @sec-invariant-speed-field-group 章 |
 | 李代数丛 | 逐点一个李代数，结构常数随点变化 | @sec-invariant-speed-field-group 章 |
 | 群收缩 | $K\to\infty$ 或 $K\to0$ 的极限操作（Inönü–Wigner 意义），见 @sec-isg-known | @sec-invariant-speed-group 章 |
-| Carroll 结构 | $K\to0$ 端的结构：光锥退化为 $t=$ 常数 | @sec-invariant-speed-group 章 |
+| Carroll 结构 | $K\to0$ 端的结构：光锥成为 $t=$ 常数 | @sec-invariant-speed-group 章 |
 | Newton–Cartan 几何 | $K=\infty$ 端对应的度规形式：度规不可逆，时间一形式（秩 $1$）与空间度规（秩 $3$）分为两个对象 | @sec-invariant-speed-group 章 |
-| Bargmann 群 | 伽利略群的中央扩张，多一个中心坐标 $\zeta$，扩张参数为质量；质量即由该扩张导出 | @sec-invariant-speed-group 章、@sec-invariant-speed-field-group 章、@sec-invariant-speed-dynamics 章、@sec-quantum-phase 章 |
-| 中央扩张 | 给李代数添一个与所有元素对易的中心方向；伽利略代数有，庞加莱型代数无；量子部分中该方向唯一，由质量标记 | @sec-invariant-speed-field-group 章、@sec-quantum-phase 章 |
-| 对角约定 | 把度规限制为 $K^{2}\mathrm{d}t^{2}-\delta_{ij}\mathrm{d}x^{i}\mathrm{d}x^{j}$ 的约定 | @sec-invariant-speed-field-group 章 |
+| Bargmann 群 | 伽利略群的中央扩张，多一个中心坐标 $\zeta$，扩张参数为质量；质量即由该扩张导出 | @sec-invariant-speed-group 章、@sec-invariant-speed-field-group 章、@sec-wave-mechanics 章、@sec-quantum-phase 章 |
+| 中央扩张 | 给李代数添一个与所有元素对易的中心方向；伽利略代数有，庞加莱型代数无；量子部分中该方向唯一，由质量标记 | @sec-invariant-speed-field-group 章、@sec-wave-mechanics 章、@sec-quantum-phase 章 |
+| 对角约定 | 把度规限制为 $K^{2}\mathrm{d}t^{2}-\delta_{ij}\mathrm{d}x^{i}\mathrm{d}x^{j}$ 的约定 | @sec-invariant-speed-field-group 章、@sec-wave-mechanics 章 |
 
 ## 变换与推导 {#sec-glossary-transform}
 
@@ -48,7 +48,7 @@
 | Ricci 张量 / Ricci 标量 | 由联络的曲率缩并得到，度量“缝合不起来”的程度；显式定义见“符号与约定”附录 | @sec-invariant-speed-field-group 章 |
 | Einstein 张量 | $G_{\mu\nu}=R_{\mu\nu}-\tfrac12 R\,g_{\mu\nu}$ | @sec-invariant-speed-field-group 章、@sec-invariant-speed-geometry 章 |
 | $\Box_\eta$ | $\eta^{\mu\nu}\partial_\mu\partial_\nu=\partial_t^{2}-\nabla^{2}$ | @sec-invariant-speed-dynamics 章 |
-| $\Box_g$ | $\dfrac{1}{\sqrt{-g}}\partial_\mu\bigl(\sqrt{-g}\,g^{\mu\nu}\partial_\nu\bigr)$；@sec-invariant-speed-dynamics 章中 $\sqrt{-g}=K^{4}$ | @sec-invariant-speed-dynamics 章 |
+| $\Box_g$ | $\dfrac{1}{\sqrt{-g}}\partial_\mu\bigl(\sqrt{-g}\,g^{\mu\nu}\partial_\nu\bigr)$；@sec-invariant-speed-dynamics 章中 $\sqrt{-g}=K^{4}$，@sec-wave-mechanics 章对角约定下 $\sqrt{-g}=K$ | @sec-invariant-speed-dynamics 章、@sec-wave-mechanics 章 |
 
 ## 量子与表示 {#sec-glossary-quantum}
 
@@ -58,10 +58,11 @@
 | 中央荷 $\hat M$ | 与一切生成元对易的算符；不可约扇区上 $\hat M=m\mathbf 1$ | @sec-quantum-phase 章 |
 | Casimir 算符 | 由生成元构造、与一切生成元对易的算符；$K$ 有限时 $m^{2}$ 是它的本征值 | @sec-quantum-phase 章 |
 | 射影表示 | $U(g_2)U(g_1)=\omega\,U(g_2g_1)$；由态是射线所致 | @sec-quantum-phase 章 |
-| 上闭链 / 上边界 | 决定射影表示相位的 $2$ 形式；模去上边界后即 $H^{2}$ | @sec-quantum-phase 章 |
+| 上闭链 / 上边界 | 决定射影表示相位的群上闭链，即 $G\times G$ 上的函数；模去上边界后即 $H^{2}$ | @sec-quantum-phase 章 |
 | 超选择规则 | 不同中央荷本征值的态不能相干叠加 | @sec-quantum-phase 章 |
+| 变系数波动方程 | $K$ 为场时波动方程的系数随点变化；对角约定下二阶主符号逐点给出特征速度 $K$ | @sec-wave-mechanics 章 |
 | 重整化收缩 | Inönü–Wigner 收缩中先扣除发散部分（量子部分中为静能 $mK^{2}$）再取极限 | @sec-quantum-phase 章 |
-| 非相对论极限 | $K\to\infty$ 的极限；@sec-invariant-speed-dynamics 章中严格考察，未作近似 | @sec-invariant-speed-dynamics 章、@sec-quantum-phase 章 |
+| 非相对论极限 | $K\to\infty$ 的极限；@sec-wave-mechanics 章中严格考察，未作近似 | @sec-wave-mechanics 章、@sec-quantum-phase 章 |
 
 ## 双生子实验与分层 {#sec-glossary-layers}
 

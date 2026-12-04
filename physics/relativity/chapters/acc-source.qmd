@@ -134,7 +134,7 @@ $$ {#eq-as-energy}
 
 **证明** @eq-as-psi 是二阶线性双曲方程，其解对源项连续依赖。以 $\partial_{t}\psi$ 乘 @eq-as-psi 并对空间积分，左端给出 $\partial_{t}E_{\psi}$，右端给出边界项（辐射通量）与源项 $\lambda\varepsilon_{a}\partial_{t}\psi$；后者的时间积分由 $|\varepsilon_{a}|$ 与 $|\partial_{t}\psi|$ 在 $[0,\delta t]$ 上的有界性控制。$\quad\square$
 
-**不连续的来源。** 若在源区内取准静态解 $\psi\simeq\lambda\varepsilon_{a}/\mu^{2}$（即 @eq-as-psi 中略去 $\nabla_{\mu}\nabla^{\mu}\psi$），则支撑撤去时 $\psi$ 立即归零。该式是 $\mu\to\infty$ 的极限，此时 $\psi$ 无独立动力学，$A_{\mu\nu}$ 化为 $\varepsilon_{a}$ 的代数函数，能量的变化没有传播过程与之对应。$\mu$ 有限时 $\psi$ 满足双曲方程，源项只决定方程的右端，不决定 $\psi$ 的取值；能量的减量由辐射通量与对物质的功两项承担，不要求任何一式失效。故阶跃不是本章构造的性质，而是其退化极限 $\mu\to\infty$ 的性质。
+**不连续的来源。** 若在源区内取准静态解 $\psi\simeq\lambda\varepsilon_{a}/\mu^{2}$（即 @eq-as-psi 中略去 $\nabla_{\mu}\nabla^{\mu}\psi$），则支撑撤去时 $\psi$ 立即归零。该式是 $\mu\to\infty$ 的极限，此时 $\psi$ 无独立动力学，$A_{\mu\nu}$ 化为 $\varepsilon_{a}$ 的代数函数，能量的变化没有传播过程与之对应。$\mu$ 有限时 $\psi$ 满足双曲方程，源项只决定方程的右端，不决定 $\psi$ 的取值；能量的减量由辐射通量与对物质的功两项承担，不要求任何一式失效。故阶跃不是本章构造的性质，而是其 $\mu\to\infty$ 极限的性质。
 
 ## 真空解与黑洞 {#sec-as-vacuum}
 

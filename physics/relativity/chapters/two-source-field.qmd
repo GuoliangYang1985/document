@@ -684,13 +684,7 @@ $$
 \widehat{\tau}^{(i)}_{A}=t^{(i)}_{A}-\frac{\bigl|\mathbf{x}_{i}(t^{(i)}_{A})-\mathbf{a}\bigr|}{c}.
 $$ {#eq-measure-A}
 
-**运动源（$k=B$）** 令 $s:=t^{(i)}_{B}-\tau$、$\mathbf{d}:=\mathbf{x}_{i}(t^{(i)}_{B})-\mathbf{b}-\mathbf{v}t^{(i)}_{B}$，则 @eq-measure-core 化为 @eq-quadratic：
-
-$$
-(c^{2}-v^{2})s^{2}-2(\mathbf{d}\cdot\mathbf{v})s-|\mathbf{d}|^{2}=0.
-$$
-
-由 @tbl-roots 取正根 $s_{+}$（$v<c$ 时唯一），输出
+**运动源（$k=B$）** 令 $s:=t^{(i)}_{B}-\tau$、$\mathbf{d}:=\mathbf{x}_{i}(t^{(i)}_{B})-\mathbf{b}-\mathbf{v}t^{(i)}_{B}$，则 @eq-measure-core 化为 @eq-quadratic 的二次方程。由 @tbl-roots 取正根 $s_{+}$（$v<c$ 时唯一），输出
 
 $$
 \widehat{\tau}^{(i)}_{B}=t^{(i)}_{B}-s_{+}.

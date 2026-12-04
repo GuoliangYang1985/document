@@ -83,10 +83,11 @@ if os.path.exists(GLOSSARY):
 terms = {k: v for k, v in terms.items() if not re.fullmatch(r"\$[^$]*\$", k)}
 
 extra = ["Bargmann 群", "Bargmann 代数", "Carroll 结构", "Newton–Cartan 几何",
-         "Inönü–Wigner 收缩", "群收缩", "恒速群", "恒速场", "中央扩张", "中央荷",
+         "Inönü–Wigner 收缩", "群收缩", "恒速群", "恒速场", "中央扩张",
          "质量超选择", "李代数收缩", "射线表示", "读数", "配对", "同时面",
          "非相对论极限", "相态参数", "对称双生子", "校验线", "事件视界", "变换因子",
-         "Schwarzschild", "标架", "Weyl 张量", "共形平坦", "拖曳", "单射", "暗物质", "扇区度规", "响应系数"]
+         "Schwarzschild", "标架", "Weyl 张量", "共形平坦", "拖曳", "单射", "暗物质", "扇区度规", "响应系数",
+         "波动力学"]
 for e in extra:
     terms.setdefault(e, "")
 
