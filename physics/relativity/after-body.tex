@@ -1,0 +1,6 @@
+% ===== 封底整页插入（全书最后一页）=====
+% back-cover-a4.pdf 与 A4 书页等大，由 cover/_make_cover.py 生成。
+% 全包稿含书脊、尺寸不适配逐页 PDF，故单独导出封底作为收尾页，
+% 与卷首的彩色封面呼应。
+\cleardoublepage
+\includepdf[pages=1,noautoscale,pagecommand={\thispagestyle{empty}}]{cover/back-cover-a4.pdf}

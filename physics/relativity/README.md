@@ -110,7 +110,9 @@ quarto render --to pdf          # 再渲染一次收入索引
 ```
 _quarto.yml              书籍配置（章节顺序、定理环境中文名、格式）
 preamble.tex             LaTeX 导言区（书名命令、版式、页码体系、页眉页脚）
-before-body.tex          自定义封面（含版本号）与页码对齐
+before-body.tex          彩色封面整页插入、题名与版权页、页码对齐
+after-body.tex           封底整页插入，全书最后一页
+cover/                   封面／全包封皮／A4 接入图与生成脚本 _make_cover.py
 chapters/*.qmd           正文各章
 chapters/images/*.py     配图与符号计算脚本（含符号核验）
 chapters/references.bib  参考文献库

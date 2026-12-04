@@ -7,6 +7,8 @@
 % ===== 抑制 Quarto 默认 \maketitle（自定义封面代行）=====
 \let\maketitle\relax
 \AtBeginDocument{\let\maketitle\relax}
+% ===== 整页插入彩色封面 PDF =====
+\usepackage{pdfpages}
 % ===== 粗体数学 =====
 % 注意：不要加载 bm 宏包！bm 会重定义 \boldsymbol，且与 unicode-math 的
 % OpenType 数学字体不兼容，编译时报 "Improper alphabetic constant"。

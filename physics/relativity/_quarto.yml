@@ -8,6 +8,8 @@ book:
   author: "杨国梁"
   version: "1.6"
   downloads: pdf
+  cover-image: cover/front-cover-a4.png
+  cover-image-alt: "理论测量的边界封面"
   chapters:
     - index.qmd
     - chapters/transform-derivation.qmd
@@ -93,6 +95,9 @@ format:
 
     include-before-body:
       - before-body.tex
+
+    include-after-body:
+      - after-body.tex
 
   html:
     theme: cosmo

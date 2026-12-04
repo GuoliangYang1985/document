@@ -1,19 +1,26 @@
-% ===== 封面（titlepage） =====
+% ===== 彩色封面整页插入 =====
+% front-cover-a4.pdf 与 A4 书页等大；noautoscale 避免再次缩放。
+\includepdf[pages=1,noautoscale,pagecommand={\thispagestyle{empty}}]{cover/front-cover-a4.pdf}
+
+% ===== 题名与版权页 =====
+% 封面按红线要求不载版本；版本、日期与版权声明置于本页。
+% 书名改用小字号，避免与彩色封面的大号题名重复，合于经典专著扉页惯例。
 \begin{titlepage}
     \thispagestyle{empty}
     \begin{center}
-    \vspace*{2cm}
-    {\Huge\bfseries\color{blue!50!black} \bookname}\\[0.6cm]
-    \rule{\linewidth}{0.6pt}\\[1cm]
-    {\Large 杨国梁}\\[1cm]
-    \rule{\linewidth}{0.6pt}\\[2cm]
+    \vspace*{2.8cm}
+    {\Large\bfseries\color{blue!50!black} \bookname}\\[0.7cm]
+    {\normalsize 杨国梁　著}\\[0.4cm]
+    {\small 山东 济南}\\[2cm]
     \vfill
-    {\large 版本 1.6}\\[0.3cm]
-    {\large 2026 年 12 月}\\[0.5cm]
+    {\small 版本 1.6}\\[0.3cm]
+    {\small 2026 年 12 月}\\[1.2cm]
+    {\footnotesize 版权所有 \copyright\ 2026　杨国梁}
     \end{center}
 \end{titlepage}
-% 封面（titlepage 环境）会把 page 计数器复位为 1，其后第一页（PDF 物理第 2 页）
-% 的页脚仍显示 1，全书页码比物理页号小 1。补一步使两者逐页一致，
-\addtocounter{page}{1}
+
+% 封面页与题名版权页共两页；目录从物理第 3 页开始，
+% 页码与 PDF 阅读器中的物理页号保持一致。
 \cleardoublepage
 \frontmatter
+\setcounter{page}{3}
