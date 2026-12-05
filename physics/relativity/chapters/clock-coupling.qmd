@@ -10,7 +10,7 @@
 | 规范化层 | $\mathbb{R}_{>0}$ 的作用与模空间 | 不变量与协变量的分离 | 无 |
 | 射流层 | $j^{n}_{0}f_i \in \mathcal{J}^{n}$ | 一阶数据的线性性 | 高阶系数 |
 | 变分层 | 作用量 $S[\Phi,\psi_i]$ | 耦合在两侧同时出现 | 势 $V$ 与初值 |
-| 算子层 | 协变 POVM $E_i$ | 下半有界障碍、联合可测性 | 编序约定、时钟子系统 |
+| 算子层 | 协变正算子值测度 $E_i$ | 下半有界障碍、联合可测性 | 编序约定、时钟子系统 |
 
 : 五个层次的自由度分布 {#tbl-layers}
 
@@ -154,7 +154,7 @@ $$ {#eq-closed-criterion}
 :::
 
 ::: {#prp-frobenius}
-## Frobenius 判据自动成立
+## 弗罗贝尼乌斯判据自动成立
 
 对任意 $f_i$ 与任意 $\Phi$，由 @eq-domega 并用 $\mathrm{d}t\wedge \mathrm{d}t=0$：
 
@@ -169,7 +169,7 @@ $$ {#eq-frobenius}
 （第三步用 $\mathrm{d}t\wedge d\Phi=-d\Phi\wedge \mathrm{d}t$；第四步用 $\mathrm{d}t\wedge \mathrm{d}t=0$。注意这里**不需要** $f_i f_i'=0$：$\omega_i\wedge d\omega_i$ 只含一个 $\mathrm{d}t$ 因子以外还有一个 $\mathrm{d}t$，必为零。）故分布 $\ker\omega_i$ 恒可积，叶总是局部存在的。
 :::
 
-@prp-exactness 与 @prp-frobenius 刻画的是两件**互相独立**的事：Frobenius 管叶是否存在（恒存在），精确性管叶上的标度标签是否单值（一般不单值）。混同这两者会导致错误的结论。
+@prp-exactness 与 @prp-frobenius 刻画的是两件**互相独立**的事：弗罗贝尼乌斯管叶是否存在（恒存在），精确性管叶上的标度标签是否单值（一般不单值）。混同这两者会导致错误的结论。
 
 ::: {#prp-same-foliation}
 ## 叶状结构唯一
@@ -196,7 +196,7 @@ $$
 \omega_i = f_i(\Phi)\,\mathrm{d}t + \sum_{a=1}^{n}g_{ia}(\Phi)\,\mathrm{d}x^{a}.
 $$ {#eq-omega-general}
 
-此时 @prp-frobenius 不再自动成立，$\omega_i\wedge d\omega_i = 0$ 成为对 $(f_i,g_{ia})$ 的**真正约束**，Frobenius 定理开始起作用。这是本框架最自然的推广方向。把“共享等时叶”从推论变成可选项。
+此时 @prp-frobenius 不再自动成立，$\omega_i\wedge d\omega_i = 0$ 成为对 $(f_i,g_{ia})$ 的**真正约束**，弗罗贝尼乌斯定理开始起作用。这是本框架最自然的推广方向。把“共享等时叶”从推论变成可选项。
 
 ## 规范化层：不变量与协变量的分离 {#sec-cc-gauge}
 
@@ -479,7 +479,7 @@ $$
 \nabla^{a}\nabla_{a}\Phi + V'(\Phi) - \sum_{i\in I}\lambda_i\,\mathcal{O}_i = 0.
 $$ {#eq-field-eq}
 
-**对 $\psi_i$ 变分。** 关于 $\psi_i$ 的 Euler–Lagrange 方程是
+**对 $\psi_i$ 变分。** 关于 $\psi_i$ 的欧拉-拉格朗日方程是
 
 $$
 \frac{\delta\mathcal{L}_{i,0}}{\delta\psi_i}+\lambda_i\Phi\,\frac{\delta\mathcal{O}_i}{\delta\psi_i}=0.
@@ -505,7 +505,7 @@ $$
 +\Bigl(\text{含 }\partial_{\psi_i}\nu_i\ \text{与}\ \frac{d^{j}\psi_i[\Phi]}{d\Phi^{j}}(0)\ (j\le k)\ \text{的项}\Bigr).
 $$
 
-右端每一项都由 $\mathcal{O}_i$ 在背景附近 Taylor 展开的系数与低阶系数组成。故 $\mathcal{O}_i$ 的 $n$ 阶背景项给出 $f_i$ 的 $n$ 阶系数。于是 $j^{n}_{0}f_i$ 由耦合一侧的数据（$\mathcal{L}_{i,0}$、$\mathcal{O}_i$、$\lambda_i$ 的相应展开系数）唯一决定。@eq-jet-map 不是任意的射流映射，而是耦合项射流塔的像。$\quad\square$
+右端每一项都由 $\mathcal{O}_i$ 在背景附近泰勒展开的系数与低阶系数组成。故 $\mathcal{O}_i$ 的 $n$ 阶背景项给出 $f_i$ 的 $n$ 阶系数。于是 $j^{n}_{0}f_i$ 由耦合一侧的数据（$\mathcal{L}_{i,0}$、$\mathcal{O}_i$、$\lambda_i$ 的相应展开系数）唯一决定。@eq-jet-map 不是任意的射流映射，而是耦合项射流塔的像。$\quad\square$
 :::
 
 ::: {#prp-implicit}
@@ -523,7 +523,7 @@ $$
 F'[\Phi]=\nabla^{a}\nabla_{a} + V''(\Phi) - \sum_{i}\lambda_i\,\partial_{\Phi}\mathcal{O}_i.
 $$ {#eq-implicit-linearization}
 
-在适当的函数空间（例如紧支光滑函数配 $L^{2}(M,g)$）上，$F'[\Phi]$ 是形式自伴的椭圆/双曲型算子。可解性由 **Fredholm 二择一**给出：$F'[\Phi]$ 或者是有界可逆的（此时由隐函数 @eq-implicit 在 $\Phi$ 的小邻域内有唯一解），或者有非平凡的核（此时解的存在要求右端与核正交——这一正交条件转化为对 $(\mathcal{O}_i,\lambda_i)$ 的约束）。**因此“无解”是二择一中的一支，而不是必然结论**。只有当核非平凡且正交条件不满足时，@eq-implicit 才无解。这是从“参数化”升级为“理论”必须付出的代价。
+在适当的函数空间（例如紧支光滑函数配 $L^{2}(M,g)$）上，$F'[\Phi]$ 是形式自伴的椭圆/双曲型算子。可解性由 **弗雷德霍姆二择一**给出：$F'[\Phi]$ 或者是有界可逆的（此时由隐函数 @eq-implicit 在 $\Phi$ 的小邻域内有唯一解），或者有非平凡的核（此时解的存在要求右端与核正交——这一正交条件转化为对 $(\mathcal{O}_i,\lambda_i)$ 的约束）。**因此“无解”是二择一中的一支，而不是必然结论**。只有当核非平凡且正交条件不满足时，@eq-implicit 才无解。这是从“参数化”升级为“理论”必须付出的代价。
 :::
 
 ## 算子层：与量子力学的相容性 {#sec-cc-quantum}
@@ -533,7 +533,7 @@ $$ {#eq-implicit-linearization}
 ### 参数化层：相容性成立
 
 ::: {#prp-stone}
-## Stone 定理
+## 斯通定理
 
 强连续单参数酉群 $U:\mathbb{R}\to\mathcal{U}(\mathcal{H})$ 与其自伴生成元 $A$（即 $U(t)=e^{-itA}$）一一对应 [@nielsenchuang2000]。
 :::
@@ -575,12 +575,12 @@ $$
 
 ### 算子层：空间依赖与编序
 
-$\Phi$ 本身可以是经典 $c$-数函数，但只要它含空间依赖，进入算子的就是复合 $\Phi(\hat x)$。由 Borel 函数演算，$f_i(\Phi(\hat x))=\int f_i(\Phi(\lambda))\,dE_{\hat x}(\lambda)$ 在 $f_i\circ\Phi$ 有界时给出有界正算子。
+$\Phi$ 本身可以是经典 $c$-数函数，但只要它含空间依赖，进入算子的就是复合 $\Phi(\hat x)$。由博雷尔函数演算，$f_i(\Phi(\hat x))=\int f_i(\Phi(\lambda))\,dE_{\hat x}(\lambda)$ 在 $f_i\circ\Phi$ 有界时给出有界正算子。
 
 ::: {#prp-ordering}
 ## 编序不可回避
 
-设 $\Phi$ 含空间依赖，$\hat x$ 为位置算子。由 Borel 函数演算，$f_i(\Phi(\hat x))$ 定义为
+设 $\Phi$ 含空间依赖，$\hat x$ 为位置算子。由博雷尔函数演算，$f_i(\Phi(\hat x))$ 定义为
 
 $$
 f_i(\Phi(\hat x))=\int_{\mathbb{R}}f_i(\Phi(\lambda))\,dE_{\hat x}(\lambda).
@@ -602,7 +602,7 @@ $$
 \text{（右）}\quad G_{R}:=A\,f_i(\Phi(\hat x))^{-1}.
 $$ {#eq-two-orderings}
 
-二者的差为 $\left[f_i^{-1},A\right]=-f_i^{-1}\left[f_i,A\right]f_i^{-1}$，一般不为零；且 $G_L$ 与 $G_R$ 各自的伴随是对方的另一个次序，故**两者一般都不自伴**。要得到自伴生成元，可取对称化（Weyl 型）组合
+二者的差为 $\left[f_i^{-1},A\right]=-f_i^{-1}\left[f_i,A\right]f_i^{-1}$，一般不为零；且 $G_L$ 与 $G_R$ 各自的伴随是对方的另一个次序，故**两者一般都不自伴**。要得到自伴生成元，可取对称化（外尔型）组合
 
 $$
 G:=\frac{1}{2}\left(G_{L}+G_{R}^{\dagger}\right)
@@ -644,16 +644,16 @@ $$ {#eq-spectrum-invariant}
 ::: {#cor-no-time-operator}
 ## 时间算子不存在：时钟只能是相对量
 
-由 @prp-downbounded，若生成元 $A$ 下半有界，则不存在自伴 $T$ 满足 @eq-ccr。同一论证可推广到**协变 POVM**：若存在满足
+由 @prp-downbounded，若生成元 $A$ 下半有界，则不存在自伴 $T$ 满足 @eq-ccr。同一论证可推广到**协变正算子值测度**：若存在满足
 
 $$
 E(X+s) = e^{-isA}E(X)\,e^{isA}
 \qquad (X\in\mathcal{B}(\mathbb{R}),\ s\in\mathbb{R}),
 $$ {#eq-covariant}
 
-的 POVM $E$（即 $E$ 是平移群 $s\mapsto E(X+s)$ 的协变化），则由 $E$ 的第一矩 $\bar T:=\int\lambda\,dE(\lambda)$（在 $\bar T$ 有定义的域上）与 @eq-covariant 可得 $[\bar T,A]=iI$ 的形式，与 @prp-downbounded 矛盾。因此**下半有界的生成元不存在协变 POVM 时间读数**。
+的正算子值测度 $E$（即 $E$ 是平移群 $s\mapsto E(X+s)$ 的协变化），则由 $E$ 的第一矩 $\bar T:=\int\lambda\,dE(\lambda)$（在 $\bar T$ 有定义的域上）与 @eq-covariant 可得 $[\bar T,A]=iI$ 的形式，与 @prp-downbounded 矛盾。因此**下半有界的生成元不存在协变正算子值测度时间读数**。
 
-（更精确地说：$\int\lambda\,dE(\lambda)$ 一般只是对称算子而非自伴算子，可能不是处处定义的；此时应使用该结论的严格形式——协变 POVM 的存在性等价于一个 Weyl 型对易关系的存在性，而后者要求 $A$ 的谱为 $\mathbb{R}$，与下半有界矛盾。见 [@busch1995] 。）
+（更精确地说：$\int\lambda\,dE(\lambda)$ 一般只是对称算子而非自伴算子，可能不是处处定义的；此时应使用该结论的严格形式——协变正算子值测度的存在性等价于一个外尔型对易关系的存在性，而后者要求 $A$ 的谱为 $\mathbb{R}$，与下半有界矛盾。见 [@busch1995] 。）
 
 因此“时钟”不能是实现于单一子系统上的算子，只能是两个子系统之间的**相对量**。这是升级到算子层必须补的**第二项数据**。
 :::
@@ -670,12 +670,12 @@ $$ {#eq-constraint}
 
 （用 $\mathscr{C}$ 而非 $K$：全书 $K$ 保留给恒速场，此处为约束算子，二者无关。）
 
-对 $\Psi\in\ker \mathscr{C}$ 与时钟子系统的协变 POVM $E_C$，以读数 $\tau$ 为条件给出的 $\mathcal{H}_R$ 上的条件态随 $\tau$ 演化。这正是关系性时钟的构造方式 [@pagewootters1983]：约束算子 $\mathscr{C}$ 的核给出物理态，读数由时钟子系统的 POVM 给出，条件态对系统的依赖就是“演化”。框架中的族 $\{f_i\}_{i\in I}$ 在这一层对应为：**同一群作用的不同协变 POVM**，等价地对应不同的时钟生成元 $A_C^{(i)}$。
+对 $\Psi\in\ker \mathscr{C}$ 与时钟子系统的协变正算子值测度 $E_C$，以读数 $\tau$ 为条件给出的 $\mathcal{H}_R$ 上的条件态随 $\tau$ 演化。这正是关系性时钟的构造方式 [@pagewootters1983]：约束算子 $\mathscr{C}$ 的核给出物理态，读数由时钟子系统的正算子值测度给出，条件态对系统的依赖就是“演化”。框架中的族 $\{f_i\}_{i\in I}$ 在这一层对应为：**同一群作用的不同协变正算子值测度**，等价地对应不同的时钟生成元 $A_C^{(i)}$。
 
 ::: {#prp-joint-meas}
 ## 联合可测性
 
-两个 POVM $E_1,E_2$（定义在 $\mathcal{B}(\mathbb{R})$ 上、取值于同一 $\mathcal{H}$ 上的有界算子）**相容**，指存在定义在 $\mathcal{B}(\mathbb{R}^{2})$ 上的联合 POVM $E$ 使
+两个正算子值测度 $E_1,E_2$（定义在 $\mathcal{B}(\mathbb{R})$ 上、取值于同一 $\mathcal{H}$ 上的有界算子）**相容**，指存在定义在 $\mathcal{B}(\mathbb{R}^{2})$ 上的联合正算子值测度 $E$ 使
 
 $$
 E(X\times\mathbb{R})=E_1(X),
@@ -687,26 +687,26 @@ $$ {#eq-joint-marginal}
 成立：
 
 - $E_1,E_2$ 处处可交换 $\Longrightarrow$ 相容（取 $E(X\times Y):=E_1(X)E_2(Y)$；可交换性保证 $E$ 的有限加性可延拓为可数加性，且 $E(\mathbb{R}^{2})=1$）；
-- 相容 $\not\Longrightarrow$ 可交换：非锐化（unsharp）可以挽救不相容，故相容性严格弱于可交换性（反例见 [@busch1995]）；
-- $E_1,E_2$ 均为**投影值**测度时：相容 $\iff$ 可交换（投影值的联合 POVM 必然是联合谱测度，而两个谱测度有联合谱测度当且仅当它们可交换）。
+- 相容 $\not\Longrightarrow$ 可交换：非锐化可以挽救不相容，故相容性严格弱于可交换性（反例见 [@busch1995]）；
+- $E_1,E_2$ 均为**投影值**测度时：相容 $\iff$ 可交换（投影值的联合正算子值测度必然是联合谱测度，而两个谱测度有联合谱测度当且仅当它们可交换）。
 :::
 
 ::: {#cor-joint-noise}
 ## 比较量需要加噪预算
 
-$Q_{ij}$ 的定义（@eq-ratio）需要**同时**取两类系统 $i,j$ 的读数，即需要把两个族的读数配对，因此 $Q_{ij}$ 的可实现性要求对应的协变 POVM $E_i,E_j$ 相容（@eq-joint-marginal）。由 @prp-joint-meas 的第三条，若 $E_i,E_j$ 是投影值测度而生成元 $A_C^{(i)},A_C^{(j)}$ 不可交换，则它们不相容；此时 $Q_{ij}$ 只能以加噪（unsharp）版本实现——把每个 $E_i$ 替换为一个相容的加噪族 $\tilde E_i$，所需的最小噪度（例如以锐度指标 $\|\tilde E_i-\text{锐}\|$ 度量）由 $\left[A_C^{(i)},A_C^{(j)}\right]$ 的大小控制。这是升级到算子层必须补的**第三项数据**：一个加噪预算。
+$Q_{ij}$ 的定义（@eq-ratio）需要**同时**取两类系统 $i,j$ 的读数，即需要把两个族的读数配对，因此 $Q_{ij}$ 的可实现性要求对应的协变正算子值测度 $E_i,E_j$ 相容（@eq-joint-marginal）。由 @prp-joint-meas 的第三条，若 $E_i,E_j$ 是投影值测度而生成元 $A_C^{(i)},A_C^{(j)}$ 不可交换，则它们不相容；此时 $Q_{ij}$ 只能以加噪（非锐化）版本实现——把每个 $E_i$ 替换为一个相容的加噪族 $\tilde E_i$，所需的最小噪度（例如以锐度指标 $\|\tilde E_i-\text{锐}\|$ 度量）由 $\left[A_C^{(i)},A_C^{(j)}\right]$ 的大小控制。这是升级到算子层必须补的**第三项数据**：一个加噪预算。
 :::
 
 ::: {#prp-mt}
 ## 读数精度与生成元展宽
 
-由 Mandelstam–Tamm 不等式 [@mandelstamtamm1945]（取 $\hbar=1$）：对任意自伴 $X$ 与状态 $\varrho$，令 $\Delta X$ 为 $X$ 在该态上的标准差，$\Delta A$ 为生成元 $A$ 的标准差，则
+由曼德尔施塔姆-塔姆不等式 [@mandelstamtamm1945]（取 $\hbar=1$）：对任意自伴 $X$ 与状态 $\varrho$，令 $\Delta X$ 为 $X$ 在该态上的标准差，$\Delta A$ 为生成元 $A$ 的标准差，则
 
 $$
 \Delta t \cdot \Delta A \ \ge\ \frac{1}{2}.
 $$ {#eq-mt}
 
-其中 $\Delta t:=\Delta X\left/\left|\frac{\mathrm{d}}{\mathrm{d}t}\langle X\rangle_{\varrho}\right|\right.$ 是 $X$ 的期望值变化一个标准差所需的时间。（@eq-mt 的证明：由 $i\partial_{t}\langle X\rangle=\langle[X,A]\rangle$ 与 Robertson 不等式 $\Delta X\,\Delta A\ge\frac{1}{2}\left|\langle[X,A]\rangle\right|$ 相除即得。）
+其中 $\Delta t:=\Delta X\left/\left|\frac{\mathrm{d}}{\mathrm{d}t}\langle X\rangle_{\varrho}\right|\right.$ 是 $X$ 的期望值变化一个标准差所需的时间。（@eq-mt 的证明：由 $i\partial_{t}\langle X\rangle=\langle[X,A]\rangle$ 与罗伯逊不等式 $\Delta X\,\Delta A\ge\frac{1}{2}\left|\langle[X,A]\rangle\right|$ 相除即得。）
 :::
 
 ::: {#cor-mt-relative}
@@ -852,12 +852,12 @@ $$ {#eq-alpha-precision}
 | 层 | 工具 | 出处 | 结论 |
 |----|------|------|------|
 | 背景场 | 两类标准场与精确性判据 | 微分几何 | 静态场／线性场下的路径依赖（@sec-cc-fields） |
-| 一形式层 | 外微分、Frobenius 定理、庞加莱引理 | 微分几何 | 叶状结构唯一（@prp-exactness、@prp-frobenius、@prp-same-foliation） |
+| 一形式层 | 外微分、弗罗贝尼乌斯定理、庞加莱引理 | 微分几何 | 叶状结构唯一（@prp-exactness、@prp-frobenius、@prp-same-foliation） |
 | 规范化层 | 群作用与模空间、规范条件 | 范畴/群论 | 对角不变量与单类别协变量的分离（@prp-gauge-action、@prp-comparables） |
 | 射流层 | 射流丛、余循环、幂级数展开 | 微分代数、同调代数 | 截断即投影、普适性判据（@prp-truncation、@prp-log-linear、@prp-cocycle） |
 | 特殊情形 | 余循环平凡性判据 | 群论 | 单一刻度／共同改变／类别依赖三分（@sec-cc-degenerations） |
-| 变分层 | 变分法、Fredholm 二择一 | 分析 | 耦合二重出现、隐式可解性（@prp-double-coupling、@prp-jet-tower、@prp-implicit） |
-| 算子层 | 函数演算、Stone 定理、POVM | 泛函分析 | 相容性成立、重参数化生成元、关系性读数（@prp-reparam、@prp-ordering、@prp-downbounded、@prp-joint-meas、@prp-mt） |
+| 变分层 | 变分法、弗雷德霍姆二择一 | 分析 | 耦合二重出现、隐式可解性（@prp-double-coupling、@prp-jet-tower、@prp-implicit） |
+| 算子层 | 函数演算、斯通定理、正算子值测度 | 泛函分析 | 相容性成立、重参数化生成元、关系性读数（@prp-reparam、@prp-ordering、@prp-downbounded、@prp-joint-meas、@prp-mt） |
 
 : 各层的数学工具与结论 {#tbl-toolkit}
 

@@ -6,8 +6,11 @@
 变动一行，版式改动后重跑一次即可收敛。
 
 词条的唯一来源是 glossary.qmd 的表格首列（规范 §6.6：章末不设术语表）。
-含 " / " 的复合词条（如 "Ricci 张量 / Ricci 标量"）在正文中总是拆开
+含 " / " 的复合词条（如 "里奇张量 / 里奇标量"）在正文中总是拆开
 出现，检索时按 " / " 拆成子词分别查找，页码取并集。
+
+全书术语已统一为中文译名；若 PDF 仍是中文化之前渲染的旧版，按
+LEGACY_PROBE 里的英文旧名补查（与中文命中取并集），页码不会漏。
 """
 import io, os, re, glob, sys, unicodedata
 from pypdf import PdfReader
@@ -82,11 +85,11 @@ if os.path.exists(GLOSSARY):
 # 纯数学符号条目不进索引（已在「符号与约定」附录登记）
 terms = {k: v for k, v in terms.items() if not re.fullmatch(r"\$[^$]*\$", k)}
 
-extra = ["Bargmann 群", "Bargmann 代数", "Carroll 结构", "Newton–Cartan 几何",
-         "Inönü–Wigner 收缩", "群收缩", "恒速群", "恒速场", "中央扩张",
+extra = ["巴格曼群", "巴格曼代数", "卡罗尔结构", "牛顿-嘉当几何",
+         "伊诺努-维格纳收缩", "群收缩", "恒速群", "恒速场", "中央扩张",
          "质量超选择", "李代数收缩", "射线表示", "读数", "配对", "同时面",
          "非相对论极限", "相态参数", "对称双生子", "校验线", "事件视界", "变换因子",
-         "Schwarzschild", "标架", "Weyl 张量", "共形平坦", "拖曳", "单射", "暗物质", "扇区度规", "响应系数",
+         "史瓦西", "标架", "外尔张量", "共形平坦", "拖曳", "单射", "暗物质", "扇区度规", "响应系数",
          "波动力学"]
 for e in extra:
     terms.setdefault(e, "")
@@ -135,6 +138,28 @@ for lab, txt in raw:
 GREEK = {"\\gamma": "γ", "\\nabla": "∇", "\\partial": "∂", "\\infty": "∞",
          "\\mathrm{d}": "d", "\\Box": "□", "\\hbar": "ℏ"}
 
+# 术语中文化之前的英文旧名，供「旧 PDF + 新脚本」的过渡情形使用：
+# 与中文命中取并集，避免旧版 PDF 中英混排时漏页；新 PDF 渲染后
+# 英文旧名不再出现，此表自然不产生影响。
+LEGACY_PROBE = {
+    "巴格曼群": ["Bargmann 群"],
+    "巴格曼代数": ["Bargmann 代数"],
+    "卡罗尔结构": ["Carroll 结构"],
+    "牛顿-嘉当几何": ["Newton–Cartan 几何", "Newton-Cartan 几何"],
+    "伊诺努-维格纳收缩": ["Inönü–Wigner 收缩", "Inonu-Wigner 收缩"],
+    "史瓦西": ["Schwarzschild"],
+    "外尔张量": ["Weyl 张量"],
+    "外尔不变量": ["Weyl 不变量"],
+    "克里斯托弗尔符号": ["Christoffel 符号"],
+    "里奇张量": ["Ricci 张量"],
+    "里奇标量": ["Ricci 标量"],
+    "爱因斯坦张量": ["Einstein 张量"],
+    "时移函数": ["lapse"],
+    "卡西米尔算符": ["Casimir 算符"],
+    "标架": ["tetrad"],
+    "拖曳": ["shift"],
+}
+
 
 def norm(s):
     """把 Union 数学字体回落为普通字符，便于与 PDF 抽取文本比对。"""
@@ -166,7 +191,8 @@ def probe_pages(probe):
 
 def hit_of(name):
     """词条的命中页。复合词条（含 " / "）在正文中总是拆开出现，
-    故按 " / " 拆成子词分别检索、页码取并集；拆开皆未命中时退回整名。"""
+    故按 " / " 拆成子词分别检索、页码取并集；拆开皆未命中时退回整名。
+    中文名查不到时用 LEGACY_PROBE 的英文旧名回退（兼容中文化前的 PDF）。"""
     parts = [p.strip() for p in name.split(u" / ") if p.strip()]
     if len(parts) > 1:
         got = set()
@@ -174,19 +200,26 @@ def hit_of(name):
             got |= set(hit_of(part))
         if got:
             return sorted(got, key=lambda x: int(x))
-    probes = [name]
+    primary = [name]
     # PDF 文本可能把希腊字母/上下标拆开，用主词再试一次
     core = plain(name)
     if core and core != name:
-        probes.append(core)
+        primary.append(core)
     lead = re.split(r"[（(\$]", name)[0].strip()
-    if len(lead) >= 2 and lead not in probes:
-        probes.append(lead)
-    for probe in probes:
-        found = probe_pages(probe)
-        if found:
-            return found
-    return []
+    if len(lead) >= 2 and lead not in primary:
+        primary.append(lead)
+    found = set()
+    for probe in primary:
+        got = probe_pages(probe)
+        if got:
+            found |= set(got)
+            break
+    # 旧 PDF 里同一术语可能中英文混排（如「史瓦西」与 "Schwarzschild"
+    # 各占若干页），故旧名命中取并集，不能中文一命中就停。
+    for key in primary + parts:
+        for old in LEGACY_PROBE.get(key, []):
+            found |= set(probe_pages(old))
+    return sorted(found, key=lambda x: int(x)) if found else []
 
 
 hit = {name: hit_of(name) for name in terms}

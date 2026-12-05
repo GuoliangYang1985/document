@@ -609,7 +609,7 @@ $$
 \Lambda_{\mu}^{\alpha}\Lambda_{\rho}^{\mu} = \delta_{\rho}^{\alpha}.
 $$ {#eq-cov-orthogonal}
 
-其中 Kronecker 符号 $\delta_{\rho}^{\alpha}$ 在 $\rho = \alpha$ 时为 1，否则为 0。利用 @eq-cov-orthogonal 化简 @eq-cov-step1，得到 @eq-cov-step2。
+其中克罗内克符号 $\delta_{\rho}^{\alpha}$ 在 $\rho = \alpha$ 时为 1，否则为 0。利用 @eq-cov-orthogonal 化简 @eq-cov-step1，得到 @eq-cov-step2。
 
 $$
 \partial'_{\mu}F'^{\mu\nu} = \Lambda_{\sigma}^{\nu}\partial_{\rho}F^{\rho\sigma}.
@@ -815,7 +815,7 @@ $$ {#eq-F-to-12}
 
 @eq-F-to-12 两边同乘以 $-1$，并将 @eq-beta 代入 @eq-F-to-12，得到 @eq-B-to-z。
 
-对于沿 $x$ 轴方向的 boost 变换（$S'$ 系相对于 $S$ 系以速度 $v$ 运动），电场分量的变换为 @eq-E-to-x、@eq-E-to-y、@eq-E-to-z，磁场分量的变换为 @eq-B-to-x、@eq-B-to-y、@eq-B-to-z。
+对于沿 $x$ 轴方向的推动变换（$S'$ 系相对于 $S$ 系以速度 $v$ 运动），电场分量的变换为 @eq-E-to-x、@eq-E-to-y、@eq-E-to-z，磁场分量的变换为 @eq-B-to-x、@eq-B-to-y、@eq-B-to-z。
 
 $$
 E'_x = E_x,

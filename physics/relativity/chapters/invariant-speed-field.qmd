@@ -39,7 +39,7 @@ $$
 |---|---|---|
 | 有限（含 $K=c$） | 洛伦兹型 | 该点有有限的不变速度 |
 | $\infty$ | 伽利略型 | 该点时间分量不变 |
-| $\to0$ | Carroll 型 | 该点空间分量不变（需重新参数化） |
+| $\to0$ | 卡罗尔型 | 该点空间分量不变（需重新参数化） |
 
 $K$ 场可以在不同点取不同类型的端点值，这是常数 $K$ 情形下不存在的新现象。
 
@@ -64,7 +64,7 @@ $K$ 场可以在不同点取不同类型的端点值，这是常数 $K$ 情形�
 
 ### 齐次群与非齐次群
 
-@sec-invariant-speed-group 章的 $G_K$ 只含 boost（参数 $v$），是齐次的，保持原点不动。完整的李代数结构，还需把平移纳入。加入时间平移 $a$ 与空间平移 $b$，得非齐次恒速群 $IG_K$，作用于 $(t,x)$：
+@sec-invariant-speed-group 章的 $G_K$ 只含推动（参数 $v$），是齐次的，保持原点不动。完整的李代数结构，还需把平移纳入。加入时间平移 $a$ 与空间平移 $b$，得非齐次恒速群 $IG_K$，作用于 $(t,x)$：
 
 $$
 t'=A(v)\Bigl(t-\frac{v\,x}{K^{2}}\Bigr)+a,\qquad
@@ -82,7 +82,7 @@ $$
 \left.\frac{\partial x'}{\partial v}\right|_{v=0}=-t,
 $$
 
-即 boost 与时间、空间平移三个生成元的向量场形式为：
+即推动与时间、空间平移三个生成元的向量场形式为：
 $$
 B = -\frac{x}{K^2}\partial_t - t\partial_x, \qquad H = \partial_t, \qquad P = \partial_x.
 $$ {#eq-ifg-generators}
@@ -213,23 +213,20 @@ $$ {#eq-ifg-BP-field}
 
 ### 不闭合与残余项
 
-**不再闭合。** @eq-ifg-BP-field 的右端是“函数”乘 $H$，而不是“常数”乘 $H$。因此在实常系数下由 $\{H,P,B\}$ 张成的 $3$ 维空间，对李括号**不封闭**：
+$K$ 常数时，右端系数为 $1/K^{2}$，是常数，闭合； $K$ 非常数时，右端系数含 $\partial_xK$，不是常数，括号的结果不再落在这个 $3$ 维空间内，不再闭合。@eq-ifg-BP-field 的右端是“函数”乘 $H$，而不是“常数”乘 $H$。因此在实常系数下由 $\{H,P,B\}$ 张成的 $3$ 维空间，对李括号不封闭：
 
-- $K$ 常数时，右端系数为 $1/K^{2}$，是常数，闭合；
-- $K$ 非常数时，右端系数含 $\partial_xK$，不是常数，括号的结果不再落在这个 $3$ 维空间内。
-
-**残余项正比于 $\partial K$。** 由 @eq-ifg-BH-field 与 @eq-ifg-BP-field，两个残余项都形如
+残余项正比于 $\partial K$。由 @eq-ifg-BH-field 与 @eq-ifg-BP-field，两个残余项都形如
 
 $$
 \frac{x\,\partial_\mu K}{K^{3}}
 =\frac{\partial_\mu K}{K}\cdot\frac{x}{K^{2}},
 $$
 
-即都正比于 $\partial_\mu K/K$。@sec-ifg-connection 将算出，在对角约定下 Levi-Civita 联络的非零分量都正比于 $\partial_\mu K/K$。联络吸收的正是这一类项。
+即都正比于 $\partial_\mu K/K$。@sec-ifg-connection 将算出，在对角约定下列维-奇维塔联络的非零分量都正比于 $\partial_\mu K/K$。联络吸收的正是这一类项。
 
 ## 从群丛到几何的联络 {#sec-ifg-connection}
 
-补上联络后即可定义曲率。本节取一个约定（下文的“对角约定”），使联络由度规唯一确定，从而把联络用 $K$ 场显式写出，由此得到一套可以完整计算的显式模型。
+补上联络后即可定义曲率。本节取一个约定，使联络由度规唯一确定，从而把联络用 $K$ 场显式写出，由此得到一套可以完整计算的显式模型。
 
 ### 对角约定
 
@@ -241,7 +238,7 @@ $$
 \mathrm{d}s^{2}=K^{2}\,\mathrm{d}t^{2}-\delta_{ij}\,\mathrm{d}x^{i}\mathrm{d}x^{j}.
 $$ {#eq-ifg-metric}
 
-其中 $K=K(t,x^{1},\dots,x^{n})$ 即恒速场，$\delta_{ij}$ 为欧氏空间的度规分量，即克罗内克符号，当 $i=j$ 时取 $1$，当 $i\neq j$ 时取 $0$。$K$ 为常数时，@eq-ifg-metric 的二次型正是 $Q_K=K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，即 @sec-invariant-speed-group 章的不变量（二次型作用于坐标差 $(\Delta t,\Delta\mathbf{x})$ 时才是变换下的不变量）。
+其中 $K=K(t,x^{1},\dots,x^{n})$ 即恒速场，$\delta_{ij}$ 为欧氏空间的度规分量，即克罗内克符号，当 $i=j$ 时取 $1$，当 $i\neq j$ 时取 $0$。$K$ 为常数时，@eq-ifg-metric 的二次型正是 $Q_K=K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，即 @sec-invariant-speed-group 章的不变量。
 
 度规分量及其逆：
 
@@ -278,14 +275,14 @@ $g_{ij}=-\delta_{ij}$ 是常数，故 $\partial_\mu g_{ij}=0$；唯一的非零�
 
 ### 联络的逐项计算
 
-度规取定后，与之相容且无挠的联络由 @eq-ifg-metric 唯一确定，其在坐标卡下的分量即 Christoffel 符号。
+度规取定后，与之相容且无挠的联络由 @eq-ifg-metric 唯一确定，其在坐标卡下的分量即克里斯托弗尔符号。
 
 $$
 \Gamma^{\rho}{}_{\mu\nu}=\frac{1}{2}g^{\rho\sigma}
 \bigl(\partial_\mu g_{\nu\sigma}+\partial_\nu g_{\mu\sigma}-\partial_\sigma g_{\mu\nu}\bigr).
-$$
+$$ {#eq-ifg-christoffel-def}
 
-逐项代入（$\rho=0$ 时求和只剩 $\sigma=0$；$\rho=k$ 时只剩 $\sigma=l$）。
+$\rho=0$ 时求和只剩 $\sigma=0$；$\rho=k$ 时只剩 $\sigma=l$，把 @eq-ifg-christoffel-def 逐项代入。
 
 **(a) $\Gamma^{0}{}_{00}$**
 
@@ -309,7 +306,7 @@ $$
 \Gamma^{0}{}_{ij}=\frac{1}{2}g^{00}\bigl(\partial_ig_{j0}+\partial_jg_{i0}-\partial_0g_{ij}\bigr)=0.
 $$
 
-（前两项含 $g_{i0}=0$，第三项含 $\partial_0g_{ij}=0$。）
+前两项含 $g_{i0}=0$，第三项含 $\partial_0g_{ij}=0$。
 
 **(d) $\Gamma^{k}{}_{00}$**
 
@@ -381,11 +378,11 @@ K \partial_k K & 0 & 0 & 0 \\
 \end{aligned}
 $$ {#eq-ifg-christoffel-matrix-k}
 
-全部非零 Christoffel 符号都由 $\partial_\mu K$ 经度规升降指标得到：$\Gamma^{0}{}_{00}=\partial_0K/K$、$\Gamma^{0}{}_{0i}=\partial_iK/K$、$\Gamma^{k}{}_{00}=K^{2}\,(\partial_kK/K)$——即都与 @sec-ifg-cross 的残余项 $\partial_\mu K/K$ 成正比，比例因子为 $1$ 或 $K^{2}$。这一对应可从三个层面说明。
+全部非零克里斯托弗尔符号都由 $\partial_\mu K$ 经度规升降指标得到：$\Gamma^{0}{}_{00}=\partial_0K/K$、$\Gamma^{0}{}_{0i}=\partial_iK/K$、$\Gamma^{k}{}_{00}=K^{2}\,(\partial_kK/K)$——即都与 @sec-ifg-cross 的残余项 $\partial_\mu K/K$ 成正比，比例因子为 $1$ 或 $K^{2}$。这一对应可从三个层面说明。
 
 **其一，代数结构。** 如 @sec-ifg-cross 所述，$K$ 取场值时跨点复合不再闭合，李括号中多出正比于 $\partial_\mu K/K$ 的残余项。
 
-**其二，几何联络。** Christoffel 符号刻画基矢随位置的变化，使协变导数成为张量。对角约定下的非零分量全部由 $\partial_\mu K/K$ 生成，与上述残余项同源；就效果而言，联络吸收了这些残余项。
+**其二，几何联络。** 克里斯托弗尔符号刻画基矢随位置的变化，使协变导数成为张量。对角约定下的非零分量全部由 $\partial_\mu K/K$ 生成，与上述残余项同源；就效果而言，联络吸收了这些残余项。
 
 **其三，曲率的来源。** 在此框架下，曲率不是独立引入的假设。$R=2\Delta K/K$ 完全由恒速场 $K$ 的空间二阶导数决定，是 $K$ 的空间不均匀性经由联络在几何层面的体现。
 
@@ -410,11 +407,11 @@ $$
 \end{aligned}
 $$ {#eq-ricci-notation-expanded}
 
-其中 $\lvert\nabla K\rvert^2$ 是 $K$ 的空间梯度模方，$\Delta$ 是空间拉普拉斯（Laplacian）算符，$K_0$ 是 $\partial_0K$ 的简写。
+其中 $\lvert\nabla K\rvert^2$ 是 $K$ 的空间梯度模方，$\Delta$ 是空间拉普拉斯算符，$K_0$ 是 $\partial_0K$ 的简写。
 
-### Ricci 张量
+### 里奇张量
 
-由联络分量出发，通过求导与缩并构造黎曼曲率张量及其缩并。Ricci 张量按如下定义式给出：
+由联络分量出发，通过求导与缩并构造黎曼曲率张量及其缩并。里奇张量按如下定义式给出：
 
 $$
 R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
@@ -423,7 +420,7 @@ R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
 -\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
 $$ {#eq-ifg-ricci-def}
 
-将 Ricci 张量定义式中前两项的哑指标全部展开。在诸如 $\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}$ 的通用项中，上下重复的 $\rho$ 为哑指标，按爱因斯坦求和约定遍历四维坐标：
+将里奇张量定义式中前两项的哑指标全部展开。在诸如 $\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}$ 的通用项中，上下重复的 $\rho$ 为哑指标，按爱因斯坦求和约定遍历四维坐标：
 
 $$
 \partial_\rho\Gamma^{\rho}{}_{\nu\sigma} = \sum_{\rho=0}^{3} \partial_\rho\Gamma^{\rho}{}_{\nu\sigma}.
@@ -586,7 +583,7 @@ K \Delta K & 0_{1\times3} \\[1ex]
 \end{pmatrix}.
 $$ {#eq-ricci-matrix-blocks}
 
-其中右下角的空间部分是一个完整的 $3\times3$ 对称矩阵。将其按空间坐标 $(x^1,x^2,x^3)$ 完全展开，整个 $4\times4$ Ricci 张量即为：
+其中右下角的空间部分是一个完整的 $3\times3$ 对称矩阵。将其按空间坐标 $(x^1,x^2,x^3)$ 完全展开，整个 $4\times4$ 里奇张量即为：
 
 $$
 R_{\mu\nu} =
@@ -600,9 +597,9 @@ $$ {#eq-ricci-matrix-full}
 
 由 @eq-ricci-matrix-full，第一行与第一列除 $K\Delta K$ 外全为零。对角约定下时间方向与空间方向解耦。空间部分的非对角项（如 $-\frac{\partial_1\partial_2 K}{K}$）来自 $K$ 的二阶混合导数。
 
-### Ricci 标量
+### 里奇标量
 
-将 Ricci 张量与逆度规 $g^{\mu\nu}$ 缩并，得 Ricci 标量 $R$。代入 @eq-ifg-g-contra、@eq-ifg-R00 与 @eq-ifg-Rij，缩并的贡献只来自时间分量与空间分量两部分：
+将里奇张量与逆度规 $g^{\mu\nu}$ 缩并，得里奇标量 $R$。代入 @eq-ifg-g-contra、@eq-ifg-R00 与 @eq-ifg-Rij，缩并的贡献只来自时间分量与空间分量两部分：
 
 $$
 R=g^{00}R_{00}+g^{ij}R_{ij}
@@ -619,11 +616,11 @@ $$
 \boxed{R=\frac{2\,\Delta K}{K}}.
 $$ {#eq-ifg-R}
 
-@eq-ifg-R 不含空间维数 $n$，其中 $\Delta$ 为 $n$ 维空间拉普拉斯算符。当 $K$ 为常数时，$\Delta K=0$，得 $R=0$，度规化为平直的闵可夫斯基度规。Ricci 标量 $R$ 仅依赖 $K$ 的空间二阶导数，不含时间导数 $\partial_0^{2}K$；在对角约定下，$K$ 场的时间演化不产生曲率。
+@eq-ifg-R 不含空间维数 $n$，其中 $\Delta$ 为 $n$ 维空间拉普拉斯算符。当 $K$ 为常数时，$\Delta K=0$，得 $R=0$，度规化为平直的闵可夫斯基度规。里奇标量 $R$ 仅依赖 $K$ 的空间二阶导数，不含时间导数 $\partial_0^{2}K$；在对角约定下，$K$ 场的时间演化不产生曲率。
 
-### Einstein 张量
+### 爱因斯坦张量
 
-再组合出散度恒为零的 Einstein 张量：
+再组合出散度恒为零的爱因斯坦张量：
 
 $$
 G_{\mu\nu}=R_{\mu\nu}-\frac{1}{2}R\,g_{\mu\nu}.
@@ -657,7 +654,7 @@ $$
 
 ### 真空解 {#sec-ifg-vacuum}
 
-由 @eq-ifg-G，在无物质的真空区域（$T_{\mu\nu}=0$），要求 Einstein 张量的空间分量 $G_{ij}=0$，即
+由 @eq-ifg-G，在无物质的真空区域（$T_{\mu\nu}=0$），要求爱因斯坦张量的空间分量 $G_{ij}=0$，即
 
 $$
 \partial_i\partial_jK=\Delta K\,\delta_{ij}.
@@ -679,13 +676,13 @@ $$ {#eq-ifg-vacuum}
 
 即在对角约定下，真空解只允许 $K$ 在空间上线性（其系数可依赖 $t$）。
 
-**推论：这一类真空解全部是平坦的。** $\partial_i\partial_jK=0$ 使一切含二阶空间导数的曲率分量归零；代入 $K=a(t)+b_i(t)x^{i}$，全部 Riemann 张量分量 $R^{\mu}{}_{\nu\rho\sigma}$ 恒为零。**对角约定 $K^{2}\mathrm{d}t^{2}-\delta_{ij}\mathrm{d}x^{i}\mathrm{d}x^{j}$ 不能容纳任何非平凡的真空解**，能容纳的只有 $K$ 在空间上变化的非真空情形（此时 $G_{00}\equiv0$，有曲率而没有能量密度）。@sec-invariant-speed-geometry 章补齐拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，原因在此。所缺的不是某个解，而是完整的几何自由度。
+**推论：这一类真空解全部是平坦的。** $\partial_i\partial_jK=0$ 使一切含二阶空间导数的曲率分量归零；代入 $K=a(t)+b_i(t)x^{i}$，全部黎曼张量分量 $R^{\mu}{}_{\nu\rho\sigma}$ 恒为零。**对角约定 $K^{2}\mathrm{d}t^{2}-\delta_{ij}\mathrm{d}x^{i}\mathrm{d}x^{j}$ 不能容纳任何非平凡的真空解**，能容纳的只有 $K$ 在空间上变化的非真空情形（此时 $G_{00}\equiv0$，有曲率而没有能量密度）。@sec-invariant-speed-geometry 章补齐拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，原因在此。所缺的不是某个解，而是完整的几何自由度。
 
 ## 与广义相对论 {#sec-ifg-gr}
 
 由 @eq-ifg-R，$K$ 场在对角约定下产生曲率。$K$ 为常数时 $R=0$；$K$ 对空间非线性时 $R\neq0$。在这一约定下，恒速场的不均匀性就是曲率。
 
-由 @eq-ifg-G，$G_{00}=0$ 恒成立。若写 Einstein 方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$，则 $T_{00}=\frac{1}{\kappa}G_{00}=0$。在对角约定下，无论 $K$ 场取何种形式，能量密度恒为零。这一类度规因此不含任何具有非零能量密度的物质分布——$G_{ij}$ 可以非零（有应力），但没有 $T_{00}$ 与之匹配。这个零是对角约定（@eq-ifg-metric）的后果，不是恒速群丛本身的性质。
+由 @eq-ifg-G，$G_{00}=0$ 恒成立。若写爱因斯坦方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$，则 $T_{00}=\frac{1}{\kappa}G_{00}=0$。在对角约定下，无论 $K$ 场取何种形式，能量密度恒为零。这一类度规因此不含任何具有非零能量密度的物质分布——$G_{ij}$ 可以非零（有应力），但没有 $T_{00}$ 与之匹配。这个零是对角约定（@eq-ifg-metric）的后果，不是恒速群丛本身的性质。
 
 ### 自由度不足
 
@@ -702,7 +699,7 @@ $$ {#eq-ifg-vacuum}
 |---|---|
 | 每点一个洛伦兹群（取 $K=c$） | 包含 |
 | 联络 | 不含 |
-| Einstein 场方程 | 不含 |
+| 爱因斯坦场方程 | 不含 |
 | 一般度规的 $6$ 个物理自由度 | 不含 |
 
 恒速群丛是广义相对论的前置结构——它给出广义相对论所用的运动学骨架，而广义相对论的动力学内容在它之外。
@@ -717,7 +714,7 @@ $$ {#eq-ifg-vacuum}
 
 | $K$ | 李代数 | 中央扩张 |
 |---|---|---|
-| $\infty$ | 伽利略代数 | **有**（一维，扩张参数即质量 $m$；扩张后的群称 Bargmann 群） |
+| $\infty$ | 伽利略代数 | **有**（一维，扩张参数即质量 $m$；扩张后的群称巴格曼群） |
 | 有限 | 庞加莱型代数 | **无**（$H^{2}=0$） |
 
 “质量”在两种理论中的身份不同：在 $K=\infty$ 一端，质量是**中央荷**——它直接出现在李代数的括号 $[B_i,P_j]=m\,\delta_{ij}$ 中，是群结构的参数；在 $K$ 有限一端，没有中央荷，不是群的参数。$K$ 变场时的后果是，若 $K$ 场在某区域取 $\infty$、在另一区域取有限值，则“质量”这个参数在两端具有不同的数学身份。在跨越两端的界面上，不存在统一的质量参数。
@@ -727,7 +724,7 @@ $$ {#eq-ifg-vacuum}
 | $K$ | 协变性要求 | 方程 |
 |---|---|---|
 | $c$ | 洛伦兹协变 | 克莱因–戈登方程 $\bigl(\frac{1}{c^{2}}\partial_t^{2}-\nabla^{2}+\frac{m^{2}c^{2}}{\hbar^{2}}\bigr)\psi=0$ |
-| $\infty$ | 伽利略协变（严格表述用 Bargmann 群） | 薛定谔方程 $i\hbar\,\partial_t\psi=-\frac{\hbar^{2}}{2m}\nabla^{2}\psi$ |
+| $\infty$ | 伽利略协变（严格表述用巴格曼群） | 薛定谔方程 $i\hbar\,\partial_t\psi=-\frac{\hbar^{2}}{2m}\nabla^{2}\psi$ |
 
 两者由 $K\to\infty$ 的极限相联系。从克莱因–戈登方程中抽出快变相位 $\psi=e^{-imc^{2}t/\hbar}\,\varphi$ 再取 $c\to\infty$，即得薛定谔方程。
 
@@ -738,7 +735,7 @@ $$ {#eq-ifg-vacuum}
 | 量子力学的构成 | 恒速群丛是否包含 |
 |---|---|
 | 协变性要求（选哪一类方程） | 包含 |
-| Hilbert 空间、算符代数 | 不含 |
+| 希尔伯特空间、算符代数 | 不含 |
 | 概率解释 | 不含 |
 | 中央扩张与质量参数 | 部分包含 |
 
@@ -754,7 +751,7 @@ $K$ 场可以在不同区域取不同类型的端点值。设 $\Sigma\subset M$ 
 
 ### 度规在超曲面上不可逆
 
-$\Sigma$ 是 $K$ 场的水平集，其上 $K$ 取值 $\infty$，或以 $0$ 为极限；在 $\Sigma$ 上，@eq-ifg-metric 的 $g_{00}=K^{2}$ 趋于 $\infty$ 或趋于 $0$，度规不可逆；由 @eq-ifg-R，若 $K$ 在 $\Sigma$ 附近的空间二阶导数无界，则 Ricci 标量无界。
+$\Sigma$ 是 $K$ 场的水平集，其上 $K$ 取值 $\infty$，或以 $0$ 为极限；在 $\Sigma$ 上，@eq-ifg-metric 的 $g_{00}=K^{2}$ 趋于 $\infty$ 或趋于 $0$，度规不可逆；由 @eq-ifg-R，若 $K$ 在 $\Sigma$ 附近的空间二阶导数无界，则里奇标量无界。
 
 ## 结论 {#sec-ifg-conclusion}
 
@@ -770,7 +767,7 @@ $\Sigma$ 是 $K$ 场的水平集，其上 $K$ 取值 $\infty$，或以 $0$ 为�
 | 对角约定下 $G_{00}\equiv0$ | @eq-ifg-G |
 | 真空解为 $K=a(t)+b_i(t)\,x^{i}$ | @eq-ifg-vacuum |
 | 质量只在 $K=\infty$ 一端是中央荷 | 李代数上同调 |
-| 恒速群丛不能生成 GR 与 QM | 对角约定下几何自由度 $1<6$；动力学不在其中 |
+| 恒速群丛不能生成广义相对论与量子力学 | 对角约定下几何自由度 $1<6$；动力学不在其中 |
 
 : 本章各命题及其依据 {#tbl-ifg-conclusion}
 

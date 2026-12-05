@@ -6,7 +6,7 @@
 
 | 部分 | 章 | 页数 | 作用 |
 |---|---|---|---|
-| 主线 | @sec-transform-derivation 章—@sec-quantum-phase 章 | 约 90 页 | 严格导出变换（@sec-transform-derivation 章）$\rightarrow$ 把它读作同一个群族的两端并给出公理（@sec-invariant-speed-group 章）$\rightarrow$ 把参数升级为场（@sec-invariant-speed-field-group 章）$\rightarrow$ tetrad 约定的曲率后果（@sec-invariant-speed-dynamics 章）$\rightarrow$ 对角约定上的波动力学（@sec-wave-mechanics 章）$\rightarrow$ 完备几何（@sec-invariant-speed-geometry 章）$\rightarrow$ 量子相态的代数生成（@sec-quantum-phase 章）。这是本书新意所在的部分 |
+| 主线 | @sec-transform-derivation 章—@sec-quantum-phase 章 | 约 90 页 | 严格导出变换（@sec-transform-derivation 章）$\rightarrow$ 把它读作同一个群族的两端并给出公理（@sec-invariant-speed-group 章）$\rightarrow$ 把参数升级为场（@sec-invariant-speed-field-group 章）$\rightarrow$ 标架约定的曲率后果（@sec-invariant-speed-dynamics 章）$\rightarrow$ 对角约定上的波动力学（@sec-wave-mechanics 章）$\rightarrow$ 完备几何（@sec-invariant-speed-geometry 章）$\rightarrow$ 量子相态的代数生成（@sec-quantum-phase 章）。这是本书新意所在的部分 |
 | 校准案例与旁支 | @sec-maxwell-equations 章—@sec-clock-coupling 章 | 约 85 页 | 把主线的符号与口径对到读者熟悉的标准结果上（@sec-maxwell-equations 章、@sec-flat-space-gravity 章），或把同一套分层方法用到相邻问题上（@sec-galilean-electrodynamics 章、@sec-two-source-field 章、@sec-clock-coupling 章）。它们的价值在**可核对**，不在新结论 |
 | 收束 | @sec-twins-comparison 章—@sec-asymmetric-twins 章 | 约 55 页 | 用双生子实验把前面各章的工具用上去，三章各换一样东西：@sec-twins-comparison 章换配对（同一个几何读出三个不同的比值），@sec-twins-noninertial 章换坐标（长度不变，图能核对一部分、读不出全部），@sec-asymmetric-twins 章换设定（非对称，两支各一个长度之差） |
 | 登记 | @sec-layers 章 | 约 14 页 | 把上面三章用到的每一项按来源分开登记：(P1) 取哪个 $K$、(P2) 谁在哪条曲线上、(P3) 线长与读数的关系（分弱式 (P3a) 与强式 (P3b)，本书不采用后者）、(P4) 哪两个事件配成一对。想判断某个结论的强度时读这一章。第 2 步另有边界：几何层对改换 (P2) 不设防，身份由几何之外的那一层定 |
@@ -17,7 +17,7 @@
 
 ## 借用的与新增的
 
-以 $K$ 为参数的群族、Poincaré 到 Galilei 的群收缩、$K\to0$ 的 Carroll 端点、$K=\infty$ 端的 Newton–Cartan 与 Bargmann 结构，都不是本书提出的；逐条出处见 @sec-isg-known。本书新增的部分是下面四条。
+以 $K$ 为参数的群族、庞加莱到伽利略的群收缩、$K\to0$ 的卡罗尔端点、$K=\infty$ 端的牛顿-嘉当与巴格曼结构，都不是本书提出的；逐条出处见 @sec-isg-known。本书新增的部分是下面四条。
 
 | 内容 | 出处 |
 |---|---|
@@ -53,30 +53,30 @@
 | **共同底座** | 恒速群丛 $G_{K(p)}$：$K$ 由常数升级为时空上的场，逐点成群、跨点复合不成立（@sec-invariant-speed-group、@sec-invariant-speed-field-group 章）——两路共用，无差别 | （同左） |
 | **附加公理一** | 标架完备化：除 $K$ 外补进拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，共 $1+3+6=10$ 个自由度（@sec-invariant-speed-geometry 章） | 取定相态参数 $K\to\infty$、$\nabla K=0$（@sec-quantum-phase 章） |
 | **附加公理二** | 真空场方程 $G_{\mu\nu}=0$ | 态是射线（射影表示）、幺正性与概率守恒；收缩取重整化收缩 |
-| **推出什么** | Weyl 张量非零（Schwarzschild 处 $C_{abcd}C^{abcd}=48M^{2}/r^{6}$）、$K^{2}=1-2M/r$、视界由 $K=0$ 定出为 $r_s=2M$ | 唯一中央扩张（$H^{2}(\mathfrak{gal},\mathbb R)=\mathbb R$），中央荷即质量 $m$，$m$ 是中心元而非 Casimir 本征值（质量超选择），$[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$，薛定谔方程（三条独立路线） |
-| **定义域** | $\nabla K\neq0$——$K$ 无梯度时度规成为 Minkowski 度规，没有引力可言 | $\nabla K=0$——由 Jacobi 恒等式反推：中央扩张成立**当且仅当** $\nabla K=0$ |
+| **推出什么** | 外尔张量非零（史瓦西处 $C_{abcd}C^{abcd}=48M^{2}/r^{6}$）、$K^{2}=1-2M/r$、视界由 $K=0$ 定出为 $r_s=2M$ | 唯一中央扩张（$H^{2}(\mathfrak{gal},\mathbb R)=\mathbb R$），中央荷即质量 $m$，$m$ 是中心元而非卡西米尔本征值（质量超选择），$[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$，薛定谔方程（三条独立路线） |
+| **定义域** | $\nabla K\neq0$——$K$ 无梯度时度规成为闵可夫斯基度规，没有引力可言 | $\nabla K=0$——由雅可比恒等式反推：中央扩张成立**当且仅当** $\nabla K=0$ |
 
 两条路在定义域上正交。引力侧的解恰恰要求 $\nabla K\neq0$，量子侧的中央扩张恰恰要求 $\nabla K=0$。于是在这个底座上，“把两个理论合起来”不是“尚未做到”，而是**没有指称的对象**——这就是 @sec-quantum-phase 章末 (A) 层陈述的由来，其范围限定见 @sec-qp-scope-limit。
 
 四点必要的准确说明，避免这张表被读成更大的断言：
 
-1. **引力路线推出的是广义相对论的真空球对称解**（$K^{2}=1-2M/r$、$r_s=2M$），不是 GR 的全部；完整的场方程是作为附加公理进入的，不是由群推出的。
-2. **标架完备化这条公理是必需的，不是修饰**。只用 $K$ 本身（$1$ 个自由度）时，度规必为共形平坦、Weyl 张量恒为零，Schwarzschild 不在其内（@sec-invariant-speed-dynamics、@sec-invariant-speed-geometry 章）；补上 $\beta^{i}$ 与 $h_{ij}$ 之后 Weyl 张量才严格非零。
-3. **本表与 @tbl-isg-applications 不是同一个分类。** 那张表按 $K$ 的取值分列（$c$、有限且 $\neq c$、$\infty$、$0$），本表按附加公理与定义域分列（引力路线／量子路线），两表的行不能一一对应，$K=\infty$ 一支在 @tbl-isg-applications 里对应 Newton–Cartan（@sec-isg-newton-cartan），而本表右列的量子路线还额外要求 $\nabla K=0$；本表左列的定义域条件是 $\nabla K\neq0$，不是 $K$ 取某个特定值。
-4. **@sec-wave-mechanics 章的变系数方程不占本表右列。** 那一章在 $K=K(t,\mathbf{x})$ 的对角约定上写方程，$\nabla K\neq0$ 时方程仍是变系数 Klein–Gordon 方程；但抽出快变相位再取 $K\to\infty$ 的程序不给出薛定谔方程。本表右列要求 $\nabla K=0$，两条定义域并不重叠。
+1. **引力路线推出的是广义相对论的真空球对称解**（$K^{2}=1-2M/r$、$r_s=2M$），不是广义相对论的全部；完整的场方程是作为附加公理进入的，不是由群推出的。
+2. **标架完备化这条公理是必需的，不是修饰**。只用 $K$ 本身（$1$ 个自由度）时，度规必为共形平坦、外尔张量恒为零，史瓦西不在其内（@sec-invariant-speed-dynamics、@sec-invariant-speed-geometry 章）；补上 $\beta^{i}$ 与 $h_{ij}$ 之后外尔张量才严格非零。
+3. **本表与 @tbl-isg-applications 不是同一个分类。** 那张表按 $K$ 的取值分列（$c$、有限且 $\neq c$、$\infty$、$0$），本表按附加公理与定义域分列（引力路线／量子路线），两表的行不能一一对应，$K=\infty$ 一支在 @tbl-isg-applications 里对应牛顿-嘉当（@sec-isg-newton-cartan），而本表右列的量子路线还额外要求 $\nabla K=0$；本表左列的定义域条件是 $\nabla K\neq0$，不是 $K$ 取某个特定值。
+4. **@sec-wave-mechanics 章的变系数方程不占本表右列。** 那一章在 $K=K(t,\mathbf{x})$ 的对角约定上写方程，$\nabla K\neq0$ 时方程仍是变系数克莱因-戈登方程；但抽出快变相位再取 $K\to\infty$ 的程序不给出薛定谔方程。本表右列要求 $\nabla K=0$，两条定义域并不重叠。
 
 ## 逐章提要
 
 - @sec-transform-derivation 章：仅从线性性、不变对象的存在与群结构三条前提出发，严格导出伽利略变换与洛伦兹变换；
-- @sec-invariant-speed-group 章：保留 @sec-transform-derivation 的全部算式，仅更换其解读方式——把伽利略变换与洛伦兹变换不看作两个并列理论，而看作同一个以恒速 $K\in(0,\infty]$ 为参数的群族的两个取值，并给出 $K\to\infty$（伽利略）与 $K\to0$（Carroll）两个极限，最后指出“事件视界”意义上的黑洞只在 $0<K<\infty$ 时存在；@sec-isg-newton-cartan 另给出 $K=\infty$ 端几何（Newton–Cartan）的构造、它没有视界的原因、与 Schwarzschild 的关系，以及它与量子物质的两层关系；@sec-isg-known 另把本章借用的分类结果逐条给出出处；
-- @sec-invariant-speed-field-group 章：把常数 $K$ 升级为时空上的恒速场 $K(p)$，证明逐点的群仍在而跨点的复合不成立（需要额外的联络）；在受限的对角约定下算出 Ricci 标量 $R=2\Delta K/K$ 与真空解，同时给出两条硬边界（$G_{00}\equiv0$、自由度 $1<6$），并说明“质量”这个参数只在 $K=\infty$ 一端是李代数的中央荷；
-- @sec-invariant-speed-dynamics 章：放弃刚性的空间度规，改用 tetrad 约定 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$，严格算出 Christoffel 闭式、Ricci 标量 $R=-6\Box_\eta K/K^{3}$ 与非零的 $G_{00}=\frac{3(\partial_tK)^{2}+\lvert\nabla K\rvert^{2}}{K^{2}}-\frac{2\nabla^{2}K}{K}$，给出 $G_{00}>0$ 的球对称例子（外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度时，对应 $T_{00}>0$）；曲率各闭式由定义逐项推导，推导链的一般结构另立一节（覆盖后续各章所列闭式）；
-- @sec-wave-mechanics 章：全章采用对角约定 $\mathrm{diag}(K^{2},-\delta_{ij})$（与 @sec-invariant-speed-field-group 章相同）；前一章的曲率与 Einstein 张量采用 tetrad 约定，两章各用一套。把 1+1 维的逐点李代数推到 3+1 维；写出波动算符 $\Box_g=K^{-2}\partial_t^{2}-\nabla^{2}$（@eq-isd-box-diag）与变系数 Klein–Gordon 方程（@eq-isd-kg，两个一阶项由 $K$ 变场带来，二阶主符号逐点给出特征速度 $K$）；$K$ 常数时抽出快变相位取 $K\to\infty$ 严格给出薛定谔方程（@eq-isd-sch），$K=K_0f(\mathbf{x})$、固定 $\nabla f\neq0$ 时残留项按 $K_0^{2}$ 与 $K_0^{4}$ 发散、非相对论极限不存在；最后登记中央扩张：逐点李代数处处良定义，受限制的是该极限程序与要求 $K\to\infty$ 且空间均匀的 Bargmann 表示结构；
-- @sec-invariant-speed-geometry 章：把恒速场 $K$ 从“唯一的几何自由度”降为完备标架中的一个约束参数——先证明“标架 $=K\times$ 局部洛伦兹变换”必然给出共形平坦度规、Weyl 张量恒为零（因而不能容纳黑洞），再补上拖曳 $\beta^{i}$ 与空间度规 $h_{ij}$，达到 $1+3+6=10$ 个自由度的完备分解；以 Schwarzschild 特化完成严格证明——$R_{\mu\nu}=0$、$G_{\mu\nu}=0$、$C_{abcd}C^{abcd}=48M^{2}/r^{6}$；真空方程直接给出 $K^{2}=1-2M/r$，视界由 $K=0$ 定出为 $r_s=2M$；最后声明 $\nabla K\neq0$ 时非相对论极限不存在——该结论的主语是本书由非相对论极限导出的那套薛定谔结构，适用范围见 @sec-qp-scope-limit；
-- @sec-quantum-phase 章：只走纯量子相态——取定 $K\to\infty$、$\nabla K=0$，从恒速群出发，经李代数收缩、射影表示与中央扩张推出非相对论量子力学的代数结构：中央荷即质量 $m$（中心元素而非 Casimir 本征值，由此得质量超选择），解出 $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$；再由三条独立路线生成薛定谔方程；最后以反证法收口——$\nabla K\neq0$ 时，在本章“只把常数 $K$ 换成 $K(\mathbf{x})$”的写法下，相位抽取的残留项按 $K_0^{2}$ 发散，非相对论极限不存在；这一极限程序与 @sec-wave-mechanics 章的 $K=K_0f(\mathbf{x})$ 不同，发散阶数也不相同。这是 (A) 层陈述，三层区分见 @sec-qp-scope-limit；
+- @sec-invariant-speed-group 章：保留 @sec-transform-derivation 的全部算式，仅更换其解读方式——把伽利略变换与洛伦兹变换不看作两个并列理论，而看作同一个以恒速 $K\in(0,\infty]$ 为参数的群族的两个取值，并给出 $K\to\infty$（伽利略）与 $K\to0$（卡罗尔）两个极限，最后指出“事件视界”意义上的黑洞只在 $0<K<\infty$ 时存在；@sec-isg-newton-cartan 另给出 $K=\infty$ 端几何（牛顿-嘉当）的构造、它没有视界的原因、与史瓦西的关系，以及它与量子物质的两层关系；@sec-isg-known 另把本章借用的分类结果逐条给出出处；
+- @sec-invariant-speed-field-group 章：把常数 $K$ 升级为时空上的恒速场 $K(p)$，证明逐点的群仍在而跨点的复合不成立（需要额外的联络）；在受限的对角约定下算出里奇标量 $R=2\Delta K/K$ 与真空解，同时给出两条硬边界（$G_{00}\equiv0$、自由度 $1<6$），并说明“质量”这个参数只在 $K=\infty$ 一端是李代数的中央荷；
+- @sec-invariant-speed-dynamics 章：放弃刚性的空间度规，改用标架约定 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$，严格算出克里斯托弗尔闭式、里奇标量 $R=-6\Box_\eta K/K^{3}$ 与非零的 $G_{00}=\frac{3(\partial_tK)^{2}+\lvert\nabla K\rvert^{2}}{K^{2}}-\frac{2\nabla^{2}K}{K}$，给出 $G_{00}>0$ 的球对称例子（外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度时，对应 $T_{00}>0$）；曲率各闭式由定义逐项推导，推导链的一般结构另立一节（覆盖后续各章所列闭式）；
+- @sec-wave-mechanics 章：全章采用对角约定 $\mathrm{diag}(K^{2},-\delta_{ij})$（与 @sec-invariant-speed-field-group 章相同）；前一章的曲率与爱因斯坦张量采用标架约定，两章各用一套。把 1+1 维的逐点李代数推到 3+1 维；写出波动算符 $\Box_g=K^{-2}\partial_t^{2}-\nabla^{2}$（@eq-isd-box-diag）与变系数克莱因-戈登方程（@eq-isd-kg，两个一阶项由 $K$ 变场带来，二阶主符号逐点给出特征速度 $K$）；$K$ 常数时抽出快变相位取 $K\to\infty$ 严格给出薛定谔方程（@eq-isd-sch），$K=K_0f(\mathbf{x})$、固定 $\nabla f\neq0$ 时残留项按 $K_0^{2}$ 与 $K_0^{4}$ 发散、非相对论极限不存在；最后登记中央扩张：逐点李代数处处良定义，受限制的是该极限程序与要求 $K\to\infty$ 且空间均匀的巴格曼表示结构；
+- @sec-invariant-speed-geometry 章：把恒速场 $K$ 从“唯一的几何自由度”降为完备标架中的一个约束参数——先证明“标架 $=K\times$ 局部洛伦兹变换”必然给出共形平坦度规、外尔张量恒为零（因而不能容纳黑洞），再补上拖曳 $\beta^{i}$ 与空间度规 $h_{ij}$，达到 $1+3+6=10$ 个自由度的完备分解；以史瓦西特化完成严格证明——$R_{\mu\nu}=0$、$G_{\mu\nu}=0$、$C_{abcd}C^{abcd}=48M^{2}/r^{6}$；真空方程直接给出 $K^{2}=1-2M/r$，视界由 $K=0$ 定出为 $r_s=2M$；最后声明 $\nabla K\neq0$ 时非相对论极限不存在——该结论的主语是本书由非相对论极限导出的那套薛定谔结构，适用范围见 @sec-qp-scope-limit；
+- @sec-quantum-phase 章：只走纯量子相态——取定 $K\to\infty$、$\nabla K=0$，从恒速群出发，经李代数收缩、射影表示与中央扩张推出非相对论量子力学的代数结构：中央荷即质量 $m$（中心元素而非卡西米尔本征值，由此得质量超选择），解出 $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$；再由三条独立路线生成薛定谔方程；最后以反证法收口——$\nabla K\neq0$ 时，在本章“只把常数 $K$ 换成 $K(\mathbf{x})$”的写法下，相位抽取的残留项按 $K_0^{2}$ 发散，非相对论极限不存在；这一极限程序与 @sec-wave-mechanics 章的 $K=K_0f(\mathbf{x})$ 不同，发散阶数也不相同。这是 (A) 层陈述，三层区分见 @sec-qp-scope-limit；
 - @sec-maxwell-equations 章：将麦克斯韦方程组改写为四维张量形式，逐分量验证其与三维矢量方程的对应关系，证明其在洛伦兹变换下的协变性，并导出电场与磁场的变换关系；
 - @sec-galilean-electrodynamics 章：为一个假想的伽利略世界构造一套自洽的场方程组，回答“能否构造一组在伽利略变换下形式不变的偏微分方程、且当补偿速度取零时成为标准麦克斯韦方程组”这一纯数学问题；
-- @sec-two-source-field 章：在静系中由球面前沿唯一确定演化算子，经傅里叶变换导出 Kirchhoff 公式与推迟积分，对静止源与运动源分别解出推迟时间与 Jacobian 因子，给出两源同时发出瞬时扰动时的总场表达式，并证明总场在运动系中仍由同一线性方程支配；
+- @sec-two-source-field 章：在静系中由球面前沿唯一确定演化算子，经傅里叶变换导出基尔霍夫公式与推迟积分，对静止源与运动源分别解出推迟时间与雅可比因子，给出两源同时发出瞬时扰动时的总场表达式，并证明总场在运动系中仍由同一线性方程支配；
 - @sec-flat-space-gravity 章：在平直时空上取一个对称二阶张量场 $h_{\mu\nu}$，完整分类满足“常系数、至多二阶导、洛伦兹协变、规范不变”的线性算子，解出谐和规范下的达朗贝尔方程与两个独立模式，最后给出 $(\eta,h)$ 与 $g=\eta+h$ 两套表述的等价定理，以及破坏该等价的四类修改；
 - @sec-clock-coupling 章：在给定的背景场下，把“多类演化系统的速率如何由一族响应函数给出”拆成若干彼此独立的层次，逐层给出定义、可判定的命题与该层尚缺的数据，并判定这一框架与量子力学的相容性；
 - @sec-twins-comparison 章：设计一个完全镜像对称的双生子实验——两侧镜像飞离、镜像折返；对同一个问题（按某种配对，配对的两小段各累积了多少线长，之比是多少）用三种配对各算一遍：按两条曲线之间的映射、按伽利略变换的全局时间、按洛伦兹变换的本系同时面，把三个答案并排对照（@tbl-tc-ratios，分别为 $1$、$1$、$1/\gamma_w$）；三个数全是线长增量之比，随配对与 $K$ 的取值改变，一句也没有说到钟。@sec-tc-weak 单独说明：若再补一条最窄的输入（互为镜像的两段读数相同），能得到“相等与否”，但得不到共同的快慢，也得不到数值；

@@ -6,12 +6,12 @@
 
 ## 物质表示与方程阶数 {#sec-as-flow}
 
-源中若含物质加速度，首先受到的限制来自作用量对物质变量的微分阶数。以单条世界线为物质变量时，加速度须以 $\ddot x^{\mu}$ 的形式进入 Lagrange 量，所得方程的阶数随之升高。
+源中若含物质加速度，首先受到的限制来自作用量对物质变量的微分阶数。以单条世界线为物质变量时，加速度须以 $\ddot x^{\mu}$ 的形式进入拉格朗日量，所得方程的阶数随之升高。
 
 ::: {#prp-as-ghost}
 ## 世界线表述给出四阶方程
 
-设 $x^{\mu}(\tau)$ 为一条世界线，$a^{\mu}:=\ddot x^{\mu}$。若作用量取 $S[x]=\int L(x,\dot x,\ddot x)\,\mathrm{d}\tau$，且 $L$ 对 $\ddot x$ 的依赖不是全导数，则 Euler–Lagrange 方程含 $x$ 的四阶导数。
+设 $x^{\mu}(\tau)$ 为一条世界线，$a^{\mu}:=\ddot x^{\mu}$。若作用量取 $S[x]=\int L(x,\dot x,\ddot x)\,\mathrm{d}\tau$，且 $L$ 对 $\ddot x$ 的依赖不是全导数，则欧拉-拉格朗日方程含 $x$ 的四阶导数。
 :::
 
 **证明** 一阶变分为
@@ -22,7 +22,7 @@ $$
 
 末项含 $\ddot x$ 的一阶导数，即 $x$ 的四阶导数。$\quad\square$
 
-四阶方程需要四个初值条件；相应的相空间有两个自由度，其中一个方向的能量无下界（Ostrogradsky 型高阶导数不稳定性）。能量泛函无下界意味着不存在稳定的基态，这一限制强于表达式形式上的复杂性。
+四阶方程需要四个初值条件；相应的相空间有两个自由度，其中一个方向的能量无下界（奥斯特罗格拉茨基型高阶导数不稳定性）。能量泛函无下界意味着不存在稳定的基态，这一限制强于表达式形式上的复杂性。
 
 连续统表述不产生这一代价。把物质表示为连续统，四速 $u^{\mu}$ 满足 $u^{\mu}u_{\mu}=1$，令
 
@@ -145,7 +145,7 @@ $$ {#eq-as-energy}
 ::: {#prp-as-nohair}
 ## 静态黑洞的外部无附加场
 
-设 $(g,\psi)$ 为 @eq-as-field 与 @eq-as-psi 的解。设某区域 $\mathcal U$ 内无物质（$T_{\mu\nu}=0$，源项为零），时空在 $\mathcal U$ 上静态：度规可写作 $\mathrm{d}s^{2}=N^{2}\mathrm{d}t^{2}-h_{ij}\mathrm{d}x^{i}\mathrm{d}x^{j}$，$N$ 为正函数；$\mathcal U$ 的内边界为 Killing 视界（$N\to0$），外边界渐近平直；$\psi$ 静态，在视界处规则（场与其梯度有界），在无穷远处 $\psi=O(r^{-1})$。则 $\psi\equiv0$ 于 $\mathcal U$，且 $\mathcal U$ 内 $G_{\mu\nu}=0$。
+设 $(g,\psi)$ 为 @eq-as-field 与 @eq-as-psi 的解。设某区域 $\mathcal U$ 内无物质（$T_{\mu\nu}=0$，源项为零），时空在 $\mathcal U$ 上静态：度规可写作 $\mathrm{d}s^{2}=N^{2}\mathrm{d}t^{2}-h_{ij}\mathrm{d}x^{i}\mathrm{d}x^{j}$，$N$ 为正函数；$\mathcal U$ 的内边界为基灵视界（$N\to0$），外边界渐近平直；$\psi$ 静态，在视界处规则（场与其梯度有界），在无穷远处 $\psi=O(r^{-1})$。则 $\psi\equiv0$ 于 $\mathcal U$，且 $\mathcal U$ 内 $G_{\mu\nu}=0$。
 :::
 
 **证明** $\mathcal U$ 内源为零，@eq-as-psi 化为 $\bigl(\nabla_{\mu}\nabla^{\mu}+\mu^{2}\bigr)\psi=0$。静态场的梯度与 $\partial_{t}$ 正交，是纯空间梯度。取 $t=\mathrm{const}$ 的切片 $\Sigma\subset\mathcal U$，在静态度规下

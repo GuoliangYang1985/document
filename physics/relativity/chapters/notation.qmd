@@ -31,35 +31,35 @@
 
 | 符号 | 含义 | 主要出处 |
 |------|------|------|
-| $K$ | **恒速场**，恒速群的参数；$K=c$ 为洛伦兹支，$K=\infty$ 为伽利略支，$K=0$ 为 Carroll 极限 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
+| $K$ | **恒速场**，恒速群的参数；$K=c$ 为洛伦兹支，$K=\infty$ 为伽利略支，$K=0$ 为卡罗尔极限 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
 | $G_{K}$ | 恒速群（参数 $K$ 的李群族） | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
 | $c$ | $K$ 取有限值时的记号；$c$ **不是**独立于 $K$ 的常数，$K=c$ 只是这一支的写法 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
-| $u$ | 坐标变换（boost）的变换速度参数 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
+| $u$ | 坐标变换（推动）的变换速度参数 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $v$ | 两系相对速度，或源相对介质的速度（按章在首次使用时说明） | @sec-transform-derivation 章、@sec-two-source-field 章 |
 | $w$ | 合成速度；@sec-twins-comparison 章 $w=\dfrac{2v}{1+v^{2}/c^{2}}$ | @sec-twins-comparison 章 |
 | $\gamma_{u}$ | 变换因子，$\bigl(1-u^{2}/K^{2}\bigr)^{-1/2}$；$K=c$ 时为通常的 $\gamma$，$K=\infty$ 时恒等于 $1$ | @sec-transform-derivation 章、@sec-twins-comparison 章 |
 | $\gamma_{w}$ | @sec-twins-comparison 章中 $w$ 对应的因子 $=\dfrac{1+v^{2}/c^{2}}{1-v^{2}/c^{2}}$ | @sec-twins-comparison 章 |
-| $\beta^{i}$、$h_{ij}$ | ADM 分解中的 shift 与空间度规 | @sec-invariant-speed-geometry 章 |
+| $\beta^{i}$、$h_{ij}$ | ADM 分解中的拖曳与空间度规 | @sec-invariant-speed-geometry 章 |
 
 **$K$ 的三种出现（务必区分）**：
 
 1. **恒速场 / 群参数** —— 全书的默认含义（@sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章）。
-2. **ADM 分解中的 lapse** —— @sec-invariant-speed-geometry 章。该章明确取 lapse 即恒速场，故与第 1 条是**同一对象**，不是符号冲突。
+2. **ADM 分解中的时移函数** —— @sec-invariant-speed-geometry 章。该章明确取时移函数即恒速场，故与第 1 条是**同一对象**，不是符号冲突。
 3. **约束算子** —— @sec-clock-coupling 章曾用 $K:=A_{R}\otimes 1-1\otimes A_{C}$，与恒速场无关；现改用 $\mathscr{C}$，避免混淆。
 
-**定义域**：$K$ 的参数空间取 $(0,\infty]$；$K=0$（Carroll）与 $K=\infty$（伽利略）作为边界/极限点处理。@sec-invariant-speed-geometry 章 Schwarzschild 视界处 $K\to0$，按边界点理解，不作为 $K$ 的正则取值。
+**定义域**：$K$ 的参数空间取 $(0,\infty]$；$K=0$（卡罗尔）与 $K=\infty$（伽利略）作为边界/极限点处理。@sec-invariant-speed-geometry 章史瓦西视界处 $K\to0$，按边界点理解，不作为 $K$ 的正则取值。
 
-**量纲与规范身份**。主线写法中 $K$ 与速度同量纲（$[K]=LT^{-1}$），$c$ 是它的一个有限取值；取几何单位 $c=1$、以 $x^{0}=ct$ 计时，$K$ 记作无量纲比值 $K/c$，@sec-invariant-speed-geometry 章的 lapse 采用这一写法，两种写法相差一个单位换算，不改变任何比值结论。$K(p)$ 是 $M$ 上的**标量函数**（标量场），不是标量密度，也不是度规或联络的分量；把常数 $K$ 升级为场 $K(p)$ 时，这三项不变。逐项登记见 @sec-ifg-units。
+**量纲与规范身份**。主线写法中 $K$ 与速度同量纲（$[K]=LT^{-1}$），$c$ 是它的一个有限取值；取几何单位 $c=1$、以 $x^{0}=ct$ 计时，$K$ 记作无量纲比值 $K/c$，@sec-invariant-speed-geometry 章的时移函数采用这一写法，两种写法相差一个单位换算，不改变任何比值结论。$K(p)$ 是 $M$ 上的**标量函数**（标量场），不是标量密度，也不是度规或联络的分量；把常数 $K$ 升级为场 $K(p)$ 时，这三项不变。逐项登记见 @sec-ifg-units。
 
-## Newton–Cartan 一节的符号 {#sec-notation-nc}
+## 牛顿-嘉当一节的符号 {#sec-notation-nc}
 
 以下四个符号只在 @sec-invariant-speed-group 章 @sec-isg-newton-cartan 内出现，不进入其余各章的算式：
 
 | 符号 | 含义 |
 |------|------|
-| $n_{\mu}$ | 时间一形式；常用记号是 $\tau_{\mu}$，本书 $\tau$ 已用于钟的读数，故改记 $n_{\mu}$。在适配坐标中 $n_{\mu}=N\delta^{0}_{\mu}$，$N$ 为 lapse |
+| $n_{\mu}$ | 时间一形式；常用记号是 $\tau_{\mu}$，本书 $\tau$ 已用于钟的读数，故改记 $n_{\mu}$。在适配坐标中 $n_{\mu}=N\delta^{0}_{\mu}$，$N$ 为时移函数 |
 | $e^{a}{}_{\mu}$ | 空间标架；$e=\det e^{a}{}_{i}$ 为它的空间行列式，与 $N$ 一起给出积分测度 $Ne$ |
-| $\omega^{ab}{}_{\mu}$ | 转动与 boost 的联络 |
+| $\omega^{ab}{}_{\mu}$ | 转动与推动的联络 |
 | $m_{\mu}$ | 质量规范场，对应伽利略代数的中央扩张（@sec-quantum-phase 章） |
 
 ## 线长、几何与曲率 {#sec-notation-geometry}
@@ -70,9 +70,9 @@
 | $s[\gamma]$、$s$、$\Delta s$ | 世界线长度（简称线长）；沿曲线对线元积分所得的量（定义见 @sec-twins-noninertial 章的输入 (M4)） | @sec-twins-noninertial 章—@sec-asymmetric-twins 章 |
 | $\mathrm{d}s^{2}$ | 线元；$K=c$ 时 $\mathrm{d}t^{2}-\mathrm{d}x^{2}/c^{2}$，$K=\infty$ 时取 $\mathrm{d}t^{2}$ | @sec-invariant-speed-group 章、@sec-twins-noninertial 章 |
 | $\iota$ | 镜像映射 $(t,x)\mapsto(t,-x)$ | @sec-twins-comparison 章 |
-| $R^{\mu}{}_{\nu\rho\sigma}$、$R_{\mu\nu}$、$R$ | 黎曼张量、Ricci 张量、Ricci 标量 | @sec-invariant-speed-dynamics 章—@sec-quantum-phase 章、@sec-clock-coupling 章 |
-| $G_{\mu\nu}$ | Einstein 张量 $R_{\mu\nu}-\tfrac12 g_{\mu\nu}R$ | @sec-invariant-speed-dynamics 章、@sec-invariant-speed-geometry 章、@sec-flat-space-gravity 章 |
-| $C_{\mu\nu\rho\sigma}$ | Weyl 张量 | @sec-invariant-speed-geometry 章 |
+| $R^{\mu}{}_{\nu\rho\sigma}$、$R_{\mu\nu}$、$R$ | 黎曼张量、里奇张量、里奇标量 | @sec-invariant-speed-dynamics 章—@sec-quantum-phase 章、@sec-clock-coupling 章 |
+| $G_{\mu\nu}$ | 爱因斯坦张量 $R_{\mu\nu}-\tfrac12 g_{\mu\nu}R$ | @sec-invariant-speed-dynamics 章、@sec-invariant-speed-geometry 章、@sec-flat-space-gravity 章 |
+| $C_{\mu\nu\rho\sigma}$ | 外尔张量 | @sec-invariant-speed-geometry 章 |
 | $\kappa$ | 引力耦合常数；@sec-invariant-speed-dynamics 章取 $\kappa=8\pi G/K_{0}^{4}$ | @sec-invariant-speed-dynamics 章、@sec-invariant-speed-geometry 章、@sec-flat-space-gravity 章 |
 
 上表前两行的 $\tau$ 与 $s$ 是两个记号，定义各自独立，全书不预设二者取同一个值。@sec-twins-noninertial 章、@sec-asymmetric-twins 章，以及 @sec-twins-comparison 章的主体都只使用 @sec-twins-noninertial 章的输入 (M1)—(M4)，只算 $s$——那里出现的比值全是线长增量之比。要不要把 $s$ 接着读作钟的读数，是 @sec-layers 章登记的一项外加输入 (P3b)，本书不采用；另一项更弱的输入 (P3a) 只给出“互为镜像的两段读数相同”，不含数值（见 @sec-twins-comparison 章 @sec-tc-weak）。二者的相等不作为前提使用。
@@ -104,8 +104,8 @@ $$
 |------|------|------|
 | $\hbar$ | 约化普朗克常数 | @sec-quantum-phase 章、@sec-clock-coupling 章 |
 | $\hat{X}$ | 算符（帽号） | @sec-quantum-phase 章、@sec-clock-coupling 章 |
-| $m$ | 质量；@sec-quantum-phase 章中作为**中央荷**出现（非 Casimir 本征值） | @sec-quantum-phase 章 |
-| $\hat{B}_{i},\hat{P}_{j},\hat{H}$ | boost、动量、哈密顿算符 | @sec-quantum-phase 章 |
+| $m$ | 质量；@sec-quantum-phase 章中作为**中央荷**出现（非卡西米尔本征值） | @sec-quantum-phase 章 |
+| $\hat{B}_{i},\hat{P}_{j},\hat{H}$ | 推动、动量、哈密顿算符 | @sec-quantum-phase 章 |
 | $\xi(g_{2},g_{1})$ | 群 2-闭上链 | @sec-quantum-phase 章 |
 
 **$\hbar$ 与 $h$**：$\hbar$ 恒为约化普朗克常数；$h$ 另有两种含义（见下），与 $\hbar$ 无关。
@@ -121,7 +121,7 @@ $$
 | $Q_{ij}$、$P_{i}$ | 两点比较量；$Q_{ij}$ 落在 $\mathscr{M}$ 上，$P_{i}$ 依赖代表 | @sec-clock-coupling 章 |
 | $\mathscr{M}$ | 模空间（等价类空间） | @sec-clock-coupling 章 |
 | $\mathscr{C}$ | 约束算子 $A_{R}\otimes 1-1\otimes A_{C}$ | @sec-clock-coupling 章 |
-| $E$、$E_{C}$ | POVM、时钟子系统的 POVM | @sec-clock-coupling 章 |
+| $E$、$E_{C}$ | 正算子值测度、时钟子系统的正算子值测度 | @sec-clock-coupling 章 |
 
 ## 双生子实验 {#sec-notation-twins}
 
@@ -145,7 +145,7 @@ $$
 | $\psi$、$\mu$、$\lambda$ | 该构造中的标量势、其质量与耦合常数 |
 | $A_{\mu\nu}$ | $\psi$ 的能量动量张量；与 $T_{\mu\nu}$ 同槽位、同量纲 |
 
-只在 @sec-acc-source 章内出现，不进入其余各章的算式。三处同形不同义须留意：这里的 $u^{\mu}$ 是四速，与 @sec-transform-derivation 章的 boost 参数 $u$ 无关；这里的 $\mu$ 是场的质量，与 @sec-quantum-phase 章的中央荷 $m$ 无关；这里的 $\lambda$ 不进入量子部分。
+只在 @sec-acc-source 章内出现，不进入其余各章的算式。三处同形不同义须留意：这里的 $u^{\mu}$ 是四速，与 @sec-transform-derivation 章的推动参数 $u$ 无关；这里的 $\mu$ 是场的质量，与 @sec-quantum-phase 章的中央荷 $m$ 无关；这里的 $\lambda$ 不进入量子部分。
 
 @sec-sector-metric 章另带一组符号：
 

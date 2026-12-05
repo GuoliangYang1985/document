@@ -1,6 +1,6 @@
 # 恒速群丛的动力学 {#sec-invariant-speed-dynamics}
 
-@sec-invariant-speed-field-group 章在对角约定下得到 $G_{00}\equiv0$。本章把对角约定换成 tetrad 约定，使 $K$ 场同时参与时间与空间的局部几何变形，得到 $G_{00}\neq0$，然后算出曲率与 Einstein 张量。波动方程与非相对论极限另见 @sec-wave-mechanics 章，那里采用对角约定。
+@sec-invariant-speed-field-group 章在对角约定下得到 $G_{00}\equiv0$。本章把对角约定换成标架约定，使 $K$ 场同时参与时间与空间的局部几何变形，得到 $G_{00}\neq0$，然后算出曲率与爱因斯坦张量。波动方程与非相对论极限另见 @sec-wave-mechanics 章，那里采用对角约定。
 
 ## 记号约定
 
@@ -21,7 +21,7 @@ $$ {#eq-tcg-gradient-def}
 
 ## Tetrad 约定与度规 {#sec-isd-metric}
 
-本节使用 tetrad（局部标准正交标架）约定重建度规：先给标架，再写度规分量。
+本节使用局部标准正交标架约定重建度规：先给标架，再写度规分量。
 
 ### 局部标准正交标架
 
@@ -122,7 +122,7 @@ $$ {#eq-isd-det}
 
 $g_{ij}=-K^{2}\delta_{ij}$ 不再是常数，故 $\partial_\mu g_{ij}=-2K\,\partial_\mu K\,\delta_{ij}$ 与 $\partial_\mu g_{00}=2K\,\partial_\mu K$ 均非零。后续各项计算以此为基础。
 
-## Christoffel 符号 {#sec-isd-christoffel}
+## 克里斯托弗尔符号 {#sec-isd-christoffel}
 
 度规取定后，本节先由度规代入定义导出闭式，再由闭式读出全部非零分量。
 
@@ -219,11 +219,11 @@ $$ {#eq-isd-gamma-components}
 
 全部非零分量只含 $\partial_\mu K$ 与度规分量。与 @sec-invariant-speed-field-group 章的对角约定相比，$\Gamma^{0}{}_{ij}$ 与 $\Gamma^{k}{}_{ij}$ 不再为零：那里 $g_{ij}=-\delta_{ij}$ 与 $K$ 无关，这里 $g_{ij}=-K^{2}\delta_{ij}$ 随点变化，联络须同时补偿空间标架的伸缩。后续曲率计算以此为基础。
 
-## Ricci 张量与 Ricci 标量 {#sec-isd-ricci}
+## 里奇张量与里奇标量 {#sec-isd-ricci}
 
-Christoffel 符号就位后，按收缩顺序给出 Ricci 张量与 Ricci 标量。
+克里斯托弗尔符号就位后，按收缩顺序给出里奇张量与里奇标量。
 
-### Ricci 张量
+### 里奇张量
 
 $$
 R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
@@ -368,9 +368,9 @@ $$
 -\eta_{\mu\nu}\frac{\lvert\nabla K\rvert^{2}_{\eta}}{K^{2}}}.
 $$ {#eq-isd-ric}
 
-@eq-isd-ric 即四维共形变换的标准公式在 $\phi=\ln K$、基底为 Minkowski 时的展开。
+@eq-isd-ric 即四维共形变换的标准公式在 $\phi=\ln K$、基底为闵可夫斯基时的展开。
 
-### Ricci 标量
+### 里奇标量
 
 $$
 R=g^{\mu\nu}R_{\mu\nu}=K^{-2}\eta^{\mu\nu}R_{\mu\nu}.
@@ -405,9 +405,9 @@ $$
 
 与由 $R_{\mu\nu}$ 的定义直接缩并所得一致。$K$ 为常数时 $\Box_\eta K=0$，故 $R=0$，度规平坦。
 
-## Einstein 张量 {#sec-isd-einstein}
+## 爱因斯坦张量 {#sec-isd-einstein}
 
-本节给出 Einstein 张量：先列通式，再分列 $G_{00}$、$G_{0i}$ 与 $G_{ij}$ 的显式表达。
+本节给出爱因斯坦张量：先列通式，再分列 $G_{00}$、$G_{0i}$ 与 $G_{ij}$ 的显式表达。
 
 ### 通式
 
@@ -515,7 +515,7 @@ $$ {#eq-isd-Gij}
 
 ## $G_{00}>0$ 的一个显式例子 {#sec-isd-density}
 
-取球对称静态的 $K(r)$，$G_{00}$ 可显式算出；本节给出这个解，并补上同一例子的 Ricci 标量。
+取球对称静态的 $K(r)$，$G_{00}$ 可显式算出；本节给出这个解，并补上同一例子的里奇标量。
 
 ### 球对称静态解
 
@@ -574,7 +574,7 @@ $$
 \boxed{G_{00}(r)=\frac{\alpha^{2}}{r^{2}\,(K_0r+\alpha)^{2}}>0\qquad(\alpha\neq0)}.
 $$ {#eq-isd-density}
 
-若外加 Einstein 方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$（$\kappa$ 的取值不由几何确定，量纲上可取 $8\pi G/K_0^{4}$），则
+若外加爱因斯坦方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$（$\kappa$ 的取值不由几何确定，量纲上可取 $8\pi G/K_0^{4}$），则
 
 $$
 T_{00}=\frac{1}{\kappa}G_{00}=\frac{\alpha^{2}}{\kappa\,r^{2}(K_0r+\alpha)^{2}}>0,
@@ -582,7 +582,7 @@ $$
 
 在外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$、并把 $T_{00}$ 读作能量密度之后，该 $K$ 场对应 $T_{00}>0$。@sec-invariant-speed-field-group 章的对角约定给出 $G_{00}\equiv0$，本章的共形约定给出 $G_{00}>0$；两处的 $G_{00}$ 都是各自的度规按同一套定义算出的几何量，其取值只依赖所用约定，不依赖物质假设。
 
-### 同一个例子的 Ricci 标量
+### 同一个例子的里奇标量
 
 由 @eq-isd-R，静态 $K$ 场不随时间变化 $\partial_t^{2}K=0$ 且 $\nabla^{2}K=0$：
 
@@ -594,11 +594,11 @@ $$
 
 ![球对称例子：$K(r)$ 与 $G_{00}(r)$](images/invariant-speed-density.png){#fig-isd-density width=80%}
 
-该式的分子为 $\alpha^{2}$，分母为平方量；以上取 $\alpha>0$，$K/K_0>1$ 使 $K$ 在 $r>0$ 上不为零，故 $G_{00}$ 处处取正值。这一正性只依赖闭式的代数形式，与 $K_0$ 的数值和 $\alpha$ 的符号无关（$\alpha=0$ 时 $G_{00}\equiv0$）。写 Einstein 方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$、并把 $T_{00}$ 读作能量密度后，右图同时也是 $T_{00}=G_{00}/\kappa>0$ 的图像。本例 $R\equiv0$ 而 $R_{00}=G_{00}\neq0$。标量曲率是缩并量，其为零并不蕴含 $G_{00}$ 为零。
+该式的分子为 $\alpha^{2}$，分母为平方量；以上取 $\alpha>0$，$K/K_0>1$ 使 $K$ 在 $r>0$ 上不为零，故 $G_{00}$ 处处取正值。这一正性只依赖闭式的代数形式，与 $K_0$ 的数值和 $\alpha$ 的符号无关（$\alpha=0$ 时 $G_{00}\equiv0$）。写爱因斯坦方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$、并把 $T_{00}$ 读作能量密度后，右图同时也是 $T_{00}=G_{00}/\kappa>0$ 的图像。本例 $R\equiv0$ 而 $R_{00}=G_{00}\neq0$。标量曲率是缩并量，其为零并不蕴含 $G_{00}$ 为零。
 
 ## 与对角约定的对照 {#sec-isd-diag}
 
-本节的 tetrad 约定与 @sec-invariant-speed-field-group 章的对角约定作一对照。取 $K$ 为常数，@eq-isd-metric-tetrad 的二次型为 $K^{2}(t^{2}-\lvert\mathbf{x}\rvert^{2})$；@sec-invariant-speed-field-group 章对角约定的二次型为 $K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，即 @sec-invariant-speed-group 章的不变量 $Q_K$。二者相差一次空间坐标重标度。令 $\mathbf{y}:=K\mathbf{x}$，则
+本节的标架约定与 @sec-invariant-speed-field-group 章的对角约定作一对照。取 $K$ 为常数，@eq-isd-metric-tetrad 的二次型为 $K^{2}(t^{2}-\lvert\mathbf{x}\rvert^{2})$；@sec-invariant-speed-field-group 章对角约定的二次型为 $K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，即 @sec-invariant-speed-group 章的不变量 $Q_K$。二者相差一次空间坐标重标度。令 $\mathbf{y}:=K\mathbf{x}$，则
 
 $$
 K^{2}\bigl(t^{2}-\lvert\mathbf{x}\rvert^{2}\bigr)=K^{2}t^{2}-\lvert\mathbf{y}\rvert^{2},
@@ -610,55 +610,55 @@ $$
 
 ## 闭式的推导结构 {#sec-isd-structure}
 
-Christoffel 符号、Ricci 张量与 Einstein 张量三节对共形度规 @eq-isd-g 完成了从定义到闭式的逐项代入。本节考察一般度规，说明这条推导链的结构性质。该性质对任一光滑且可逆的度规成立，因而也覆盖后续各章所列的闭式。
+克里斯托弗尔符号、里奇张量与爱因斯坦张量三节对共形度规 @eq-isd-g 完成了从定义到闭式的逐项代入。本节考察一般度规，说明这条推导链的结构性质。该性质对任一光滑且可逆的度规成立，因而也覆盖后续各章所列的闭式。
 
 ### 定义链
 
-设 $g_{\mu\nu}$ 为任一光滑度规，$g^{\mu\nu}$ 为其逆。无挠相容联络由 @eq-isd-gamma-def 唯一确定。其右端只含 $g^{\rho\sigma}$ 与 $g_{\alpha\beta}$ 的一阶偏导，是以 $\det g$ 的幂为分母的有理式，不含积分，也不含微分算子的逆。按 @sec-isd-ricci 节的曲率约定，$R_{\mu\nu}$ 是 $\Gamma$ 的一阶偏导与 $\Gamma$ 的二次式之和；再经 $R=g^{\mu\nu}R_{\mu\nu}$、$G_{\mu\nu}=R_{\mu\nu}-\tfrac12 g_{\mu\nu}R$，以及把同一组量代入 Weyl 张量的定义，所得都是 $g$、$\partial g$、$\partial^{2}g$ 的有限步代数式。这里的有理式以度规分量及其一阶偏导为变量，分母只含 $\det g$ 的幂，与度规分量作为坐标函数的形式无关。
+设 $g_{\mu\nu}$ 为任一光滑度规，$g^{\mu\nu}$ 为其逆。无挠相容联络由 @eq-isd-gamma-def 唯一确定。其右端只含 $g^{\rho\sigma}$ 与 $g_{\alpha\beta}$ 的一阶偏导，是以 $\det g$ 的幂为分母的有理式，不含积分，也不含微分算子的逆。按 @sec-isd-ricci 节的曲率约定，$R_{\mu\nu}$ 是 $\Gamma$ 的一阶偏导与 $\Gamma$ 的二次式之和；再经 $R=g^{\mu\nu}R_{\mu\nu}$、$G_{\mu\nu}=R_{\mu\nu}-\tfrac12 g_{\mu\nu}R$，以及把同一组量代入外尔张量的定义，所得都是 $g$、$\partial g$、$\partial^{2}g$ 的有限步代数式。这里的有理式以度规分量及其一阶偏导为变量，分母只含 $\det g$ 的幂，与度规分量作为坐标函数的形式无关。
 
 于是得到一条对各章一律成立的结论。任一曲率闭式都是上述定义经有限次代入与合并同类项所得的恒等式。每一步是定义代入或代数恒等变形，故闭式对度规所含的任意函数及其各阶偏导恒成立；过程中没有截断项，也没有待定的余项。这一结论只依赖各定义的形式，与度规的具体取法无关，@sec-invariant-speed-field-group 章—@sec-flat-space-gravity 章所列闭式都属此列。本章 @sec-isd-christoffel—@sec-isd-einstein 各节即这条链在共形度规下的完整展开，中间只用了对数换元 $u=\ln K$ 的商规则。
 
 ### 适用范围
 
-上面的显式展开针对共形度规。@sec-invariant-speed-geometry 章与 @sec-flat-space-gravity 章采用带剪切与拖曳的度规族，其中含非对角的时空拖曳项 $g_{0i}\neq0$；前者并给出其 Weyl 张量非零的证明，故这两族不属于共形类。它们的曲率闭式由同一条定义链代入各自的 $g_{\mu\nu}$ 与 $g^{\mu\nu}$ 逐项展开得到，各章正文已按分量列出。最后，把 $K$ 取为常数，$u$ 的各阶偏导全为零，$\Gamma^{\rho}{}_{\mu\nu}$、$R_{\mu\nu}$、$R$ 与 $G_{\mu\nu}$ 一并归零，度规成为常数倍的 Minkowski 度规。
+上面的显式展开针对共形度规。@sec-invariant-speed-geometry 章与 @sec-flat-space-gravity 章采用带剪切与拖曳的度规族，其中含非对角的时空拖曳项 $g_{0i}\neq0$；前者并给出其外尔张量非零的证明，故这两族不属于共形类。它们的曲率闭式由同一条定义链代入各自的 $g_{\mu\nu}$ 与 $g^{\mu\nu}$ 逐项展开得到，各章正文已按分量列出。最后，把 $K$ 取为常数，$u$ 的各阶偏导全为零，$\Gamma^{\rho}{}_{\mu\nu}$、$R_{\mu\nu}$、$R$ 与 $G_{\mu\nu}$ 一并归零，度规成为常数倍的闵可夫斯基度规。
 
 ## 存在的局限 {#sec-isd-limit}
 
-这一约定下的全部度规共形平坦、Weyl 张量恒为零；本节先证明这一点，再把三个约定并排对照。
+这一约定下的全部度规共形平坦、外尔张量恒为零；本节先证明这一点，再把三个约定并排对照。
 
-### Weyl 张量恒为零
+### 外尔张量恒为零
 
-@eq-isd-g 的度规共形于 Minkowski：$g_{\mu\nu}=K^{2}\eta_{\mu\nu}$。Weyl 张量在共形变换下不变，而 Minkowski 的 Weyl 张量为零，故
+@eq-isd-g 的度规共形于闵可夫斯基：$g_{\mu\nu}=K^{2}\eta_{\mu\nu}$。外尔张量在共形变换下不变，而闵可夫斯基的外尔张量为零，故
 
 $$
 C^{\rho}{}_{\sigma\mu\nu}\equiv0.
 $$
 
-这是一个排除性约束：四维中 Ricci 平坦且 Weyl 张量为零的度规必平坦，故一切非平坦的真空外解（其 Weyl 张量非零）都不在这一类度规之内。特别地，Schwarzschild 解的 Weyl 张量非零，因此 Schwarzschild 解不能由任何 $K$ 场给出。
+这是一个排除性约束：四维中里奇平坦且外尔张量为零的度规必平坦，故一切非平坦的真空外解（其外尔张量非零）都不在这一类度规之内。特别地，史瓦西解的外尔张量非零，因此史瓦西解不能由任何 $K$ 场给出。
 
 ### 三个约定的对照
 
-| 约定 | 度规 | $G_{00}$ | Weyl 张量 | 能容纳什么 |
+| 约定 | 度规 | $G_{00}$ | 外尔张量 | 能容纳什么 |
 |---|---|---|---|---|
 | 对角（@sec-invariant-speed-field-group 章） | $K^{2}\mathrm{d}t^{2}-\delta_{ij}\mathrm{d}x^{i}\mathrm{d}x^{j}$ | $\equiv0$ | 一般非零 | 曲率，但 $G_{00}\equiv0$ |
-| 共形 / tetrad（本章） | $K^{2}\eta_{\mu\nu}$ | **非零**（@eq-isd-G00） | $\equiv0$ | $T_{00}>0$（须外加 $G=\kappa T$），但无真空外解 |
+| 共形 / 标架（本章） | $K^{2}\eta_{\mu\nu}$ | **非零**（@eq-isd-G00） | $\equiv0$ | $T_{00}>0$（须外加 $G=\kappa T$），但无真空外解 |
 | 一般度规（3+1 维） | $g_{\mu\nu}$，$10$ 个分量 | 任意 | 任意 | 全部 |
 
-表中对角一行的“一般非零”指非真空的一般 $K$。Weyl 分量只由 $K$ 的二阶空间导数组成，$K$ 在空间上弯曲时它们不为零。但真空条件恰把二阶导数压成零（$\partial_i\partial_jK=0$，见 @sec-ifg-vacuum），此时 Weyl 随之恒零、度规本身平坦。有曲率的 $K$ 一定不在真空里；真空里的 $K$ 只是空间坐标的线性函数。因此本章的定位仍是“切片”而非“生成”。共形约定比对角约定多出的一点是 $G_{00}$ 可非零，外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 后可给出 $T_{00}>0$，但仍不是广义相对论的全部，它只覆盖共形平坦的那一部分。
+表中对角一行的“一般非零”指非真空的一般 $K$。外尔分量只由 $K$ 的二阶空间导数组成，$K$ 在空间上弯曲时它们不为零。但真空条件恰把二阶导数压成零（$\partial_i\partial_jK=0$，见 @sec-ifg-vacuum），此时外尔随之恒零、度规本身平坦。有曲率的 $K$ 一定不在真空里；真空里的 $K$ 只是空间坐标的线性函数。因此本章的定位仍是“切片”而非“生成”。共形约定比对角约定多出的一点是 $G_{00}$ 可非零，外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 后可给出 $T_{00}>0$，但仍不是广义相对论的全部，它只覆盖共形平坦的那一部分。
 
 ## 结论 {#sec-isd-conclusion}
 
 | 命题 | 依据 |
 |---|---|
-| tetrad 约定给出 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$ | @eq-isd-g |
-| Christoffel 闭式 $\Gamma=\frac1K(\delta\partial K+\delta\partial K-\eta\,\partial K)$ | @eq-isd-gamma |
-| Ricci 标量 $R=-6\Box_\eta K/K^{3}$ | @eq-isd-R |
+| 标架约定给出 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$ | @eq-isd-g |
+| 克里斯托弗尔闭式 $\Gamma=\frac1K(\delta\partial K+\delta\partial K-\eta\,\partial K)$ | @eq-isd-gamma |
+| 里奇标量 $R=-6\Box_\eta K/K^{3}$ | @eq-isd-R |
 | $G_{00}=\dfrac{3(\partial_tK)^{2}+\lvert\nabla K\rvert^{2}}{K^{2}}-\dfrac{2\nabla^{2}K}{K}\neq0$ | @eq-isd-G00 |
 | $G_{\mu\nu}$ 通式（$u=\ln K$ 形式） | @eq-isd-G-u |
 | 球对称例 $K=K_0+\alpha/r$ 给出 $G_{00}=\dfrac{\alpha^{2}}{r^{2}(K_0r+\alpha)^{2}}>0$ | @eq-isd-density |
-| Weyl 张量 $\equiv0$，Schwarzschild 不在其内 | @sec-isd-limit |
+| 外尔张量 $\equiv0$，史瓦西不在其内 | @sec-isd-limit |
 
 : 本章各命题及其依据 {#tbl-isd-conclusion}
 
-换用 tetrad 约定后，$K$ 场给出非零的 $G_{00}$（@eq-isd-G00；外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度时，对应 $T_{00}>0$）；但这类度规共形平坦、Weyl 张量恒为零，仍不能容纳真空外解，它只覆盖共形平坦的那一部分。
+换用标架约定后，$K$ 场给出非零的 $G_{00}$（@eq-isd-G00；外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度时，对应 $T_{00}>0$）；但这类度规共形平坦、外尔张量恒为零，仍不能容纳真空外解，它只覆盖共形平坦的那一部分。
 
