@@ -596,7 +596,7 @@ $$
 \frac{\omega'}{|\mathbf{k}|}=\pm c-\mathbf{u}\cdot\hat{\mathbf{k}},
 $$
 
-与 @cnj-galilei-transform 对速度矢量给出的 $\mathbf{w}'=\mathbf{w}-\mathbf{u}$（取 $|\mathbf{w}|=c$）在共线情形下完全一致。
+与 @cnj-galilei-transform 对速度矢量给出的 @eq-w-transform（取 $|\mathbf{w}|=c$）在共线情形下完全一致。
 
 **检验 3（两种推迟形式等价）** @eq-duhamel 与 @eq-retarded 的等价性已在 @sec-tsf-retarded 中逐步验证。
 
@@ -661,7 +661,7 @@ $$
 
 这说明：补充“发射者世界线”不是外加的假设，而是把问题变为可解的**必要条件**；补充之后未知量只剩 $\tau$ 一个。
 
-### 程序 $𝒫$
+
 
 对第 $i$ 位参与方与第 $k$ 个源（$k=A,B$），执行：
 

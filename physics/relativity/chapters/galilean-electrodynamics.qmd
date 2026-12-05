@@ -122,7 +122,7 @@ $$
 $$ {#eq-convective-proof}
 :::
 
-即：$\mathcal{D}_t^{(\mathbf{w})}$ 作用在场上，与“在带撇坐标系中用 $\mathbf{w}'=\mathbf{w}-\mathbf{u}$ 写出的对流导数”是同一个算子。这正是 @lem-operator-classification 的出路 2：**$\partial_t$ 不变不了，就让 $\mathbf{w}$ 替它变。**
+即：$\mathcal{D}_t^{(\mathbf{w})}$ 作用在场上，与“在带撇坐标系中用 @eq-w-transform 写出的对流导数”是同一个算子。这正是 @lem-operator-classification 的出路 2：**$\partial_t$ 不变不了，就让 $\mathbf{w}$ 替它变。**
 
 **证明** 将 @eq-operator-transform 与 @eq-w-transform 代入 @eq-convective-def 的右端：
 
@@ -252,7 +252,7 @@ $$
 ::: {#thm-form-invariance}
 ## 形式不变性
 
-在变换 @eq-gal-transform 与 @eq-w-transform 之下，方程组 @eq-mod-div–@eq-mod-source 保持形式。新系中的方程是把原方程中的 $\mathbf{w}$ 换成 $\mathbf{w}' = \mathbf{w}-\mathbf{u}$ 后的**逐字相同**的式子。
+在变换 @eq-gal-transform 与 @eq-w-transform 之下，方程组 @eq-mod-div–@eq-mod-source 保持形式。新系中的方程是把原方程中的 $\mathbf{w}$ 换成 @eq-w-transform 后的**逐字相同**的式子。
 :::
 
 **证明** 以法拉第型为例（其余同理）。在带撇坐标系中，
@@ -336,7 +336,7 @@ $$
 \omega' = \omega - \mathbf{u}\cdot\mathbf{k}.
 $$ {#eq-galilean-wave-transform}
 
-  把 @eq-dispersion 代入 @eq-galilean-wave-transform 立得 $\omega' = c|\mathbf{k}'| + (\mathbf{w}-\mathbf{u})\cdot\mathbf{k}'$——色散关系在变换下形式不变，与 $\mathbf{w}'=\mathbf{w}-\mathbf{u}$ 自洽。
+  把 @eq-dispersion 代入 @eq-galilean-wave-transform 立得 $\omega' = c|\mathbf{k}'| + (\mathbf{w}-\mathbf{u})\cdot\mathbf{k}'$——色散关系在变换下形式不变，与 @eq-w-transform 自洽。
 
 ## 数学边界：不可行路线与自由参数 {#sec-gal-boundary}
 
@@ -414,7 +414,7 @@ $$
 \nabla^{2}\varphi - \frac{1}{c^{2}}\left(\partial_{t}+\mathbf{w}\cdot\nabla\right)^{2}\varphi = 0.
 $$
 
-正是“逐字不变”方案的补偿结构在另一学科中的日常形态（气动声学的标准工程方程），风的变换规则同样是 $\mathbf{w}'=\mathbf{w}-\mathbf{u}$。这说明该方案的数学结构本身完全体面。
+正是“逐字不变”方案的补偿结构在另一学科中的日常形态（气动声学的标准工程方程），风的变换规则同样是 @eq-w-transform。这说明该方案的数学结构本身完全体面。
 
 **勒贝拉克-莱维-勒布朗（1973）** [@lebellac1973]。该文对“伽利略群下的电磁型方程”做了系统分类，结论是标准系统在伽利略群下只有 $c\to\infty$ 极限下的两个版本（电极限、磁极限）能自洽；保留有限 $c$ 时“共变”路线不可能。@sec-gal-boundary 的一阶计算是其最简版本。
 

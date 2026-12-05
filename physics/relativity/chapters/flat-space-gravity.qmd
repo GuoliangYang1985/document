@@ -682,7 +682,7 @@ $$
 \begin{pmatrix}0&1\\1&0\end{pmatrix}.
 $$
 
-（分别取 $\varepsilon_{11}=1$ 与 $\varepsilon_{12}=1$，其余为零。）把这两个 $2\times2$ 块嵌入第 $1,2$ 行与列，其余分量为零，即 @eq-polarizations 的两个矩阵。直接代回可见二者都满足 $k^{\mu}\varepsilon_{\mu\nu}=0$（它们的非零分量只落在 $1,2$ 方向，而 $k$ 只有 $0,3$ 分量）与 $\varepsilon^{\mu}_{\ \mu}=1+(-1)=0$（$+$）或 $0$（$\times$）。最后 $k^{2}=0$ 给出 $|k^{0}|=|\mathbf{k}|$，相速度为 $1$。$\quad\square$
+（分别取 $\varepsilon_{11}=1$ 与 $\varepsilon_{12}=1$，其余为零。）把这两个 $2\times2$ 块嵌入第 $1,2$ 行与列，其余分量为零，即 @eq-polarizations 的两个矩阵。直接代回可见二者都满足 @eq-transverse（它们的非零分量只落在 $1,2$ 方向，而 $k$ 只有 $0,3$ 分量）与 $\varepsilon^{\mu}_{\ \mu}=1+(-1)=0$（$+$）或 $0$（$\times$）。最后 $k^{2}=0$ 给出 $|k^{0}|=|\mathbf{k}|$，相速度为 $1$。$\quad\square$
 
 **与 @sec-galilean-electrodynamics 对照**：那里证明了二阶双曲型波解在伽利略群下不可能存在（@cor-no-wave）。因此“存在以不变量速度传播的二阶双曲型解”这件事本身，是洛伦兹群而非伽利略群的性质，与基本场是 1-形式还是对称二阶张量无关。
 
@@ -770,7 +770,7 @@ $$
 G_{\mu\nu}[g]:=R_{\mu\nu}[g]-\frac{1}{2}g_{\mu\nu}R[g].
 $$ {#eq-einstein-fsg}
 
-其中 $G_{\mu\nu}[g]$ 是由 $g$ 的列维-奇维塔联络定义的爱因斯坦张量（精确对象，不是展开）。等价地：以 $g_{\mu\nu}:=\eta_{\mu\nu}+h_{\mu\nu}$ 记，完整方程是 $G_{\mu\nu}[g]=\kappa\,J_{\mu\nu}$；把它按 $h$ 的次数展开、并把 $n\ge2$ 的各次部分移到右端，即得
+其中 $G_{\mu\nu}[g]$ 是由 $g$ 的列维-奇维塔联络定义的爱因斯坦张量（精确对象，不是展开）。等价地：以 @eq-def-g 记，完整方程是 $G_{\mu\nu}[g]=\kappa\,J_{\mu\nu}$；把它按 $h$ 的次数展开、并把 $n\ge2$ 的各次部分移到右端，即得
 
 $$
 G^{(1)}_{\mu\nu}[h]
@@ -785,7 +785,7 @@ $$ {#eq-bootstrap}
 **证明（骨架：先证高阶项不可避免，再把唯一性归到（iii））**
 *（1）最低阶项的形式.* 由（i）与 @prp-fierz-pauli，$\mathcal{G}^{(1)}$ 只能是 $c\,G^{(1)}$（取情形（i），因为只有它给出 $10$ 个独立的方程）。
 
-*（2）高阶项不可避免.* 若 $\mathcal{G}$ 只有一次项，即 $\mathcal{G}=c\,G^{(1)}$，则由 @eq-lin-bianchi，对 @eq-fsg-field-eq 取 $\partial$-散度得 $\partial^{\mu}J_{\mu\nu}=0$。$J$ 不能任取，与（ii）矛盾。故 $\mathcal{G}^{(n)}\neq0$ 对某个 $n\ge2$ 成立，即 @eq-bootstrap 中的 $t^{(n)}$ 必须出现。
+*（2）高阶项不可避免.* 若 $\mathcal{G}$ 只有一次项，即 $\mathcal{G}=c\,G^{(1)}$，则由 @eq-lin-bianchi，对 @eq-fsg-field-eq 取 $\partial$-散度得 @eq-source-conservation。$J$ 不能任取，与（ii）矛盾。故 $\mathcal{G}^{(n)}\neq0$ 对某个 $n\ge2$ 成立，即 @eq-bootstrap 中的 $t^{(n)}$ 必须出现。
 
 *（3）唯一性.* 设 $\mathcal{G}$ 与 $\mathcal{G}'$ 都满足（i）（ii）（iii），令 $\mathcal{D}:=\mathcal{G}-\mathcal{G}'$。由（i），$\mathcal{D}^{(1)}=0$，故 $\mathcal{D}$ 的展开从 $n\ge2$ 开始。对 $n=2$ 用（iii）：$\mathcal{G}^{(2)}$ 由低阶部分唯一确定，而两者的低阶部分相同，故 $\mathcal{D}^{(2)}=0$；再对 $n=3$ 用（iii），得 $\mathcal{D}^{(3)}=0$；依次类推，$\mathcal{D}=0$。这一步只用到（iii），它不是从（i）（ii）推出的。
 
@@ -839,7 +839,7 @@ $$
 ::: {#thm-equivalence}
 ## 两套算法给出同一批不变量
 
-固定平直度规 $\eta$，令 $g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu}$（$h$ **不要求小**）。则“平直背景 + 场 $h$”的表述（@prp-bootstrap 的级数求和）与“以 $g$ 为基本变量”的表述满足
+固定平直度规 $\eta$，取 @eq-def-g 的分解（$h$ **不要求小**）。则“平直背景 + 场 $h$”的表述（@prp-bootstrap 的级数求和）与“以 $g$ 为基本变量”的表述满足
 
 1. **方程相同**：两者的方程都是 @eq-einstein-fsg 中的 $G_{\mu\nu}[g]=\kappa J_{\mu\nu}$，逐字相同；
 2. **解集相同**：给定相同的 $J$ 与相同的初末条件，两者解集相同；
@@ -894,5 +894,5 @@ $$
 1. **线性层可行。** 常系数、至多二阶导、洛伦兹协变、规范不变，这四条把线性算子限制到一个两项族 @eq-fp-general；去掉这两类特殊情形后，与 $G^{(1)}_{\mu\nu}=0$ 同解的只有一条路（@prp-fierz-pauli）。
 2. **方程可解。** 谐和规范把方程化为达朗贝尔方程（@prp-harmonic-gauge）；齐次解是平面波，横向无迹规范下解空间只剩两个独立模式（@prp-fsg-waves）。
 3. **线性层不封闭。** 算子左端恒等地无散度（@eq-lin-bianchi），方程只对无散度右端项有解；若右端项含场自身，就必须补入高阶项，级数封闭于 @eq-einstein-fsg（@prp-bootstrap）。
-4. **两套算法逐字对应。** 由 $g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu}$，两套表述的方程、解集与坐标不变量相同（@thm-equivalence）。
+4. **两套算法逐字对应。** 由 @eq-def-g，两套表述的方程、解集与坐标不变量相同（@thm-equivalence）。
 5. **分解不唯一。** 在等同成立的范围内，背景 $\eta$ 不出现在任何不变量中（@prp-split-not-unique）；要让它进入不变量，必须放弃 @prp-fierz-pauli 的前提之一或“背景固定”这一设定（@sec-fsg-breaking）。这是本章给出的判定标准。

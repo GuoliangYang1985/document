@@ -458,7 +458,7 @@ $$
 
 **反之，若中央荷为零**（@thm-qp-contraction 的朴素收缩）：$[\hat B_i,\hat P_j]=0$，于是 $[\hat q_i,\hat P_j]=0$。此时 $\hat q$ 与 $\hat P$ 可同时对角化：**没有不确定性原理，没有不可对易的观测量，量子化无从谈起**。这正是“伽利略代数本身 $[x,p]=0$、无法支撑量子化”的严格形式——缺少的是中央扩张。
 
-**推论（不确定性）**：由 @eq-qp-ccr 与 Cauchy–Schwarz，$\Delta q_i\,\Delta P_i\geq\dfrac{\hbar}{2}$。$\hbar$ 在此第一次以“不可对易性的尺度”出现。
+**推论（不确定性）**：由 @eq-qp-ccr 与柯西-施瓦茨不等式，$\Delta q_i\,\Delta P_i\geq\dfrac{\hbar}{2}$。$\hbar$ 在此第一次以“不可对易性的尺度”出现。
 
 ## 第三部分：波动力学方程的生成 {#sec-qp-part3}
 
