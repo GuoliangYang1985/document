@@ -1,18 +1,16 @@
 # 恒速群丛的完备几何 {#sec-invariant-speed-geometry}
 
-本章把恒速场 $K(x)$ 从“唯一的几何自由度”降为“完备标架中的一个约束参数”，补上拖曳 $\beta^{i}$ 与空间度规 $h_{ij}$，由此得到完整的 $10$ 个自由度，并在此框架下严格算出 Christoffel、Ricci、Einstein、Weyl 全部非零分量，最后给出黑洞视界的条件。全章沿一条链条推进。恒速场 $K(x)$ 定出洛伦兹变换，洛伦兹变换给出完备几何条件，由此写出完整度规，最终接到广义相对论与黑洞。
+@sec-invariant-speed-dynamics 章只用了恒速场 $K(x)$ 一个自由度，得到的几何共形平坦。本章给标架补上拖曳 $\beta^{i}$ 与空间度规 $h_{ij}$，共 $1+3+6=10$ 个自由度，再对稳态轴对称的一般族写出 Christoffel 符号、Ricci 张量、Einstein 张量与 Weyl 张量的全部非零分量，最后由真空方程定出 Schwarzschild 解及其视界。
 
-本章不在强引力背景下使用非相对论量子力学——@sec-isg2-qm 说明本章由非相对论极限导出的那套结构在 $\nabla K\neq0$ 的背景下不能由同一极限程序得到。记号取 $F:=K^{2}$、$s:=\sin\theta$，撇号表示 $\mathrm{d}/\mathrm{d}r$。
+本章不在强引力背景下使用非相对论量子力学，理由见 @sec-isg2-qm。全章记 $F:=K^{2}$、$s:=\sin\theta$，撇号表示 $\mathrm{d}/\mathrm{d}r$。
 
 ## 为什么共形平坦不满足要求 {#sec-isg2-nogo}
 
-先看一条限定后续全部构造的事实。标架里的洛伦兹部分不产生几何。
-
-### 一条必须先看清的事实
+后续的全部构造受一条事实的限定。
 
 ::: {#thm-isg2-nogo}
 ## 标架的洛伦兹部分不产生几何
-若 tetrad 可分解为“共形因子 $\times$ 局部洛伦兹变换”，即
+若标架可分解为共形因子与局部洛伦兹变换之积，即
 
 $$
 e^{a}{}_{\mu}=K(x)\,\Lambda^{a}{}_{b}(x)\,\delta^{b}{}_{\mu},\qquad \Lambda(x)\in SO(1,3),
@@ -21,7 +19,7 @@ $$
 则 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$，从而 Weyl 张量恒为零。
 :::
 
-**证明**：
+**证明** 由 $e^{a}{}_{\mu}=K\Lambda^{a}{}_{\mu}$ 得
 
 $$
 g_{\mu\nu}=e^{a}{}_{\mu}e^{b}{}_{\nu}\eta_{ab}
@@ -35,15 +33,15 @@ $$
 g_{\mu\nu}=K^{2}\eta_{\mu\nu}.
 $$
 
-这是共形平坦度规。Weyl 张量在共形变换下不变，而 Minkowski 的 Weyl 张量为零，故 $C^{\rho}{}_{\sigma\mu\nu}\equiv0$。$\quad\square$
+这是共形平坦度规。Weyl 张量的 $(1,3)$ 型在共形变换下不变，而 Minkowski 度规的 Weyl 张量为零，故 $C^{\rho}{}_{\sigma\mu\nu}\equiv0$。$\quad\square$
 
-**推论**：局部洛伦兹变换（即恒速群 $G_{K(p)}$ 的全部内容）**不携带任何几何信息**。恒速群只固定光锥的形状，不固定尺度，也不固定潮汐效应。若标架只由 $G_{K(p)}$ 生成，得到的必然是 @sec-invariant-speed-dynamics 章那种 Weyl$\equiv0$ 的共形平坦几何。
+**推论** 局部洛伦兹变换，即 $G_{K(p)}$ 的全部内容，不携带任何几何信息；共形因子只给出尺度；潮汐效应由 Weyl 张量刻画。标架若只取这一形式，得到的必然是 @sec-invariant-speed-dynamics 章那种 Weyl$\equiv0$ 的共形平坦几何。
 
-**出路**：标架必须含**不在 $SO(1,3)$ 内**的部分——即剪切（各向异性伸缩）与拖曳（时空混合）。
+因此标架须含 $SO(1,3)$ 以外的部分，即剪切（各向异性伸缩）与拖曳（时空混合）。
 
 ## 完备性的自由度计数 {#sec-isg2-dof}
 
-要容纳真空外解，标架须补上剪切与拖曳；本节用 ADM 分解数出还缺多少自由度，并给出完备几何条件。
+要容纳真空外解，标架须补上剪切与拖曳。缺多少自由度，可用 ADM 分解数出。
 
 ### ADM 分解
 
@@ -54,48 +52,48 @@ $$
 -h_{ij}\bigl(\mathrm{d}x^{i}+\beta^{i}\mathrm{d}t\bigr)\bigl(\mathrm{d}x^{j}+\beta^{j}\mathrm{d}t\bigr).
 $$ {#eq-isg2-adm}
 
-其中 $K$ 为 lapse、$\beta^{i}$ 为 shift、$h_{ij}$ 为空间度规。
+其中 $K$ 为 lapse，$\beta^{i}$ 为拖曳，$h_{ij}$ 为空间度规。
 
-**$K$ 的物理角色**：$\beta^{i}=0$、$h_{ij}=\delta_{ij}$ 时，@eq-isg2-adm 化为 $K^{2}\mathrm{d}t^{2}-\lvert\mathrm{d}\mathbf{x}\rvert^{2}$，零锥为 $\lvert\mathrm{d}\mathbf{x}/\mathrm{d}t\rvert=K$。故在这一族里 $K$ 就是局部光速上限，即恒速场。
+当 $\beta^{i}=0$、$h_{ij}=\delta_{ij}$ 时，@eq-isg2-adm 化为 $K^{2}\mathrm{d}t^{2}-\lvert\mathrm{d}\mathbf{x}\rvert^{2}$，光锥为 $\lvert\mathrm{d}\mathbf{x}/\mathrm{d}t\rvert=K$。故在这一族里 $K$ 就是局部光速上限，即恒速场。
 
-一般情形下三个“光速”不是同一个量，分三行说明：
+一般情形下有三个不同的“光速”，须加以区分。
 
-- **lapse**：沿 $x^{i}=$ 常数的曲线线元为 $\mathrm{d}s=K\,\mathrm{d}t$（洛伦兹口径下即静止钟的读数增量）。这是 $K$ 在任何分解里的身份，也是本书称它为恒速场的由来。
-- **坐标光速**：沿 $x^{i}$ 方向为 $K/\sqrt{h_{ii}}$，不是 $K$。本章的球对称族取 $A=1/F$（@eq-isg2-family），径向坐标光速因而是 $K^{2}$ 而非 $K$。
+- **lapse**：沿 $x^{i}=$ 常数的曲线有 $\mathrm{d}s=K\,\mathrm{d}t$，即静止钟的读数增量。这是 $K$ 在任何分解里的身份，也是本书称它为恒速场的由来。
+- **坐标光速**：沿 $x^{i}$ 方向为 $K/\sqrt{h_{ii}}$，不是 $K$。本章的 Schwarzschild 情形取 $A=1/F$（@eq-isg2-family），径向坐标光速因而是 $K^{2}$ 而非 $K$。
 - **局域光速**：用本地尺与本地钟测得，恒为 $1$，与 $K$ 取什么值无关。
 
-后文凡三者并列处，按这三行区分；本章的静止限与事件视界两节都以 $K=0$ 收口，结论不依赖用哪一行说话。
+后文三种含义并用，各处注明所指。
 
 ### 自由度
 
 | 场 | 分量数 | 角色 |
 |---|---|---|
 | $K$ | $1$ | lapse，即恒速场（$h=\delta$、$\beta=0$ 时等于坐标光速） |
-| $\beta^{i}$ | $3$ | 时空拖曳 $\Longrightarrow$ 产生非对角项 $g_{0i}$ |
+| $\beta^{i}$ | $3$ | 拖曳，给出非对角项 $g_{0i}$ |
 | $h_{ij}$（对称） | $6$ | 空间度规，含各向异性剪切 |
 | **合计** | **$10$** | $=$ 一般 $g_{\mu\nu}$ 的分量数 |
 
-**$1+3+6=10$ 说明这个分解是完备的、不带任何限制。** @sec-invariant-speed-dynamics 章只取了 $K$（$1$ 个），把 $\beta^{i}$ 与 $h_{ij}$ 钉死，所以残缺。
+十个量与 $g_{\mu\nu}$ 的分量数相同，所以这一分解完备而不附加任何限制。@sec-invariant-speed-dynamics 章只取了 $K$ 一个量，把 $\beta^{i}$ 与 $h_{ij}$ 取定，自由度因此不足。
 
 这个分解是向洛伦兹一侧的完备化。$K=\infty$ 一端另有一条完备化路线，即补时间一形式、空间标架、boost 联络与质量规范场，得到 Newton–Cartan 几何。两条路线补的场不同、得到的几何不同，互不替代；见 @sec-invariant-speed-group 章 @sec-isg-newton-cartan。
 
 ### 完备几何条件
 
-从恒速群丛走到完整的广义相对论，需要且只需要补齐以下五项，其中前三项是几何，后两项是额外输入：
+从恒速群丛走到广义相对论，须补齐五项。
 
-1. $K(x)$——lapse，即恒速场（$h_{ij}=\delta_{ij}$ 时等于坐标光速；**唯一由恒速群给出**的量）；
-2. $\beta^{i}(x)$——拖曳，产生 $g_{0i}\neq0$；
-3. $h_{ij}(x)$——空间度规，含剪切；
-4. 联络——由 $g_{\mu\nu}$ 经 $\nabla g=0$、无挠两个条件唯一确定（Levi-Civita）；
-5. 场方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$——**不由 $K$ 给出**，是独立输入。
+1. $K(x)$，lapse，即恒速场，它是唯一由恒速群给出的量；
+2. $\beta^{i}(x)$，拖曳，给出 $g_{0i}\neq0$；
+3. $h_{ij}(x)$，空间度规，含剪切；
+4. 联络，由 $g_{\mu\nu}$ 经 $\nabla g=0$ 与无挠两个条件唯一确定，即 Levi-Civita 联络；
+5. 场方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$，不由 $K$ 给出，是独立输入。
 
 ## 度规 {#sec-isg2-metric}
 
-本节写出带剪切与拖曳的度规：先登记计算族，再列全部非零分量与逆度规。
+以下写出带剪切与拖曳的度规。
 
 ### 本章的计算族
 
-取静态、轴对称、含拖曳与剪切的族（$F$、$A$、$\Omega$ 为 $r$ 的函数）：
+取稳态、轴对称、含拖曳与剪切的族（$F$、$A$、$\Omega$ 为 $r$ 的函数）：
 
 $$
 \mathrm{d}s^{2}=F\,\mathrm{d}t^{2}-A\,\mathrm{d}r^{2}-r^{2}\mathrm{d}\theta^{2}
@@ -109,7 +107,7 @@ K^{2}=F,\qquad h_{ij}=\mathrm{diag}\bigl(A,\ r^{2},\ r^{2}\sin^{2}\theta\bigr),\
 \beta^{i}=(0,\ 0,\ \Omega).
 $$
 
-**这个族包含 Schwarzschild 解**（$\Omega=0$、$F=1-2M/r$、$A=F^{-1}$），见 @sec-isg2-schwarzschild。
+取 $\Omega=0$、$F=1-2M/r$、$A=F^{-1}$，这个族给出 Schwarzschild 解，见 @sec-isg2-schwarzschild。
 
 ### 含非对角项的全部非零分量
 
@@ -122,7 +120,7 @@ $$
 g_{11}=-A,\qquad g_{22}=-r^{2},\qquad g_{33}=-r^{2}s^{2}.
 $$ {#eq-isg2-gij}
 
-**$g_{03}=-r^{2}s^{2}\Omega\neq0$ 即时空拖曳项（非对角项）。** 只要 $\Omega\neq0$，$g_{0i}$ 就不为零。
+$g_{03}$ 是拖曳给出的非对角项，$\Omega\neq0$ 时不为零。
 
 ### 逆度规与行列式
 
@@ -141,47 +139,35 @@ $$ {#eq-isg2-det}
 
 ## $K$ 为常数时回到全局恒速变换 {#sec-isg2-degenerate}
 
-$K$ 为常数时，新度规应给出与 @sec-invariant-speed-dynamics 章一致的全局恒速变换；本节做这一检验，并补一个反向自检。
+$K$ 为常数时，度规应为 Minkowski 度规以常数重新标度时间，其对称群即全局的恒速群。
 
-### 检验
+### 常数 $K$ 的情形
 
-取
-
-$$
-K=\text{常数},\qquad \beta^{i}=0\ (\Omega=0),\qquad h_{ij}=\mathrm{diag}(1,r^{2},r^{2}s^{2})\ (A=1),
-$$
-
-即 $F=K^{2}$、$A=1$、$\Omega=0$。代入 @eq-isg2-family：
+取 $F=K^{2}$、$A=1$、$\Omega=0$，其中 $K$ 为常数，即 $\beta^{i}=0$，$h_{ij}$ 为球坐标下的欧氏度规。代入 @eq-isg2-family 得：
 
 $$
 \mathrm{d}s^{2}=K^{2}\mathrm{d}t^{2}-\mathrm{d}r^{2}-r^{2}\mathrm{d}\theta^{2}-r^{2}s^{2}\mathrm{d}\phi^{2}.
 $$
 
-这是 Minkowski 度规，其空间部分为球坐标下的欧氏度规。
+这是 Minkowski 度规，只是 $t$ 以 $1/K$ 为单位重新标度。
 
-**三条一致性检验同时通过**：
+这一度规满足三点。
 
-1. **不变量吻合**：其二次型为 $K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，正是恒速群 $G_{K}$ 的不变量 $Q_K$；
-2. **曲率为零**：度规分量为常数或纯坐标因子，全部 Christoffel 符号中除球坐标带来的项外均为零，Riemann 张量为零 $\Longrightarrow$ $R_{\mu\nu}=0$、$R=0$、$C_{\mu\nu\rho\sigma}=0$；
-3. **对称群吻合**：保持 $Q_K$ 的线性变换群正是恒速群 $G_K$，即 $K$ 有限时的洛伦兹变换、$K=\infty$ 时的伽利略变换。
+1. 不变量为 $K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，正是恒速群 $G_{K}$ 的不变量 $Q_K$；
+2. 它由 Minkowski 度规经线性变换 $t\mapsto Kt$ 并换用球坐标得到，Riemann 张量为零，$R_{\mu\nu}$、$R$ 与 Weyl 张量随之均为零；
+3. 保持 $Q_K$ 的线性变换群正是恒速群 $G_{K}$。
 
-**因此链条的前两环成立**：恒速场 $K$ 为常数 $\Longrightarrow$ 几何平坦 $\Longrightarrow$ 对称群成为全局的恒速群（$K=c$ 即洛伦兹变换）。
+因此 $K$ 为常数时几何平坦，其对称群是全局的恒速群。
 
-### 一个反向的自检
+### 旋转坐标
 
-取 $F=1$、$A=1$、$\Omega=\omega$（非零常数）。此时 @eq-isg2-family 为
+取 $F=1$、$A=1$、$\Omega=\omega$，$\omega$ 为非零常数。此时 @eq-isg2-family 为
 
 $$
 \mathrm{d}s^{2}=\mathrm{d}t^{2}-\mathrm{d}r^{2}-r^{2}\mathrm{d}\theta^{2}-r^{2}s^{2}(\mathrm{d}\phi+\omega\mathrm{d}t)^{2}.
 $$
 
-这恰是 Minkowski 度规在旋转坐标 $\phi'=\phi+\omega t$ 下的形式，故**应当平坦**。代入 $F=A=1$、$\Omega'=\Omega''=0$，全部 Weyl 分量归零，特别地
-
-$$
-C_{0101}\bigr|_{F=A=1,\ \Omega=\text{const}}=0.
-$$
-
-坐标变换按张量法则作用，平坦度规的 Weyl 张量在旋转坐标下仍处处为零；上式即其在 $C_{0101}$ 上的取值。
+这恰是 Minkowski 度规在旋转坐标 $\phi'=\phi+\omega t$ 下的形式，度规平坦，Weyl 张量处处为零，@eq-isg2-C0101—@eq-isg2-C2323 各式在 $F=A=1$、$\Omega$ 为常数时因此必为零。以 $C_{0101}$ 为例，此时含 $F'$、$F''$、$A'$、$\Omega'$、$\Omega''$ 的项全部消失，余下的 $-8AF^{3}+8A^{2}F^{3}$ 与 $-4s^{2}r^{2}AF^{2}\Omega^{2}+4s^{2}r^{2}A^{2}F^{2}\Omega^{2}$ 两组各自为零。
 
 ## Christoffel 符号的全部非零分量 {#sec-isg2-christoffel}
 
@@ -192,7 +178,7 @@ $$
 \bigl(\partial_\mu g_{\nu\sigma}+\partial_\nu g_{\mu\sigma}-\partial_\sigma g_{\mu\nu}\bigr).
 $$
 
-逐项代入 @eq-isg2-g00—@eq-isg2-ginv，得 $15$ 个非零分量（对 $\mu\nu$ 对称，此处每个只列一次）：
+逐项代入 @eq-isg2-g00—@eq-isg2-ginv，得 $15$ 个非零分量：
 
 $$
 \Gamma^{0}{}_{01}=\frac{F'-r^{2}s^{2}\Omega\,\Omega'}{2F},
@@ -233,7 +219,7 @@ $$
 \Gamma^{3}{}_{23}=\cot\theta.
 $$ {#eq-isg2-gamma}
 
-（另有对称项 $\Gamma^{0}{}_{10}=\Gamma^{0}{}_{01}$、$\Gamma^{1}{}_{30}=\Gamma^{1}{}_{03}$、$\Gamma^{2}{}_{21}=\Gamma^{2}{}_{12}$、$\Gamma^{3}{}_{10}=\Gamma^{3}{}_{01}$、$\Gamma^{3}{}_{31}=\Gamma^{3}{}_{13}$、$\Gamma^{3}{}_{32}=\Gamma^{3}{}_{23}$，共 $15$ 个独立非零分量。）
+各分量对下标 $\mu\nu$ 对称，对称项不另列；除上述 $15$ 个外，其余分量均为零。
 
 ## Ricci 张量的全部非零分量 {#sec-isg2-ricci}
 
@@ -252,7 +238,7 @@ R_{00}=&\ \frac{1}{4rA^{2}F}\Bigl[
 r\bigl(2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'\bigr)F\,A'\Bigr.\\[3pt]
 &+r\bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega\,F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\bigr)A\\[3pt]
 &+2r\bigl(-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}+F''\bigr)AF\\[3pt]
-&\Bigl.+4rA^{2}F\,s^{2}\Omega^{2}\Bigr]+\frac{F'}{rA},
+&+4rA^{2}F\,s^{2}\Omega^{2}\Bigr]+\frac{F'}{rA},
 \end{aligned}
 $$ {#eq-isg2-R00}
 
@@ -298,7 +284,7 @@ $$
 +\frac{2}{r^{2}A}}.
 $$ {#eq-isg2-Rscalar}
 
-**注意**：$\Omega$ 只通过 $\Omega'^{2}$ 进入 $R$，其本身与二阶导数不出现，这与拖曳是“类磁”效应一致。
+$\Omega$ 只通过 $\Omega'^{2}$ 进入 $R$，其本身与二阶导数不出现，这与拖曳的“类磁”性质一致。
 
 ## Einstein 张量的全部非零分量 {#sec-isg2-einstein}
 
@@ -306,7 +292,7 @@ $$
 G_{\mu\nu}=R_{\mu\nu}-\frac{1}{2}R\,g_{\mu\nu}.
 $$
 
-**$G_{00}$（完整表达式，含 $K$ 的梯度与拖曳）：**
+$G_{00}$ 的表达式同时含 $K$ 的梯度与拖曳：
 
 $$
 \begin{aligned}
@@ -316,20 +302,20 @@ G_{00}=\frac{1}{4r^{2}A^{2}F^{2}}\Bigl[
 &+2r^{3}\bigl(r\Omega'-\Omega\bigr)F^{2}\Omega\,s^{2}A'\\[3pt]
 &-r^{3}\bigl(4r\Omega\Omega''+r\Omega'^{2}+16\Omega\Omega'\bigr)AF^{2}s^{2}\\[3pt]
 &+r^{3}\bigl(-3r^{3}\Omega s^{2}\Omega'^{2}+2r\Omega F''+2rF'\Omega'+2\Omega F'\bigr)AF\,\Omega\,s^{2}\\[3pt]
-&\Bigl.+4rF^{3}A'+4A^{2}F^{3}-4AF^{3}\Bigr].
+&+4rF^{3}A'+4A^{2}F^{3}-4AF^{3}\Bigr].
 \end{aligned}
 $$ {#eq-isg2-G00}
 
-用 $K$ 写出（$F=K^{2}$、$F'=2KK'$、$F''=2K'^{2}+2KK''$）即得 $G_{00}$ 与恒速场梯度的显式关系。**这是非零的函数**：例如 @eq-isg2-G00 中 $-4AF^{3}+4A^{2}F^{3}=4AF^{3}(A-1)$ 一项，只要 $A\neq1$（存在径向剪切）就非零。
+以 $F=K^{2}$、$F'=2KK'$、$F''=2K'^{2}+2KK''$ 代入，即得 $G_{00}$ 与恒速场梯度的显式关系。$G_{00}$ 一般不为零，例如 @eq-isg2-G00 中 $-4AF^{3}+4A^{2}F^{3}=4AF^{3}(A-1)$ 一项，只要 $A\neq1$，即存在径向剪切，就不为零。
 
-**其余非零分量：**
+其余非零分量为
 
 $$
 \begin{aligned}
 G_{03}=\frac{r\,s^{2}}{4A^{2}F^{2}}\Bigl[
 &-3r^{3}AF s^{2}\Omega\,\Omega'^{2}-2rAF^{2}\Omega''+2rAF\Omega F''+rAF\,F'\Omega'\Bigr.\\[3pt]
 &-rA\Omega F'^{2}+rF^{2}A'\Omega'-rF\Omega A'F'\\[3pt]
-&\Bigl.-8AF^{2}\Omega'+2AF\Omega F'-2F^{2}\Omega A'\Bigr],
+&-8AF^{2}\Omega'+2AF\Omega F'-2F^{2}\Omega A'\Bigr],
 \end{aligned}
 $$ {#eq-isg2-G03}
 
@@ -349,11 +335,11 @@ G_{33}=\frac{r\,s^{2}}{4A^{2}F^{2}}\Bigl[
 \Bigr].
 $$ {#eq-isg2-G33}
 
-**能量密度（物质侧读法）**：外加 Einstein 方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$、并把 $T_{00}$ 读作能量密度时，$T_{00}=G_{00}/\kappa$，@eq-isg2-G00 给出它的完整表达式；不加这一假设时，@eq-isg2-G00 只是 Einstein 张量 $00$ 分量的几何表达式。
+若外加 Einstein 方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度，则 $T_{00}=G_{00}/\kappa$，@eq-isg2-G00 给出它的完整表达式。不加这一假设时，@eq-isg2-G00 只是 Einstein 张量 $00$ 分量的几何表达式。
 
 ## Weyl 张量非零的证明 {#sec-isg2-weyl}
 
-新自由度使 Weyl 张量不再恒为零。本节先给定义与一般分量，再做 Schwarzschild 特化下的证明。
+补上剪切与拖曳之后，Weyl 张量不再恒为零。
 
 ### Weyl 张量的定义
 
@@ -365,7 +351,7 @@ $$
 
 ### 含拖曳的一般族分量
 
-代入 @eq-isg2-gamma 与 Ricci 分量，独立非零分量共 $12$ 个；其余分量由指标对称性与第一比安基恒等式给出：
+代入 @eq-isg2-gamma 与 Ricci 分量，独立非零分量共 $12$ 个，其余分量由指标对称性与第一比安基恒等式给出。
 
 $$
 \begin{aligned}
@@ -460,16 +446,16 @@ C_{2323}=\frac{1}{12 A^{2} F^{2}}\Bigl[- s^{2} r^{4} A {F'}^{2} - 4 s^{2} r^{2} 
 \end{aligned}
 $$ {#eq-isg2-C2323}
 
-**这些分量一般非零。** 例如取 $A=1$、$\Omega=0$、$F$ 非常数，由 @eq-isg2-C0303：
+这些分量一般不为零。例如取 $A=1$、$\Omega=0$，由 @eq-isg2-C0303 得
 
 $$
-C_{0303}=\frac{1}{24F}\Bigl[2r^{2}FF''-r^{2}F'^{2}-2rFF'\Bigr]
-=\frac{r}{24F}\Bigl(2rFF''-rF'^{2}-2FF'\Bigr).
+C_{0303}=\frac{s^{2}}{24F}\Bigl[2r^{2}FF''-r^{2}F'^{2}-2rFF'\Bigr]
+=\frac{rs^{2}}{24F}\Bigl(2rFF''-rF'^{2}-2FF'\Bigr).
 $$
 
 只要 $F$ 非常数，此式一般不为零。
 
-### Schwarzschild 特化的严格证明 {#sec-isg2-schwarzschild}
+### Schwarzschild 解的 Weyl 张量 {#sec-isg2-schwarzschild}
 
 取
 
@@ -485,13 +471,13 @@ K(r)=\sqrt{1-\frac{2M}{r}},\qquad
 -\Bigl(1-\frac{2M}{r}\Bigr)^{-1}\mathrm{d}r^{2}-r^{2}\mathrm{d}\Omega^{2}.
 $$
 
-由 $R_{\mu\nu}=0$ 缩并得 $R=g^{\mu\nu}R_{\mu\nu}=0$，代入定义又有 $G_{\mu\nu}=R_{\mu\nu}-\tfrac12 g_{\mu\nu}R=0$。这是**真空解**，Einstein 方程 $G_{\mu\nu}=0$ 成立（$T_{\mu\nu}=0$）；所用曲率约定见书末“符号与约定”附录，闭式的一般推导链见 @sec-invariant-speed-dynamics 章 @sec-isd-structure 节。
+$F$ 的形式由真空方程定出，见 @sec-isg2-derive。对这一度规 $R_{\mu\nu}=0$，缩并得 $R=g^{\mu\nu}R_{\mu\nu}=0$，于是 $G_{\mu\nu}=R_{\mu\nu}-\tfrac12 g_{\mu\nu}R=0$，真空 Einstein 方程成立。曲率约定见“符号与约定”，一般闭式的推导见 @sec-invariant-speed-dynamics 章 @sec-isd-structure。
 
 ```{=latex}
 \newpage
 ```
 
-**Weyl 分量的显式值：**
+代入 @eq-isg2-C0101—@eq-isg2-C2323，含 $\Omega$ 的分量为零，其余六个分量的值为
 
 $$
 C_{0101}=\frac{2M}{r^{3}},\qquad
@@ -505,13 +491,13 @@ C_{1313}=\frac{M\,s^{2}}{r-2M},\qquad
 C_{2323}=-2Mr\,s^{2}.
 $$ {#eq-isg2-Csch2}
 
-**Weyl 不变量：**
+Weyl 不变量为
 
 $$
 \boxed{C_{abcd}C^{abcd}=\frac{48M^{2}}{r^{6}}\neq0}.
 $$ {#eq-isg2-I}
 
-**结论**：本框架的 Weyl 张量严格非零，故能容纳潮汐力与真实的黑洞真空解。这与 @sec-invariant-speed-dynamics 章（Weyl$\equiv0$）形成对照——差别**只在于**是否释放 $\beta^{i}$ 与 $h_{ij}$。
+补全后的族有非零的 Weyl 张量，潮汐效应与黑洞的真空解因此得以容纳。@sec-invariant-speed-dynamics 章的几何 Weyl$\equiv0$，差别只在于是否放开 $\beta^{i}$ 与 $h_{ij}$。
 
 @fig-isg2-horizon 给出 $K(r)$、$g_{00}$ 与视界位置。
 
@@ -519,7 +505,7 @@ $$ {#eq-isg2-I}
 
 ## 黑洞视界的条件 {#sec-isg2-horizon}
 
-视界条件涉及两个不同的曲面；本节说明二者在 Schwarzschild 情形重合，从 $K$ 直接导出 Schwarzschild，并登记视界处的梯度。
+视界条件涉及两个不同的曲面，二者在 Schwarzschild 情形重合。
 
 ### 两个不同的曲面
 
@@ -537,9 +523,9 @@ $$
 g_{00}=0\quad\Longleftrightarrow\quad K^{2}=\lvert\beta\rvert^{2}_{h}\quad\Longleftrightarrow\quad \boxed{\lvert\beta\rvert_{h}=K},
 $$ {#eq-isg2-staticlimit}
 
-即：**拖曳速度在空间度规下的模长等于局部光速时，出现静止限。** 这是一条只用 $K$ 与 $\beta$ 表述的判据。
+即拖曳在空间度规下的模长等于 $K$ 时出现静止限，这条判据只用 $K$ 与 $\beta$ 表述。
 
-**(b) 事件视界（Killing 视界）**：对静态情形，事件视界位于 $g^{rr}=0$，由 @eq-isg2-ginv 即
+**(b) 事件视界**：对稳态轴对称情形，事件视界位于 $g^{rr}=0$，由 @eq-isg2-ginv 即
 
 $$
 g^{rr}=-\frac{1}{A}=0\quad\Longleftrightarrow\quad \boxed{A^{-1}=0}.
@@ -547,13 +533,13 @@ $$ {#eq-isg2-eventhorizon}
 
 ### Schwarzschild 情形下两者重合
 
-$\Omega=0$ 时 $\lvert\beta\rvert_{h}=0$，由 @eq-isg2-staticlimit 得 $K=0$；而 @eq-isg2-eventhorizon 给出 $A^{-1}=F=K^{2}=0$，同样得
+取 $A=1/F$。$\Omega=0$ 时 $\lvert\beta\rvert_{h}=0$，由 @eq-isg2-staticlimit 得 $K=0$；@eq-isg2-eventhorizon 给出 $A^{-1}=F=K^{2}=0$，同样得
 
 $$
 K=0.
 $$
 
-**两条判据在 $\Omega=0$ 时给出同一个曲面。** 由 $K^{2}=1-\dfrac{2M}{r}$：
+两条判据在 $\Omega=0$ 时给出同一个曲面。由 $K^{2}=1-\dfrac{2M}{r}$：
 
 $$
 K(r_s)=0\quad\Longrightarrow\quad 1-\frac{2M}{r_s}=0\quad\Longrightarrow\quad r_s=2M.
@@ -565,17 +551,11 @@ $$
 \boxed{r_s=\frac{2GM}{c^{2}},\qquad K(r)=\sqrt{1-\frac{2GM}{c^{2}r}}}.
 $$ {#eq-isg2-rs}
 
-**这就是史瓦西半径，由恒速场 $K$ 的零点给出。**
+这就是史瓦西半径，由恒速场 $K$ 的零点给出。
 
-### 从 $K$ 直接导出 Schwarzschild
+### 真空方程定出 Schwarzschild 解 {#sec-isg2-derive}
 
-真空条件 + $A=1/F$（静态球对称真空解取这一形式）$\Longrightarrow$ 由 @eq-isg2-R22：
-
-$$
-R_{22}=-\frac{rF'}{2AF}+\frac{rA'}{2A^{2}}+1-\frac{1}{A}.
-$$
-
-代入 $A=1/F$，$A'=-F'/F^{2}$：
+静态球对称情形取 $\Omega=0$，$F$ 与 $A$ 待定。以 $A$ 乘 @eq-isg2-R00、$F$ 乘 @eq-isg2-R11，相加得 $\dfrac{(AF)'}{rA}$，真空要求 $AF$ 为常数；无穷远处取 Minkowski 边界条件 $F\to1$、$A\to1$，常数为 $1$，即 $A=1/F$。再由 @eq-isg2-R22，代入 $A'=-F'/F^{2}$：
 
 $$
 R_{22}=-\frac{rF'}{2}+\frac{r}{2}\cdot\frac{-F'/F^{2}}{1/F^{2}}+1-F
@@ -594,13 +574,13 @@ $$
 rF=r+C\quad\Longrightarrow\quad F=1+\frac{C}{r}.
 $$
 
-积分常数记作 $C=-2M$（$r\to\infty$ 时 $F\to1$，与 $C$ 无关，即渐近处 $K\to1$）：
+积分常数记作 $C=-2M$；$r\to\infty$ 时 $F\to1$，与 $C$ 无关，即渐近处 $K\to1$：
 
 $$
 \boxed{F=K^{2}=1-\frac{2M}{r}}.
 $$ {#eq-isg2-derive}
 
-**链条闭合**：真空方程（取 $A=1/F$）$\Longrightarrow$ $K^{2}=1-\frac{2M}{r}$ $\Longrightarrow$ 视界 $K=0$ $\Longrightarrow$ $r_s=2M$。
+真空方程给出 $K^{2}=1-\frac{2M}{r}$，视界由 $K=0$ 定出，即 $r_s=2M$。
 
 ### 视界处的梯度
 
@@ -608,11 +588,11 @@ $$
 \frac{\mathrm{d}K}{\mathrm{d}r}=\frac{M}{r^{2}\sqrt{1-\dfrac{2M}{r}}}.
 $$
 
-在 $r\to r_s=2M$ 处 $K\to0$ 而 $\mathrm{d}K/\mathrm{d}r\to\infty$：**视界处恒速场的梯度发散，$\nabla K\neq0$ 且无界。**
+在 $r\to r_s=2M$ 处 $K\to0$ 而 $\mathrm{d}K/\mathrm{d}r\to\infty$，视界处恒速场的梯度无界。
 
 ## 量子力学在此背景下不适用 {#sec-isg2-qm}
 
-**声明**：本节是**否定性**的结论，不是兼容方案。在强引力背景下不求解薛定谔方程。
+本节的结论是否定性的，不是兼容方案。
 
 由上一节，黑洞解满足
 
@@ -620,23 +600,23 @@ $$
 \nabla K\neq0,\qquad \text{且在 } r\to r_s \text{ 处 } \lvert\nabla K\rvert\to\infty,
 $$
 
-而 @sec-wave-mechanics 章已严格证明：当 $\nabla K\neq0$ 时，从变系数 Klein–Gordon 方程抽出快变相位 $\theta=-mK^{2}t/\hbar$ 后，@eq-isd-nr-field 的末项
+而 @sec-wave-mechanics 章已证明，当 $\nabla K\neq0$ 时，从变系数 Klein–Gordon 方程抽出快变相位 $\theta=-mK^{2}t/\hbar$ 后，@eq-isd-nr-field 的末项
 
 $$
 \frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lvert\nabla K\rvert^{2}\varphi.
 $$
 
-在 $K=K_0f$、$K_0\to\infty$ 的极限程序下按 $K_0^{4}$ 增长而**发散**，该程序不收敛。
+在 $K=K_0f$、$K_0\to\infty$ 的极限程序下按 $K_0^{4}$ 增长，该程序不收敛。
 
-**合起来**：
+两种情形对比如下。
 
 | 条件 | 结论 |
 |---|---|
 | $\nabla K=0$ | 非相对论极限存在，薛定谔方程严格成立；$K\to\infty$ 时可取 Bargmann 表示 |
-| $\nabla K\neq0$ | 所用极限程序下非相对论极限**不收敛**，薛定谔方程不由该程序得到 |
+| $\nabla K\neq0$ | 所用极限程序下非相对论极限不收敛，薛定谔方程不由该程序得到 |
 | $r\to r_s$（黑洞视界） | $\lvert\nabla K\rvert\to\infty$，上述发散在该处无界 |
 
-**因此**：在黑洞或任何 $K$ 不均匀的引力背景下，量子力学——此处专指本书所推导的、作为非相对论极限产物的那套结构——不能由本框架的构造直接适用。这一结论的范围是限定的。它否定的是“把这套薛定谔结构搬到 $\nabla K\neq0$ 上”，不是一般意义上的“量子理论处理引力”。弯曲时空上的量子场论不以非相对论极限为前提，本结论不触及它。
+因此在黑洞或任何 $K$ 不均匀的引力背景下，作为非相对论极限产物的那套量子力学结构，不能由本框架的构造直接得到。这一结论的范围是限定的，它否定的是把这套薛定谔结构搬到 $\nabla K\neq0$ 的背景上，不是一般意义上的用量子理论处理引力。弯曲时空上的量子场论不以非相对论极限为前提，本结论不触及它。
 
 在这个范围内，它不是需要修补的困难，而是两个相态的分界：$K$ 均匀且取 $\infty$ 的一端是量子力学的相，$K$ 不均匀的一端是引力的相，二者由不同的参数区域刻画；本框架不在同一个非均匀背景上把二者耦合。这条边界覆盖哪些陈述、不覆盖哪些陈述，见 @sec-qp-scope-limit 的三层区分。
 
@@ -648,7 +628,7 @@ $$
 | 完备分解 $K+\beta^{i}+h_{ij}$ 有 $1+3+6=10$ 个自由度 | @sec-isg2-dof |
 | 非对角项 $g_{03}=-r^{2}s^{2}\Omega$ 来自拖曳 | @eq-isg2-g00 |
 | $K$ 常数、$\beta=0$、$h$ 平坦 $\Longrightarrow$ Minkowski $\Longrightarrow$ 全局恒速群 | @sec-isg2-degenerate |
-| 旋转坐标自检（$F=A=1$、$\Omega$ 常数）$\Longrightarrow$ Weyl$=0$ | @sec-isg2-degenerate |
+| 旋转坐标（$F=A=1$、$\Omega$ 常数）下 Weyl 张量为零 | @sec-isg2-degenerate |
 | Christoffel $15$ 个非零分量 | @eq-isg2-gamma |
 | Ricci $5$ 个非零分量、Ricci 标量 | @eq-isg2-R00—@eq-isg2-Rscalar |
 | Einstein $5$ 个非零分量，含完整的 $G_{00}$ | @eq-isg2-G00—@eq-isg2-G33 |
@@ -660,5 +640,5 @@ $$
 
 : 本章各命题及其依据 {#tbl-isg2-conclusion}
 
-恒速场 $K$ 本身只给出 $1$ 个自由度，只能得到 Weyl$\equiv0$ 的共形几何；把标架完备化（补上拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，$1+3+6=10$）后，Weyl 张量严格非零（Schwarzschild 处 $C_{abcd}C^{abcd}=48M^{2}/r^{6}$），并且真空方程直接给出 $K^{2}=1-\frac{2M}{r}$、视界由 $K=0$ 定出为 $r_s=2M$；在同一背景下 $\nabla K\neq0$，本章由非相对论极限导出的那套薛定谔结构不能由同一极限程序得到。本章是同一底座上两条派生路线中引力路线的那一端，量子路线见 @sec-quantum-phase 章。
+恒速场 $K$ 本身只给出 $1$ 个自由度，只能得到 Weyl$\equiv0$ 的共形几何；把标架完备化（补上拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，$1+3+6=10$）后，Weyl 张量非零（Schwarzschild 处 $C_{abcd}C^{abcd}=48M^{2}/r^{6}$），并且真空方程直接给出 $K^{2}=1-\frac{2M}{r}$、视界由 $K=0$ 定出为 $r_s=2M$；在同一背景下 $\nabla K\neq0$，本章由非相对论极限导出的那套薛定谔结构不能由同一极限程序得到。本章是同一底座上两条派生路线中引力路线的那一端，量子路线见 @sec-quantum-phase 章。
 
