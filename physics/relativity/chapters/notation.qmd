@@ -31,13 +31,13 @@
 
 | 符号 | 含义 | 主要出处 |
 |------|------|------|
-| $K$ | **恒速场**，恒速群的参数；$K=c$ 为洛伦兹支，$K=\infty$ 为伽利略支，$K=0$ 为卡罗尔极限 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
+| $K$ | **恒速场**，恒速群的参数；$K=c$ 为洛伦兹支，$K\to\infty$ 的极限为伽利略支，$K\to0$ 为卡罗尔极限 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
 | $G_{K}$ | 恒速群（参数 $K$ 的李群族） | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
 | $c$ | $K$ 取有限值时的记号；$c$ **不是**独立于 $K$ 的常数，$K=c$ 只是这一支的写法 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $u$ | 坐标变换（推动）的变换速度参数 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $v$ | 两系相对速度，或源相对介质的速度（按章在首次使用时说明） | @sec-transform-derivation 章、@sec-two-source-field 章 |
 | $w$ | 合成速度；@sec-twins-comparison 章 $w=\dfrac{2v}{1+v^{2}/c^{2}}$ | @sec-twins-comparison 章 |
-| $\gamma_{u}$ | 变换因子，$\bigl(1-u^{2}/K^{2}\bigr)^{-1/2}$；$K=c$ 时为通常的 $\gamma$，$K=\infty$ 时恒等于 $1$ | @sec-transform-derivation 章、@sec-twins-comparison 章 |
+| $\gamma_{u}$ | 变换因子，$\bigl(1-u^{2}/K^{2}\bigr)^{-1/2}$；$K=c$ 时为通常的 $\gamma$，$K\to\infty$ 的极限下恒等于 $1$ | @sec-transform-derivation 章、@sec-twins-comparison 章 |
 | $\gamma_{w}$ | @sec-twins-comparison 章中 $w$ 对应的因子 $=\dfrac{1+v^{2}/c^{2}}{1-v^{2}/c^{2}}$ | @sec-twins-comparison 章 |
 | $\beta^{i}$、$h_{ij}$ | ADM 分解中的拖曳与空间度规 | @sec-invariant-speed-geometry 章 |
 
@@ -47,9 +47,9 @@
 2. **ADM 分解中的时移函数** —— @sec-invariant-speed-geometry 章。该章明确取时移函数即恒速场，故与第 1 条是**同一对象**，不是符号冲突。
 3. **约束算子** —— @sec-clock-coupling 章曾用 $K:=A_{R}\otimes 1-1\otimes A_{C}$，与恒速场无关；现改用 $\mathscr{C}$，避免混淆。
 
-**定义域**：$K$ 的参数空间取 $(0,\infty]$；$K=0$（卡罗尔）与 $K=\infty$（伽利略）作为边界/极限点处理。@sec-invariant-speed-geometry 章史瓦西视界处 $K\to0$，按边界点理解，不作为 $K$ 的正则取值。
+**定义域与全书约定**：$K$ 的参数空间取 $(0,\infty)$，$K$ 不取 $\infty$ 为值。全书以 $K\to\infty$ 表示有限 $K$ 的群族在 $K\to\infty$ 时的极限结构，$\infty$ 只是极限方向的标记，不是参数值；凡写“$K\to\infty$ 一支”“$K\to\infty$ 的极限”“取 $K\to\infty$”，均指这一极限结构，伽利略变换即其变换律。$K\to0$（卡罗尔）须先重新参数化，同样只作为极限列出，不在参数区间内。@sec-invariant-speed-geometry 章史瓦西视界处 $K\to0$ 按此理解，不作为 $K$ 的正则取值。
 
-**量纲与规范身份**。主线写法中 $K$ 与速度同量纲（$[K]=LT^{-1}$），$c$ 是它的一个有限取值。$K(p)$ 是 $M$ 上的**标量函数**（标量场），不是标量密度，也不是度规或联络的分量；把常数 $K$ 升级为场 $K(p)$ 时，这三项不变。端点 $K=\infty$ 按 $1/K^{2}\to0$ 理解，见 @sec-ifg-units。
+**量纲与规范身份**。主线写法中 $K$ 与速度同量纲（$[K]=LT^{-1}$），$c$ 是它的一个有限取值。$K(p)$ 是 $M$ 上的**标量函数**（标量场），不是标量密度，也不是度规或联络的分量；把常数 $K$ 升级为场 $K(p)$ 时，这三项不变。$K\to\infty$ 即 $\lim_{K\to\infty}1/K^{2}=0$，见 @sec-ifg-units。
 
 ## 牛顿-嘉当一节的符号 {#sec-notation-nc}
 
@@ -68,7 +68,7 @@
 |------|------|------|
 | $\tau$ | 随身时钟的读数；只在 @sec-twins-comparison 章 @sec-tc-weak 的弱式输入 (P3a) 中出现，用于“相等与否”的比较。$\tau$ 与线长 $s$ 的相等是外加的一项输入（(P3b)），本书不采用 | @sec-twins-comparison 章 |
 | $s[\gamma]$、$s$、$\Delta s$ | 世界线长度（简称线长）；沿曲线对线元积分所得的量（定义见 @sec-twins-noninertial 章的输入 (M4)） | @sec-twins-noninertial 章—@sec-asymmetric-twins 章 |
-| $\mathrm{d}s^{2}$ | 线元；$K=c$ 时 $\mathrm{d}t^{2}-\mathrm{d}x^{2}/c^{2}$，$K=\infty$ 时取 $\mathrm{d}t^{2}$ | @sec-invariant-speed-group 章、@sec-twins-noninertial 章 |
+| $\mathrm{d}s^{2}$ | 线元；$K=c$ 时 $\mathrm{d}t^{2}-\mathrm{d}x^{2}/c^{2}$，$K\to\infty$ 的极限下取 $\mathrm{d}t^{2}$ | @sec-invariant-speed-group 章、@sec-twins-noninertial 章 |
 | $\iota$ | 镜像映射 $(t,x)\mapsto(t,-x)$ | @sec-twins-comparison 章 |
 | $R^{\mu}{}_{\nu\rho\sigma}$、$R_{\mu\nu}$、$R$ | 黎曼张量、里奇张量、里奇标量 | @sec-invariant-speed-dynamics 章—@sec-quantum-phase 章、@sec-clock-coupling 章 |
 | $G_{\mu\nu}$ | 爱因斯坦张量 $R_{\mu\nu}-\tfrac12 g_{\mu\nu}R$ | @sec-invariant-speed-dynamics 章、@sec-invariant-speed-geometry 章、@sec-flat-space-gravity 章 |

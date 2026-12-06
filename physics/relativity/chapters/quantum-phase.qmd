@@ -58,9 +58,9 @@ $$
 即伽利略变换。
 :::
 
-**证明**：$\sqrt{1-v^{2}/K^{2}}\to1$；$\dfrac{vx}{K^{2}}\to0$。故 $t'\to t$、$x'\to x-vt$。
+**证明**：$\lim_{K\to\infty}\sqrt{1-v^{2}/K^{2}}=1$，$\lim_{K\to\infty}\dfrac{vx}{K^{2}}=0$；故 $\lim_{K\to\infty}t'=t$、$\lim_{K\to\infty}x'=x-vt$。
 
-在向量场层面取 $K\to\infty$，推动生成元 $B=-\dfrac{x}{K^{2}}\partial_t-t\partial_x$ 趋于 $-t\partial_x$，且 $[B,P]$ 与 $\partial_t/K^{2}$ 同阶，$K\to\infty$ 时趋于零。$\quad\square$
+在向量场层面取 $K\to\infty$，推动生成元 $B=-\dfrac{x}{K^{2}}\partial_t-t\partial_x$ 满足 $\lim_{K\to\infty}B=-t\partial_x$，且 $[B,P]$ 与 $\partial_t/K^{2}$ 同阶，$\lim_{K\to\infty}[B,P]=0$。$\quad\square$
 
 ### 不变量个数从 $1$ 个到 $2$ 个
 
@@ -73,7 +73,7 @@ $$
 两边除以 $K^{2}$ 并取 $K\to\infty$：
 
 $$
-\frac{Q_K}{K^{2}}=(\Delta t)^{2}-\frac{\lvert\Delta\mathbf{x}\rvert^{2}}{K^{2}}\ \longrightarrow\ (\Delta t)^{2}.
+\frac{Q_K}{K^{2}}=(\Delta t)^{2}-\frac{\lvert\Delta\mathbf{x}\rvert^{2}}{K^{2}},\qquad \lim_{K\to\infty}\frac{Q_K}{K^{2}}=(\Delta t)^{2}.
 $$
 
 所以极限结构不再由**一个**二次型给出，而由**两个**独立的不变量给出：
@@ -212,7 +212,7 @@ $$
 
 **出处**：伽利略群的射线表示、质量以中央荷的身份出现、以及由此而来的质量超选择规则，原始处理见巴格曼 1954 [@bargmann1954]；本章用恒速群 $G_K$ 的收缩重做这条链，目的是把它的**定义域条件**（$K\to\infty$ 且 $\nabla K=0$）显式写出来，见 @sec-qp-scope-limit。
 
-**证明**：第一式用 $\hat H=mK^{2}\mathbf 1+\hat H_{\text{nr}}$ 代入 @eq-qp-algK；第二式用 $[mK^{2}\mathbf 1,\cdot]=0$。极限中 $\hat H_{\text{nr}}/K^{2}\to0$。$\quad\square$
+**证明**：第一式用 $\hat H=mK^{2}\mathbf 1+\hat H_{\text{nr}}$ 代入 @eq-qp-algK；第二式用 $[mK^{2}\mathbf 1,\cdot]=0$。又 $\lim_{K\to\infty}\hat H_{\text{nr}}/K^{2}=0$。$\quad\square$
 
 由 @eq-qp-m2 与 $\hat H=mK^{2}+\hat H_{\text{nr}}$，
 
@@ -521,7 +521,7 @@ i\hbar\partial_t\varphi=-\frac{\hbar^{2}}{2m}\nabla^{2}\varphi
 +\frac{\hbar^{2}}{2mK^{2}}\partial_t^{2}\varphi.
 $$ {#eq-qp-preSch}
 
-**取 $K\to\infty$，末项 $\to0$，得 @eq-qp-schrodinger。** 误差项是 $\dfrac{\hbar^{2}}{2mK^{2}}\partial_t^{2}\varphi=O(K^{-2})$，显式可控。
+**取 $K\to\infty$，$\lim_{K\to\infty}\dfrac{\hbar^{2}}{2mK^{2}}\partial_t^{2}\varphi=0$，得 @eq-qp-schrodinger。** 误差项为 $O(K^{-2})$，显式可控。
 
 **两点说明**：
 
@@ -570,7 +570,7 @@ $$
 
 故 $\psi$ 满足 @eq-qp-schrodinger。**三条路线给出同一个方程。**
 
-**波速**：群速度 $\nabla_{\mathbf k}\omega=\dfrac{\hbar\mathbf k}{m}=\dfrac{\mathbf p}{m}$（牛顿关系）；相速度 $\dfrac{\omega}{\lvert\mathbf k\rvert}=\dfrac{\hbar\lvert\mathbf k\rvert}{2m}$。**两者不等，且不存在与波源无关的不变波速**——这与第一部分“零锥成为 $t=$ 常数”相呼应。$K=\infty$ 的时空里没有 $K$ 可供波速去等于。
+**波速**：群速度 $\nabla_{\mathbf k}\omega=\dfrac{\hbar\mathbf k}{m}=\dfrac{\mathbf p}{m}$（牛顿关系）；相速度 $\dfrac{\omega}{\lvert\mathbf k\rvert}=\dfrac{\hbar\lvert\mathbf k\rvert}{2m}$。**两者不等，且不存在与波源无关的不变波速**——这与第一部分“零锥成为 $t=$ 常数”相呼应。在 $K\to\infty$ 的极限下，没有 $K$ 可供波速去等于。
 
 ### 概率守恒与幺正性
 
