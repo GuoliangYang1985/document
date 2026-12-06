@@ -49,7 +49,7 @@
 
 **定义域**：$K$ 的参数空间取 $(0,\infty]$；$K=0$（卡罗尔）与 $K=\infty$（伽利略）作为边界/极限点处理。@sec-invariant-speed-geometry 章史瓦西视界处 $K\to0$，按边界点理解，不作为 $K$ 的正则取值。
 
-**量纲与规范身份**。主线写法中 $K$ 与速度同量纲（$[K]=LT^{-1}$），$c$ 是它的一个有限取值；取几何单位 $c=1$、以 $x^{0}=ct$ 计时，$K$ 记作无量纲比值 $K/c$，@sec-invariant-speed-geometry 章的时移函数采用这一写法，两种写法相差一个单位换算，不改变任何比值结论。$K(p)$ 是 $M$ 上的**标量函数**（标量场），不是标量密度，也不是度规或联络的分量；把常数 $K$ 升级为场 $K(p)$ 时，这三项不变。逐项登记见 @sec-ifg-units。
+**量纲与规范身份**。主线写法中 $K$ 与速度同量纲（$[K]=LT^{-1}$），$c$ 是它的一个有限取值。$K(p)$ 是 $M$ 上的**标量函数**（标量场），不是标量密度，也不是度规或联络的分量；把常数 $K$ 升级为场 $K(p)$ 时，这三项不变。端点 $K=\infty$ 按 $1/K^{2}\to0$ 理解，见 @sec-ifg-units。
 
 ## 牛顿-嘉当一节的符号 {#sec-notation-nc}
 
@@ -73,7 +73,7 @@
 | $R^{\mu}{}_{\nu\rho\sigma}$、$R_{\mu\nu}$、$R$ | 黎曼张量、里奇张量、里奇标量 | @sec-invariant-speed-dynamics 章—@sec-quantum-phase 章、@sec-clock-coupling 章 |
 | $G_{\mu\nu}$ | 爱因斯坦张量 $R_{\mu\nu}-\tfrac12 g_{\mu\nu}R$ | @sec-invariant-speed-dynamics 章、@sec-invariant-speed-geometry 章、@sec-flat-space-gravity 章 |
 | $C_{\mu\nu\rho\sigma}$ | 外尔张量 | @sec-invariant-speed-geometry 章 |
-| $\kappa$ | 引力耦合常数；@sec-invariant-speed-dynamics 章取 $\kappa=8\pi G/K_{0}^{4}$ | @sec-invariant-speed-dynamics 章、@sec-invariant-speed-geometry 章、@sec-flat-space-gravity 章 |
+| $\kappa$ | 引力耦合常数（取值不由几何确定） | @sec-invariant-speed-dynamics 章、@sec-invariant-speed-geometry 章、@sec-flat-space-gravity 章 |
 
 上表前两行的 $\tau$ 与 $s$ 是两个记号，定义各自独立，全书不预设二者取同一个值。@sec-twins-noninertial 章、@sec-asymmetric-twins 章，以及 @sec-twins-comparison 章的主体都只使用 @sec-twins-noninertial 章的输入 (M1)—(M4)，只算 $s$——那里出现的比值全是线长增量之比。要不要把 $s$ 接着读作钟的读数，是 @sec-layers 章登记的一项外加输入 (P3b)，本书不采用；另一项更弱的输入 (P3a) 只给出“互为镜像的两段读数相同”，不含数值（见 @sec-twins-comparison 章 @sec-tc-weak）。二者的相等不作为前提使用。
 

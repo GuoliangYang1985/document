@@ -1,6 +1,6 @@
 # 恒速群丛的动力学 {#sec-invariant-speed-dynamics}
 
-@sec-invariant-speed-field-group 章在对角约定下得到 $G_{00}\equiv0$。本章把对角约定换成标架约定，使 $K$ 场同时参与时间与空间的局部几何变形，得到 $G_{00}\neq0$，然后算出曲率与爱因斯坦张量。波动方程与非相对论极限另见 @sec-wave-mechanics 章，那里采用对角约定。
+@sec-invariant-speed-field-group 章在对角约定下得到 $G_{00}\equiv0$。本章把对角约定换成标架约定，使 $K$ 场同时参与时间与空间的局部几何变形，得到 $G_{00}\neq0$，然后算出曲率与爱因斯坦张量。
 
 ## 记号约定
 
@@ -17,7 +17,7 @@ $$
 \lvert\nabla K\rvert^{2}_{\eta}:=\eta^{\mu\nu}\partial_{\mu}K\,\partial_{\nu}K.
 $$ {#eq-tcg-gradient-def}
 
-拉丁指标 $i,j,k$ 取 $1,2,3$，希腊指标取 $0,1,2,3$。
+拉丁指标 $i,j,k$ 取 $1,2,3$，希腊指标 $\mu,\nu,\rho,\sigma$ 取 $0,1,2,3$。
 
 ## 标架约定与度规 {#sec-isd-metric}
 
@@ -27,13 +27,13 @@ $$ {#eq-tcg-gradient-def}
 
 ::: {#def-isd-tetrad}
 ## 标架约定
-在 $3+1$ 维时空上取局部标架
+在 $3+1$ 维时空上取局部标架：
 
 $$
 e^{0}=K\,\mathrm{d}t,\qquad e^{i}=K\,\mathrm{d}x^{i}.
 $$ {#eq-isd-tetrad}
 
-由 $g_{\mu\nu}=e^{a}{}_{\mu}\,e^{b}{}_{\nu}\,\eta_{ab}$，度规的二次型为
+由 $g_{\mu\nu}=e^{a}{}_{\mu}\,e^{b}{}_{\nu}\,\eta_{ab}$，度规的二次型为：
 
 $$
 \mathrm{d}s^{2}=K^{2}\,\mathrm{d}t^{2}-K^{2}\delta_{ij}\,\mathrm{d}x^{i}\mathrm{d}x^{j}.
@@ -41,14 +41,20 @@ $$ {#eq-isd-metric-tetrad}
 
 其中 $K=K(t,x^{1},x^{2},x^{3})$ 即恒速场，$\delta_{ij}$ 为欧氏度规分量。@sec-invariant-speed-field-group 章的对角约定取 $g_{ij}=-\delta_{ij}$，空间标架与 $K$ 无关；本约定取 $g_{ij}=-K^{2}\delta_{ij}$，局部时间尺度与局部空间尺度由同一个 $K$ 给出。两种约定的差别只在这一项。
 
-把标架写成一般形式 $e^{a}=e^{a}{}_{\mu}\,\mathrm{d}x^{\mu}$，其非零分量为
+把标架 @eq-isd-tetrad 写成一般形式： 
+
+$$
+e^{a}=e^{a}{}_{\mu}\,\mathrm{d}x^{\mu},
+$$
+
+其非零分量为：
 
 $$
 e^{0}{}_{0}=K,\qquad e^{i}{}_{j}=K\,\delta^{i}{}_{j},\qquad \text{其余为 }0.
 $$ {#eq-isd-tetrad-components}
 :::
 
-把标架分量排成矩阵（行指标为局部平直指标 $a$，列指标为时空坐标 $\mu$），协变标架 $e^{a}{}_{\mu}$ 是 $K$ 乘单位矩阵：
+把标架分量排成矩阵，行指标为局部平直指标 $a$，列指标为时空坐标 $\mu$，协变标架 $e^{a}{}_{\mu}$ 是 $K$ 乘单位矩阵：
 
 $$
 e^{a}{}_{\mu} =
@@ -60,7 +66,7 @@ K & 0 & 0 & 0 \\
 \end{pmatrix}.
 $$ {#eq-isd-tetrad-matrix}
 
-其逆矩阵，即局部基矢量 $\mathbf{e}_{a} = e^{\mu}{}_{a}\partial_{\mu}$ 的系数为：
+其逆矩阵为：
 
 $$
 e^{\mu}{}_{a} =
