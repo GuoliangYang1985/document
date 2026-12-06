@@ -1,6 +1,6 @@
 # 恒速群丛 {#sec-invariant-speed-field-group}
 
-本章把 @sec-invariant-speed-group 章的常数 $K$ 换成时空上的函数 $K(p)$，然后依次考察三个问题：逐点的群结构是否保持、跨点的复合是否保持、以及它能给出多少几何与表示论内容。答案是：每点仍是一个群 $G_{K(p)}$；跨点的复合不再封闭，需要额外的联络；在受限的对角约定下可以算出曲率，但不含一般度规。
+本章把 @sec-invariant-speed-group 章的常数 $K$ 换成时空上的函数 $K(p)$，然后依次考察三个问题：逐点的群结构是否保持、跨点的复合是否仍有定义、补上联络之后能算出多少几何与表示论内容。答案是：每点仍是一个群 $G_{K(p)}$；跨点的复合没有定义，要定义它须另行补充联络；在受限的对角约定下可以算出曲率，但不含一般度规。
 
 ## 恒速场 {#sec-ifg-field}
 
@@ -19,17 +19,19 @@ $$
 为 $M$ 上的**恒速场**。
 :::
 
+值域含端点 $\infty$。恒速场在开集 $\{p\in M:K(p)<\infty\}$ 上是通常的光滑实值函数，在该开集之外取值 $\infty$；端点 $\infty$ 的含义见 @sec-ifg-units。
+
 ### 恒速群到恒速群丛 {#sec-ifg-units}
 
 @def-ifg-field 只把“常数”改成“函数”，不引入新的场分量，不改变 $K$ 的变换律，也不预设 $K(p)$ 满足任何场方程。在每点 $p\in M$，把 $K(p)$ 的值代入 @sec-invariant-speed-group 章的 @eq-isg-final，得到一个作用在切空间 $T_pM$ 上的线性变换群，记为 $G_{K(p)}$。
 
-把所有点上的 $G_{K(p)}$ 放在一起，得到的不是一个群。群的运算（复合）要求两个元素作用在同一个集合上。$\Lambda\in G_{K(p)}$ 作用在 $T_pM$ 上，$\Lambda'\in G_{K(q)}$ 作用在 $T_qM$ 上。当 $p\neq q$ 时这是两个不同的向量空间，$\Lambda'\circ\Lambda$ 没有定义。本书称它为**恒速群丛**，每根纤维上是一个群，整体没有复合运算。
+把所有点上的 $G_{K(p)}$ 放在一起，得到的不是一个群。群的运算（复合）要求两个元素作用在同一个集合上。$\Lambda\in G_{K(p)}$ 作用在 $T_pM$ 上，$\Lambda'\in G_{K(q)}$ 作用在 $T_qM$ 上。当 $p\neq q$ 时这是两个不同的向量空间，$\Lambda'\circ\Lambda$ 没有定义。本书称它为**恒速群丛**：底空间是 $M$，点 $p$ 上的纤维是群 $G_{K(p)}$；每根纤维上是一个群，整体没有复合运算。
 
-推广后，以下三项性质不变。
+推广后，以下两项性质不变。
 
-**单位制与量纲**。@sec-invariant-speed-group 章 @eq-isg-final 的比值 $v/K$ 中，$K$ 与 $v$ 同量纲（速度量纲），$c$ 是它的一个有限取值。取几何单位 $c=1$，以 $x^{0}=ct$ 为时间坐标时，速度以 $c$ 度量，$K$ 记作无量纲比值 $K/c$；$K=\infty$ 指 $1/K^{2}\to0$ 这一极限端点，不是取一个无穷大的数。
+单位制与量纲。@sec-invariant-speed-group 章 @eq-isg-final 的比值 $v/K$ 中，$K$ 与 $v$ 同量纲（速度量纲），$c$ 是它的一个有限取值。取几何单位 $c=1$，以 $x^{0}=ct$ 为时间坐标时，速度以 $c$ 度量，$K$ 记作无量纲比值 $K/c$；$K=\infty$ 指 $1/K^{2}\to0$ 这一极限端点，不是取一个无穷大的数。
 
-**规范身份**。$K(p)$ 是 $M$ 上的**标量函数**（标量场）。坐标变换下按 $K'(p')=K(p)$ 变换，不带雅可比权重，因而不是标量密度；它也不是度规或联络的分量。@sec-invariant-speed-group 章的 $K$ 是群参数，本章的 $K(p)$ 是逐点给定的场；两者的量纲与变换性质相同，差别只在是否随点变化。
+规范身份。$K(p)$ 是 $M$ 上的**标量函数**（标量场）。坐标变换下按 $K'(p')=K(p)$ 变换，不带雅可比权重，因而不是标量密度；它也不是度规或联络的分量。@sec-invariant-speed-group 章的 $K$ 是群参数，本章的 $K(p)$ 是逐点给定的场；两者的量纲与变换性质相同，差别只在是否随点变化。
 
 ### 逐点的三种情形
 
@@ -41,15 +43,15 @@ $$
 | $\infty$ | 伽利略型 | 该点时间分量不变 |
 | $\to0$ | 卡罗尔型 | 该点空间分量不变（需重新参数化） |
 
-$K$ 场可以在不同点取不同类型的端点值，这是常数 $K$ 情形下不存在的新现象。
+第三行是极限情形。值域 $(0,\infty]$ 不含 $0$，卡罗尔型对应 $K\to0$ 的极限，须先把推动参数重新标度，变换式才有一致的写法。前两行都是恒速场可以取到的值：$K$ 场可以在一些点取有限值、在另一些点取端点 $\infty$，这是常数 $K$ 情形下不存在的新现象。
 
 ## 纤维内的逐点闭合 {#sec-ifg-fiber}
 
-把变换限制在单独一点上，复合仍然封闭。每点的 $G_{K(p)}$ 是群。
+把变换限制在单独一点上，复合不受影响。
 
 ::: {#prp-ifg-fiber}
 ## 逐点群
-对每一点 $p$，$G_{K(p)}$ 是群。
+对每一点 $p\in M$，$G_{K(p)}$ 在复合下成群，恒等元与逆元都在其中。
 :::
 
 **证明** @sec-invariant-speed-group 章推导 @eq-isg-final 的每一步，只用到了“该点的 $K$ 值”这一个信息，没有用到“$K$ 在所有点相同”。逐步核对：
@@ -60,7 +62,7 @@ $K$ 场可以在不同点取不同类型的端点值，这是常数 $K$ 情形�
 
 因此把 $K$ 换成 $K(p)$，全部推导逐字成立：在 $p$ 点，$G_{K(p)}$ 对复合封闭、含恒等元、每个元素可逆。$\quad\square$
 
-**此命题的适用范围**：只限于**同一根纤维内**（同一切空间上）的复合。
+此命题的适用范围：只限于同一根纤维内（同一切空间上）的复合。
 
 ### 齐次群与非齐次群
 
@@ -83,16 +85,18 @@ $$
 $$
 
 即推动与时间、空间平移三个生成元的向量场形式为：
+
 $$
 B = -\frac{x}{K^2}\partial_t - t\partial_x, \qquad H = \partial_t, \qquad P = \partial_x.
 $$ {#eq-ifg-generators}
 
-在坐标基 $(t,x)$ 下展开，三个生成元的分量（即向量场的系数）为
+在坐标基 $(t,x)$ 下展开，三个生成元的向量场的系数，为
 $$
 B^t = -\frac{x}{K^2}, \quad B^x = -t; \qquad H^t = 1, \quad H^x = 0; \qquad P^t = 0, \quad P^x = 1,
 $$
 
-依据李括号的分量展开式 $[U,V]^t = U^t\partial_t V^t + U^x\partial_x V^t - (V^t\partial_t U^t + V^x\partial_x U^t)$，逐项计算 $[B, H]$ 的时间分量：
+李括号按 $[U,V]=UV-VU$ 定义。在坐标基 $(t,x)$ 下，两个向量场 $U$、$V$ 的括号的分量为 $[U,V]^t = U^t\partial_t V^t + U^x\partial_x V^t - (V^t\partial_t U^t + V^x\partial_x U^t)$，空间分量把上标 $t$ 换成 $x$。先算 $[B, H]$ 的时间分量：
+
 $$
 \begin{aligned}
 [B, H]^t &= B^t \partial_t H^t + B^x \partial_x H^t - (H^t \partial_t B^t + H^x \partial_x B^t) \\
@@ -102,6 +106,7 @@ $$
 $$ {#eq-ifg-BH-T}
 
 同理计算其空间分量：
+
 $$
 \begin{aligned}
 [B, H]^x &= B^t \partial_t H^x + B^x \partial_x H^x - (H^t \partial_t B^x + H^x \partial_x B^x) \\
@@ -117,6 +122,7 @@ $$
 $$ {#eq-ifg-BH}
 
 采用相同的分量运算规则，继续计算 $[B, P]$ 的时间分量：
+
 $$
 \begin{aligned}
 [B, P]^t &= B^t \partial_t P^t + B^x \partial_x P^t - (P^t \partial_t B^t + P^x \partial_x B^t) \\
@@ -126,6 +132,7 @@ $$
 $$ {#eq-ifg-BP-T}
 
 其空间分量为：
+
 $$
 \begin{aligned}
 [B, P]^x &= B^t \partial_t P^x + B^x \partial_x P^x - (P^t \partial_t B^x + P^x \partial_x B^x) \\
@@ -139,6 +146,7 @@ $$ {#eq-ifg-BP-X}
 $$
 [B,P]=\frac{1}{K^{2}}\,H.
 $$ {#eq-ifg-BP}
+
 另有 $[H,P]=0$（直接验算）。
 
 上述计算表明，$K$ 在李代数中仅通过结构常数 $1/K^{2}$ 出现。按 $K$ 的取值分类：
@@ -148,33 +156,35 @@ $$ {#eq-ifg-BP}
 | 有限 | $\dfrac{1}{K^{2}}H\neq0$ | 庞加莱型 |
 | $\infty$ | $0$ | 伽利略型 |
 
-在李代数层面，两个类型不同构：一者的 $[B,P]$ 非零，另一者为零。二者的衔接是群收缩，即结构常数取极限
+在李代数层面，两个类型不同构：一者的 $[B,P]$ 非零，另一者为零。取有限值的 $K$ 彼此对应的代数则同构，差别经推动参数 $v$ 按 $v/K$ 重新标度即消失。两个类型由极限相联系：$K\to\infty$ 时结构常数
 
 $$
-\frac{1}{K^{2}}\longrightarrow 0\qquad (K\to\infty).
+\frac{1}{K^{2}}\longrightarrow 0,
 $$
+
+庞加莱型代数的极限是伽利略型代数，这一极限过程称为群收缩。
 
 ### 结构常数变场
 
-把 $K$ 换成 $K(p)$：在同一纤维内、于点 $p$ 处取括号，由 @eq-ifg-BH 与 @eq-ifg-BP，每点的结构常数为
+把 $K$ 换成 $K(p)$。纤维 $p$ 上的李代数以 $H$、$P$、$B$ 为基，括号按常数情形的结果 @eq-ifg-BH 与 @eq-ifg-BP 逐点定义，其结构常数为
 
 $$
 [B,P]_{p}=\frac{1}{K(p)^{2}}\,H.
 $$
 
-结构常数随之成为时空上的函数，称为**李代数丛**：每根纤维上是一个李代数，不同纤维上的李代数由不同的结构常数刻画。此处括号限于同一纤维内逐点取值；把生成元当作整体向量场重算括号，见 @sec-ifg-cross。
+$K$ 非常数时，随点变化；各纤维合在一起称为**李代数丛**：每根纤维上是一个李代数，不同纤维上的李代数由不同的结构常数刻画。此处括号限于同一纤维内逐点取值；把生成元当作整体向量场重算括号，见 @sec-ifg-cross。在 $K$ 取有限值的区域内，各纤维的代数彼此同构，代数的类型只在 $K$ 取端点值处改变。
 
 ## 跨纤维的复合不成立 {#sec-ifg-cross}
 
-单根纤维内的封闭，跨出纤维就不再保持，且这一不闭合是内禀的。
+纤维内的封闭不能推广到跨纤维的情形，而且这一结论不依赖坐标的选取。
 
 ### 内禀的论证
 
-$\Lambda\in G_{K(p)}$ 与 $\Lambda'\in G_{K(q)}$ 作用在不同的向量空间上。要让它们复合，必须先指定一个把 $T_qM$ 映到 $T_pM$ 的线性同构——这就是**联络**。联络不是由 $K$ 场给出的。$K$ 场逐点指定结构群，但不提供纤维之间的同构；这是两个互相独立的结构。
+$\Lambda\in G_{K(p)}$ 与 $\Lambda'\in G_{K(q)}$ 作用在不同的向量空间上。要让它们复合，必须先指定一个把 $T_qM$ 映到 $T_pM$ 的线性同构，提供这种同构的结构就是**联络**。联络不是由 $K$ 场给出的。$K$ 场逐点指定结构群，但不提供纤维之间的同构；这是两个互相独立的结构。
 
 ### 坐标下的显式演示
 
-下面把逐点的生成元当作向量场来用，这只有在取定坐标卡、使“位置向量”有意义时才成立，因此它不是内禀的。它的作用只是把不闭合的量显式写出。
+取定坐标卡之后，可以把逐点的生成元当作向量场求括号。这一做法依赖坐标的选取，不是内禀的，它的作用只是把不封闭的量显式写出。
 
 取 1+1 维，坐标 $(t,x)$。把 $B$ 的分量中的 $K$ 换成 $K(t,x)$，重算括号：
 
@@ -211,18 +221,18 @@ $$
 [B,P]=\left(\frac{1}{K^{2}}-\frac{2x\,\partial_xK}{K^{3}}\right)H.
 $$ {#eq-ifg-BP-field}
 
-### 不闭合与残余项
+### 不封闭与残余项
 
-$K$ 常数时，右端系数为 $1/K^{2}$，是常数，闭合； $K$ 非常数时，右端系数含 $\partial_xK$，不是常数，括号的结果不再落在这个 $3$ 维空间内，不再闭合。@eq-ifg-BP-field 的右端是“函数”乘 $H$，而不是“常数”乘 $H$。因此在实常系数下由 $\{H,P,B\}$ 张成的 $3$ 维空间，对李括号不封闭：
+$K$ 常数时，右端系数为 $1/K^{2}$，是常数； $K$ 非常数时，右端系数含 $\partial K$，不是常数，括号的结果不再落在这个 $3$ 维空间内。@eq-ifg-BP-field 的右端是“函数”乘 $H$，而不是“常数”乘 $H$。因此在实常系数下由 $\{H,P,B\}$ 张成的 $3$ 维空间，对李括号不封闭。
 
-残余项正比于 $\partial K$。由 @eq-ifg-BH-field 与 @eq-ifg-BP-field，两个残余项都形如
+与常数情形相比，多出的残余项由 @eq-ifg-BH-field 与 @eq-ifg-BP-field 读出，都含因子
 
 $$
 \frac{x\,\partial_\mu K}{K^{3}}
-=\frac{\partial_\mu K}{K}\cdot\frac{x}{K^{2}},
+=\frac{\partial_\mu K}{K}\cdot\frac{x}{K^{2}}.
 $$
 
-即都正比于 $\partial_\mu K/K$。@sec-ifg-connection 将算出，在对角约定下列维-奇维塔联络的非零分量都正比于 $\partial_\mu K/K$。联络吸收的正是这一类项。
+@sec-ifg-connection 将算出，在对角约定下上标为 $0$ 的联络分量恰为 $\partial_\mu K/K$，即残余项所含的同一个因子。
 
 ## 从群丛到几何的联络 {#sec-ifg-connection}
 
@@ -232,13 +242,13 @@ $$
 
 ::: {#def-ifg-diagonal}
 ## 对角约定
-在 $n+1$ 维流形上取度规
+在 $n+1$ 维流形上取坐标卡 $(t,x^{1},\dots,x^{n})$，在 $K$ 取有限值的点上取度规
 
 $$
 \mathrm{d}s^{2}=K^{2}\,\mathrm{d}t^{2}-\delta_{ij}\,\mathrm{d}x^{i}\mathrm{d}x^{j}.
 $$ {#eq-ifg-metric}
 
-其中 $K=K(t,x^{1},\dots,x^{n})$ 即恒速场，$\delta_{ij}$ 为欧氏空间的度规分量，即克罗内克符号，当 $i=j$ 时取 $1$，当 $i\neq j$ 时取 $0$。$K$ 为常数时，@eq-ifg-metric 的二次型正是 $Q_K=K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，即 @sec-invariant-speed-group 章的不变量。
+其中 $K=K(t,x^{1},\dots,x^{n})$ 即恒速场，$\delta_{ij}$ 为欧氏空间的度规分量，即克罗内克符号，当 $i=j$ 时取 $1$，当 $i\neq j$ 时取 $0$。
 
 度规分量及其逆：
 
@@ -250,7 +260,7 @@ $$
 g^{00}=\frac{1}{K^{2}},\qquad g^{0i}=0,\qquad g^{ij}=-\delta^{ij}.
 $$ {#eq-ifg-g-contra}
 
-按坐标次序 $(t,x^1,x^2,x^3)$ 排列，将上述分量写成矩阵形式，协变度规及逆度规分别为：
+取 $n=3$，按坐标次序 $(t,x^1,x^2,x^3)$ 排列，协变度规与逆度规的矩阵为：
 
 $$
 g_{\mu\nu} =
@@ -271,7 +281,7 @@ g^{\mu\nu} =
 $$ {#eq-ifg-matrices}
 :::
 
-$g_{ij}=-\delta_{ij}$ 是常数，故 $\partial_\mu g_{ij}=0$；唯一的非零导数是 $\partial_\mu g_{00}=2K\,\partial_\mu K$。后续各项计算均以此简化为基础。
+$K$ 为常数时，@eq-ifg-metric 的系数与 @sec-invariant-speed-group 章的不变量 $Q_K=K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$ 相同，@eq-ifg-metric 即把二次型 $Q_K$ 用于坐标微分 $(\mathrm{d}t,\mathrm{d}x^{1},\dots,\mathrm{d}x^{n})$。$g_{ij}=-\delta_{ij}$ 是常数，故 $\partial_\mu g_{ij}=0$；唯一的非零导数是 $\partial_\mu g_{00}=2K\,\partial_\mu K$。后续各项计算均以此简化为基础。
 
 ### 联络的逐项计算
 
@@ -282,7 +292,7 @@ $$
 \bigl(\partial_\mu g_{\nu\sigma}+\partial_\nu g_{\mu\sigma}-\partial_\sigma g_{\mu\nu}\bigr).
 $$ {#eq-ifg-christoffel-def}
 
-$\rho=0$ 时求和只剩 $\sigma=0$；$\rho=k$ 时只剩 $\sigma=l$，把 @eq-ifg-christoffel-def 逐项代入。
+$g^{\rho\sigma}$ 是对角的：$\rho=0$ 时对 $\sigma$ 的求和只剩 $\sigma=0$，$\rho=k$ 时只剩 $\sigma=l$。把 @eq-ifg-christoffel-def 逐项代入，得：
 
 **(a) $\Gamma^{0}{}_{00}$**
 
@@ -378,7 +388,7 @@ K \partial_k K & 0 & 0 & 0 \\
 \end{aligned}
 $$ {#eq-ifg-christoffel-matrix-k}
 
-全部非零克里斯托弗尔符号都由 $\partial_\mu K$ 经度规升降指标得到：$\Gamma^{0}{}_{00}=\partial_0K/K$、$\Gamma^{0}{}_{0i}=\partial_iK/K$、$\Gamma^{k}{}_{00}=K^{2}\,(\partial_kK/K)$，即都与 @sec-ifg-cross 的残余项 $\partial_\mu K/K$ 成正比，比例因子为 $1$ 或 $K^{2}$。这一对应可从三个层面说明。代数结构， 如 @sec-ifg-cross 所述，$K$ 取场值时跨点复合不再闭合，李括号中多出正比于 $\partial_\mu K/K$ 的残余项；几何联络，克里斯托弗尔符号刻画基矢随位置的变化，使协变导数成为张量。对角约定下的非零分量全部由 $\partial_\mu K/K$ 生成，与上述残余项同源；就效果而言，联络吸收了这些残余项；曲率的来源，在此框架下，曲率不是独立引入的假设。$R=2\Delta K/K$ 完全由恒速场 $K$ 的空间二阶导数决定，是 $K$ 的空间不均匀性经由联络在几何层面的体现。
+三个非零分量都由 $\partial_\mu K$ 除以 $K$ 得到：上标为 $0$ 的两个分量等于 $\partial_\mu K/K$，上标为空间指标的分量 $\Gamma^{k}{}_{00}=K^{2}\,(\partial_kK/K)$ 是它的 $K^{2}$ 倍。$\partial_\mu K/K$ 正是 @sec-ifg-cross 中括号不封闭时残余项所含的因子。二者都来自 $K$ 随位置的变化：前者是它在这一联络分量中的表现，后者是它把逐点生成元当作向量场求括号时的表现。
 
 ### 记号约定
 
@@ -405,7 +415,17 @@ $$ {#eq-ricci-notation-expanded}
 
 ### 里奇张量
 
-由联络分量出发，通过求导与缩并构造黎曼曲率张量及其缩并。里奇张量按如下定义式给出：
+黎曼曲率张量由联络分量的一阶导数与二次项构成，取
+
+$$
+R^{\rho}{}_{\sigma\mu\nu}
+=\partial_\mu\Gamma^{\rho}{}_{\nu\sigma}
+-\partial_\nu\Gamma^{\rho}{}_{\mu\sigma}
++\Gamma^{\rho}{}_{\mu\lambda}\Gamma^{\lambda}{}_{\nu\sigma}
+-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\mu\sigma}.
+$$
+
+里奇张量是它关于上标与第三个下标的缩并，$R_{\sigma\nu}=R^{\rho}{}_{\sigma\rho\nu}$，即
 
 $$
 R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
@@ -428,7 +448,7 @@ $$
 
 其中空间部分 $\partial_k\Gamma^{k}{}_{\nu\sigma}$ 合并了上式后三项。当具体计算 $R_{00}$ 时，自由指标 $\nu$ 与 $\sigma$ 均取为 $0$，拆分式即化为 $\partial_\rho\Gamma^{\rho}{}_{00} = \partial_0\Gamma^{0}{}_{00} + \partial_k\Gamma^{k}{}_{00}$；代入 @eq-ifg-christoffel 与 @eq-ricci-notation-def 后逐项计算。
 
-**(a) $R_{00}$** 的四项分别为：
+**(a) $R_{00}$** 的四项依次为。
 
 第一项：
 
@@ -443,7 +463,7 @@ $$
 \end{aligned}
 $$
 
-第二项，前文算出的联络分量中 $\Gamma^k{}_{k0}=0$，故只保留时间分量：
+第二项，$\Gamma^{k}{}_{k0}=0$，故只保留时间分量：
 
 $$
 \begin{aligned}
@@ -455,7 +475,7 @@ $$
 \end{aligned}
 $$
 
-第三项，按 $\lambda$ 取 $0$ 与 $i$ 两类讨论：
+第三项，对 $\lambda$ 求和只有 $\lambda=0$ 与 $\lambda=i$ 两类：
 
 $$
 \begin{aligned}
@@ -535,6 +555,7 @@ $$ {#eq-ifg-R0i}
 **(c) $R_{ij}$** 的四项分别为：
 
 第一项，因 $\Gamma^{0}{}_{ij}=\Gamma^{k}{}_{ij}=0$：
+
 $$
 \partial_\rho\Gamma^{\rho}{}_{ji}=0.
 $$
@@ -574,7 +595,7 @@ $$
 \boxed{R_{ij}=-\frac{\partial_i\partial_jK}{K}}.
 $$ {#eq-ifg-Rij}
 
-将 @eq-ifg-R00、@eq-ifg-R0i 与 @eq-ifg-Rij 汇总。$R_{\mu\nu}$ 对称且交叉项 $R_{0i}=0$，矩阵呈时间与空间解耦的块对角形式：
+将 @eq-ifg-R00、@eq-ifg-R0i 与 @eq-ifg-Rij 汇总。$R_{\mu\nu}$ 对称且交叉项 $R_{0i}=0$，矩阵呈时间与空间分块的块对角形式：
 
 $$
 R_{\mu\nu}
@@ -603,25 +624,23 @@ $$ {#eq-ricci-matrix-full}
 将里奇张量与逆度规 $g^{\mu\nu}$ 缩并，得里奇标量 $R$。代入 @eq-ifg-g-contra、@eq-ifg-R00 与 @eq-ifg-Rij，缩并的贡献只来自时间分量与空间分量两部分：
 
 $$
-R=g^{00}R_{00}+g^{ij}R_{ij}
-=\frac{1}{K^{2}}\bigl(K\,\Delta K\bigr)
-+\bigl(-\delta^{ij}\bigr)\left(-\frac{\partial_i\partial_jK}{K}\right),
-$$
-
-$$
-=\frac{\Delta K}{K}+\frac{\delta^{ij}\partial_i\partial_jK}{K}
-=\frac{2\,\Delta K}{K},
+\begin{aligned}
+R&=g^{00}R_{00}+g^{ij}R_{ij} \\
+&=\frac{1}{K^{2}}\bigl(K\,\Delta K\bigr)+\bigl(-\delta^{ij}\bigr)\left(-\frac{\partial_i\partial_jK}{K}\right) \\
+&=\frac{\Delta K}{K}+\frac{\delta^{ij}\partial_i\partial_jK}{K} \\
+&=\frac{2\,\Delta K}{K},
+\end{aligned}
 $$
 
 $$
 \boxed{R=\frac{2\,\Delta K}{K}}.
 $$ {#eq-ifg-R}
 
-@eq-ifg-R 不含空间维数 $n$，其中 $\Delta$ 为 $n$ 维空间拉普拉斯算符。当 $K$ 为常数时，$\Delta K=0$，得 $R=0$，度规化为平直的闵可夫斯基度规。里奇标量 $R$ 仅依赖 $K$ 的空间二阶导数，不含时间导数 $\partial_0^{2}K$；在对角约定下，$K$ 场的时间演化不产生曲率。
+@eq-ifg-R 不含空间维数 $n$，其中 $\Delta$ 为 $n$ 维空间拉普拉斯算符。里奇标量 $R$ 仅依赖 $K$ 的空间二阶导数，不含时间导数。当 $K$ 为常数时，$\Delta K=0$，得 $R=0$，度规化为平直的闵可夫斯基度规。$K$ 只依赖 $t$ 时结论相同：令 $T=\int K\,\mathrm{d}t$，@eq-ifg-metric 成为闵可夫斯基度规 $\mathrm{d}s^{2}=\mathrm{d}T^{2}-\delta_{ij}\,\mathrm{d}x^{i}\mathrm{d}x^{j}$。故在对角约定下，$K$ 场的时间演化不产生曲率。
 
 ### 爱因斯坦张量
 
-再组合出散度恒为零的爱因斯坦张量：
+再组合出爱因斯坦张量，它的协变散度由比安基恒等式恒为零：
 
 $$
 G_{\mu\nu}=R_{\mu\nu}-\frac{1}{2}R\,g_{\mu\nu}.
@@ -653,15 +672,29 @@ $$
 G_{ij}=\frac{\Delta K\,\delta_{ij}-\partial_i\partial_jK}{K}}.
 $$
 
+把上述三个分量按坐标次序 $(t,x^1,x^2,x^3)$ 排成 $4\times4$ 矩阵，得
+
+$$
+G_{\mu\nu}=\frac{1}{K}
+\begin{pmatrix}
+0 & 0 & 0 & 0 \\[1ex]
+0 & \partial_2^2 K+\partial_3^2 K & -\partial_1 \partial_2 K & -\partial_1 \partial_3 K \\[2ex]
+0 & -\partial_2 \partial_1 K & \partial_1^2 K+\partial_3^2 K & -\partial_2 \partial_3 K \\[2ex]
+0 & -\partial_3 \partial_1 K & -\partial_3 \partial_2 K & \partial_1^2 K+\partial_2^2 K
+\end{pmatrix}.
+$$ {#eq-ifg-G-matrix}
+
+与 @eq-ricci-matrix-full 对照，时间元 $R_{00}=K\Delta K$ 与 $-\frac{1}{2}Rg_{00}$ 相消，第一行与第一列因而全为零。除去公因子 $1/K$，空间块的非对角元不变，对角元则由 $-\partial_i^2 K$ 换为 $\Delta K-\partial_i^2 K$，即除去本方向后其余两个二阶导数之和。
+
 ### 真空解 {#sec-ifg-vacuum}
 
-由 @eq-ifg-G，在无物质的真空区域（$T_{\mu\nu}=0$），要求爱因斯坦张量的空间分量 $G_{ij}=0$，即
+真空中爱因斯坦方程为 $G_{\mu\nu}=0$。由 @eq-ifg-G，$G_{00}$ 与 $G_{0i}$ 恒为零，方程只剩空间分量 $G_{ij}=0$，即
 
 $$
 \partial_i\partial_jK=\Delta K\,\delta_{ij}.
 $$
 
-对 $i=j$ 求和（$n$ 个空间维，$\delta_{ii}=n$），代入 @eq-ricci-notation-def：
+对 $i=j$ 求和，$n$ 个空间维，$\delta_{ii}=n$，代入 @eq-ricci-notation-def：
 
 $$
 \Delta K=\Delta K\cdot n
@@ -669,21 +702,27 @@ $$
 (n-1)\,\Delta K=0.
 $$
 
-当 $n\geq2$ 时得 $\Delta K=0$，代回得 $\partial_i\partial_jK=0$。故 $K$ 对空间坐标是**仿射**的：
+当 $n\geq2$ 时得 $\Delta K=0$，代回得 $\partial_i\partial_jK=0$，故 $K$ 对空间坐标是仿射的。在每个连通的坐标卡上，
 
 $$
 \boxed{K(t,\mathbf{x})=a(t)+b_i(t)\,x^{i}},
 $$ {#eq-ifg-vacuum}
 
-即在对角约定下，真空解只允许 $K$ 在空间上线性（其系数可依赖 $t$）。
+即在对角约定下，真空解只允许 $K$ 在空间上线性，其系数可依赖 $t$。 $n=1$ 时不出现这一限制，但二维流形的黎曼张量恒为零，结论平凡。
 
-**推论：这一类真空解全部是平坦的。** $\partial_i\partial_jK=0$ 使一切含二阶空间导数的曲率分量归零；代入 $K=a(t)+b_i(t)x^{i}$，全部黎曼张量分量 $R^{\mu}{}_{\nu\rho\sigma}$ 恒为零。**对角约定 $K^{2}\mathrm{d}t^{2}-\delta_{ij}\mathrm{d}x^{i}\mathrm{d}x^{j}$ 不能容纳任何非平凡的真空解**，能容纳的只有 $K$ 在空间上变化的非真空情形（此时 $G_{00}\equiv0$，有曲率而没有能量密度）。@sec-invariant-speed-geometry 章补齐拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，原因在此。所缺的不是某个解，而是完整的几何自由度。
+这一类真空解全部是平坦的。$\partial_i\partial_jK=0$ 使一切含二阶空间导数的曲率分量归零；对 $K=a(t)+b_i(t)x^{i}$ 直接计算，全部黎曼张量分量 $R^{\mu}{}_{\nu\rho\sigma}$ 恒为零。对角约定不能容纳任何非平凡的真空解，能容纳的只有 $K$ 在空间上变化的非真空情形，此时 $G_{00}\equiv0$，有曲率而没有沿 $t$ 方向的能量密度。@sec-invariant-speed-geometry 章补齐拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，原因在此。所缺的不是某个解，而是完整的几何自由度。
 
 ## 与广义相对论 {#sec-ifg-gr}
 
-由 @eq-ifg-R，$K$ 场在对角约定下产生曲率。$K$ 为常数时 $R=0$；$K$ 对空间非线性时 $R\neq0$。在这一约定下，恒速场的不均匀性就是曲率。
+由 @eq-ifg-R，对角约定下的曲率标量由恒速场 $K$ 的空间二阶导数决定：$\Delta K=0$ 时 $R=0$，$\Delta K\neq0$ 时 $R\neq0$。$K$ 是否对空间坐标为非线性不决定 $R$ 是否为零，例如 $K$ 含 $xy$ 项时 $K$ 非线性而 $\Delta K=0$；此时 $R=0$，但 @eq-ifg-Rij 的里奇张量未必为零。在这一约定下，恒速场的空间不均匀性经由二阶导数表现为曲率。
 
-由 @eq-ifg-G，$G_{00}=0$ 恒成立。若写爱因斯坦方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$，则 $T_{00}=\frac{1}{\kappa}G_{00}=0$。在对角约定下，无论 $K$ 场取何种形式，能量密度恒为零。这一类度规因此不含任何具有非零能量密度的物质分布——$G_{ij}$ 可以非零（有应力），但没有 $T_{00}$ 与之匹配。这个零是对角约定（@eq-ifg-metric）的后果，不是恒速群丛本身的性质。
+由 @eq-ifg-G，$G_{00}=0$ 与 $G_{0i}=0$ 恒成立。若写爱因斯坦方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$，则 $T_{00}=0$ 与 $T_{0i}=0$ 对任意 $K$ 成立。能量密度不是张量的某个坐标分量，而是 $T_{\mu\nu}u^{\mu}u^{\nu}$，其中 $u$ 为单位类时向量。对沿 $t$ 方向的 $u^{\mu}=(1/K,0,0,0)$，
+
+$$
+T_{\mu\nu}u^{\mu}u^{\nu}=\frac{1}{\kappa}\frac{G_{00}}{K^{2}}=0.
+$$
+
+对含空间分量的 $u$，$T_{\mu\nu}u^{\mu}u^{\nu}$ 一般非零，其值为应力 $T_{ij}=G_{ij}/\kappa$ 的二次型。故在对角约定下，无论 $K$ 场取何种形式，沿 $t$ 方向的能量密度恒为零，非零的只有应力。这一类度规不含沿 $t$ 方向具有非零能量密度的物质分布。这个零是对角约定 @eq-ifg-metric 的后果，不是恒速群丛本身的性质。
 
 ### 自由度不足
 
@@ -692,7 +731,7 @@ $$ {#eq-ifg-vacuum}
 | 恒速场 $K$ | $1$ |
 | 度规 $g_{\mu\nu}$ | $10$ 个分量，扣除 $4$ 个坐标自由度，剩 $6$ 个物理自由度 |
 
-对角约定把 $10$ 个分量压缩为 $1$ 个。给定 $K$ 场，能算出一个度规（@eq-ifg-metric）；反过来，给定一般度规，不能用单个 $K$ 场描述。
+对角约定把 $10$ 个分量压缩为 $1$ 个。给定 $K$ 场，能算出一个度规 @eq-ifg-metric；反过来，给定一般度规，不能用单个 $K$ 场描述。
 
 ### 作为运动学骨架
 
@@ -703,7 +742,7 @@ $$ {#eq-ifg-vacuum}
 | 爱因斯坦场方程 | 不含 |
 | 一般度规的 $6$ 个物理自由度 | 不含 |
 
-恒速群丛是广义相对论的前置结构——它给出广义相对论所用的运动学骨架，而广义相对论的动力学内容在它之外。
+恒速群丛是广义相对论的前置结构，它给出广义相对论所用的运动学骨架，而广义相对论的动力学内容在它之外。
 
 ## 与量子力学 {#sec-ifg-qm}
 
@@ -715,10 +754,10 @@ $$ {#eq-ifg-vacuum}
 
 | $K$ | 李代数 | 中央扩张 |
 |---|---|---|
-| $\infty$ | 伽利略代数 | **有**（一维，扩张参数即质量 $m$；扩张后的群称巴格曼群） |
-| 有限 | 庞加莱型代数 | **无**（$H^{2}=0$） |
+| $\infty$ | 伽利略代数 | 有（一维，扩张参数即质量 $m$；扩张后的群称巴格曼群） |
+| 有限 | 庞加莱型代数 | 无（$H^{2}=0$） |
 
-“质量”在两种理论中的身份不同：在 $K=\infty$ 一端，质量是**中央荷**——它直接出现在李代数的括号 $[B_i,P_j]=m\,\delta_{ij}$ 中，是群结构的参数；在 $K$ 有限一端，没有中央荷，不是群的参数。$K$ 变场时的后果是，若 $K$ 场在某区域取 $\infty$、在另一区域取有限值，则“质量”这个参数在两端具有不同的数学身份。在跨越两端的界面上，不存在统一的质量参数。
+“质量”在两种理论中的身份不同：在 $K=\infty$ 一端，质量是**中央荷**，它直接出现在李代数的括号 $[B_i,P_j]=m\,\delta_{ij}$ 中，是群结构的参数；在 $K$ 有限一端，没有中央荷，质量不出现在括号中，而是由卡西米尔不变量 $E^{2}-c^{2}\lvert\mathbf{p}\rvert^{2}=m^{2}c^{4}$ 给出，是表示的参数。$K$ 变场时的后果是，若 $K$ 场在一区域取 $\infty$、在另一区域取有限值，则质量在两区域有不同的数学身份：一端是群结构的参数，另一端是表示的参数。
 
 ### 方程的对位
 
@@ -727,9 +766,7 @@ $$ {#eq-ifg-vacuum}
 | $c$ | 洛伦兹协变 | 克莱因–戈登方程 $\bigl(\frac{1}{c^{2}}\partial_t^{2}-\nabla^{2}+\frac{m^{2}c^{2}}{\hbar^{2}}\bigr)\psi=0$ |
 | $\infty$ | 伽利略协变（严格表述用巴格曼群） | 薛定谔方程 $i\hbar\,\partial_t\psi=-\frac{\hbar^{2}}{2m}\nabla^{2}\psi$ |
 
-两者由 $K\to\infty$ 的极限相联系。从克莱因–戈登方程中抽出快变相位 $\psi=e^{-imc^{2}t/\hbar}\,\varphi$ 再取 $c\to\infty$，即得薛定谔方程。
-
-若方程的系数含 $K(p)$，则 $K$ 的空间变化使方程成为**变系数偏微分方程**；$K$ 常数时才成为常系数方程。
+两者由 $K\to\infty$ 的极限相联系。从克莱因–戈登方程中抽出快变相位 $\psi=e^{-imc^{2}t/\hbar}\,\varphi$ 再取 $c\to\infty$，即得薛定谔方程。若方程的系数含 $K(p)$，则 $K$ 的空间变化使方程成为变系数偏微分方程；$K$ 常数时才成为常系数方程。
 
 ### 作为协变性来源
 
@@ -742,17 +779,17 @@ $$ {#eq-ifg-vacuum}
 
 以上三表只作登记。逐点李代数在 3+1 维的括号、变系数波动方程、非相对论极限与中央扩张的逐项推导见 @sec-wave-mechanics 章。
 
-## 度规不可逆的曲面 {#sec-ifg-interface}
+## 度规不可逆的界面 {#sec-ifg-interface}
 
-$K$ 场逐点取值时，度规可以在某些曲面上不可逆；常数 $K$ 情形没有这一现象。
+$K$ 为常数时不存在下述现象。设 $\Sigma\subset M$ 是一张超曲面，$K$ 在其一侧取有限值，且自该侧趋近 $\Sigma$ 时 $K\to\infty$；在另一侧取端点值 $K=\infty$。按 @sec-ifg-units 的约定，$K\to\infty$ 与 $K=\infty$ 都指 $1/K^{2}\to0$，不是把 $K$ 取成无穷大的数。这样的 $\Sigma$ 是 $K$ 场的取值所允许的情形，不是必然出现的情形；下文凡言及 $\Sigma$，极限都自 $K$ 取有限值的一侧取。$K$ 场在 $\Sigma$ 附近给出两个结论：两侧的结构群不同构；度规不能延拓到 $\Sigma$ 上。
 
 ### 结构群的类型改变
 
-$K$ 场可以在不同区域取不同类型的端点值。设 $\Sigma\subset M$ 是一张超曲面，其一侧 $K$ 取有限值，另一侧 $K\to\infty$。由 @sec-invariant-speed-group 章的结论，有限 $K$ 的群彼此同构，但它们与 $K=\infty$ 的群**不同构**（李代数层面即 $[B,P]=H/K^{2}$ 与 $[B,P]=0$ 之别）。**因此在 $\Sigma$ 上，结构群发生类型改变，不存在跨越 $\Sigma$ 的同构。**
+由 @sec-invariant-speed-group 章，取有限值的 $K$ 对应的群彼此同构，而与 $K=\infty$ 对应的群不同构。在本章的记号下，差别即 @eq-ifg-BP 中的 $[B,P]=H/K^{2}$ 与 $[B,P]=0$。因此 $\Sigma$ 两侧的结构群之间不存在群同构，@prp-ifg-fiber 的逐点群在穿过 $\Sigma$ 时改变类型。这与联络无关：$T_pM$ 与 $T_qM$ 作为向量空间总是同构的，但同构须由联络另行指定，不由 $K$ 场给出，见 @sec-ifg-cross。
 
-### 度规在超曲面上不可逆
+### 度规不可逆
 
-$\Sigma$ 是 $K$ 场的水平集，其上 $K$ 取值 $\infty$，或以 $0$ 为极限；在 $\Sigma$ 上，@eq-ifg-metric 的 $g_{00}=K^{2}$ 趋于 $\infty$ 或趋于 $0$，度规不可逆；由 @eq-ifg-R，若 $K$ 在 $\Sigma$ 附近的空间二阶导数无界，则里奇标量无界。
+度规本身在 $\Sigma$ 上没有极限。由 @eq-ifg-g-cov，$g_{00}=K^{2}$ 在趋近 $\Sigma$ 时无界，@eq-ifg-metric 只在 $K$ 有限的一侧成立，不能延拓到 $\Sigma$ 上。
 
 ## 结论 {#sec-ifg-conclusion}
 
