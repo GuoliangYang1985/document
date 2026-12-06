@@ -336,7 +336,7 @@ $$
 \Gamma^{k}{}_{00}=K\,\partial_kK.
 $$ {#eq-ifg-christoffel}
 
-将其写成矩阵形式：对每个固定上标 $\rho$，按时间 $(0)$ 与空间 $(1,2,3)$ 的指标次序展开 $\Gamma^{\rho}{}_{\mu\nu}$ 的分量矩阵（$\rho=k$ 时仅 $(0,0)$ 元非零）。
+将其写成矩阵形式，对每个固定上标 $\rho$，按时间 $(0)$ 与空间 $(1,2,3)$ 的指标次序展开 $\Gamma^{\rho}{}_{\mu\nu}$ 的分量矩阵。
 
 $$
 \begin{aligned}
@@ -378,13 +378,7 @@ K \partial_k K & 0 & 0 & 0 \\
 \end{aligned}
 $$ {#eq-ifg-christoffel-matrix-k}
 
-全部非零克里斯托弗尔符号都由 $\partial_\mu K$ 经度规升降指标得到：$\Gamma^{0}{}_{00}=\partial_0K/K$、$\Gamma^{0}{}_{0i}=\partial_iK/K$、$\Gamma^{k}{}_{00}=K^{2}\,(\partial_kK/K)$——即都与 @sec-ifg-cross 的残余项 $\partial_\mu K/K$ 成正比，比例因子为 $1$ 或 $K^{2}$。这一对应可从三个层面说明。
-
-**其一，代数结构。** 如 @sec-ifg-cross 所述，$K$ 取场值时跨点复合不再闭合，李括号中多出正比于 $\partial_\mu K/K$ 的残余项。
-
-**其二，几何联络。** 克里斯托弗尔符号刻画基矢随位置的变化，使协变导数成为张量。对角约定下的非零分量全部由 $\partial_\mu K/K$ 生成，与上述残余项同源；就效果而言，联络吸收了这些残余项。
-
-**其三，曲率的来源。** 在此框架下，曲率不是独立引入的假设。$R=2\Delta K/K$ 完全由恒速场 $K$ 的空间二阶导数决定，是 $K$ 的空间不均匀性经由联络在几何层面的体现。
+全部非零克里斯托弗尔符号都由 $\partial_\mu K$ 经度规升降指标得到：$\Gamma^{0}{}_{00}=\partial_0K/K$、$\Gamma^{0}{}_{0i}=\partial_iK/K$、$\Gamma^{k}{}_{00}=K^{2}\,(\partial_kK/K)$，即都与 @sec-ifg-cross 的残余项 $\partial_\mu K/K$ 成正比，比例因子为 $1$ 或 $K^{2}$。这一对应可从三个层面说明。代数结构， 如 @sec-ifg-cross 所述，$K$ 取场值时跨点复合不再闭合，李括号中多出正比于 $\partial_\mu K/K$ 的残余项；几何联络，克里斯托弗尔符号刻画基矢随位置的变化，使协变导数成为张量。对角约定下的非零分量全部由 $\partial_\mu K/K$ 生成，与上述残余项同源；就效果而言，联络吸收了这些残余项；曲率的来源，在此框架下，曲率不是独立引入的假设。$R=2\Delta K/K$ 完全由恒速场 $K$ 的空间二阶导数决定，是 $K$ 的空间不均匀性经由联络在几何层面的体现。
 
 ### 记号约定
 
@@ -423,7 +417,7 @@ $$ {#eq-ifg-ricci-def}
 将里奇张量定义式中前两项的哑指标全部展开。在诸如 $\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}$ 的通用项中，上下重复的 $\rho$ 为哑指标，按爱因斯坦求和约定遍历四维坐标：
 
 $$
-\partial_\rho\Gamma^{\rho}{}_{\nu\sigma} = \sum_{\rho=0}^{3} \partial_\rho\Gamma^{\rho}{}_{\nu\sigma}.
+\partial_\rho\Gamma^{\rho}{}_{\nu\sigma} = \partial_0\Gamma^{0}{}_{\nu\sigma} + \partial_1\Gamma^{1}{}_{\nu\sigma} + \partial_2\Gamma^{2}{}_{\nu\sigma} + \partial_3\Gamma^{3}{}_{\nu\sigma}.
 $$
 
 希腊字母指标（如 $\rho, \sigma$）代表四维时空 $0, 1, 2, 3$；拉丁字母指标（如 $k, i$）代表三维空间 $1, 2, 3$。因此，上述四维求和可严格拆分为时间部分 $\partial_0\Gamma^{0}{}_{\nu\sigma}$ 与空间部分 $\partial_k\Gamma^{k}{}_{\nu\sigma}$：
@@ -432,13 +426,11 @@ $$
 \partial_\rho\Gamma^{\rho}{}_{\nu\sigma} = \partial_0\Gamma^{0}{}_{\nu\sigma} + \partial_k\Gamma^{k}{}_{\nu\sigma}.
 $$
 
-其中空间部分 $\partial_k\Gamma^{k}{}_{\nu\sigma}$ 是 $\partial_1\Gamma^{1}{}_{\nu\sigma}+\partial_2\Gamma^{2}{}_{\nu\sigma}+\partial_3\Gamma^{3}{}_{\nu\sigma}$ 的简写。下文四项推导反复使用这一拆分。
-
-当具体计算 $R_{00}$ 时，自由指标 $\nu$ 与 $\sigma$ 均取为 $0$，拆分式即化为 $\partial_\rho\Gamma^{\rho}{}_{00} = \partial_0\Gamma^{0}{}_{00} + \partial_k\Gamma^{k}{}_{00}$；代入 @eq-ifg-christoffel 与 @eq-ricci-notation-def 后逐项计算。
+其中空间部分 $\partial_k\Gamma^{k}{}_{\nu\sigma}$ 合并了上式后三项。当具体计算 $R_{00}$ 时，自由指标 $\nu$ 与 $\sigma$ 均取为 $0$，拆分式即化为 $\partial_\rho\Gamma^{\rho}{}_{00} = \partial_0\Gamma^{0}{}_{00} + \partial_k\Gamma^{k}{}_{00}$；代入 @eq-ifg-christoffel 与 @eq-ricci-notation-def 后逐项计算。
 
 **(a) $R_{00}$** 的四项分别为：
 
-*第一项*：
+第一项：
 
 $$
 \begin{aligned}
@@ -451,7 +443,7 @@ $$
 \end{aligned}
 $$
 
-*第二项*，前文算出的联络分量中 $\Gamma^k{}_{k0}=0$，故只保留时间分量：
+第二项，前文算出的联络分量中 $\Gamma^k{}_{k0}=0$，故只保留时间分量：
 
 $$
 \begin{aligned}
@@ -463,7 +455,7 @@ $$
 \end{aligned}
 $$
 
-*第三项*，按 $\lambda$ 取 $0$ 与 $i$ 两类讨论：
+第三项，按 $\lambda$ 取 $0$ 与 $i$ 两类讨论：
 
 $$
 \begin{aligned}
@@ -477,7 +469,7 @@ $$
 \end{aligned}
 $$
 
-*第四项*，$(\rho,\lambda)$ 的四种组合 $(0,0)$、$(0,i)$、$(k,0)$、$(k,i)$：
+第四项，$(\rho,\lambda)$ 的四种组合 $(0,0)$、$(0,i)$、$(k,0)$、$(k,i)$：
 
 $$
 \begin{aligned}
@@ -515,7 +507,7 @@ $$ {#eq-ifg-R00}
 **(b) $R_{0i}$** 的四项分别为：
 
 $$
-\partial_\rho\Gamma^{\rho}{}_{0i}
+\partial_\rho\Gamma^{\rho}{}_{i0}
 =\partial_0\!\left(\frac{\partial_iK}{K}\right)
 =\frac{\partial_0\partial_iK}{K}-\frac{\partial_iK\,K_0}{K^{2}},
 $$
@@ -527,7 +519,7 @@ $$
 $$
 
 $$
-\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{0i}=\frac{K_0}{K}\cdot\frac{\partial_iK}{K},
+\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{i0}=\frac{K_0}{K}\cdot\frac{\partial_iK}{K},
 $$
 
 $$
@@ -542,9 +534,12 @@ $$ {#eq-ifg-R0i}
 
 **(c) $R_{ij}$** 的四项分别为：
 
-第一项 $\partial_\rho\Gamma^{\rho}{}_{ij}=0$（因 $\Gamma^{0}{}_{ij}=\Gamma^{k}{}_{ij}=0$）；第三项 $\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{ij}=0$（因 $\Gamma^{\lambda}{}_{ij}=0$）。
+第一项，因 $\Gamma^{0}{}_{ij}=\Gamma^{k}{}_{ij}=0$：
+$$
+\partial_\rho\Gamma^{\rho}{}_{ji}=0.
+$$
 
-*第二项*：
+第二项：
 
 $$
 \partial_j\Gamma^{\rho}{}_{\rho i}
@@ -552,7 +547,13 @@ $$
 =\frac{\partial_i\partial_jK}{K}-\frac{\partial_iK\,\partial_jK}{K^{2}}.
 $$
 
-*第四项*，只有 $(\rho,\lambda)=(0,0)$ 非零：
+第三项，因 $\Gamma^{\lambda}{}_{ij}=0$：
+
+$$
+\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{ji}=0.
+$$
+
+第四项，只有 $(\rho,\lambda)=(0,0)$ 非零：
 
 $$
 \Gamma^{\rho}{}_{j\lambda}\Gamma^{\lambda}{}_{\rho i}
