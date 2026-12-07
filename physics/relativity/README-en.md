@@ -1,6 +1,6 @@
 # The Boundary of Theoretical Measurement (Version 1.8)
 
-A book manuscript on **measurement, symmetry, and the structure of physical theories**. The whole book turns on a single axis: the invariant-speed group $G_K$, in which the invariant speed is written as a parameter $K$. The Lorentz transformation (finite value $K=c$), the Galilean transformation (the $K\to\infty$ limit), and the Carrollian structure (the $K\to0$ limit) then appear as three cases of one and the same family of structures; $K$ never takes $\infty$ as a value, and $\infty$ only marks a limiting direction. The manuscript asks, case by case, which conclusions depend on $K$ and which do not.
+A book manuscript on **measurement, symmetry, and the structure of physical theories**. The whole book turns on a single axis: the family of invariant-speed groups $G_K$, in which the invariant speed is written as a parameter $K$. The Lorentz transformation (finite value $K=c$), the Galilean transformation (the $K\to\infty$ limit), and the Carrollian structure (the $K\to0$ limit) then appear as three cases of one and the same family of structures; $K$ never takes $\infty$ as a value, and $\infty$ only marks a limiting direction. The manuscript asks, case by case, which conclusions depend on $K$ and which do not.
 
 - **Author**: Guoliang Yang (Jinan, Shandong)
 - **Version**: 1.8 (revision 2026-12-07)

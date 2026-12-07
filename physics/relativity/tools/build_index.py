@@ -11,6 +11,9 @@
 
 全书术语已统一为中文译名；若 PDF 仍是中文化之前渲染的旧版，按
 LEGACY_PROBE 里的英文旧名补查（与中文命中取并集），页码不会漏。
+术语改名（如「恒速群 $G_K$」→「恒速群族 $G_K$」）时，旧中文名列为
+VAR_PROBE 的最后一档探测词：新名命中即停，PDF 未重渲染时由旧名命中，
+不另报异常；重渲染后自动切回新名，页码随之刷新。
 """
 import io, os, re, glob, sys, unicodedata
 from pypdf import PdfReader
@@ -160,6 +163,13 @@ LEGACY_PROBE = {
     "拖曳": ["shift"],
 }
 
+# 术语改名后的旧中文名作为最后一档探测词：前面的探测词命中即停，
+# 所以新 PDF 里不会把旧名同形用法（「恒速群 $G_K$」指单个群）的页混进索引。
+# probe 用 plain() 能命中的形式（PDF 抽取的数学符号不带 $ 与下标）。
+VAR_PROBE = {
+    "恒速群族 $G_K$": ["恒速群GK"],
+}
+
 
 def norm(s):
     """把 Union 数学字体回落为普通字符，便于与 PDF 抽取文本比对。"""
@@ -209,7 +219,11 @@ def hit_of(name):
     if len(lead) >= 2 and lead not in primary:
         primary.append(lead)
     found = set()
-    for probe in primary:
+    # 新名在前、旧名在后；命中即停，避免把旧名同形用法的页混进来。
+    probes = list(primary)
+    for key in primary + parts:
+        probes.extend(VAR_PROBE.get(key, []))
+    for probe in probes:
         got = probe_pages(probe)
         if got:
             found |= set(got)
@@ -219,7 +233,7 @@ def hit_of(name):
     for key in primary + parts:
         for old in LEGACY_PROBE.get(key, []):
             found |= set(probe_pages(old))
-    return sorted(found, key=lambda x: int(x)) if found else []
+    return sorted(found, key=lambda x: int(x))
 
 
 hit = {name: hit_of(name) for name in terms}
@@ -255,4 +269,5 @@ out += [u"", u"```{=latex}", u"\\endgroup", u"```"]
 p = os.path.join(ROOT, "chapters", "term-index.qmd")
 io.open(p, "w", encoding="utf-8", newline="\n").write(u"\n".join(out) + u"\n")
 print("terms:", len(rows), "missing:", len(miss))
-print("missing list:", miss)
+if miss:
+    print("missing list:", miss)

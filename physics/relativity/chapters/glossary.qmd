@@ -7,7 +7,7 @@
 | 术语 | 含义 | 主要出现章 |
 |------|------|------|
 | 恒速 $K$ | 由公理引入的不变速度参数，$K\in(0,\infty)$；$K=c$ 是族中一个取值，$K\to\infty$ 给出族外的极限结构（伽利略变换） | @sec-transform-derivation 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
-| 恒速群 $G_K$ | 以 $K$ 为参数的一族群；同一组公式，不同 $K$ 给出不同的群律 | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
+| 恒速群族 $G_K$ | 以 $K$ 为参数的一族群，$K$ 取定时为恒速群 $(\mathcal{G},(0,a),K)$（@def-isg-group）；同一组公式，不同 $K$ 给出不同的群律 | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
 | 恒速场 | 定义在流形上的函数 $K:M\to(0,\infty)$，逐点指定该点的跨系恒速 | @sec-invariant-speed-field-group 章 |
 | 恒速群丛 | 由恒速场 $K(p)$ 逐点给出的群丛；纤维是群，整体不是群 | @sec-invariant-speed-field-group 章 |
 | 群丛 | 逐点指定一个群所构成的丛；**不是**群，因为跨点无复合运算 | @sec-invariant-speed-field-group 章 |

@@ -31,8 +31,8 @@
 
 | 符号 | 含义 | 主要出处 |
 |------|------|------|
-| $K$ | **恒速场**，恒速群的参数；$K=c$ 为洛伦兹支，$K\to\infty$ 的极限为伽利略支，$K\to0$ 为卡罗尔极限 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
-| $G_{K}$ | 恒速群（参数 $K$ 的李群族） | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
+| $K$ | **恒速场**，恒速群族的参数；$K=c$ 为洛伦兹支，$K\to\infty$ 的极限为伽利略支，$K\to0$ 为卡罗尔极限 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
+| $G_{K}$ | 恒速群族（以 $K$ 为参数的李群） | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
 | $c$ | $K$ 取有限值时的记号；$c$ **不是**独立于 $K$ 的常数，$K=c$ 只是这一支的写法 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $u$ | 坐标变换（推动）的变换速度参数 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $v$ | 两系相对速度，或源相对介质的速度（按章在首次使用时说明） | @sec-transform-derivation 章、@sec-two-source-field 章 |

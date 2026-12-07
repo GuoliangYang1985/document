@@ -44,9 +44,9 @@
 
 ## 建立一般线性变换形式
 
-设 $S'$ 系相对于 $S$ 系以速度 $v$ 沿 $x$ 轴正向运动，两系对应的坐标轴两两平行，且在 $t = t' = 0$ 时原点重合。两系的几何关系如 @fig-lorentz-frames 所示。图中同一事件 $P$ 在两系中的横坐标分别为 $x$ 与 $x'$，纵坐标 $y' = y$。
+设 $S'$ 系相对于 $S$ 系以速度 $v$ 沿 $x$ 轴正向运动，两系对应的坐标轴两两平行，且在 $t = t' = 0$ 时原点重合。两系的几何关系如 @fig-lorentz-frames 所示。图中同一事件 $P$ 在两系中的横坐标分别为 $x$ 与 $x'$，纵坐标 $y = y'$。
 
-![两惯性系的坐标变换示意](images/lorentz-frames.png){#fig-lorentz-frames width=60%}
+![两惯性系的坐标变换](images/lorentz-frames.png){#fig-lorentz-frames width=60%}
 
 由 @cnj-homogeneity，$(t, x)$ 平面内的线性变换必为
 
@@ -67,7 +67,7 @@ $$
 x' = C t + D x.
 $$ {#eq-lin-x}
 
-其中 $A, B, C, D$ 只依赖于相对速度 $v$。线性性留下四个待定常数，四条约束各消去一个。前两条约束只用到“$S'$ 以速度 $v$ 相对 $S$ 运动”这一几何设定，与第三条公理无关，因此两种变换共享；分歧只出现在后两条。
+线性性留下四个待定常数 $A, B, C, D$，四条约束各消去一个。前两条约束只用到“$S'$ 以速度 $v$ 相对 $S$ 运动”这一几何设定，与第三条公理无关，因此两种变换共享；分歧只出现在后两条。
 
 | 步骤 | 依据 | 伽利略 | 洛伦兹 |
 |------|------|--------|--------|
@@ -82,9 +82,9 @@ $$ {#eq-lin-x}
 
 @tbl-roadmap 的前两步各用一条几何设定消去一个待定常数，与第三条公理无关，因此两种变换共享其结果。
 
-### 约束 1：追踪 $S'$ 的原点
+### 约束 1：$S'$ 的原点
 
-$S'$ 的原点满足 $x' = 0$，它在 $S$ 系中对应 $x = vt$。代入 @eq-lin-x：
+$S'$ 的原点满足 $x' = 0$，它在 $S$ 系中对应 $x = vt$。代入 @eq-lin-x
 
 $$
 0 = C t + D(vt) = (C + Dv)\,t
@@ -103,7 +103,7 @@ $$ {#eq-after-origin}
 
 ### 约束 2：相对速度
 
-由 @cnj-covariance，$S$ 系在自己看来静止，而在 $S'$ 系中必须以速度 $-v$ 退行，即其原点 $x = 0$ 满足 $x' = -v t'$。在 @eq-after-origin 中令 $x = 0$，得 $t' = A t$、$x' = -Dv\,t$，于是 $x'/t' = -Dv/A$。取 $v \neq 0$，令此比值等于 $-v$，得
+由 @cnj-covariance，$S$ 系在自己看来静止，而在 $S'$ 系中必须以速度 $-v$ 退行，即其原点 $x = 0$ 满足 $x' = -v t'$。在 @eq-after-origin 中令 $x = 0$，得 $t' = A t$、$x' = -Dv\,t$，于是 $x'/t' = -Dv/A$，此比值等于 $-v$。取 $v \neq 0$，得
 
 $$
 -\frac{Dv}{A} = -v
@@ -111,7 +111,7 @@ $$
 D = A.
 $$ {#eq-constraint-velocity}
 
-$v = 0$ 时变换成为恒等变换，$A = D = 1$，上式自动成立。至此两种变换共有一个形式，只剩 $A$、$B$ 两个参数：
+$v = 0$ 时变换成为恒等变换，$A = D = 1$，上式自动成立。至此两种变换共有一个形式，只剩 $A$、$B$ 两个参数
 
 $$
 \Lambda = \begin{pmatrix} A & B \\ -Av & A \end{pmatrix}.
@@ -125,13 +125,13 @@ $$ {#eq-matrix-form}
 
 ### 约束 3G：不变时间
 
-由 @cnj-invariant-time，$t = 0 \Rightarrow t' = 0$。在 @eq-lin-t 中令 $t = 0$，得 $t' = Bx$；要求它对一切 $x$ 为零，故
+由 @cnj-invariant-time，$t = 0 \Rightarrow t' = 0$。在 @eq-lin-t 中令 $t = 0$，得 $t' = Bx$，要求它对一切 $x$ 为零，故
 
 $$
 B = 0.
 $$ {#eq-constraint-time}
 
-于是变换进一步收缩为：
+于是变换进一步收缩为
 
 $$
 \begin{aligned}
@@ -142,13 +142,13 @@ $$ {#eq-after-origin-2}
 
 ### 约束 4G：群结构
 
-由 @cnj-covariance，变换集合构成群，故速度为 $v$ 的变换与速度为 $-v$ 的变换互逆，$\Lambda(v)\,\Lambda(-v) = I$。把 $v \to -v$ 代入 @eq-matrix-form，此时 $B = 0$；由各向同性，$A$ 只依赖速率大小而与方向无关，故 $A(-v) = A(v) \equiv A$：
+由 @cnj-covariance，变换集合构成群，故速度为 $v$ 的变换与速度为 $-v$ 的变换互逆，$\Lambda(v)\,\Lambda(-v) = I$。把 $v \to -v$ 代入 @eq-matrix-form，此时 $B = 0$；由各向同性，$A$ 只依赖速率大小而与方向无关，故 $A(-v) = A(v) \equiv A$
 
 $$
 \Lambda(-v) = \begin{pmatrix} A & 0 \\ Av & A \end{pmatrix}.
 $$
 
-两者相乘，非对角元两两相消，对角元给出 $A^{2}$：
+两者相乘，非对角元两两相消，对角元给出 $A^{2}$
 
 $$
 \Lambda(v)\,\Lambda(-v)
@@ -159,7 +159,7 @@ $$
 A^{2} I.
 $$ {#eq-galilean-product}
 
-要求乘积为单位阵，得 $A^{2} = 1$。再由 $v \to 0$ 时变换必须连续地趋于恒等变换（$A \to 1$），取正根：
+要求乘积为单位阵，得 $A^{2} = 1$。再由 $v \to 0$ 时变换必须连续地趋于恒等变换（$A \to 1$），取正根
 
 $$
 A = 1.
@@ -167,7 +167,7 @@ $$ {#eq-galilean-a}
 
 ### 结果
 
-将 $A = 1$ 代回 @eq-after-origin-2：
+将 $A = 1$ 代回 @eq-after-origin-2
 
 $$
 t' = t,
@@ -186,7 +186,7 @@ $$
 \begin{pmatrix} t \\ x \end{pmatrix}.
 $$ {#eq-galilean-mat}
 
-群结构要求两次同向变换等于一次合成变换，$\Lambda(v_{1})\,\Lambda(v_{2}) = \Lambda(v_{1} + v_{2})$。直接相乘：
+群结构要求两次同向变换等于一次合成变换，$\Lambda(v_{1})\,\Lambda(v_{2}) = \Lambda(v_{1} + v_{2})$。直接相乘
 
 $$
 \begin{pmatrix} 1 & 0 \\ -v_{1} & 1 \end{pmatrix}
@@ -203,7 +203,7 @@ $$
 
 ### 约束 3L：不变速度
 
-由 @cnj-invariant-speed，要求 $x = ct \Rightarrow x' = ct'$。取满足 $x = ct$ 的事件；由 @eq-constraint-velocity 有 $D = A$，故 @eq-after-origin 给出 $x' = A(x - vt)$。用它和 @eq-lin-t 构造组合 $x' - ct'$：
+由 @cnj-invariant-speed，要求 $x = ct \Rightarrow x' = ct'$。取满足 $x = ct$ 的事件；由 @eq-constraint-velocity 有 $D = A$，故 @eq-after-origin 给出 $x' = A(x - vt)$。用它和 @eq-lin-t 构造组合 $x' - ct'$
 
 $$
 x' - c t'
@@ -231,7 +231,7 @@ $$
 \Lambda(-v) = \begin{pmatrix} A & Av/c^{2} \\ Av & A \end{pmatrix}.
 $$
 
-两者相乘，非对角元两两相消，对角元给出 $A^{2}\left(1 - v^{2}/c^{2}\right)$：
+两者相乘，非对角元两两相消，对角元给出 $A^{2}\left(1 - v^{2}/c^{2}\right)$
 
 $$
 \begin{aligned}
@@ -292,7 +292,7 @@ $$
 \Lambda(v_1)\Lambda(v_2) = \gamma_1\gamma_2 \left(1 + \frac{v_1v_2}{c^2}\right) \begin{pmatrix} 1 & -V/c^2 \\ -V & 1 \end{pmatrix},
 $$
 
-而 $\gamma_{1}\gamma_{2}\left(1 + v_{1}v_{2}/c^{2}\right) = \gamma(V)$：
+而 $\gamma_{1}\gamma_{2}\left(1 + v_{1}v_{2}/c^{2}\right) = \gamma(V)$
 
 $$
 \begin{aligned}
@@ -302,7 +302,7 @@ $$
 \end{aligned}
 $$
 
-分子展开并化简：
+分子展开并化简
 
 $$
 \begin{aligned}
@@ -355,7 +355,7 @@ $(t, x)$ 平面内的推导未涉及横向坐标。推广至四维时，先由�
 
 ### 横向坐标不变的对称性论证
 
-设两系坐标轴对应平行，$y$、$z$ 坐标的一般线性变换可写为 @eq-yz-general，系数只依赖于相对速度 $v$：
+设两系坐标轴对应平行，$y$、$z$ 坐标的一般线性变换可写为 @eq-yz-general，系数只依赖于相对速度 $v$
 
 $$
 \begin{aligned}
@@ -398,7 +398,7 @@ $$ {#eq-yz-invariant}
 
 ### 四维伽利略变换
 
-综合 @eq-galilean-t、@eq-galilean-x 与 @eq-yz-invariant，得到四维伽利略变换：
+综合 @eq-galilean-t、@eq-galilean-x 与 @eq-yz-invariant，得到四维伽利略变换
 
 $$
 \left\{\begin{aligned}
@@ -429,7 +429,7 @@ $$ {#eq-galilean-4d-mat}
 
 ### 四维洛伦兹变换
 
-综合 @eq-final-t、@eq-final-x 与 @eq-yz-invariant，得到四维洛伦兹变换：
+综合 @eq-final-t、@eq-final-x 与 @eq-yz-invariant，得到四维洛伦兹变换
 
 $$
 \left\{\begin{aligned}
@@ -458,7 +458,7 @@ t \\ x \\ y \\ z
 \end{pmatrix}.
 $$ {#eq-lorentz-4d-mat}
 
-取 $x^{0} = ct$ 并记 $\beta = v/c$，四个分量具有相同的长度量纲：
+取 $x^{0} = ct$ 并记 $\beta = v/c$，四个分量具有相同的长度量纲
 
 $$
 \begin{pmatrix}
@@ -497,7 +497,7 @@ c^{2}t'^{2} - x'^{2}
 \end{aligned}
 $$ {#eq-interval-verify}
 
-由 @eq-gamma-def 得 $\gamma^{2}\left(1 - \beta^{2}\right) = 1$。横向分量满足 $y' = y$、$z' = z$，不参与上述计算，故 @eq-interval 整体不变：
+由 @eq-gamma-def 得 $\gamma^{2}\left(1 - \beta^{2}\right) = 1$。横向分量满足 $y' = y$、$z' = z$，不参与上述计算，故 @eq-interval 整体不变
 
 $$
 c^{2}t'^{2} - x'^{2} - y'^{2} - z'^{2}
