@@ -211,7 +211,7 @@ x' - c t'
 = -\left(Av + Bc^{2}\right)t.
 $$
 
-要求该组合恒为零，即得
+该组合恒为零，即得
 
 $$
 Av + Bc^{2} = 0
@@ -223,7 +223,7 @@ $$ {#eq-constraint-light}
 
 ### 约束 4L：群结构
 
-与伽利略一支同样的理由（@cnj-covariance），$\Lambda(v)\,\Lambda(-v) = I$。由各向同性，$A(-v) = A(v) \equiv A$，故
+与伽利略一支同样的理由，由各向同性，$A(-v) = A(v) \equiv A$，故
 
 $$
 \Lambda(v) = \begin{pmatrix} A & -Av/c^{2} \\ -Av & A \end{pmatrix},
@@ -231,7 +231,7 @@ $$
 \Lambda(-v) = \begin{pmatrix} A & Av/c^{2} \\ Av & A \end{pmatrix}.
 $$
 
-两者相乘，非对角元两两相消，对角元给出 $A^{2}\left(1 - v^{2}/c^{2}\right)$
+两者相乘，非对角元两两相消，对角元给出
 
 $$
 \begin{aligned}
@@ -241,7 +241,7 @@ $$
 \end{aligned}
 $$
 
-要求乘积为单位阵，得
+由 @cnj-covariance，$\Lambda(v)\,\Lambda(-v) = I$，要求乘积为单位阵，得
 
 $$
 A^{2}\left(1 - \frac{v^{2}}{c^{2}}\right) = 1
@@ -290,9 +290,9 @@ $$ {#eq-boost-product-2}
 
 $$
 \Lambda(v_1)\Lambda(v_2) = \gamma_1\gamma_2 \left(1 + \frac{v_1v_2}{c^2}\right) \begin{pmatrix} 1 & -V/c^2 \\ -V & 1 \end{pmatrix},
-$$
+$$ {#eq-lorentz-group-law}
 
-而 $\gamma_{1}\gamma_{2}\left(1 + v_{1}v_{2}/c^{2}\right) = \gamma(V)$
+将 $V$ 代入 @eq-gamma-def 得
 
 $$
 \begin{aligned}
@@ -302,14 +302,12 @@ $$
 \end{aligned}
 $$
 
-分子展开并化简
+将根号下的分子展开并化简
 
 $$
 \begin{aligned}
 &c^2(1 + v_1v_2/c^2)^2 - (v_1 + v_2)^2 \\
-&= c^2 \left( 1 + 2\frac{v_1v_2}{c^2} + \frac{v_1^2v_2^2}{c^4} \right) - (v_1^2 + 2v_1v_2 + v_2^2) \\
-&= \left( c^2 + 2v_1v_2 + \frac{v_1^2v_2^2}{c^2} \right) - v_1^2 - 2v_1v_2 - v_2^2 \\
-&= c^2 - v_1^2 - v_2^2 + \frac{v_1^2v_2^2}{c^2} \\
+&= c^2 \left( 1 + 2\frac{v_1v_2}{c^2} + \frac{v_1^2v_2^2}{c^4} \right) - c^2 \left(\frac{v_1^2}{c^2} + \frac{2v_1v_2}{c^2} + \frac{v_2^2}{c^2} \right) \\
 &= c^2 \left( 1 - \frac{v_1^2}{c^2} - \frac{v_2^2}{c^2} + \frac{v_1^2v_2^2}{c^4} \right) \\
 &= c^2 \left( 1 - \frac{v_1^2}{c^2} \right) \left( 1 - \frac{v_2^2}{c^2} \right),
 \end{aligned}
@@ -323,7 +321,13 @@ $$
 \end{aligned}
 $$
 
-故乘积恰为 $\Lambda(V)$。速度按相对论加法合成，群结构同样闭合，只是合成律不再是算术相加。
+将 $\gamma(V) = \gamma_{1}\gamma_{2}\left(1 + v_{1}v_{2}/c^{2}\right)$ 代入 @eq-lorentz-group-law 得
+
+$$
+\Lambda(v_1)\Lambda(v_2) = \Lambda(V),
+$$
+
+速度按相对论加法合成，群结构同样闭合，只是合成律不再是算术相加。
 
 ## 两种变换的关系
 
@@ -345,17 +349,13 @@ $$
 
 令 $c \to \infty$，则 $\gamma \to 1$、$\gamma v/c^{2} \to 0$，@eq-final-t 与 @eq-final-x 逐项成为 @eq-galilean-t 与 @eq-galilean-x，即伽利略变换是洛伦兹变换在该极限下的形式。这与两条第三公理的对偶性一致，$c$ 取有限值对应“存在不变速度”，$c$ 趋于无穷则意味着不存在有限的不变速度，正是 @cnj-invariant-time 所陈述的内容。
 
-### 群结构
-
-两支各自闭合。在群论上，伽利略群是洛伦兹群在 $c \to \infty$ 下的伊诺努-维格纳收缩；二者同为十参数群，伽利略群不是洛伦兹群的子群：洛伦兹代数半单，伽利略代数含阿贝尔理想，收缩是不保持这一代数结构的奇异极限。
-
 ## 推广到四维时空 {#sec-lorentz-4d}
 
-$(t, x)$ 平面内的推导未涉及横向坐标。推广至四维时，先由对称性定出 $y$、$z$ 的变换，再把两支的结果补成四维形式。
+二维 $(t, x)$ 平面内的推导未涉及 $y$、$z$。推广至四维 $(t, x, y, z)$ 时，先由对称性定出 $y$、$z$ 的变换，再把两支的结果补成四维形式。
 
-### 横向坐标不变的对称性论证
+### 坐标不变的对称性论证
 
-设两系坐标轴对应平行，$y$、$z$ 坐标的一般线性变换可写为 @eq-yz-general，系数只依赖于相对速度 $v$
+设两系坐标轴对应平行，$y$、$z$ 坐标的一般线性变换可写为
 
 $$
 \begin{aligned}
@@ -366,7 +366,7 @@ $$ {#eq-yz-general}
 
 #### $x$ 轴映到 $x'$ 轴
 
-由各向同性，$x$ 轴在变换下必须映到 $x'$ 轴。位于 $x$ 轴上的点（$y = z = 0$）在 $S'$ 系中的横向坐标必须为零。于是对任意 $t$、$x$ 有 $\eta t + \alpha x = 0$ 与 $\nu t + \mu x = 0$，故
+由各向同性，$x$ 轴在变换下必须映到 $x'$ 轴。位于 $x$ 轴上的点，$y = z = 0$ 在 $S'$ 系中 $y' = z' = 0$ 。于是对任意 $t$、$x$ 有 $\eta t + \alpha x = 0$ 与 $\nu t + \mu x = 0$，故
 
 $$
 \alpha = \eta = \mu = \nu = 0.
@@ -497,7 +497,7 @@ c^{2}t'^{2} - x'^{2}
 \end{aligned}
 $$ {#eq-interval-verify}
 
-由 @eq-gamma-def 得 $\gamma^{2}\left(1 - \beta^{2}\right) = 1$。横向分量满足 $y' = y$、$z' = z$，不参与上述计算，故 @eq-interval 整体不变
+由 @eq-gamma-def 得 $\gamma^{2}\left(1 - \beta^{2}\right) = 1$，故 @eq-interval 整体不变
 
 $$
 c^{2}t'^{2} - x'^{2} - y'^{2} - z'^{2}
@@ -507,7 +507,7 @@ $$ {#eq-interval-invariance}
 
 ## 讨论
 
-本章把两支变换放在同一套推导之下。线性性给出四个待定常数，几何设定消去其中两个，余下的 $B$ 与 $A$ 分别由不变对象与群结构定出，因此两支的差别只落在第三条公理的取法上。@cnj-invariant-time 给出 $B = 0$、$A = 1$，@cnj-invariant-speed 给出 $B = -Av/c^{2}$、$A = \gamma$。推导没有用到电磁学或光的任何具体性质，“不变速度”只是一条关于变换形式的约束，与具体物理对象无关。
+本章把两支变换放在同一套推导之下。线性性给出四个待定常数，几何设定消去其中两个，余下的 $B$ 与 $A$ 分别由不变对象与群结构定出，因此两支的差别在第三条公理的取法上。@cnj-invariant-time 给出 $B = 0$、$A = 1$，@cnj-invariant-speed 给出 $B = -Av/c^{2}$、$A = \gamma$。推导没有用到电磁学或光的任何具体性质，“不变速度”只是一条关于变换形式的约束，与具体物理对象无关。
 
 ```{=latex}
 \newpage
