@@ -24,13 +24,13 @@ $$
 在 @def-isg-slope 中取整数 $n\geq2$、$\mu=0$、$\nu=a$，其中 $x^0=t$ 为时间维，$a\in\{1,\dots,n-1\}$ 为空间指标。则称 $(G,(0,a),\chi)$ 为**保慢度群**，$\chi$ 称为该群的**慢度**。
 :::
 
-慢度 $\chi$ 与恒速 $K$ 的对应由下式给出
+慢度 $\chi$ 是定义层的参数；指定一个群时由恒速 $K$ 给出 $\chi$，二者的关系为
 
 $$
 \chi=\begin{cases}\dfrac{1}{K}, & K\in\mathbb{R}\setminus\{0\},\\[4pt]\lim\limits_{|K|\to\infty}\dfrac{1}{K}=0, & |K|\to\infty,\end{cases}.
 $$ {#eq-isg-chi-K}
 
-@def-isg-group 中，$(G,(0,a),\chi)$ 简写为 $G_{\chi}$。$\chi$ 是待定参数，取遍 $\mathbb{R}$，这是保慢度群自身的取值范围。由 @eq-isg-chi-K，$\chi\neq0$ 时记 $K=1/\chi$，称为该群的**恒速**；$\chi=0$ 由式中第二行的极限给出，此时条件为 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，群保持同时性。
+@def-isg-group 中，$(G,(0,a),\chi)$ 简写为 $G_{\chi}$。$\chi$ 是待定参数，取遍 $\mathbb{R}$，这是保慢度群自身的取值范围。由 @eq-isg-chi-K，给定恒速 $K\neq0$ 即指定 $\chi=1/K$，此时称 $K=1/\chi$ 为该群的**恒速**；$|K|\to\infty$ 时由式中第二行的极限给出 $\chi=0$，此时条件为 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，群保持同时性。
 
 ## 公理 {#sec-isg-axioms}
 
@@ -49,7 +49,7 @@ $$ {#eq-isg-chi-K}
 
 **(A4) 保慢度：** 存在常数 $\chi\in\mathbb{R}\setminus\{0\}$，若某物在 $S$ 系中沿 $x$ 方向满足 $\mathrm{d}t=\chi\,\mathrm{d}x$，则其在 $S'$ 系中沿 $x'$ 方向亦满足 $\mathrm{d}t'=\chi\,\mathrm{d}x'$。记 $K=1/\chi$，此即速度为 $K$ 的运动变换后速度仍为 $K$。
 
-本章不预设 $\chi$ 的具体数值。$\chi$ 是待定参数，$K=1/\chi$ 随之而定，公理 (A4) 只断言慢度存在（$\chi\neq0$）。(A1) 对应 @cnj-homogeneity；(A2) 与 (A3) 合起来对应 @cnj-covariance——@sec-transform-derivation 章把各向同性与群结构合成一条陈述，本章拆开各占一条；(A4) 的保慢度条件在 $\chi\neq0$ 时与“不变速度”公理 @cnj-invariant-speed 等价，$K=c$ 对应该公理；“不变时间”公理 @cnj-invariant-time 不在 (A4) 之内，它对应 $\chi=0$ 的情形，由 $K\to\infty$ 的极限得出。
+本章不预设 $\chi$ 的具体数值。$\chi$ 是待定参数，取遍 $\mathbb{R}$，具体取值由恒速 $K$ 指定（$K\neq0$ 时 $\chi=1/K$），公理 (A4) 只断言慢度存在（$\chi\neq0$）。(A1) 对应 @cnj-homogeneity；(A2) 与 (A3) 合起来对应 @cnj-covariance——@sec-transform-derivation 章把各向同性与群结构合成一条陈述，本章拆开各占一条；(A4) 的保慢度条件在 $\chi\neq0$ 时与“不变速度”公理 @cnj-invariant-speed 等价，$K=c$ 对应该公理；“不变时间”公理 @cnj-invariant-time 不在 (A4) 之内，它对应 $\chi=0$ 的情形，由 $K\to\infty$ 的极限得出。
 
 ## 推导 {#sec-isg-derivation}
 

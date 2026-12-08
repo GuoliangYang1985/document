@@ -62,7 +62,7 @@
 
 1. **引力路线推出的是广义相对论的真空球对称解**（$K^{2}=1-2M/r$、$r_s=2M$），不是广义相对论的全部；完整的场方程是作为附加公理进入的，不是由群推出的。
 2. **标架完备化这条公理是必需的，不是修饰**。只用 $K$ 本身（$1$ 个自由度）时，度规必为共形平坦、外尔张量恒为零，史瓦西不在其内（@sec-invariant-speed-dynamics、@sec-invariant-speed-geometry 章）；补上 $\beta^{i}$ 与 $h_{ij}$ 之后外尔张量才严格非零。
-3. **本表与 @tbl-isg-applications 不是同一个分类。** 那张表按 $K$ 的取值与极限分列（$c$、有限且 $\neq c$、$K\to\infty$、$K\to0$），本表按附加公理与定义域分列（引力路线／量子路线），两表的行不能一一对应，$K\to\infty$ 的极限在 @tbl-isg-applications 里对应牛顿-嘉当（@sec-isg-newton-cartan），而本表右列的量子路线还额外要求 $\nabla K=0$；本表左列的定义域条件是 $\nabla K\neq0$，不是 $K$ 取某个特定值。
+3. **本表与 @tbl-isg-applications 不是同一个分类。** 那张表按 $\chi$（$K$）的取值与极限分列（$\chi=1/c$、$\chi\neq0$ 且 $\neq1/c$、$\chi=0$、$\chi\to\infty$），本表按附加公理与定义域分列（引力路线／量子路线），两表的行不能一一对应，$K\to\infty$ 的极限在 @tbl-isg-applications 里对应牛顿-嘉当（@sec-isg-newton-cartan），而本表右列的量子路线还额外要求 $\nabla K=0$；本表左列的定义域条件是 $\nabla K\neq0$，不是 $K$ 取某个特定值。
 4. **@sec-wave-mechanics 章的变系数方程不占本表右列。** 那一章在 $K=K(t,\mathbf{x})$ 的对角约定上写方程，$\nabla K\neq0$ 时方程仍是变系数克莱因-戈登方程；但抽出快变相位再取 $K\to\infty$ 的程序不给出薛定谔方程。本表右列要求 $\nabla K=0$，两条定义域并不重叠。
 
 ## 逐章提要
