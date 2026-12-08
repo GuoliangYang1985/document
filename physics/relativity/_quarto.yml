@@ -6,7 +6,7 @@ project:
 book:
   title: "理论测量的边界"
   author: "杨国梁"
-  version: "1.8"
+  version: "1.9"
   downloads: pdf
   cover-image: cover/front-cover-a4.png
   cover-image-alt: "理论测量的边界封面"
@@ -64,7 +64,7 @@ keywords:
   - 洛伦兹变换
   - 伽利略变换
   - 同时性
-  - 恒速群
+  - 保慢度群
   - 对称双生子
   - 世界线长度
   - 麦克斯韦方程组

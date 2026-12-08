@@ -27,12 +27,13 @@
 
 **约定**：指标由所在章指定的度规升降（@sec-flat-space-gravity 章明确用 $\eta$ 升降）；$\partial_{\mu}$ 与 $\partial_{0}$ 在同一章内不混用。
 
-## 恒速场与恒速群 {#sec-notation-K}
+## 慢度、恒速场与保慢度群 {#sec-notation-K}
 
 | 符号 | 含义 | 主要出处 |
 |------|------|------|
-| $K$ | **恒速场**，恒速群族的参数；$K=c$ 为洛伦兹支，$K\to\infty$ 的极限为伽利略支，$K\to0$ 为卡罗尔极限 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
-| $G_{K}$ | 恒速群族（以 $K$ 为参数的李群） | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
+| $\chi$ | **慢度**，待定参数，取遍 $\mathbb{R}$；$\chi\neq0$ 时 $K=1/\chi$ 为恒速，$\chi=0$ 时群保持同时性 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
+| $K$ | **恒速场**，$K=1/\chi$（$\chi\neq0$）；公式层以此记号书写，$K=c$ 为洛伦兹支，$K\to\infty$ 对应 $\chi=0$，$K\to0$ 对应 $\chi\to\infty$ |
+| $G_{\chi}$ | 保慢度群；$\chi$ 取遍 $\mathbb{R}$ 时构成群族 $\{G_\chi\}$ | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
 | $c$ | $K$ 取有限值时的记号；$c$ **不是**独立于 $K$ 的常数，$K=c$ 只是这一支的写法 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $u$ | 坐标变换（推动）的变换速度参数 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $v$ | 两系相对速度，或源相对介质的速度（按章在首次使用时说明） | @sec-transform-derivation 章、@sec-two-source-field 章 |
@@ -43,13 +44,13 @@
 
 **$K$ 的三种出现（务必区分）**：
 
-1. **恒速场 / 群参数** —— 全书的默认含义（@sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章）。
+1. **恒速场 / 公式层记号** —— 全书的默认含义（@sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章）。群的参数是慢度 $\chi$，$K=1/\chi$。
 2. **ADM 分解中的时移函数** —— @sec-invariant-speed-geometry 章。该章明确取时移函数即恒速场，故与第 1 条是**同一对象**，不是符号冲突。
 3. **约束算子** —— @sec-clock-coupling 章曾用 $K:=A_{R}\otimes 1-1\otimes A_{C}$，与恒速场无关；现改用 $\mathscr{C}$，避免混淆。
 
-**定义域与全书约定**：$K$ 的参数空间取 $(0,\infty)$，$K$ 不取 $\infty$ 为值。全书以 $K\to\infty$ 表示有限 $K$ 的群族在 $K\to\infty$ 时的极限结构，$\infty$ 只是极限方向的标记，不是参数值；凡写“$K\to\infty$ 一支”“$K\to\infty$ 的极限”“取 $K\to\infty$”，均指这一极限结构，伽利略变换即其变换律。$K\to0$（卡罗尔）须先重新参数化，同样只作为极限列出，不在参数区间内。@sec-invariant-speed-geometry 章史瓦西视界处 $K\to0$ 按此理解，不作为 $K$ 的正则取值。
+**定义域与全书约定**：慢度 $\chi$ 取遍 $\mathbb{R}$，含 $0$ 与负值，不取 $\infty$ 为值；这是定义层。$K=1/\chi$ 只在 $\chi\neq0$ 处有定义，故公式层凡写 $K\to\infty$ 均指 $\chi\to0$：伽利略群是族在 $\chi=0$ 处的成员，由这一极限得出，变换律为 $t'=t$、$x'=x-vt$。$K\to0$ 对应 $\chi\to\infty$，超出 $\chi$ 的取值范围，须先重新参数化，卡罗尔变换是族外的极限。本书的物理应用只取 $\chi\in(0,\infty)$，即 $K>0$，这是应用层的截取，不改变定义。@sec-invariant-speed-geometry 章史瓦西视界处 $K=0$ 是度规退化的几何事实，对应 $\chi\to\infty$，不作为慢度的取值。
 
-**量纲与规范身份**。主线写法中 $K$ 与速度同量纲（$[K]=LT^{-1}$），$c$ 是它的一个有限取值。$K(p)$ 是 $M$ 上的**标量函数**（标量场），不是标量密度，也不是度规或联络的分量；把常数 $K$ 升级为场 $K(p)$ 时，这三项不变。$K\to\infty$ 即 $\lim_{K\to\infty}1/K^{2}=0$，见 @sec-ifg-units。
+**量纲与规范身份**。主线写法中 $K$ 与速度同量纲（$[K]=LT^{-1}$），$\chi=1/K$ 为慢度，$c$ 是 $K$ 的一个有限取值。$K(p)$ 是 $M$ 上的**标量函数**（标量场），不是标量密度，也不是度规或联络的分量；把常数 $\chi$ 升级为慢度场 $\chi(p)$ 时，这三项不变。$K\to\infty$ 即 $\lim_{K\to\infty}1/K^{2}=0$，见 @sec-ifg-units。
 
 ## 牛顿-嘉当一节的符号 {#sec-notation-nc}
 

@@ -1,8 +1,10 @@
-# 恒速群丛的动力学 {#sec-invariant-speed-dynamics}
+# 保慢度群丛的动力学 {#sec-invariant-speed-dynamics}
 
 @sec-invariant-speed-field-group 章在对角约定下得到 $G_{00}\equiv0$。本章把对角约定换成标架约定，使 $K$ 场同时参与时间与空间的局部几何变形，得到 $G_{00}\neq0$，然后算出曲率与爱因斯坦张量。
 
 ## 记号约定
+
+本章沿用 @sec-invariant-speed-field-group 章的分层：$\chi$ 是待定慢度，$K=1/\chi$ 是恒速，公式与场方程仍以 $K$ 书写，只在 $\chi\neq0$ 处成立。$K\to\infty$ 对应 $\chi=0$，所得的伽利略群是族内的成员，由该极限得出；$K\to0$ 对应 $\chi\to\infty$，是族外的卡罗尔极限。
 
 本章签名 $\eta=\mathrm{diag}(1,-1,-1,-1)$：
 
@@ -41,7 +43,7 @@ $$ {#eq-isd-metric-tetrad}
 
 其中 $K=K(t,x^{1},x^{2},x^{3})$ 即恒速场，$\delta_{ij}$ 为欧氏度规分量。@sec-invariant-speed-field-group 章的对角约定取 $g_{ij}=-\delta_{ij}$，空间标架与 $K$ 无关；本约定取 $g_{ij}=-K^{2}\delta_{ij}$，局部时间尺度与局部空间尺度由同一个 $K$ 给出。两种约定的差别只在这一项。
 
-把标架 @eq-isd-tetrad 写成一般形式： 
+把标架 @eq-isd-tetrad 写成一般形式：
 
 $$
 e^{a}=e^{a}{}_{\mu}\,\mathrm{d}x^{\mu},
