@@ -136,9 +136,9 @@ $$ {#eq-qp-m2}
 
 ## 第二部分：伽利略代数与中央扩张 {#sec-qp-part2}
 
-第二部分处理代数。把恒速代数收缩到伽利略代数，再走射影表示与中央扩张，定出 $m$ 的代数身份。
+第二部分处理代数。把保慢度群代数收缩到伽利略代数，再走射影表示与中央扩张，定出 $m$ 的代数身份。
 
-### 恒速代数的收缩
+### 保慢度群代数的收缩
 
 保慢度群的生成元（向量场）：$H=\partial_t$、$P_i=\partial_i$、$B_i=-\dfrac{x_i}{K^{2}}\partial_t-t\partial_i$。其对易关系为
 
@@ -771,7 +771,7 @@ $$
 | $K\to\infty$ 逐项给出伽利略变换 | @prp-qp-galileo |
 | 不变量成为 $\Delta t$ 与同时事件的 $\lvert\Delta\mathbf{x}\rvert$ 两个 | @eq-qp-two-invariants |
 | 零锥成为 $t=$ 常数 | @sec-qp-part1 |
-| 恒速代数 $[\hat B_i,\hat P_j]=\frac{i\hbar}{K^{2}}\delta_{ij}\hat H$ 的收缩 | @eq-qp-algK、@thm-qp-contraction |
+| 保慢度群代数 $[\hat B_i,\hat P_j]=\frac{i\hbar}{K^{2}}\delta_{ij}\hat H$ 的收缩 | @eq-qp-algK、@thm-qp-contraction |
 | 静能 $mK^{2}$ 发散与 $1/K^{2}$ 相抵 $\Longrightarrow$ 中央荷 $\hat M=m\mathbf 1$ | @thm-qp-central |
 | 经典实现 $\{K_i,p_j\}=m\delta_{ij}$ 已带中央荷 | @eq-qp-poisson |
 | $H^{2}(\mathfrak{gal},\mathbb R)=\mathbb R$，唯一代表元 $c(\hat B_i,\hat P_j)=\delta_{ij}$ | @thm-qp-extension |

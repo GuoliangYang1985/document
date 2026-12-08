@@ -26,7 +26,7 @@ ax1.scatter([0.0], [0.0], s=150, color="#2e6b3e", zorder=5)
 ax1.annotate("量子相态\n$K=\\infty,\\ \\nabla K=0$", xy=(0.0, 0.0),
              xytext=(0.16, 0.55), fontsize=11, color="#2e6b3e",
              arrowprops=dict(arrowstyle="->", color="#2e6b3e", lw=1.4))
-ax1.text(0.52, -0.14, "恒速群相态：波动方程（$K$ 有限）",
+ax1.text(0.52, -0.14, "保慢度群相态：波动方程（$K$ 有限）",
          fontsize=10.5, color="#1f4e79", ha="center")
 ax1.text(0.50, 1.90, "引力相态：$\\nabla K\\neq 0$\n（无全局群 $\\Rightarrow$ 无中央扩张）",
          fontsize=11.5, color="#8c2f2c", ha="center", va="center")

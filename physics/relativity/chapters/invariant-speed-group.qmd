@@ -1,6 +1,6 @@
 # 保慢度群 {#sec-invariant-speed-group}
 
-@sec-transform-derivation 章从三条公理出发，以不变对象为起点，取“存在不变时间”推导出了伽利略变换，取“存在不变速度”推导出了洛伦兹变换。本章把这两种写法归入同一个框架：以“保慢度”为公理，慢度 $\chi$ 即待定参数，$\chi\neq0$ 时恒速 $K=1/\chi$ 由之定出，由此得一族以 $\chi$ 为参数的群。取 $\chi\neq0$，得到洛伦兹型变换；在 $\chi=0$ 处，不变时间自动出现，得到伽利略变换。两种方式的差别是“不变时间”是一条独立的公理，还是 $\chi=0$ 处的性质。
+@sec-transform-derivation 章从三条公理出发，以不变对象为起点，取“存在不变时间”推导出了伽利略变换，取“存在不变速度”推导出了洛伦兹变换。本章把这两种情况归入同一个框架：以“保慢度”为公理，$\chi\neq0$ 时恒速 $K=1/\chi$ 出现，得到洛伦兹型变换；在 $\chi=0$ 处，不变时间出现，得到伽利略变换。两种方式的差别是“不变时间”是一条独立的公理，还是 $\chi=0$ 处的性质。
 
 ## 保 $\chi$ 群与保慢度群的定义 {#sec-isg-def}
 
@@ -21,16 +21,16 @@ $$
 ::: {#def-isg-group}
 ## 保慢度群
 
-在 @def-isg-slope 中取整数 $n\geq2$、$\mu=0$、$\nu=a$，其中 $x^0=t$ 为时间维，$a\in\{1,\dots,n-1\}$ 为空间指标，并引入常数 $K$，要求 $\chi$ 与 $K$ 之间满足约束
-
-$$
-\chi=\begin{cases}\dfrac{1}{K}, & K\in\mathbb{R}\setminus\{0\},\\[4pt]\lim\limits_{|K|\to\infty}\dfrac{1}{K}=0, & |K|\to\infty,\end{cases},
-$$
-
-则称 $(G,(0,a),\chi)$ 为**保慢度群**，$\chi$ 称为该群的**慢度**。
+在 @def-isg-slope 中取整数 $n\geq2$、$\mu=0$、$\nu=a$，其中 $x^0=t$ 为时间维，$a\in\{1,\dots,n-1\}$ 为空间指标。则称 $(G,(0,a),\chi)$ 为**保慢度群**，$\chi$ 称为该群的**慢度**。
 :::
 
-@def-isg-group 中，$(G,(0,a),\chi)$ 简写为 $G_{\chi}$。$\chi$ 是待定参数，取遍 $\mathbb{R}$，这是保慢度群自身的取值范围。$\chi\neq0$ 时约束给出 $K=1/\chi$，称为该群的**恒速**；$\chi=0$ 时条件为 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，群保持同时性，对应 $|K|\to\infty$；$K=0$ 不给出有限的 $\chi$。后文由 @eq-isg-final 给出的变换对 $K$ 的依赖只通过 $K^{2}=\chi^{-2}$（$\chi\neq0$），故对每个 $\chi>0$，$G_{\chi}=G_{-\chi}$：二者的差别只在恒速的符号，不在群的结构。本书的物理应用只取 $\chi\in(0,\infty)$。
+慢度 $\chi$ 与恒速 $K$ 的对应由下式给出
+
+$$
+\chi=\begin{cases}\dfrac{1}{K}, & K\in\mathbb{R}\setminus\{0\},\\[4pt]\lim\limits_{|K|\to\infty}\dfrac{1}{K}=0, & |K|\to\infty,\end{cases}.
+$$ {#eq-isg-chi-K}
+
+@def-isg-group 中，$(G,(0,a),\chi)$ 简写为 $G_{\chi}$。$\chi$ 是待定参数，取遍 $\mathbb{R}$，这是保慢度群自身的取值范围。由 @eq-isg-chi-K，$\chi\neq0$ 时记 $K=1/\chi$，称为该群的**恒速**；$\chi=0$ 由式中第二行的极限给出，此时条件为 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，群保持同时性。
 
 ## 公理 {#sec-isg-axioms}
 
@@ -261,6 +261,8 @@ $$ {#eq-isg-final}
 @eq-isg-final 只含一个自由参数，即待定的慢度 $\chi$；$\chi\neq0$ 时式中 $K=1/\chi$。
 
 变换的全体记作 $G_\chi$。把 @eq-isg-final 用于微分：$\mathrm{d}t=\chi\,\mathrm{d}x$ 时，$\mathrm{d}x'=A(v)\,(1-v\chi)\,\mathrm{d}x$，$\mathrm{d}t'=A(v)\,\chi\,(1-v\chi)\,\mathrm{d}x$，故 $\mathrm{d}t'=\chi\,\mathrm{d}x'$。$G_\chi$ 又构成群（@sec-isg-invariants）。取 $n=2$、$a=1$，$(G_\chi,(0,1),\chi)$ 即 @def-isg-group 中的保慢度群，$\chi$ 为其慢度，$\chi\neq0$ 时 $K=1/\chi$ 为其恒速。
+
+由 @eq-isg-final 给出的变换对 $K$ 的依赖只通过 $K^{2}=\chi^{-2}$（$\chi\neq0$），故对每个 $\chi>0$，$G_{\chi}=G_{-\chi}$：二者的差别只在恒速的符号，不在群的结构。
 
 ## 不变量与群律 {#sec-isg-invariants}
 
