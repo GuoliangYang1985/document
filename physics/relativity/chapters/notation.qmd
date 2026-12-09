@@ -32,7 +32,7 @@
 | 符号 | 含义 | 主要出处 |
 |------|------|------|
 | $\chi$ | **慢度**，待定参数，取遍 $\mathbb{R}$；$\chi\neq0$ 时 $K=1/\chi$ 为恒速，$\chi=0$ 时群保持同时性 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
-| $K$ | **恒速场**，$K=1/\chi$（$\chi\neq0$）；公式层以此记号书写，$K=c$ 为洛伦兹支，$K\to\infty$ 对应 $\chi=0$，$K\to0$ 对应 $\chi\to\infty$ |
+| $K$ | **恒速场**，$K=1/\chi$（$\chi\neq0$）；公式层以此记号书写，以恒速 $K$ 运动物体的速率为 $\lvert K\rvert$，$K=c$ 为洛伦兹支，$K\to\infty$ 对应 $\chi=0$，$K\to0$ 对应 $\chi\to\infty$ |
 | $G_{\chi}$ | 保慢度群；$\chi$ 取遍 $\mathbb{R}$ 时构成群族 $\{G_\chi\}$ | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
 | $c$ | $K$ 取有限值时的记号；$c$ **不是**独立于 $K$ 的常数，$K=c$ 只是这一支的写法 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $u$ | 坐标变换（推动）的变换速度参数 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |

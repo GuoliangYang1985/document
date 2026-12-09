@@ -1,36 +1,24 @@
 # 保慢度群丛 {#sec-invariant-speed-field-group}
 
-本章把 @sec-invariant-speed-group 章的常数 $\chi$ 换成流形上的函数 $\chi(p)$，先给出保 $\chi$ 群丛的定义，再取 $\mu=0$、$\nu=a$ 得到保慢度群丛；然后依次考察三个问题：逐点的群结构是否保持、跨点的复合是否仍有定义、补上联络之后能算出多少几何与表示论内容。答案是：每点仍是一个群；跨点的复合没有定义，要定义它须另行补充联络；在受限的对角约定下可以算出曲率，但不含一般度规。
+本章把 @sec-invariant-speed-group 章的常数 $\chi$ 换成流形上的函数 $\chi(p)$，先给出保慢度群丛的定义；然后依次考察三个问题：逐点的群结构是否保持、跨点的复合是否仍有定义、补上联络之后能算出多少几何与表示论内容。答案是：每点仍是一个群；跨点的复合没有定义，要定义它须另行补充联络；在受限的对角约定下可以算出曲率，但不含一般度规。
 
-## 保 $\chi$ 群丛与保慢度群丛 {#sec-ifg-field}
+## 保慢度群丛 {#sec-ifg-field}
 
-@sec-invariant-speed-group 章的 $\chi$ 是全局常数；换成函数后，它在每点各取一个值。以下两个定义只含切空间上的线性条件，不含度规与联络。
-
-### 保 $\chi$ 群丛
-
-::: {#def-ifg-slope-bundle}
-## 保 $\chi$ 群丛
-
-设 $M$ 是一个 $n$ 维光滑流形，整数 $n\geq1$，$(x^0,\dots,x^{n-1})$ 为 $M$ 上的局部坐标。取 $\mu,\nu\in\{0,\dots,n-1\}$ 及光滑函数 $\chi:M\to\mathbb{R}$。对每点 $p\in M$，记 $\mathcal{G}_p$ 为满足下述条件的可逆线性变换 $\Lambda:T_pM\to T_pM$ 的全体：对任意 $v\in T_pM$，
-
-$$
-v^\mu=\chi(p)\,v^\nu\ \Longrightarrow\ (\Lambda v)^\mu=\chi(p)\,(\Lambda v)^\nu,
-$$
-
-其中 $v^\mu=\mathrm{d}x^\mu|_p(v)$。以 $M$ 为底空间、$\mathcal{G}_p$ 为点 $p$ 上的纤维，称 $(M,(\mu,\nu),\chi)$ 为**保 $\chi$ 群丛**，$\chi$ 称为其**慢度场**；各纤维上各自有复合运算，不同纤维的元素之间不定义复合。
-:::
-
-$\chi$ 为常数时，各纤维是同一个线性变换群；把它当作坐标空间上的线性坐标变换群，即 @def-isg-slope 的保 $\chi$ 群。
-
-### 保慢度群丛
+@sec-invariant-speed-group 章的 $\chi$ 是全局常数；换成函数后，它在每点各取一个值。以下定义只含切空间上的线性条件，其中空间部分的长度按欧氏范数计算；不含时空度规与联络。
 
 ::: {#def-ifg-field}
 ## 保慢度群丛
 
-在 @def-ifg-slope-bundle 中取整数 $n\geq2$、$\mu=0$、$\nu=a$，其中 $x^0=t$ 为时间维，$a\in\{1,\dots,n-1\}$ 为空间指标。所得的保 $\chi$ 群丛 $(M,(0,a),\chi)$ 称为**保慢度群丛**，$\chi$ 称为 $M$ 上的**慢度场**，点 $p$ 上的纤维记为 $\mathcal{G}_p$。
+设 $M$ 是一个 $n$ 维光滑流形，整数 $n\geq2$，$(x^0,\dots,x^{n-1})$ 为 $M$ 上的局部坐标，$x^0=t$。取光滑函数 $\chi:M\to\mathbb{R}$。对每点 $p\in M$，记 $\mathcal{G}_p$ 为满足下述条件的可逆线性变换 $\Lambda:T_pM\to T_pM$ 的全体：对任意 $v\in T_pM$，
+
+$$
+(v^{0})^{2}=\chi(p)^{2}\sum_{a=1}^{n-1}(v^{a})^{2}\ \Longrightarrow\ \bigl((\Lambda v)^{0}\bigr)^{2}=\chi(p)^{2}\sum_{a=1}^{n-1}\bigl((\Lambda v)^{a}\bigr)^{2},
+$$
+
+其中 $v^\mu=\mathrm{d}x^\mu|_p(v)$，求和为空间部分的欧氏长度的平方。以 $M$ 为底空间、$\mathcal{G}_p$ 为点 $p$ 上的纤维，称 $(M,\chi)$ 为**保慢度群丛**，$\chi$ 称为 $M$ 上的**慢度场**。
 :::
 
-定义中 $\chi$ 取遍 $\mathbb{R}$，含 $0$ 与负值，这是保慢度群丛自身的取值范围。$\chi(p)\neq0$ 时记 $K(p)=1/\chi(p)$，称为**恒速场**；本章后文的几何量与场方程均以 $K(p)$ 书写，它们只在 $\chi(p)\neq0$ 的区域有定义。$\chi(p)=0$ 时条件为 $\mathrm{d}t|_p=0\ \Longrightarrow\ \mathrm{d}t'|_p=0$，该点保持同时性；$K(p)=0$ 不给出有限的 $\chi(p)$。本书的物理应用只取 $\chi\in(0,\infty)$，即 $K>0$，这是应用层的截取，不改变定义。$\chi$ 为常数时，$(M,(0,a),\chi)$ 即 @def-isg-group 的保慢度群（$G$ 取线性坐标变换群的情形）。
+定义中 $\chi$ 取遍 $\mathbb{R}$，含 $0$ 与负值，这是保慢度群丛自身的取值范围。$\chi(p)\neq0$ 时记 $K(p)=1/\chi(p)$，称为**恒速场**；本章后文的几何量与场方程均以 $K(p)$ 书写，它们只在 $\chi(p)\neq0$ 的区域有定义。$\chi(p)=0$ 时条件为 $\mathrm{d}t|_p=0\ \Longrightarrow\ \mathrm{d}t'|_p=0$，该点保持同时性；$K(p)=0$ 不给出有限的 $\chi(p)$。本书的物理应用只取 $\chi\in(0,\infty)$，即 $K>0$，这是应用层的截取，不改变定义。$\chi$ 为常数时，$(M,\chi)$ 即 @def-isg-group 的保慢度群（$G$ 取线性坐标变换群的情形）。
 
 $K$ 在 $M$ 上取有限实值，是通常的光滑实值函数。凡言及 $K\to\infty$，均指自某个区域趋近 $\chi=0$ 的界面时的极限行为，不表示场在该处取 $\infty$ 为值；见 @sec-ifg-units。
 

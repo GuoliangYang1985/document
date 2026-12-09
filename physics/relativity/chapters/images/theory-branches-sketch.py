@@ -69,12 +69,11 @@ ax.text(50, 97.5, '保慢度群框架', ha='center', va='center',
 
 # 根须
 for x0, x1 in [(47, 43), (50, 50), (53, 57)]:
-    ax.plot([x0, x1], [2.5, 0.8], color='#aebbc5', lw=1.8,
+    ax.plot([x0, x1], [8, 0.8], color='#aebbc5', lw=1.8,
             solid_capstyle='round', zorder=1)
 
-# 纵向依赖：保 χ 群 → 保慢度群 → {G_χ}
-arrow(50, 9.5, 50, 13.5, lw=6, ms=19, color=C_ROOT)
-arrow(50, 20.5, 50, 23, lw=5, ms=19, color=C_TRUNK)
+# 纵向依赖：保慢度群 → {G_χ}
+arrow(50, 15, 50, 23, lw=6, ms=19, color=C_ROOT)
 
 # 树干：保慢度群族 {G_χ}
 trunk = Polygon([(38.5, 23), (61.5, 23), (55, 36), (45, 36)],
@@ -111,8 +110,7 @@ for x1, y1, y2 in [
 
 # —— 节点 ——
 # 根与干
-box(50, 6, 26, 7, '保 $\\chi$ 群', C_ROOT, C_ROOT, 'white', fs=15)
-box(50, 17, 26, 7, '保慢度群', C_ROOT, C_ROOT, 'white', fs=15)
+box(50, 11.5, 26, 7, '保慢度群', C_ROOT, C_ROOT, 'white', fs=15)
 box(84, 25.5, 24, 7, '公理组 (A1)–(A4)', C_BOX, C_BOX_B, C_TXT, fs=14)
 
 # 取值 / 极限方向（第 2 章，借用的分类结果）
