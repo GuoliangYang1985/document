@@ -12,7 +12,7 @@
 
 ### 三条范围限定
 
-1. **不出现弯曲度规**。本章全程 $K$ 为常数，只用保慢度群的不变二次型 $Q_K=K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$ 及其对偶算符；不用任何 $g_{\mu\nu}(x)$、不用克里斯托弗尔符号、不做度规量子化。
+1. **不出现弯曲度规**。本章全程 $K$ 为常数，只用保慢度群的不变二次型 $Q_K=K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}$ 及其对偶算符；不用任何 $g_{\mu\nu}(x)$、不用克里斯托弗尔符号、不做度规量子化。
 2. **不出现引力**。$\nabla K\neq0$ 只在第四部分作为**反证法的假设**出现，且立即导致矛盾。
 3. **不出现“量子引力”**。本章不构造任何“引力的量子理论”。第四部分的结论恰恰是：那样的对象在本框架内没有定义域。这一结论的范围限定见 @sec-qp-scope-limit。
 
@@ -69,29 +69,29 @@ $$
 保慢度群的不变量为
 
 $$
-Q_K=K^{2}(\Delta t)^{2}-\lvert\Delta\mathbf{x}\rvert^{2}.
+Q_K=K^{2}(\Delta t)^{2}-\lVert\Delta\mathbf{x}\rVert^{2}.
 $$
 
 两边除以 $K^{2}$ 并取 $K\to\infty$：
 
 $$
-\frac{Q_K}{K^{2}}=(\Delta t)^{2}-\frac{\lvert\Delta\mathbf{x}\rvert^{2}}{K^{2}},\qquad \lim_{K\to\infty}\frac{Q_K}{K^{2}}=(\Delta t)^{2}.
+\frac{Q_K}{K^{2}}=(\Delta t)^{2}-\frac{\lVert\Delta\mathbf{x}\rVert^{2}}{K^{2}},\qquad \lim_{K\to\infty}\frac{Q_K}{K^{2}}=(\Delta t)^{2}.
 $$
 
 所以极限结构不再由**一个**二次型给出，而由**两个**独立的不变量给出：
 
 $$
-\boxed{\Delta t\ \text{不变},\qquad \lvert\Delta\mathbf{x}\rvert\ \text{不变（同时事件）}}.
+\boxed{\Delta t\ \text{不变},\qquad \lVert\Delta\mathbf{x}\rVert\ \text{不变（同时事件）}}.
 $$ {#eq-qp-two-invariants}
 
 **这就是“绝对时间 + 绝对空间”的严格含义**：时空不再是带单一度规的整体，而是 $\mathbb{R}\times\mathbb{R}^{3}$ 上分别带时间尺度与欧氏尺度的一对结构。其中空间距离的不变性只对同时事件成立；对非同时事件，$\Delta\mathbf{x}'=\Delta\mathbf{x}-\mathbf v\,\Delta t$。@eq-qp-two-invariants 是本章全部推导的几何输入。
 
 ### 零锥的形状
 
-零锥 $\lvert\mathrm{d}\mathbf{x}/\mathrm{d}t\rvert=K$ 在 $K\to\infty$ 时张开为
+零锥 $\lVert\mathrm{d}\mathbf{x}/\mathrm{d}t\rVert=K$ 在 $K\to\infty$ 时张开为
 
 $$
-\lvert\mathrm{d}\mathbf{x}/\mathrm{d}t\rvert=\infty\quad\Longleftrightarrow\quad t=\text{常数},
+\lVert\mathrm{d}\mathbf{x}/\mathrm{d}t\rVert=\infty\quad\Longleftrightarrow\quad t=\text{常数},
 $$
 
 即：**零曲面成为同时超曲面**，信号速度无上界。这正是伽利略时空“瞬时传播”的严格表述，也是后面非相对论极限中“不存在不变波速”的几何根源。
@@ -121,15 +121,15 @@ $$ {#eq-qp-box}
 取 $\psi\sim e^{i(\mathbf{k}\cdot\mathbf{x}-\omega t)}$，代入 $(\Box_K+\text{质量项})\psi=0$：
 
 $$
--\frac{\omega^{2}}{K^{2}}+\lvert\mathbf{k}\rvert^{2}=-\frac{m^{2}K^{2}}{\hbar^{2}}.
+-\frac{\omega^{2}}{K^{2}}+\lVert\mathbf{k}\rVert^{2}=-\frac{m^{2}K^{2}}{\hbar^{2}}.
 $$
 
-以 $E=\hbar\omega$、$p=\hbar\lvert\mathbf{k}\rvert$ 写出，得**保慢度群的质量壳关系**：
+以 $E=\hbar\omega$、$p=\hbar\lVert\mathbf{k}\rVert$ 写出，得**保慢度群的质量壳关系**：
 
 $$
-\boxed{\frac{E^{2}}{K^{2}}-\lvert\mathbf{p}\rvert^{2}=m^{2}K^{2}}
+\boxed{\frac{E^{2}}{K^{2}}-\lVert\mathbf{p}\rVert^{2}=m^{2}K^{2}}
 \quad\Longleftrightarrow\quad
-E^{2}=m^{2}K^{4}+\lvert\mathbf{p}\rvert^{2}K^{2}.
+E^{2}=m^{2}K^{4}+\lVert\mathbf{p}\rVert^{2}K^{2}.
 $$ {#eq-qp-m2}
 
 @eq-qp-m2 中的 $m$ 是质量壳参数；它的代数身份（本征值还是中央荷）由第二部分定出。
@@ -178,9 +178,9 @@ $$ {#eq-qp-gal}
 **但这一极限丢掉了 $\hat H$ 的发散部分。** 在质量壳 @eq-qp-m2 上，$\hat H$ 的谱为
 
 $$
-E=\sqrt{m^{2}K^{4}+\lvert\mathbf{p}\rvert^{2}K^{2}}
-=mK^{2}\sqrt{1+\frac{\lvert\mathbf{p}\rvert^{2}}{m^{2}K^{2}}}
-=mK^{2}+\frac{\lvert\mathbf{p}\rvert^{2}}{2m}+O\!\left(\frac{1}{K^{2}}\right),
+E=\sqrt{m^{2}K^{4}+\lVert\mathbf{p}\rVert^{2}K^{2}}
+=mK^{2}\sqrt{1+\frac{\lVert\mathbf{p}\rVert^{2}}{m^{2}K^{2}}}
+=mK^{2}+\frac{\lVert\mathbf{p}\rVert^{2}}{2m}+O\!\left(\frac{1}{K^{2}}\right),
 $$ {#eq-qp-expE}
 
 即 $\hat H$ **不保持有限**：$\hat H/K^{2}\to m\cdot\mathbf 1$。$\hat H$ 发散而结构常数 $1/K^{2}$ 消失，两者相乘留下有限的非零极限。这就是伊诺努-维格纳收缩中的**重整化收缩**（该方法与它在表示上的后果见 [@inonuwigner1953]，其中已指出伽利略群的“差一个因子”表示在薛定谔方程中出现）。
@@ -219,12 +219,12 @@ $$
 由 @eq-qp-m2 与 $\hat H=mK^{2}+\hat H_{\text{nr}}$，
 
 $$
-\frac{\hat H^{2}}{K^{2}}-\lvert\hat{\mathbf P}\rvert^{2}=m^{2}K^{2}
-\ \Longrightarrow\ 2m\hat H_{\text{nr}}-\lvert\hat{\mathbf P}\rvert^{2}+\frac{\hat H_{\text{nr}}^{2}}{K^{2}}=0
-\ \xrightarrow{K\to\infty}\ \boxed{\hat H_{\text{nr}}=\frac{\lvert\hat{\mathbf P}\rvert^{2}}{2m}}.
+\frac{\hat H^{2}}{K^{2}}-\lVert\hat{\mathbf P}\rVert^{2}=m^{2}K^{2}
+\ \Longrightarrow\ 2m\hat H_{\text{nr}}-\lVert\hat{\mathbf P}\rVert^{2}+\frac{\hat H_{\text{nr}}^{2}}{K^{2}}=0
+\ \xrightarrow{K\to\infty}\ \boxed{\hat H_{\text{nr}}=\frac{\lVert\hat{\mathbf P}\rVert^{2}}{2m}}.
 $$ {#eq-qp-casimir-contract}
 
-代入 $\hat H=mK^{2}\mathbf 1+\hat H_{\text{nr}}$ 逐项展开，得 $\hat H^{2}/K^{2}-\lvert\hat{\mathbf P}\rvert^{2}-m^{2}K^{2}=\hat H_{\text{nr}}^{2}/K^{2}+2m\hat H_{\text{nr}}-\lvert\hat{\mathbf P}\rvert^{2}$；取 $K\to\infty$ 极限即得 @eq-qp-casimir-contract。
+代入 $\hat H=mK^{2}\mathbf 1+\hat H_{\text{nr}}$ 逐项展开，得 $\hat H^{2}/K^{2}-\lVert\hat{\mathbf P}\rVert^{2}-m^{2}K^{2}=\hat H_{\text{nr}}^{2}/K^{2}+2m\hat H_{\text{nr}}-\lVert\hat{\mathbf P}\rVert^{2}$；取 $K\to\infty$ 极限即得 @eq-qp-casimir-contract。
 
 ### 经典实现已经带着中央荷
 
@@ -330,7 +330,7 @@ $$ {#eq-qp-projective}
 
 即**射影表示**。上同调分类（@thm-qp-extension）告诉我们，$\omega$ 的非平凡部分只有一个参数。
 
-**理由二（真表示不够用）**。若坚持 $\omega\equiv1$（真表示），则中央荷 $\hat M=0$，后果有三（见 @sec-qp-ccr）：位置算符无从定义；$\hat H_{\text{nr}}=\lvert\hat{\mathbf P}\rvert^{2}/2\hat M$ 不可定义；且波方程在推动下不协变——去掉相位后，记 $\Phi(x,t):=\psi(x-vt,t)$（$1+1$ 维），则
+**理由二（真表示不够用）**。若坚持 $\omega\equiv1$（真表示），则中央荷 $\hat M=0$，后果有三（见 @sec-qp-ccr）：位置算符无从定义；$\hat H_{\text{nr}}=\lVert\hat{\mathbf P}\rVert^{2}/2\hat M$ 不可定义；且波方程在推动下不协变——去掉相位后，记 $\Phi(x,t):=\psi(x-vt,t)$（$1+1$ 维），则
 
 $$
 i\hbar\partial_t\Phi+\frac{\hbar^{2}}{2m}\partial_x^{2}\Phi
@@ -352,7 +352,7 @@ $$
 设波函数按
 
 $$
-(U(g)\psi)(\mathbf x',t')=\exp\!\left[\frac{i}{\hbar}m\Bigl(\mathbf v\cdot R\mathbf x+\frac{1}{2}\lvert\mathbf v\rvert^{2}t\Bigr)\right]\psi(\mathbf x,t).
+(U(g)\psi)(\mathbf x',t')=\exp\!\left[\frac{i}{\hbar}m\Bigl(\mathbf v\cdot R\mathbf x+\frac{1}{2}\lVert\mathbf v\rVert^{2}t\Bigr)\right]\psi(\mathbf x,t).
 $$ {#eq-qp-Ug}
 
 （$R=1$、$\mathbf a=0$、$b=0$ 时即 $\psi'(\mathbf x,t)=e^{\frac{i}{\hbar}m(\mathbf v\cdot\mathbf x-\frac12 v^{2}t)}\psi(\mathbf x-\mathbf v t,t)$，见 @eq-qp-boost。）
@@ -360,15 +360,15 @@ $$ {#eq-qp-Ug}
 **复合计算**。连续作用 $g_1$、$g_2$ 后总相位为
 
 $$
-\frac{m}{\hbar}\Bigl[\mathbf v_2\cdot R_2\mathbf x_1+\tfrac12\lvert\mathbf v_2\rvert^{2}t_1
-+\mathbf v_1\cdot R_1\mathbf x+\tfrac12\lvert\mathbf v_1\rvert^{2}t\Bigr].
+\frac{m}{\hbar}\Bigl[\mathbf v_2\cdot R_2\mathbf x_1+\tfrac12\lVert\mathbf v_2\rVert^{2}t_1
++\mathbf v_1\cdot R_1\mathbf x+\tfrac12\lVert\mathbf v_1\rVert^{2}t\Bigr].
 $$
 
 代入 $\mathbf x_1=R_1\mathbf x+\mathbf v_1t+\mathbf a_1$、$t_1=t+b_1$，整理出 $\mathbf x$ 与 $t$ 的系数，与直接作用 $U(g_2g_1)$（其 $\mathbf v=\mathbf v_2+R_2\mathbf v_1$、$R=R_2R_1$）的相位逐项比较，二者**完全一致**，只差一个常数：
 
 $$
 \boxed{U(g_2)U(g_1)=e^{\frac{i}{\hbar}m\,\xi(g_2,g_1)}U(g_2g_1)},\qquad
-\xi(g_2,g_1)=\mathbf v_2\cdot R_2\mathbf a_1+\frac{1}{2}\lvert\mathbf v_2\rvert^{2}b_1.
+\xi(g_2,g_1)=\mathbf v_2\cdot R_2\mathbf a_1+\frac{1}{2}\lVert\mathbf v_2\rVert^{2}b_1.
 $$ {#eq-qp-cocycle-explicit}
 
 取 $\mathbf v_2=\varepsilon\mathbf e_i$、$\mathbf a_1=\eta\mathbf e_j$（$b_1=0$、$R=I$），得 $\xi=\varepsilon\eta\delta_{ij}$，其无穷小形式正是 $[\hat B_i,\hat P_j]=i\hbar\delta_{ij}\hat M$。
@@ -379,10 +379,10 @@ $$ {#eq-qp-cocycle-explicit}
 
 $$
 \mathbf x'=R\mathbf x+\mathbf v t+\mathbf a,\qquad t'=t+b,\qquad
-\zeta'=\zeta-\Bigl(\mathbf v\cdot R\mathbf x+\tfrac12\lvert\mathbf v\rvert^{2}t\Bigr)+c.
+\zeta'=\zeta-\Bigl(\mathbf v\cdot R\mathbf x+\tfrac12\lVert\mathbf v\rVert^{2}t\Bigr)+c.
 $$
 
-复合给出 $c=c_1+c_2-\bigl(\tfrac12\lvert\mathbf v_2\rvert^{2}b_1+\mathbf v_2\cdot R_2\mathbf a_1\bigr)$，这是**真正的群律**，结合律由构造保证，称为 **巴格曼群** $\widetilde G$。它比伽利略群多一个中心方向 $\zeta$，其李代数正是 @thm-qp-central 的扩张代数。
+复合给出 $c=c_1+c_2-\bigl(\tfrac12\lVert\mathbf v_2\rVert^{2}b_1+\mathbf v_2\cdot R_2\mathbf a_1\bigr)$，这是**真正的群律**，结合律由构造保证，称为 **巴格曼群** $\widetilde G$。它比伽利略群多一个中心方向 $\zeta$，其李代数正是 @thm-qp-central 的扩张代数。
 
 波函数取等变函数
 
@@ -404,7 +404,7 @@ $$
 **(a) $K$ 有限（保慢度群，含 $K=c$ 的洛伦兹情形）**。由 @eq-qp-m2，
 
 $$
-\hat C:=\frac{\hat H^{2}}{K^{2}}-\lvert\hat{\mathbf P}\rvert^{2}=m^{2}K^{2}\mathbf 1.
+\hat C:=\frac{\hat H^{2}}{K^{2}}-\lVert\hat{\mathbf P}\rVert^{2}=m^{2}K^{2}\mathbf 1.
 $$
 
 $\hat C$ 与所有生成元对易，是卡西米尔算符；$m^{2}$ 是它的**本征值**。质量在这里是“由生成元算出来的一个数”。$\hat C$ 由 $\hat H,\hat{\mathbf P}$ 构造，$m$ 由 $\hat C$ 决定。**没有任何中心扩张**（$H^{2}(\mathfrak{iso}(3,1),\mathbb R)=0$，庞加莱群的射影表示等价于其万有覆盖的真表示）。
@@ -412,10 +412,10 @@ $\hat C$ 与所有生成元对易，是卡西米尔算符；$m^{2}$ 是它的**�
 **(b) $K\to\infty$**。取极限后 $\hat C=m^{2}K^{2}\to\infty$ 不给出有限值，@eq-qp-casimir-contract 给出存活的卡西米尔
 
 $$
-\hat C_{\text{G}}:=2\hat M\hat H_{\text{nr}}-\lvert\hat{\mathbf P}\rvert^{2}=2m\,\hat E_{\text{int}}.
+\hat C_{\text{G}}:=2\hat M\hat H_{\text{nr}}-\lVert\hat{\mathbf P}\rVert^{2}=2m\,\hat E_{\text{int}}.
 $$ {#eq-qp-casimirG}
 
-其中内能算符 $\hat E_{\text{int}}:=\hat H_{\text{nr}}-\lvert\hat{\mathbf P}\rvert^{2}/(2\hat M)$。（校核：$[\hat B_l,\hat C_{\text{G}}]=2\hat M[\hat B_l,\hat H_{\text{nr}}]-[\hat B_l,\lvert\hat{\mathbf P}\rvert^{2}]=2\hat M(i\hbar\hat P_l)-2i\hbar\hat M\hat P_l=0$。）
+其中内能算符 $\hat E_{\text{int}}:=\hat H_{\text{nr}}-\lVert\hat{\mathbf P}\rVert^{2}/(2\hat M)$。（校核：$[\hat B_l,\hat C_{\text{G}}]=2\hat M[\hat B_l,\hat H_{\text{nr}}]-[\hat B_l,\lVert\hat{\mathbf P}\rVert^{2}]=2\hat M(i\hbar\hat P_l)-2i\hbar\hat M\hat P_l=0$。）
 
 此时 **$\hat M$ 本身是中心元素，不是任何算符的函数**：它不能由 $\hat H,\hat P_i,\hat B_i,\hat J_i$ 表出（@thm-qp-extension 的第四步），而是代数的一个独立方向。真正作为“本征值”出现的量换成了**内能** $\hat E_{\text{int}}$。
 
@@ -423,7 +423,7 @@ $$ {#eq-qp-casimirG}
 
 | 相态 | $m$ 的代数身份 | 可否叠加不同 $m$ |
 |---|---|---|
-| $K$ 有限 | 卡西米尔 $\hat H^{2}/K^{2}-\lvert\hat{\mathbf P}\rvert^{2}$ 的本征值 $m^{2}K^{2}$ | 可以 |
+| $K$ 有限 | 卡西米尔 $\hat H^{2}/K^{2}-\lVert\hat{\mathbf P}\rVert^{2}$ 的本征值 $m^{2}K^{2}$ | 可以 |
 | $K\to\infty$、$\nabla K=0$ | **中心元素** $\hat M$ 的本征值 $m$ | **不可以**（超选择） |
 
 $\square$
@@ -535,7 +535,7 @@ $$ {#eq-qp-preSch}
 极限色散关系由 @eq-qp-casimir-contract 给出：
 
 $$
-E_{\text{nr}}=\frac{\lvert\mathbf p\rvert^{2}}{2m}.
+E_{\text{nr}}=\frac{\lVert\mathbf p\rVert^{2}}{2m}.
 $$
 
 引入德布罗意关系
@@ -547,8 +547,8 @@ $$ {#eq-qp-debroglie}
 代入：
 
 $$
-\hbar\omega=\frac{\hbar^{2}\lvert\mathbf k\rvert^{2}}{2m}\quad\Longrightarrow\quad
-\boxed{\omega(\mathbf k)=\frac{\hbar\lvert\mathbf k\rvert^{2}}{2m}}.
+\hbar\omega=\frac{\hbar^{2}\lVert\mathbf k\rVert^{2}}{2m}\quad\Longrightarrow\quad
+\boxed{\omega(\mathbf k)=\frac{\hbar\lVert\mathbf k\rVert^{2}}{2m}}.
 $$ {#eq-qp-omega}
 
 对一切 $\mathbf k$ 的模态作叠加：
@@ -561,18 +561,18 @@ $$
 
 $$
 i\hbar\partial_t\psi=\int \hbar\omega(\mathbf k)\,a(\mathbf k)e^{i(\cdots)}\mathrm{d}^{3}k
-=\int\frac{\hbar^{2}\lvert\mathbf k\rvert^{2}}{2m}a(\mathbf k)e^{i(\cdots)}\mathrm{d}^{3}k,
+=\int\frac{\hbar^{2}\lVert\mathbf k\rVert^{2}}{2m}a(\mathbf k)e^{i(\cdots)}\mathrm{d}^{3}k,
 $$
 
 $$
 -\frac{\hbar^{2}}{2m}\nabla^{2}\psi
-=-\frac{\hbar^{2}}{2m}\int(-\lvert\mathbf k\rvert^{2})a(\mathbf k)e^{i(\cdots)}\mathrm{d}^{3}k
-=\int\frac{\hbar^{2}\lvert\mathbf k\rvert^{2}}{2m}a(\mathbf k)e^{i(\cdots)}\mathrm{d}^{3}k.
+=-\frac{\hbar^{2}}{2m}\int(-\lVert\mathbf k\rVert^{2})a(\mathbf k)e^{i(\cdots)}\mathrm{d}^{3}k
+=\int\frac{\hbar^{2}\lVert\mathbf k\rVert^{2}}{2m}a(\mathbf k)e^{i(\cdots)}\mathrm{d}^{3}k.
 $$
 
 故 $\psi$ 满足 @eq-qp-schrodinger。**三条路线给出同一个方程。**
 
-**波速**：群速度 $\nabla_{\mathbf k}\omega=\dfrac{\hbar\mathbf k}{m}=\dfrac{\mathbf p}{m}$（牛顿关系）；相速度 $\dfrac{\omega}{\lvert\mathbf k\rvert}=\dfrac{\hbar\lvert\mathbf k\rvert}{2m}$。**两者不等，且不存在与波源无关的不变波速**——这与第一部分“零锥成为 $t=$ 常数”相呼应。在 $K\to\infty$ 的极限下，没有 $K$ 可供波速去等于。
+**波速**：群速度 $\nabla_{\mathbf k}\omega=\dfrac{\hbar\mathbf k}{m}=\dfrac{\mathbf p}{m}$（牛顿关系）；相速度 $\dfrac{\omega}{\lVert\mathbf k\rVert}=\dfrac{\hbar\lVert\mathbf k\rVert}{2m}$。**两者不等，且不存在与波源无关的不变波速**——这与第一部分“零锥成为 $t=$ 常数”相呼应。在 $K\to\infty$ 的极限下，没有 $K$ 可供波速去等于。
 
 ### 概率守恒与幺正性
 
@@ -591,7 +591,7 @@ $$
 在推动 $\mathbf v$ 下（@eq-qp-Ug 的 $R=1,\mathbf a=b=0$ 形式）：
 
 $$
-\boxed{\psi'(\mathbf x,t)=\exp\!\left[\frac{i}{\hbar}m\Bigl(\mathbf v\cdot\mathbf x-\frac{1}{2}\lvert\mathbf v\rvert^{2}t\Bigr)\right]\psi(\mathbf x-\mathbf v t,t)}.
+\boxed{\psi'(\mathbf x,t)=\exp\!\left[\frac{i}{\hbar}m\Bigl(\mathbf v\cdot\mathbf x-\frac{1}{2}\lVert\mathbf v\rVert^{2}t\Bigr)\right]\psi(\mathbf x-\mathbf v t,t)}.
 $$ {#eq-qp-boost}
 
 **校核**（记 $\boldsymbol\xi=\mathbf x-\mathbf vt$、$S=m(\mathbf v\cdot\mathbf x-\tfrac12 v^{2}t)$，故 $S_t=-\tfrac12mv^{2}$、$\nabla S=m\mathbf v$）：
@@ -769,13 +769,13 @@ $$
 | 命题 | 依据 |
 |---|---|
 | $K\to\infty$ 逐项给出伽利略变换 | @prp-qp-galileo |
-| 不变量成为 $\Delta t$ 与同时事件的 $\lvert\Delta\mathbf{x}\rvert$ 两个 | @eq-qp-two-invariants |
+| 不变量成为 $\Delta t$ 与同时事件的 $\lVert\Delta\mathbf{x}\rVert$ 两个 | @eq-qp-two-invariants |
 | 零锥成为 $t=$ 常数 | @sec-qp-part1 |
 | 保慢度群代数 $[\hat B_i,\hat P_j]=\frac{i\hbar}{K^{2}}\delta_{ij}\hat H$ 的收缩 | @eq-qp-algK、@thm-qp-contraction |
 | 静能 $mK^{2}$ 发散与 $1/K^{2}$ 相抵 $\Longrightarrow$ 中央荷 $\hat M=m\mathbf 1$ | @thm-qp-central |
 | 经典实现 $\{K_i,p_j\}=m\delta_{ij}$ 已带中央荷 | @eq-qp-poisson |
 | $H^{2}(\mathfrak{gal},\mathbb R)=\mathbb R$，唯一代表元 $c(\hat B_i,\hat P_j)=\delta_{ij}$ | @thm-qp-extension |
-| 上闭链 $\xi=\mathbf v_2\cdot R_2\mathbf a_1+\frac12\lvert\mathbf v_2\rvert^{2}b_1$；巴格曼群 | @eq-qp-cocycle-explicit |
+| 上闭链 $\xi=\mathbf v_2\cdot R_2\mathbf a_1+\frac12\lVert\mathbf v_2\rVert^{2}b_1$；巴格曼群 | @eq-qp-cocycle-explicit |
 | $m$ 是**中心元**（非卡西米尔本征值）$\Longrightarrow$ 质量超选择 | @thm-qp-mass |
 | $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$；$\hat M=0$ 时为 $0$ | @thm-qp-ccr |
 | 薛定谔方程的三条独立导出路线 | @eq-qp-schrodinger |

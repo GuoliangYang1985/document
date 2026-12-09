@@ -606,13 +606,13 @@ $$
 
 ## 与对角约定的对照 {#sec-isd-diag}
 
-本节的标架约定与 @sec-invariant-speed-field-group 章的对角约定作一对照。取 $K$ 为常数，@eq-isd-metric-tetrad 的二次型为 $K^{2}(t^{2}-\lvert\mathbf{x}\rvert^{2})$；@sec-invariant-speed-field-group 章对角约定的二次型为 $K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，即 @sec-invariant-speed-group 章的不变量 $Q_K$。二者相差一次空间坐标重标度。令 $\mathbf{y}:=K\mathbf{x}$，则
+本节的标架约定与 @sec-invariant-speed-field-group 章的对角约定作一对照。取 $K$ 为常数，@eq-isd-metric-tetrad 的二次型为 $K^{2}(t^{2}-\lVert\mathbf{x}\rVert^{2})$；@sec-invariant-speed-field-group 章对角约定的二次型为 $K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}$，即 @sec-invariant-speed-group 章的不变量 $Q_K$。二者相差一次空间坐标重标度。令 $\mathbf{y}:=K\mathbf{x}$，则
 
 $$
-K^{2}\bigl(t^{2}-\lvert\mathbf{x}\rvert^{2}\bigr)=K^{2}t^{2}-\lvert\mathbf{y}\rvert^{2},
+K^{2}\bigl(t^{2}-\lVert\mathbf{x}\rVert^{2}\bigr)=K^{2}t^{2}-\lVert\mathbf{y}\rVert^{2},
 $$
 
-右端即 $Q_K$ 的形式，故常数 $K$ 时二者经这一坐标变换互化。零锥方程由 $t=\lvert\mathbf{x}\rvert$ 变为 $Kt=\lvert\mathbf{y}\rvert$，描述同一个零锥。该重标度只在 $K$ 为常数时是整体线性变换；$K$ 为场时 $K(p)$ 逐点取值，$\mathbf{y}=K(p)\mathbf{x}$ 不再是整体坐标变换。
+右端即 $Q_K$ 的形式，故常数 $K$ 时二者经这一坐标变换互化。零锥方程由 $t=\lVert\mathbf{x}\rVert$ 变为 $Kt=\lVert\mathbf{y}\rVert$，描述同一个零锥。该重标度只在 $K$ 为常数时是整体线性变换；$K$ 为场时 $K(p)$ 逐点取值，$\mathbf{y}=K(p)\mathbf{x}$ 不再是整体坐标变换。
 
 两种约定在 $K$ 为场时给出不同的联络与曲率。本章由 @eq-isd-gamma 出发，经 @sec-isd-ricci 节与 @sec-isd-einstein 节的推导得到 @eq-isd-R，即 $R=-6\Box_\eta K/K^{3}$；@sec-invariant-speed-field-group 章的对角约定则给出 $R=2\Delta K/K$。常数 $K$ 时两式一并归零、两种约定由上述重标度互化；$K$ 为场时联络与曲率标量都不相同，坐标互化不再成立。
 

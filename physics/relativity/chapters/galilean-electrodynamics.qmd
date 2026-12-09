@@ -36,7 +36,7 @@ $$ {#eq-standard-maxwell}
 **目标（G）** 构造一组方程，满足：
 
 - **(G1) 形式不变**：在 @eq-gal-transform 的变换下，方程写成完全相同的形式；
-- **(G2) 叠加色散**：其平面波解满足 $\omega = c|\mathbf{k}| + \mathbf{w}\cdot\mathbf{k}$（速度叠加自动成立，$\mathbf{w}$ 见 @sec-gal-kinematics）；
+- **(G2) 叠加色散**：其平面波解满足 $\omega = c\lVert\mathbf{k}\rVert + \mathbf{w}\cdot\mathbf{k}$（速度叠加自动成立，$\mathbf{w}$ 见 @sec-gal-kinematics）；
 - **(G3) 取值条件**：当补偿速度 $\mathbf{w}=\mathbf{0}$ 时，方程组与 @eq-standard-maxwell 严格相同。
 
 ### “形式不变”的三种含义
@@ -299,9 +299,9 @@ $$ {#eq-wave-equation}
 对 $\mathbf{E}$ 同理。代入平面波 $e^{i\left(\mathbf{k}\cdot\mathbf{x}-\omega t\right)}$：$\nabla\to i\mathbf{k}$，$\mathcal{D}_t^{(\mathbf{w})}\to -i\left(\omega-\mathbf{w}\cdot\mathbf{k}\right)$，得
 
 $$
-\left(\omega - \mathbf{w}\cdot\mathbf{k}\right)^{2} = c^{2}|\mathbf{k}|^{2}
+\left(\omega - \mathbf{w}\cdot\mathbf{k}\right)^{2} = c^{2}\lVert\mathbf{k}\rVert^{2}
 \quad\Longrightarrow\quad
-\boxed{\;\omega = c|\mathbf{k}| + \mathbf{w}\cdot\mathbf{k}\;}.
+\boxed{\;\omega = c\lVert\mathbf{k}\rVert + \mathbf{w}\cdot\mathbf{k}\;}.
 $$ {#eq-dispersion}
 
 （取正向分支；负向分支对应反向传播。）这就是目标 (G2)：**速度叠加不是假设，是从方程里掉出来的**。
@@ -311,14 +311,14 @@ $$ {#eq-dispersion}
 由 @eq-dispersion 直接求导：
 
 $$
-v_{\mathrm{ph}} = \frac{\omega}{|\mathbf{k}|} = c + \mathbf{w}\cdot\hat{\mathbf{k}},
+v_{\mathrm{ph}} = \frac{\omega}{\lVert\mathbf{k}\rVert} = c + \mathbf{w}\cdot\hat{\mathbf{k}},
 \qquad
 \mathbf{v}_{\mathrm{g}} = \nabla_{\mathbf{k}}\,\omega = c\,\hat{\mathbf{k}} + \mathbf{w}.
 $$ {#eq-phase-group}
 
 相速度与群速度都等于“$c$ 加上 $\mathbf{w}$ 在传播方向上的分量”——正是伽利略叠加公式。三个直接推论：
 
-- **各向异性、非色散**：$v_{\mathrm{ph}}$ 依赖方向 $\hat{\mathbf{k}}$，但不依赖 $|\mathbf{k}|$；
+- **各向异性、非色散**：$v_{\mathrm{ph}}$ 依赖方向 $\hat{\mathbf{k}}$，但不依赖 $\lVert\mathbf{k}\rVert$；
 - **双程速度**：记 $w_{\parallel} = \mathbf{w}\cdot\hat{\mathbf{v}}$。沿 $\hat{\mathbf{v}}$ 往返一趟（单程长 $L$）的平均速度为
 
 $$
@@ -336,7 +336,7 @@ $$
 \omega' = \omega - \mathbf{u}\cdot\mathbf{k}.
 $$ {#eq-galilean-wave-transform}
 
-  把 @eq-dispersion 代入 @eq-galilean-wave-transform 立得 $\omega' = c|\mathbf{k}'| + (\mathbf{w}-\mathbf{u})\cdot\mathbf{k}'$——色散关系在变换下形式不变，与 @eq-w-transform 自洽。
+  把 @eq-dispersion 代入 @eq-galilean-wave-transform 立得 $\omega' = c\lVert\mathbf{k}'\rVert + (\mathbf{w}-\mathbf{u})\cdot\mathbf{k}'$——色散关系在变换下形式不变，与 @eq-w-transform 自洽。
 
 ## 数学边界：不可行路线与自由参数 {#sec-gal-boundary}
 
@@ -369,8 +369,8 @@ $a$ 不能同时等于 $0$ 和 $1$，矛盾。这就是 @tbl-form-invariance 中
 
 一个自然的替代设想：不动算子，改系数——令 $c$ 依赖 $\mathbf{w}$（即 $c = c(\mathbf{w})$，相当于把 $\mu\varepsilon$ 当成速度的函数）。这在数学上被封死，三条独立理由：
 
-1. **奇偶性**：系数层给出的色散必为 $\omega = c(\mathbf{w})|\mathbf{k}|$，它是 $\mathbf{k}$ 的**偶函数**且各向同性；而要求 @eq-dispersion 含奇部 $\mathbf{w}\cdot\mathbf{k}$——奇偶性对不上。
-2. **方向依赖**：$\mathbf{w}\cdot\hat{\mathbf{k}}$ 依赖传播方向，任何标量系数 $c(\mathbf{w})$ 只能给出各向同性的 $|\mathbf{k}|$。
+1. **奇偶性**：系数层给出的色散必为 $\omega = c(\mathbf{w})\lVert\mathbf{k}\rVert$，它是 $\mathbf{k}$ 的**偶函数**且各向同性；而要求 @eq-dispersion 含奇部 $\mathbf{w}\cdot\mathbf{k}$——奇偶性对不上。
+2. **方向依赖**：$\mathbf{w}\cdot\hat{\mathbf{k}}$ 依赖传播方向，任何标量系数 $c(\mathbf{w})$ 只能给出各向同性的 $\lVert\mathbf{k}\rVert$。
 3. **本构层面**：要在本构关系中造出 $\mathbf{w}\cdot\mathbf{k}$，关系式必须显含 $\mathbf{k}$ 的一次幂，即**空间色散（非局域）**。
 
 三条理由指向同一处：**叠加是“算子层”的现象，不是“系数层”的现象。** 这也解释了为什么构造只能动 $\partial_t$。

@@ -9,10 +9,16 @@
 ::: {#def-isg-group}
 ## 保慢度群
 
-设整数 $n\geq2$，坐标空间为 $\mathbb{R}^n$，坐标为 $(x^0,\dots,x^{n-1})$，其中 $x^0=t$。$G$ 是坐标空间上由可逆 $C^1$ 变换构成的群，$\chi\in\mathbb{R}$。对增量 $h\in\mathbb{R}^n$，记 $\mathbf{h}=(h^1,\dots,h^{n-1})$，$\lvert\mathbf{h}\rvert^{2}=\sum_{a=1}^{n-1}(h^{a})^{2}$；对变换 $T:x\mapsto x'$，记 $h'^{\mu}=\mathrm{d}x'^{\mu}|_q(h)$，$\mathbf{h}'=(h'^{1},\dots,h'^{n-1})$。若对 $G$ 中每个变换、每点 $q$ 及每个满足 $(h^{0})^{2}=\chi^{2}\lvert\mathbf{h}\rvert^{2}$ 的增量 $h$，恒有 $(h'^{0})^{2}=\chi^{2}\lvert\mathbf{h}'\rvert^{2}$，则称 $(G,\chi)$ 为**保慢度群**，$\chi$ 称为该群的**慢度**。
+设整数 $n\geq2$，坐标空间为 $\mathbb{R}^n$，坐标为 $(x^0,\dots,x^{n-1})$，其中 $x^0=t$；$G$ 是坐标空间上由可逆 $C^1$ 变换构成的群。对增量 $\mathrm{d}x=(\mathrm{d}x^{0},\dots,\mathrm{d}x^{n-1})$，记 $\mathrm{d}t=\mathrm{d}x^{0}$，$\lVert\mathrm{d}\mathbf{x}\rVert^{2}=\sum_{a=1}^{n-1}(\mathrm{d}x^{a})^{2}$；变换 $T:x\mapsto x'$ 把点 $q$ 处的增量 $\mathrm{d}x$ 映为 $\mathrm{d}x'$，$\mathrm{d}x'^{\mu}=\sum_{\nu=0}^{n-1}\frac{\partial x'^{\mu}}{\partial x^{\nu}}\mathrm{d}x^{\nu}$，偏导数在 $q$ 处取值。取 $\chi\in\mathbb{R}$。若对 $G$ 中每个变换、每点 $q$ 及 $q$ 处每个增量 $\mathrm{d}x$，恒有
+
+$$
+(\mathrm{d}t)^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}\rVert^{2}\ \Longrightarrow\ (\mathrm{d}t')^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}'\rVert^{2},
+$$
+
+则称 $(G,\chi)$ 为**保慢度群**，$\chi$ 称为该群的**慢度**。
 :::
 
-$h^{0}\neq0$ 时，$\lvert\mathbf{h}\rvert/\lvert h^{0}\rvert$ 是增量 $h$ 的**总速度**。$\chi\neq0$ 时记 $K=1/\chi$，条件即：总速度为 $\lvert K\rvert$ 的增量，变换后总速度仍为 $\lvert K\rvert$；$\chi=0$ 时条件为 $h^{0}=0\ \Longrightarrow\ h'^{0}=0$。$\lvert\mathbf{h}\rvert$ 按空间坐标的欧氏范数计算，空间坐标因此取笛卡尔坐标。
+$\mathrm{d}t\neq0$ 时，比值 $\lVert\mathrm{d}\mathbf{x}\rVert/\lvert\mathrm{d}t\rvert$ 称为增量 $\mathrm{d}x$ 的**速率**。$\chi\neq0$ 时记 $K=1/\chi$。此时前提 $(\mathrm{d}t)^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}\rVert^{2}$ 就是速率为 $\lvert K\rvert$，条件说的便是：这样的增量在变换后速率仍为 $\lvert K\rvert$。$\lvert\chi\rvert$ 是这一速率的倒数，$\chi$ 因此称为慢度。条件只含 $\chi^{2}$，$\chi$ 与 $-\chi$ 给出同一条件。$\chi=0$ 时条件成为 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，即同时性不随变换改变。$\lVert\mathrm{d}\mathbf{x}\rVert$ 按空间坐标的欧氏范数计算，空间坐标因此取笛卡尔坐标。
 
 ::: {#def-isg-family}
 ## 保慢度群族
@@ -26,7 +32,7 @@ $$
 \chi=\begin{cases}\dfrac{1}{K}, & K\in\mathbb{R}\setminus\{0\},\\[4pt]\lim\limits_{|K|\to\infty}\dfrac{1}{K}=0, & |K|\to\infty,\end{cases}.
 $$ {#eq-isg-chi-K}
 
-由 @eq-isg-chi-K，给定 $K\neq0$ 即指定 $\chi=1/K$，此时称 $K=1/\chi$ 为该群的**恒速**；$|K|\to\infty$ 时由式中第二行的极限给出 $\chi=0$，此时条件为 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，群保持同时性。
+由 @eq-isg-chi-K，给定 $K\neq0$ 即指定 $\chi=1/K$，此时称 $K=1/\chi$ 为该群的**恒速**；$|K|\to\infty$ 时由式中第二行的极限给出 $\chi=0$，群保持同时性。
 
 ## 公理 {#sec-isg-axioms}
 
@@ -36,7 +42,7 @@ $$ {#eq-isg-chi-K}
 
 **(A3) 群结构：** 变换的集合对复合封闭，含恒等元，每个元素可逆。
 
-**(A4) 保慢度：** 存在常数 $\chi\in\mathbb{R}$，使得变换满足 @def-isg-group 中的条件，即 $(h^{0})^{2}=\chi^{2}\lvert\mathbf{h}\rvert^{2}\ \Longrightarrow\ (h'^{0})^{2}=\chi^{2}\lvert\mathbf{h}'\rvert^{2}$；写成不带平方的形式，$\mathrm{d}t=\chi\,\lvert\mathrm{d}\mathbf{x}\rvert$ 与 $\mathrm{d}t=-\chi\,\lvert\mathrm{d}\mathbf{x}\rvert$ 两种情形都变换为同类情形。$\chi\neq0$ 时记 $K=1/\chi$，此即总速度为 $\lvert K\rvert$ 的运动变换后总速度仍为 $\lvert K\rvert$；$\chi=0$ 时条件为 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，即同时性不随系改变。
+**(A4) 保慢度：** 存在常数 $\chi\in\mathbb{R}$，使得变换满足 @def-isg-group 中的条件，即 $(\mathrm{d}t)^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}\rVert^{2}\ \Longrightarrow\ (\mathrm{d}t')^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}'\rVert^{2}$；写成不带平方的形式，$\mathrm{d}t=\chi\,\lVert\mathrm{d}\mathbf{x}\rVert$ 与 $\mathrm{d}t=-\chi\,\lVert\mathrm{d}\mathbf{x}\rVert$ 两种情形都变换为同类情形。$\chi\neq0$ 时记 $K=1/\chi$，此即速率为 $\lvert K\rvert$ 的运动变换后速率仍为 $\lvert K\rvert$；$\chi=0$ 时条件为 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，即同时性不随系改变。
 
 本章不预设 $\chi$ 的具体数值。$\chi$ 是待定参数，取遍 $\mathbb{R}$，具体取值由恒速 $K$ 指定（$K\neq0$ 时 $\chi=1/K$），公理 (A4) 只断言慢度存在。(A1) 对应 @cnj-homogeneity；(A2) 与 (A3) 合起来对应 @cnj-covariance——@sec-transform-derivation 章把各向同性与群结构合成一条陈述，本章拆开各占一条；(A4) 的保慢度条件在 $\chi\neq0$ 时与“不变速度”公理 @cnj-invariant-speed 等价，$K=c$ 对应该公理；在 $\chi=0$ 时即“不变时间”公理 @cnj-invariant-time。该章分别使用这两条公理得到两种变换，本章用同一条公理在 $\chi$ 的两个取值上得到它们。
 
@@ -256,7 +262,7 @@ $$ {#eq-isg-galilei}
 对任意 $K\neq0$ 与 $\mathbf{x}\in\mathbb{R}^{n-1}$，记
 
 $$
-Q_K(t,\mathbf{x}):=K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}.
+Q_K(t,\mathbf{x}):=K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}.
 $$
 
 先看 1+1 维，此时 $Q_K(t,x)=K^{2}t^{2}-x^{2}$。代入 @eq-isg-final 逐项验证，
@@ -290,7 +296,7 @@ $$
 
 即 $Q_K$ 不变。$Q_K$ 在 $\chi=0$ 处没有有限极限。除以 $K^{2}$ 后，$Q_K/K^{2}=t^{2}-\chi^{2}x^{2}$，$\chi\to0$ 时趋于 $t^{2}$，秩由 $2$ 变 $1$，只固定时间方向的度量，空间距离不再受这一个二次型的约束。在 $\chi=0$ 处不变对象须改用分离的两种结构来记，其几何形式见 @sec-isg-newton-cartan。
 
-在 $n$ 维上，沿 $x$ 轴的推动不改变其余空间坐标，上面的计算逐项适用；由 (A2)，沿其余方向的推动由空间旋转得到，而旋转保持 $t$ 与 $\lvert\mathbf{x}\rvert^{2}$，故 $G_\chi$ 保持 $Q_K$。@def-isg-group 只要求保持条件 $(h^{0})^{2}=\chi^{2}\lvert\mathbf{h}\rvert^{2}$，不要求 $Q_K$ 的数值不变：公理 (A1)—(A4) 不排除伸缩 $(t,\mathbf{x})\mapsto(\lambda t,\lambda\mathbf{x})$（$\lambda\neq0$），它线性、可逆、满足该条件，相对速度为零，却把 $Q_K$ 换成 $\lambda^{2}Q_K$。推导以相对速度 $v$ 为参数，并取 $v=0$ 的变换为恒等变换，所得的 $G_\chi$ 不含伸缩，$Q_K$ 的数值不变有赖于这一取定。
+在 $n$ 维上，沿 $x$ 轴的推动不改变其余空间坐标，上面的计算逐项适用；由 (A2)，沿其余方向的推动由空间旋转得到，而旋转保持 $t$ 与 $\lVert\mathbf{x}\rVert^{2}$，故 $G_\chi$ 保持 $Q_K$。@def-isg-group 只要求保持条件 $(h^{0})^{2}=\chi^{2}\lVert\mathbf{h}\rVert^{2}$，不要求 $Q_K$ 的数值不变：公理 (A1)—(A4) 不排除伸缩 $(t,\mathbf{x})\mapsto(\lambda t,\lambda\mathbf{x})$（$\lambda\neq0$），它线性、可逆、满足该条件，相对速度为零，却把 $Q_K$ 换成 $\lambda^{2}Q_K$。推导以相对速度 $v$ 为参数，并取 $v=0$ 的变换为恒等变换，所得的 $G_\chi$ 不含伸缩，$Q_K$ 的数值不变有赖于这一取定。
 
 ### 群律
 

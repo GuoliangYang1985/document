@@ -56,7 +56,7 @@ $$ {#eq-isg2-adm}
 
 其中 $K$ 为时移函数，$\beta^{i}$ 为拖曳，$h_{ij}$ 为空间度规。
 
-当 $\beta^{i}=0$、$h_{ij}=\delta_{ij}$ 时，@eq-isg2-adm 化为 $K^{2}\mathrm{d}t^{2}-\lvert\mathrm{d}\mathbf{x}\rvert^{2}$，光锥为 $\lvert\mathrm{d}\mathbf{x}/\mathrm{d}t\rvert=K$。故在这一族里 $K$ 就是局部光速上限，即恒速场。
+当 $\beta^{i}=0$、$h_{ij}=\delta_{ij}$ 时，@eq-isg2-adm 化为 $K^{2}\mathrm{d}t^{2}-\lVert\mathrm{d}\mathbf{x}\rVert^{2}$，光锥为 $\lVert\mathrm{d}\mathbf{x}/\mathrm{d}t\rVert=K$。故在这一族里 $K$ 就是局部光速上限，即恒速场。
 
 一般情形下有三个不同的“光速”，须加以区分。
 
@@ -155,7 +155,7 @@ $$
 
 这一度规满足三点。
 
-1. 不变量为 $K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$，正是保慢度群 $G_{\chi}$ 的不变量 $Q_K$；
+1. 不变量为 $K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}$，正是保慢度群 $G_{\chi}$ 的不变量 $Q_K$；
 2. 它由闵可夫斯基度规经线性变换 $t\mapsto Kt$ 并换用球坐标得到，黎曼张量为零，$R_{\mu\nu}$、$R$ 与外尔张量随之均为零；
 3. 由 (A1)—(A4) 取定的保慢度群 $G_{\chi}$ 保持 $Q_K$（@sec-isg-invariants）。
 

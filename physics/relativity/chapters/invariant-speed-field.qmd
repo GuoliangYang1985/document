@@ -282,7 +282,7 @@ g^{\mu\nu} =
 $$ {#eq-ifg-matrices}
 :::
 
-$K$ 为常数时，@eq-ifg-metric 的系数与 @sec-invariant-speed-group 章的不变量 $Q_K=K^{2}t^{2}-\lvert\mathbf{x}\rvert^{2}$ 相同，@eq-ifg-metric 即把二次型 $Q_K$ 用于坐标微分 $(\mathrm{d}t,\mathrm{d}x^{1},\dots,\mathrm{d}x^{n})$。$g_{ij}=-\delta_{ij}$ 是常数，故 $\partial_\mu g_{ij}=0$；唯一的非零导数是 $\partial_\mu g_{00}=2K\,\partial_\mu K$。后续各项计算均以此简化为基础。
+$K$ 为常数时，@eq-ifg-metric 的系数与 @sec-invariant-speed-group 章的不变量 $Q_K=K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}$ 相同，@eq-ifg-metric 即把二次型 $Q_K$ 用于坐标微分 $(\mathrm{d}t,\mathrm{d}x^{1},\dots,\mathrm{d}x^{n})$。$g_{ij}=-\delta_{ij}$ 是常数，故 $\partial_\mu g_{ij}=0$；唯一的非零导数是 $\partial_\mu g_{00}=2K\,\partial_\mu K$。后续各项计算均以此简化为基础。
 
 ### 联络的逐项计算
 
@@ -758,7 +758,7 @@ $$
 | $\to\infty$ | 伽利略代数 | 有（一维，扩张参数即质量 $m$；扩张后的群称巴格曼群） |
 | 有限 | 庞加莱型代数 | 无（$H^{2}=0$） |
 
-“质量”在两种理论中的身份不同：在 $K\to\infty$ 的极限中，质量是**中央荷**，它直接出现在李代数的括号 $[B_i,P_j]=m\,\delta_{ij}$ 中，是群结构的参数；在 $K$ 有限时，没有中央荷，质量不出现在括号中，而是由卡西米尔不变量 $E^{2}-c^{2}\lvert\mathbf{p}\rvert^{2}=m^{2}c^{4}$ 给出，是表示的参数。$K$ 变场时的后果是，若 $K$ 场在一区域趋于 $\infty$、在另一区域取有限值，则质量在两区域有不同的数学身份：一端是群结构的参数，另一端是表示的参数。
+“质量”在两种理论中的身份不同：在 $K\to\infty$ 的极限中，质量是**中央荷**，它直接出现在李代数的括号 $[B_i,P_j]=m\,\delta_{ij}$ 中，是群结构的参数；在 $K$ 有限时，没有中央荷，质量不出现在括号中，而是由卡西米尔不变量 $E^{2}-c^{2}\lVert\mathbf{p}\rVert^{2}=m^{2}c^{4}$ 给出，是表示的参数。$K$ 变场时的后果是，若 $K$ 场在一区域趋于 $\infty$、在另一区域取有限值，则质量在两区域有不同的数学身份：一端是群结构的参数，另一端是表示的参数。
 
 ### 方程的对位
 

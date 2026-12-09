@@ -648,7 +648,7 @@ $$
 \end{pmatrix}.
 $$ {#eq-polarizations}
 
-相速度为 $|k^{0}|/|\mathbf{k}|=1$。维数计数与此一致。对称张量 $\bar h_{\mu\nu}$ 有 $10$ 个分量，谐和规范 @eq-transverse 消去 $4$ 个；齐次情形下的残余规范（$\partial^{2}\xi_{\nu}=0$）仍有 $4$ 个自由度，其中 $k\cdot\zeta\neq0$ 的那一个把迹消为零，剩下 $3$ 个横向参数再消去 $3$ 个分量。剩 $2$ 个，与 $2\times2$ 无迹对称矩阵的维数（$\frac{2\cdot3}{2}-1=2$）相同。
+相速度为 $|k^{0}|/\lVert\mathbf{k}\rVert=1$。维数计数与此一致。对称张量 $\bar h_{\mu\nu}$ 有 $10$ 个分量，谐和规范 @eq-transverse 消去 $4$ 个；齐次情形下的残余规范（$\partial^{2}\xi_{\nu}=0$）仍有 $4$ 个自由度，其中 $k\cdot\zeta\neq0$ 的那一个把迹消为零，剩下 $3$ 个横向参数再消去 $3$ 个分量。剩 $2$ 个，与 $2\times2$ 无迹对称矩阵的维数（$\frac{2\cdot3}{2}-1=2$）相同。
 :::
 
 **证明** 逐条验证。
@@ -682,7 +682,7 @@ $$
 \begin{pmatrix}0&1\\1&0\end{pmatrix}.
 $$
 
-（分别取 $\varepsilon_{11}=1$ 与 $\varepsilon_{12}=1$，其余为零。）把这两个 $2\times2$ 块嵌入第 $1,2$ 行与列，其余分量为零，即 @eq-polarizations 的两个矩阵。直接代回可见二者都满足 @eq-transverse（它们的非零分量只落在 $1,2$ 方向，而 $k$ 只有 $0,3$ 分量）与 $\varepsilon^{\mu}_{\ \mu}=1+(-1)=0$（$+$）或 $0$（$\times$）。最后 $k^{2}=0$ 给出 $|k^{0}|=|\mathbf{k}|$，相速度为 $1$。$\quad\square$
+（分别取 $\varepsilon_{11}=1$ 与 $\varepsilon_{12}=1$，其余为零。）把这两个 $2\times2$ 块嵌入第 $1,2$ 行与列，其余分量为零，即 @eq-polarizations 的两个矩阵。直接代回可见二者都满足 @eq-transverse（它们的非零分量只落在 $1,2$ 方向，而 $k$ 只有 $0,3$ 分量）与 $\varepsilon^{\mu}_{\ \mu}=1+(-1)=0$（$+$）或 $0$（$\times$）。最后 $k^{2}=0$ 给出 $|k^{0}|=\lVert\mathbf{k}\rVert$，相速度为 $1$。$\quad\square$
 
 **与 @sec-galilean-electrodynamics 对照**：那里证明了二阶双曲型波解在伽利略群下不可能存在（@cor-no-wave）。因此“存在以不变量速度传播的二阶双曲型解”这件事本身，是洛伦兹群而非伽利略群的性质，与基本场是 1-形式还是对称二阶张量无关。
 

@@ -54,21 +54,6 @@ language:
   crossref-lem-title: "引理"
   crossref-cor-title: "推论"
 
-author:
-  - name: "杨国梁"
-    affiliation: "山东 济南"
-    email: "guoliang-yang@hotmail.com"
-subject: "理论物理 · 相对论"
-keywords:
-  - 相对论
-  - 洛伦兹变换
-  - 伽利略变换
-  - 同时性
-  - 保慢度群
-  - 对称双生子
-  - 世界线长度
-  - 麦克斯韦方程组
-
 format:
   pdf:
     pdf-engine: xelatex
