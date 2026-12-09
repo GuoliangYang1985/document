@@ -260,7 +260,7 @@ $$ {#eq-isd-nr-start}
 $$
 \partial_i\partial_i\theta
 =-\frac{2mt}{\hbar}\,\partial_i\bigl(K\,\partial_iK\bigr)
-=-\frac{2mt}{\hbar}\Bigl(\lvert\nabla K\rvert^{2}+K\,\nabla^{2}K\Bigr).
+=-\frac{2mt}{\hbar}\Bigl(\lVert\nabla K\rVert^{2}+K\,\nabla^{2}K\Bigr).
 $$ {#eq-isd-theta2}
 
 下面依次求时间二阶导数与空间二阶导数。因 $\theta$ 依赖 $\mathbf{x}$，空间导数不再只是把相位因子原样提出。
@@ -339,18 +339,18 @@ $$
 =\frac{4imKt}{\hbar}\,\partial_iK\,\partial_i\varphi,
 \qquad
 \bigl(\partial_i\theta\bigr)\bigl(\partial_i\theta\bigr)
-=\frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\,\lvert\nabla K\rvert^{2},
+=\frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\,\lVert\nabla K\rVert^{2},
 $$ {#eq-isd-nr-theta-sub1}
 
 $$
 -i\,\partial_i\partial_i\theta
-=\frac{2imt}{\hbar}\Bigl(\lvert\nabla K\rvert^{2}+K\,\nabla^{2}K\Bigr),
+=\frac{2imt}{\hbar}\Bigl(\lVert\nabla K\rVert^{2}+K\,\nabla^{2}K\Bigr),
 \qquad
 -\frac{i}{K}\,\partial_iK\,\partial_i\theta
-=\frac{2imt}{\hbar}\,\lvert\nabla K\rvert^{2}.
+=\frac{2imt}{\hbar}\,\lVert\nabla K\rVert^{2}.
 $$ {#eq-isd-nr-theta-sub2}
 
-在 @eq-isd-nr-theta-sub2 中，两处含 $\lvert\nabla K\rvert^{2}\varphi$ 的系数合并为 $\frac{2imt}{\hbar}+\frac{2imt}{\hbar}=\frac{4imt}{\hbar}$。把时间段与经上述代换后的一阶段、空间段相加，并计入质量项的抵消，得 @eq-isd-nr-field。
+在 @eq-isd-nr-theta-sub2 中，两处含 $\lVert\nabla K\rVert^{2}\varphi$ 的系数合并为 $\frac{2imt}{\hbar}+\frac{2imt}{\hbar}=\frac{4imt}{\hbar}$。把时间段与经上述代换后的一阶段、空间段相加，并计入质量项的抵消，得 @eq-isd-nr-field。
 
 $$
 \begin{aligned}
@@ -359,8 +359,8 @@ $$
 -\nabla^{2}\varphi
 +\Bigl(-\frac{1}{K}+\frac{4imKt}{\hbar}\Bigr)(\nabla K)\!\cdot\!(\nabla\varphi)\\[4pt]
 &\quad+\frac{2imt}{\hbar}\,K\nabla^{2}K\,\varphi
-+\frac{4imt}{\hbar}\lvert\nabla K\rvert^{2}\varphi
-+\frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lvert\nabla K\rvert^{2}\varphi=0.
++\frac{4imt}{\hbar}\lVert\nabla K\rVert^{2}\varphi
++\frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lVert\nabla K\rVert^{2}\varphi=0.
 \end{aligned}
 $$ {#eq-isd-nr-field}
 
@@ -368,7 +368,7 @@ $$ {#eq-isd-nr-field}
 
 $$
 \partial_iK=K_0\,\partial_if,\qquad
-\lvert\nabla K\rvert^{2}=K_0^{2}\lvert\nabla f\rvert^{2},\qquad
+\lVert\nabla K\rVert^{2}=K_0^{2}\lVert\nabla f\rVert^{2},\qquad
 \nabla^{2}K=K_0\nabla^{2}f.
 $$ {#eq-isd-kn-scaling}
 
@@ -381,8 +381,8 @@ $$ {#eq-isd-kn-scaling}
 | $-\dfrac{1}{K}(\nabla K)\!\cdot\!(\nabla\varphi)$ | $-\dfrac{1}{f}(\nabla f)\!\cdot\!(\nabla\varphi)$ | **有限、非零** |
 | $\dfrac{4imKt}{\hbar}(\nabla K)\!\cdot\!(\nabla\varphi)$ | $\dfrac{4imt}{\hbar}K_0^{2}f(\nabla f)\!\cdot\!(\nabla\varphi)$ | **发散 $\propto K_0^{2}$** |
 | $\dfrac{2imt}{\hbar}K\nabla^{2}K\,\varphi$ | $\dfrac{2imt}{\hbar}K_0^{2}f\nabla^{2}f\,\varphi$ | **发散 $\propto K_0^{2}$** |
-| $\dfrac{4imt}{\hbar}\lvert\nabla K\rvert^{2}\varphi$ | $\dfrac{4imt}{\hbar}K_0^{2}\lvert\nabla f\rvert^{2}\varphi$ | **发散 $\propto K_0^{2}$** |
-| $\dfrac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lvert\nabla K\rvert^{2}\varphi$ | $\dfrac{4m^{2}t^{2}}{\hbar^{2}}K_0^{4}f^{2}\lvert\nabla f\rvert^{2}\varphi$ | **发散 $\propto K_0^{4}$** |
+| $\dfrac{4imt}{\hbar}\lVert\nabla K\rVert^{2}\varphi$ | $\dfrac{4imt}{\hbar}K_0^{2}\lVert\nabla f\rVert^{2}\varphi$ | **发散 $\propto K_0^{2}$** |
+| $\dfrac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lVert\nabla K\rVert^{2}\varphi$ | $\dfrac{4m^{2}t^{2}}{\hbar^{2}}K_0^{4}f^{2}\lVert\nabla f\rVert^{2}\varphi$ | **发散 $\propto K_0^{4}$** |
 
 : @eq-isd-nr-field 各项在 $K_0\to\infty$ 下的行为 {#tbl-isd-nr-limit}
 

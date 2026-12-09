@@ -687,8 +687,8 @@ $$
 i\hbar\partial_t\varphi=&\ -\frac{\hbar^{2}}{2m}\nabla^{2}\varphi
 +\frac{\hbar^{2}}{2mK^{2}}\partial_t^{2}\varphi\\[3pt]
 &\underbrace{+\,2i\hbar t\,K\bigl(\nabla K\cdot\nabla\varphi\bigr)}_{\text{残留项 A}}
-\underbrace{+\,i\hbar t\Bigl(\lvert\nabla K\rvert^{2}+K\nabla^{2}K\Bigr)\varphi}_{\text{残留项 B}}
-\underbrace{+\,2mt^{2}K^{2}\lvert\nabla K\rvert^{2}\varphi}_{\text{残留项 C}}.
+\underbrace{+\,i\hbar t\Bigl(\lVert\nabla K\rVert^{2}+K\nabla^{2}K\Bigr)\varphi}_{\text{残留项 B}}
+\underbrace{+\,2mt^{2}K^{2}\lVert\nabla K\rVert^{2}\varphi}_{\text{残留项 C}}.
 \end{aligned}}
 $$ {#eq-qp-residual}
 
@@ -724,7 +724,7 @@ $$ {#eq-qp-residual}
 @sec-invariant-speed-geometry 章给出：史瓦西解 $K(r)=\sqrt{1-\dfrac{2M}{r}}$，视界 $r\to r_s=2M$ 处
 
 $$
-K\to0,\qquad \lvert\nabla K\rvert=\frac{M}{r^{2}\sqrt{1-\frac{2M}{r}}}\to\infty.
+K\to0,\qquad \lVert\nabla K\rVert=\frac{M}{r^{2}\sqrt{1-\frac{2M}{r}}}\to\infty.
 $$
 
 视界处的相态参数既不满足 $K\to\infty$，也不满足 $\nabla K=0$，属于引力相态的区域。本部分的极限程序以 $K_0\to\infty$ 为前提，在视界处不适用，@eq-qp-residual 的三个残留项不能直接搬到视界附近读取。第一、二层不依赖这一极限程序，它们给出的条件 $\nabla K=0$ 在此处同样不满足：量子相态的代数结构（全局群、中央扩张）在视界处没有定义。

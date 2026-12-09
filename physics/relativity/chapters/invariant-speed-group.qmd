@@ -4,12 +4,14 @@
 
 ## 保慢度群 {#sec-isg-def}
 
-本节给出保慢度群的定义，再由逐个取定给出保慢度群族的定义。
+本节给出保慢度群的定义，再由逐个取定给出保慢度群族的定义。先约定本节共用的记号。
+
+**记号。** 取 $n\geq2$，坐标空间为 $\mathbb{R}^n$，坐标为 $(x^0,\dots,x^{n-1})$，其中 $x^0=t$。点 $q$ 处的增量记作 $\mathrm{d}x=(\mathrm{d}x^{0},\dots,\mathrm{d}x^{n-1})$，其中时间分量记作 $\mathrm{d}x^{0}=\mathrm{d}t$，空间部分记作 $\mathrm{d}\mathbf{x}:=(\mathrm{d}x^{1},\dots,\mathrm{d}x^{n-1})$，于是 $\lVert\mathrm{d}\mathbf{x}\rVert^{2}=\sum_{a=1}^{n-1}(\mathrm{d}x^{a})^{2}$。变换 $T:x\mapsto x'$ 只更换坐标，同一个增量在新坐标下的分量记作 $\mathrm{d}x'=(\mathrm{d}x'^{0},\dots,\mathrm{d}x'^{n-1})$，其中 $\mathrm{d}x'^{0}=\mathrm{d}t'$、$\mathrm{d}\mathbf{x}':=(\mathrm{d}x'^{1},\dots,\mathrm{d}x'^{n-1})$；由链式法则 $\mathrm{d}x'^{\mu}=\sum_{\nu=0}^{n-1}\frac{\partial x'^{\mu}}{\partial x^{\nu}}\mathrm{d}x^{\nu}$，偏导数在 $q$ 处取值。
 
 ::: {#def-isg-group}
 ## 保慢度群
 
-设整数 $n\geq2$，坐标空间为 $\mathbb{R}^n$，坐标为 $(x^0,\dots,x^{n-1})$，其中 $x^0=t$；$G$ 是坐标空间上由可逆 $C^1$ 变换构成的群。对增量 $\mathrm{d}x=(\mathrm{d}x^{0},\dots,\mathrm{d}x^{n-1})$，记 $\mathrm{d}t=\mathrm{d}x^{0}$，$\lVert\mathrm{d}\mathbf{x}\rVert^{2}=\sum_{a=1}^{n-1}(\mathrm{d}x^{a})^{2}$；变换 $T:x\mapsto x'$ 把点 $q$ 处的增量 $\mathrm{d}x$ 映为 $\mathrm{d}x'$，$\mathrm{d}x'^{\mu}=\sum_{\nu=0}^{n-1}\frac{\partial x'^{\mu}}{\partial x^{\nu}}\mathrm{d}x^{\nu}$，偏导数在 $q$ 处取值。取 $\chi\in\mathbb{R}$。若对 $G$ 中每个变换、每点 $q$ 及 $q$ 处每个增量 $\mathrm{d}x$，恒有
+设 $G$ 是 $\mathbb{R}^n$ 上由 $C^1$ 变换构成的群。取 $\chi\in\mathbb{R}$，若对 $G$ 中每个变换、每点 $q$ 及 $q$ 处每个增量 $\mathrm{d}x$，恒有
 
 $$
 (\mathrm{d}t)^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}\rVert^{2}\ \Longrightarrow\ (\mathrm{d}t')^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}'\rVert^{2},
@@ -17,6 +19,8 @@ $$
 
 则称 $(G,\chi)$ 为**保慢度群**，$\chi$ 称为该群的**慢度**。
 :::
+
+@def-ifg-field 用切向量 $v\in T_pM$ 与线性映射 $\Lambda:T_pM\to T_pM$ 陈述同一条件：本章的增量 $\mathrm{d}x$ 对应 $q$ 处切向量在坐标基底下的分量组，变换规则中的雅可比矩阵 $\bigl(\partial x'^{\mu}/\partial x^{\nu}\bigr)$ 对应 $\Lambda$ 的矩阵。两处条件相同，只是记号不同。
 
 $\mathrm{d}t\neq0$ 时，比值 $\lVert\mathrm{d}\mathbf{x}\rVert/\lvert\mathrm{d}t\rvert$ 称为增量 $\mathrm{d}x$ 的**速率**。$\chi\neq0$ 时记 $K=1/\chi$。此时前提 $(\mathrm{d}t)^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}\rVert^{2}$ 就是速率为 $\lvert K\rvert$，条件说的便是：这样的增量在变换后速率仍为 $\lvert K\rvert$。$\lvert\chi\rvert$ 是这一速率的倒数，$\chi$ 因此称为慢度。条件只含 $\chi^{2}$，$\chi$ 与 $-\chi$ 给出同一条件。$\chi=0$ 时条件成为 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，即同时性不随变换改变。$\lVert\mathrm{d}\mathbf{x}\rVert$ 按空间坐标的欧氏范数计算，空间坐标因此取笛卡尔坐标。
 

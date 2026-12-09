@@ -126,7 +126,7 @@ $$ {#eq-as-ll}
 设 $\psi$ 为 @eq-as-psi 在 $[0,\delta t]$ 上的解，源项 $\lambda\varepsilon_{a}$ 在 $[0,\delta t]$ 上连续并降为零。则 $\psi$ 与
 
 $$
-E_{\psi}(t)=\int\Bigl[\tfrac12(\partial_{t}\psi)^{2}+\tfrac12|\nabla\psi|^{2}+\tfrac12\mu^{2}\psi^{2}\Bigr]\mathrm{d}^{3}x,
+E_{\psi}(t)=\int\Bigl[\tfrac12(\partial_{t}\psi)^{2}+\tfrac12\lVert\nabla\psi\rVert^{2}+\tfrac12\mu^{2}\psi^{2}\Bigr]\mathrm{d}^{3}x,
 $$ {#eq-as-energy}
 
 在 $t=\delta t$ 处连续；$\delta t\to0$ 时二者均趋于有限极限。

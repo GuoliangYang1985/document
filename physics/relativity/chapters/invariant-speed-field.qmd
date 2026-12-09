@@ -396,7 +396,7 @@ $$ {#eq-ifg-christoffel-matrix-k}
 下文反复出现仅含空间指标的求和，作如下约定：
 
 $$
-\lvert\nabla K\rvert^{2}:=\sum_k(\partial_kK)^{2},\qquad
+\lVert\nabla K\rVert^{2}:=\sum_k(\partial_kK)^{2},\qquad
 \Delta K:=\sum_k\partial_k\partial_kK,\qquad
 K_0:=\partial_0K.
 $$ {#eq-ricci-notation-def}
@@ -405,14 +405,14 @@ $$ {#eq-ricci-notation-def}
 
 $$
 \begin{aligned}
-\lvert\nabla K\rvert^{2} &= (\partial_1K)^2+(\partial_2K)^2+(\partial_3K)^2 \\
+\lVert\nabla K\rVert^{2} &= (\partial_1K)^2+(\partial_2K)^2+(\partial_3K)^2 \\
 &= \left(\frac{\partial K}{\partial x}\right)^2+\left(\frac{\partial K}{\partial y}\right)^2+\left(\frac{\partial K}{\partial z}\right)^2, \\[2ex]
 \Delta K &= \partial_1\partial_1K+\partial_2\partial_2K+\partial_3\partial_3K \\
 &= \frac{\partial^2 K}{\partial x^2}+\frac{\partial^2 K}{\partial y^2}+\frac{\partial^2 K}{\partial z^2}.
 \end{aligned}
 $$ {#eq-ricci-notation-expanded}
 
-其中 $\lvert\nabla K\rvert^2$ 是 $K$ 的空间梯度模方，$\Delta$ 是空间拉普拉斯算符，$K_0$ 是 $\partial_0K$ 的简写。
+其中 $\lVert\nabla K\rVert^2$ 是 $K$ 的空间梯度模方，$\Delta$ 是空间拉普拉斯算符，$K_0$ 是 $\partial_0K$ 的简写。
 
 ### 里奇张量
 
@@ -460,7 +460,7 @@ $$
 &= \partial_0\!\left(\frac{K_0}{K}\right) + \partial_k\bigl(K\,\partial_kK\bigr) \\
 &= \left[ \frac{\partial_0(\partial_0 K)\cdot K - K_0\cdot(\partial_0 K)}{K^2} \right] + \left[ (\partial_k K)(\partial_k K) + K(\partial_k\partial_k K) \right] \\
 &= \left( \frac{\partial_0^2 K}{K} - \frac{K_0^2}{K^2} \right) + \left( (\partial_k K)^2 + K\,\partial_k\partial_k K \right) \\
-&= \left( \frac{\partial_0^2 K}{K} - \frac{K_0^2}{K^2} \right) + \lvert\nabla K\rvert^2 + K\,\Delta K.
+&= \left( \frac{\partial_0^2 K}{K} - \frac{K_0^2}{K^2} \right) + \lVert\nabla K\rVert^2 + K\,\Delta K.
 \end{aligned}
 $$
 
@@ -486,7 +486,7 @@ $$
 + \sum_i\left(\frac{\partial_iK}{K}\right)\bigl(K\,\partial_iK\bigr) \\
 &= \left(\frac{K_0}{K}\right)^{2}
 + \sum_i(\partial_iK)^{2} \\
-&= \frac{K_0^{2}}{K^{2}}+\lvert\nabla K\rvert^{2}.
+&= \frac{K_0^{2}}{K^{2}}+\lVert\nabla K\rVert^{2}.
 \end{aligned}
 $$
 
@@ -506,16 +506,16 @@ $$
 &= \left(\frac{K_0}{K}\right)^{2}
 + \sum_i(\partial_iK)^{2}
 + \sum_k(\partial_kK)^{2} \\
-&= \frac{K_0^{2}}{K^{2}}+2\lvert\nabla K\rvert^{2}.
+&= \frac{K_0^{2}}{K^{2}}+2\lVert\nabla K\rVert^{2}.
 \end{aligned}
 $$
 
 将四项代入 @eq-ifg-ricci-def：
 
 $$
-R_{00}=\bigl[\lvert\nabla K\rvert^{2}+K\,\Delta K\bigr]
-+\bigl[\lvert\nabla K\rvert^{2}\bigr]
--\bigl[2\lvert\nabla K\rvert^{2}\bigr]
+R_{00}=\bigl[\lVert\nabla K\rVert^{2}+K\,\Delta K\bigr]
++\bigl[\lVert\nabla K\rVert^{2}\bigr]
+-\bigl[2\lVert\nabla K\rVert^{2}\bigr]
 =K\,\Delta K.
 $$
 
