@@ -48,7 +48,7 @@
 2. **ADM 分解中的时移函数** —— @sec-invariant-speed-geometry 章。该章明确取时移函数即恒速场，故与第 1 条是**同一对象**，不是符号冲突。
 3. **约束算子** —— @sec-clock-coupling 章曾用 $K:=A_{R}\otimes 1-1\otimes A_{C}$，与恒速场无关；现改用 $\mathscr{C}$，避免混淆。
 
-**定义域与全书约定**：慢度 $\chi$ 取遍 $\mathbb{R}$，含 $0$ 与负值，不取 $\infty$ 为值；这是定义层。$K=1/\chi$ 只在 $\chi\neq0$ 处有定义，故公式层凡写 $K\to\infty$ 均指 $\chi\to0$：伽利略群是族在 $\chi=0$ 处的成员，由这一极限得出，变换律为 $t'=t$、$x'=x-vt$。$K\to0$ 对应 $\chi\to\infty$，超出 $\chi$ 的取值范围，须先重新参数化，卡罗尔变换是族外的极限。本书的物理应用只取 $\chi\in(0,\infty)$，即 $K>0$，这是应用层的截取，不改变定义。@sec-invariant-speed-geometry 章史瓦西视界处 $K=0$ 是度规退化的几何事实，对应 $\chi\to\infty$，不作为慢度的取值。
+**定义域与全书约定**：慢度 $\chi$ 取遍 $\mathbb{R}$，含 $0$ 与负值，不取 $\infty$ 为值；这是定义层。$K=1/\chi$ 只在 $\chi\neq0$ 处有定义，故公式层凡写 $K\to\infty$ 均指 $\chi\to0$：伽利略群是族在 $\chi=0$ 处的成员，由 $|K|\to\infty$ 得出，变换律为 $t'=t$、$x'=x-vt$。$K\to0$ 对应 $\chi\to\infty$，超出 $\chi$ 的取值范围，须先重新参数化，卡罗尔变换是族外的极限。本书的物理应用只取 $\chi\in(0,\infty)$，即 $K>0$，这是应用层的截取，不改变定义。@sec-invariant-speed-geometry 章史瓦西视界处 $K=0$ 是度规退化的几何事实，对应 $\chi\to\infty$，不作为慢度的取值。
 
 **量纲与规范身份**。主线写法中 $K$ 与速度同量纲（$[K]=LT^{-1}$），$\chi=1/K$ 为慢度，$c$ 是 $K$ 的一个有限取值。$K(p)$ 是 $M$ 上的**标量函数**（标量场），不是标量密度，也不是度规或联络的分量；把常数 $\chi$ 升级为慢度场 $\chi(p)$ 时，这三项不变。$K\to\infty$ 即 $\lim_{K\to\infty}1/K^{2}=0$，见 @sec-ifg-units。
 

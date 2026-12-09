@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-第 14 章配图：对称双生子的 A 视角与 B 视角时空图，$K=c$ 与 $K=\infty$ 对照。
+第 14 章配图：对称双生子的 A 视角与 B 视角时空图，$K=c$ 与 $|K|\to\infty$ 对照。
 
 2x2 面板：
   上行 K=c   ：A 视角（A 静止）/ B 视角（B 静止）
@@ -106,8 +106,8 @@ def panel(ax, K_inf, view, title):
 
 panel(axes[0, 0], False, "A", "$K=c$　A 视角（A 静止，B 沿 $x=-wt$）")
 panel(axes[0, 1], False, "B", "$K=c$　B 视角（B 静止，A 沿 $x=+wt$）")
-panel(axes[1, 0], True, "A", "$K=\\infty$　A 视角（A 静止，B 沿 $x=-wt$）")
-panel(axes[1, 1], True, "B", "$K=\\infty$　B 视角（B 静止，A 沿 $x=+wt$）")
+panel(axes[1, 0], True, "A", "$|K|\\to\\infty$　A 视角（A 静止，B 沿 $x=-wt$）")
+panel(axes[1, 1], True, "B", "$|K|\\to\\infty$　B 视角（B 静止，A 沿 $x=+wt$）")
 
 fig.suptitle("对称双生子的 A 视角与 B 视角（$w=0.6c$，$\\gamma_w=1.25$；只含 A、B 两套坐标）",
              fontsize=13)

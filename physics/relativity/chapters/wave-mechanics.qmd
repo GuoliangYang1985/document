@@ -2,7 +2,7 @@
 
 @sec-invariant-speed-field-group 章把慢度由常数升级为慢度场 $\chi(p)$，并在 $\chi(p)\neq0$ 处定出恒速场 $K(p)=1/\chi(p)$。本章把这个场放到物质场一侧，考察波动力学方程如何随 $\chi(p)$ 变化。全章只用对角约定 $g_{\mu\nu}=\mathrm{diag}(K^{2},-\delta_{ij})$，与 @sec-invariant-speed-field-group 章相同；@sec-invariant-speed-dynamics 章的曲率与爱因斯坦张量则采用标架约定 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$。每章单一约定，不在同一条推导里混用。对角约定下的波动算符见 @eq-isd-box-diag，其二阶主符号逐点给出特征速度 $K$；两种约定在这一点上的差别见 @sec-isd-wave。
 
-本章沿用 @sec-invariant-speed-field-group 章的分层：定义层的对象是慢度场 $\chi(p)$，公式与场方程以 $K(p)$ 书写，只在 $\chi(p)\neq0$ 的区域成立。$\chi(p)=0$ 对应 $K\to\infty$，逐点的群是族内的伽利略成员，由该极限得出；$\chi(p)\to\infty$ 对应 $K\to0$，是族外的卡罗尔极限。
+本章沿用 @sec-invariant-speed-field-group 章的分层：定义层的对象是慢度场 $\chi(p)$，公式与场方程以 $K(p)$ 书写，只在 $\chi(p)\neq0$ 的区域成立。$\chi(p)=0$ 对应 $|K|\to\infty$，逐点的群是族内的伽利略成员，由该极限得出；$\chi(p)\to\infty$ 对应 $K\to0$，是族外的卡罗尔极限。
 
 @sec-ifg-qm 节以三张表登记了中央扩张、方程的对位与协变性来源，本章给出这些登记的逐项推导：先在 3+1 维写出逐点李代数，再写变系数克莱因-戈登方程及其非相对论极限，最后回到中央扩张。@sec-quantum-phase 章另取定相态参数 $K\to\infty$、$\nabla K=0$，从代数一侧生成非相对论量子力学的骨架；那一章不设弯曲度规，本章则在 $K$ 可为场的对角约定上写方程，两章的处置与结论范围不同。
 

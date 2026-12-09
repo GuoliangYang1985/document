@@ -16,7 +16,7 @@ cases = [
     (1.0,  '#c0392b', r'$K=c$'),
     (2.0,  '#e67e22', r'$K=2c$'),
     (3.0,  '#2980b9', r'$K=3c$'),
-    (None, '#1e8449', r'$K=\infty$'),
+    (None, '#1e8449', r'$|K|\to\infty$'),
 ]
 
 for K, col, lab in cases:

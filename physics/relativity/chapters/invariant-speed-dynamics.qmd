@@ -4,7 +4,7 @@
 
 ## 记号约定
 
-本章沿用 @sec-invariant-speed-field-group 章的分层：$\chi$ 是待定慢度，$K=1/\chi$ 是恒速，公式与场方程仍以 $K$ 书写，只在 $\chi\neq0$ 处成立。$K\to\infty$ 对应 $\chi=0$，所得的伽利略群是族内的成员，由该极限得出；$K\to0$ 对应 $\chi\to\infty$，是族外的卡罗尔极限。
+本章沿用 @sec-invariant-speed-field-group 章的分层：$\chi$ 是待定慢度，$K=1/\chi$ 是恒速，公式与场方程仍以 $K$ 书写，只在 $\chi\neq0$ 处成立。$|K|\to\infty$ 对应 $\chi=0$，所得的伽利略群是族内的成员，由该极限得出；$K\to0$ 对应 $\chi\to\infty$，是族外的卡罗尔极限。
 
 本章签名 $\eta=\mathrm{diag}(1,-1,-1,-1)$：
 

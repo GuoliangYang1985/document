@@ -2,7 +2,7 @@
 
 @sec-invariant-speed-dynamics 章只用了恒速场 $K(x)$ 一个自由度，得到的几何共形平坦。本章给标架补上拖曳 $\beta^{i}$ 与空间度规 $h_{ij}$，共 $1+3+6=10$ 个自由度，再对稳态轴对称的一般族写出克里斯托弗尔符号、里奇张量、爱因斯坦张量与外尔张量的全部非零分量，最后由真空方程定出史瓦西解及其视界。
 
-本章沿用 @sec-invariant-speed-field-group 章的分层：$\chi$ 是待定慢度，$K=1/\chi$ 是恒速，公式与场方程仍以 $K$ 书写，只在 $\chi\neq0$ 处成立。$K\to\infty$ 对应 $\chi=0$，所得的伽利略群是族内的成员，由该极限得出；$K\to0$ 对应 $\chi\to\infty$，是族外的卡罗尔极限。
+本章沿用 @sec-invariant-speed-field-group 章的分层：$\chi$ 是待定慢度，$K=1/\chi$ 是恒速，公式与场方程仍以 $K$ 书写，只在 $\chi\neq0$ 处成立。$|K|\to\infty$ 对应 $\chi=0$，所得的伽利略群是族内的成员，由该极限得出；$K\to0$ 对应 $\chi\to\infty$，是族外的卡罗尔极限。
 
 本章不在强引力背景下使用非相对论量子力学，理由见 @sec-isg2-qm。全章记 $F:=K^{2}$、$s:=\sin\theta$，撇号表示 $\mathrm{d}/\mathrm{d}r$。
 
