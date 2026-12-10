@@ -52,7 +52,7 @@ $$
 \end{cases}
 $$
 
-把 @eq-tau-path 的积分按拼接点拆开：
+把 @eq-tau-path 的积分按拼接点拆开
 
 $$
 \tau_i(\gamma_1*\gamma_2)
@@ -89,7 +89,7 @@ $$
 \omega_i=f_i(\mathbf{a}\cdot x)\,\mathrm{d}t.
 $$ {#eq-omega-linear}
 
-由于 $d\Phi=\mathbf{a}\cdot \mathrm{d}x$ 是常系数 $1$-形式，@eq-closed-criterion 化为更硬的结论：
+由于 $d\Phi=\mathbf{a}\cdot \mathrm{d}x$ 是常系数 $1$-形式，@eq-closed-criterion 化为更硬的结论
 
 $$
 d\omega_i=0
@@ -117,7 +117,7 @@ $\omega_i$ 是本章唯一的核心对象。它的两个基本微分性质给出
 ::: {#prp-exactness}
 ## 精确性判据
 
-由 @eq-omega 与 $d(\mathrm{d}t)=0$、$d\Phi=\sum_{a}\partial_{a}\Phi\,\mathrm{d}x^{a}+\partial_{t}\Phi\,\mathrm{d}t$，用外微分的莱布尼茨律直接计算：
+由 @eq-omega 与 $d(\mathrm{d}t)=0$、$d\Phi=\sum_{a}\partial_{a}\Phi\,\mathrm{d}x^{a}+\partial_{t}\Phi\,\mathrm{d}t$，用外微分的莱布尼茨律直接计算
 
 $$
 d\omega_i = d\bigl(f_i(\Phi)\bigr)\wedge \mathrm{d}t + f_i(\Phi)\,d(\mathrm{d}t)
@@ -126,7 +126,7 @@ $$ {#eq-domega}
 
 （第一项：链式法则给出 $d\bigl(f_i(\Phi)\bigr)=f_i'(\Phi)\,d\Phi$；第二项恒为零。这一步不假设 $\Phi$ 的任何具体形式。）
 
-于是 $\omega_i$ 闭（$d\omega_i=0$）等价于 $f_i'(\Phi)\,d\Phi\wedge \mathrm{d}t=0$。取 $M$ 上的局部坐标 $(x^{1},\dots,x^{n},t)$ 并将 $d\Phi$ 按基底展开：
+于是 $\omega_i$ 闭（$d\omega_i=0$）等价于 $f_i'(\Phi)\,d\Phi\wedge \mathrm{d}t=0$。取 $M$ 上的局部坐标 $(x^{1},\dots,x^{n},t)$ 并将 $d\Phi$ 按基底展开
 
 $$
 d\Phi\wedge \mathrm{d}t
@@ -156,7 +156,7 @@ $$ {#eq-closed-criterion}
 ::: {#prp-frobenius}
 ## 弗罗贝尼乌斯判据自动成立
 
-对任意 $f_i$ 与任意 $\Phi$，由 @eq-domega 并用 $\mathrm{d}t\wedge \mathrm{d}t=0$：
+对任意 $f_i$ 与任意 $\Phi$，由 @eq-domega 并用 $\mathrm{d}t\wedge \mathrm{d}t=0$
 
 $$
 \omega_i \wedge d\omega_i
@@ -218,7 +218,7 @@ $$
 \tau_i[\kappa f](\gamma)=\int_{\gamma}\kappa f_i(\Phi)\,\mathrm{d}t=\kappa\int_{\gamma}f_i(\Phi)\,\mathrm{d}t=\kappa\,\tau_i[f](\gamma),
 $$
 
-故它把每个类别的读数整体缩放同一倍数。由于 @eq-ratio 的 $X_{ij}=f_i/f_j$ 是两个同类项之比，分子分母同时乘 $\kappa$ 而约去：
+故它把每个类别的读数整体缩放同一倍数。由于 @eq-ratio 的 $X_{ij}=f_i/f_j$ 是两个同类项之比，分子分母同时乘 $\kappa$ 而约去
 
 $$
 X_{ij}[\kappa f]=\frac{\kappa f_i}{\kappa f_j}=\frac{f_i}{f_j}=X_{ij}[f].
@@ -266,7 +266,7 @@ Q_{ij}[\kappa f](\Phi_1,\Phi_2)
 =Q_{ij}[f](\Phi_1,\Phi_2),
 $$
 
-即 $\kappa$ 在分子分母中约去，$Q_{ij}$ 只依赖 $\mathscr{M}$ 中的类，不依赖代表。再看 $P_i$：
+即 $\kappa$ 在分子分母中约去，$Q_{ij}$ 只依赖 $\mathscr{M}$ 中的类，不依赖代表。再看 $P_i$
 
 $$
 P_i[\kappa f](\Phi_1,\Phi_2)
@@ -300,7 +300,7 @@ f_i(\Phi_1)=1+\alpha_i\Phi_1+O(\Phi_1^{2}),
 f_i(\Phi_2)=1+\alpha_i\Phi_2+O(\Phi_2^{2}).
 $$ {#eq-P-first}
 
-由 @eq-two-point 与 $Q_{ij}(\Phi_1,\Phi_2)=P_i(\Phi_1,\Phi_2)/P_j(\Phi_1,\Phi_2)$，先算单个比值的展开：
+由 @eq-two-point 与 $Q_{ij}(\Phi_1,\Phi_2)=P_i(\Phi_1,\Phi_2)/P_j(\Phi_1,\Phi_2)$，先算单个比值的展开
 
 $$
 \begin{aligned}
@@ -311,7 +311,7 @@ $$
 \end{aligned}
 $$
 
-（第二个等号用几何级数 $\frac{1}{1+u}=1-u+O(u^{2})$，$u=\alpha_i\Phi_2+O(\Phi_2^2)$。）对 $P_i$ 与 $P_j$ 相除：
+（第二个等号用几何级数 $\frac{1}{1+u}=1-u+O(u^{2})$，$u=\alpha_i\Phi_2+O(\Phi_2^2)$。）对 $P_i$ 与 $P_j$ 相除
 
 $$
 \begin{aligned}
@@ -345,7 +345,7 @@ $$
 i \longmapsto j^{n}_{0}f_i.
 $$ {#eq-jet-map}
 
-对 $n'\le n$，有自然的截断投影 $\pi^{n}_{n'}:\mathcal{J}^{n}\to\mathcal{J}^{n'}$（丢弃 $n'>n$ 的系数）。它与射流映射交换：
+对 $n'\le n$，有自然的截断投影 $\pi^{n}_{n'}:\mathcal{J}^{n}\to\mathcal{J}^{n'}$（丢弃 $n'>n$ 的系数）。它与射流映射交换
 
 $$
 \pi^{n}_{n'}\circ\mathbf{j}^{n}=\mathbf{j}^{n'}.
@@ -357,7 +357,7 @@ $$ {#eq-jet-project}
 ::: {#prp-log-linear}
 ## 对数一阶线性化
 
-由 @eq-taylor，$f_i(\Phi)=1+u$，其中 $u=\alpha_i\Phi+\beta_i\Phi^{2}+O(\Phi^{3})$。用 $\log(1+u)=u-\tfrac{1}{2}u^{2}+O(u^{3})$：
+由 @eq-taylor，$f_i(\Phi)=1+u$，其中 $u=\alpha_i\Phi+\beta_i\Phi^{2}+O(\Phi^{3})$。用 $\log(1+u)=u-\tfrac{1}{2}u^{2}+O(u^{3})$
 
 $$
 \begin{aligned}
@@ -466,7 +466,7 @@ $$
 \delta S=\int_{M}\Bigl[\,g^{ab}\partial_{a}\Phi\,\partial_{b}(\delta\Phi)-V'(\Phi)\,\delta\Phi+\sum_{i}\lambda_i\mathcal{O}_i\,\delta\Phi\Bigr]d\mu_g.
 $$
 
-对第一项作分部积分（体积元 $d\mu_g$ 与联络相容，故可把 $\partial_{a}$ 搬到另一因子并升为 $\nabla^{a}$；$\delta\Phi$ 紧支保证边界项为零）：
+对第一项作分部积分（体积元 $d\mu_g$ 与联络相容，故可把 $\partial_{a}$ 搬到另一因子并升为 $\nabla^{a}$；$\delta\Phi$ 紧支保证边界项为零）
 
 $$
 \int_{M}g^{ab}\partial_{a}\Phi\,\partial_{b}(\delta\Phi)\,d\mu_g
@@ -497,7 +497,7 @@ $$
 f_i(\Phi)=\nu_i\bigl(\Phi,\psi_i[\Phi]\bigr),
 $$ {#eq-nu-composition}
 
-给出，其中 $\nu_i$ 是“物质系统在背景 $\Phi$ 下的时间标度”。要求 $\psi_i[\Phi]$ 光滑依赖 $\Phi$（这由 @eq-matter-eq 的椭圆性/双曲性保证，视 $\mathcal{L}_{i,0}$ 的符号而定）。对 @eq-nu-composition 用链式法则求 $k$ 阶导：
+给出，其中 $\nu_i$ 是“物质系统在背景 $\Phi$ 下的时间标度”。要求 $\psi_i[\Phi]$ 光滑依赖 $\Phi$（这由 @eq-matter-eq 的椭圆性/双曲性保证，视 $\mathcal{L}_{i,0}$ 的符号而定）。对 @eq-nu-composition 用链式法则求 $k$ 阶导
 
 $$
 \frac{d^{k}f_i}{d\Phi^{k}}(0)
@@ -547,7 +547,7 @@ $$
 i\,\partial_{\tau_i}\psi=\frac{1}{f_i(\Phi)}\,A\,\psi.
 $$ {#eq-reparam-generator}
 
-**证明（情形 (a)：$\Phi=\Phi(t)$，$f_i(\Phi)$ 为 $c$-数）** 由 @eq-response-conditions 的 $f_i>0$，$\tau_i:\mathbb{R}\to\mathbb{R}$ 满足 $\tau_i'=f_i(\Phi(t))>0$，故 $\tau_i$ 是严格单调的 $C^{1}$ 微分同胚，其逆 $\tau_i^{-1}$ 存在。把复合函数 $\psi(t)=\tilde\psi(\tau_i(t))$ 代入方程 $i\partial_{t}\psi=A\psi$，用链式法则：
+**证明（情形 (a)：$\Phi=\Phi(t)$，$f_i(\Phi)$ 为 $c$-数）** 由 @eq-response-conditions 的 $f_i>0$，$\tau_i:\mathbb{R}\to\mathbb{R}$ 满足 $\tau_i'=f_i(\Phi(t))>0$，故 $\tau_i$ 是严格单调的 $C^{1}$ 微分同胚，其逆 $\tau_i^{-1}$ 存在。把复合函数 $\psi(t)=\tilde\psi(\tau_i(t))$ 代入方程 $i\partial_{t}\psi=A\psi$，用链式法则
 
 $$
 i\,\partial_{t}\psi=i\,\tilde\psi'(\tau_i(t))\cdot\tau_i'(t)
@@ -739,7 +739,7 @@ $$ {#eq-mt-sum}
 
 ### 可测的量与不可测的量
 
-由 @prp-gauge-action，$\alpha_i$ 依赖每个类别各自的标度约定（@eq-gauge-single），单独一个 $\alpha_i$ 不是可测量；对角规范不变的只有比值 $Q_{ij}$（@eq-ratio）。因此一次比较能给出的陈述，一律形如 @eq-Q-first 的右端：
+由 @prp-gauge-action，$\alpha_i$ 依赖每个类别各自的标度约定（@eq-gauge-single），单独一个 $\alpha_i$ 不是可测量；对角规范不变的只有比值 $Q_{ij}$（@eq-ratio）。因此一次比较能给出的陈述，一律形如 @eq-Q-first 的右端
 
 $$
 Q_{ij}-1=(\alpha_i-\alpha_j)\Delta+O(\Delta^{2}).

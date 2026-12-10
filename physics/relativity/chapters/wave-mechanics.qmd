@@ -46,13 +46,13 @@ $$
 
 $[H,P_i]=0$。两个常系数平移算子交换，直接验算。
 
-合并写：
+合并写
 
 $$
 [B_i,H]=P_i,\qquad [B_i,P_j]=\delta_{ij}\frac{1}{K(p)^{2}}\,H,\qquad [H,P_i]=0.
 $$ {#eq-isd-lie}
 
-旋转生成元取 $J_{ij}=x^{i}\partial_j-x^{j}\partial_i$，与 $K$ 无关。逐项验证的样本：
+旋转生成元取 $J_{ij}=x^{i}\partial_j-x^{j}\partial_i$，与 $K$ 无关。逐项验证的样本
 
 $$
 [J_{12},P_1]f
@@ -116,7 +116,7 @@ $$
 \partial_t^{2}\psi-K^{2}\nabla^{2}\psi+\frac{m^{2}K^{4}}{\hbar^{2}}\psi=0.
 $$ {#eq-isd-kg-local}
 
-取 $K=c$ 并除以 $c^{2}$：
+取 $K=c$ 并除以 $c^{2}$
 
 $$
 \frac{1}{c^{2}}\partial_t^{2}\psi-\nabla^{2}\psi+\frac{m^{2}c^{2}}{\hbar^{2}}\psi=0,
@@ -139,7 +139,7 @@ $$
 \end{aligned}
 $$
 
-代入 @eq-isd-kg-cov 并乘以 $K^{2}$，得变系数克莱因-戈登方程：
+代入 @eq-isd-kg-cov 并乘以 $K^{2}$，得变系数克莱因-戈登方程
 
 $$
 \boxed{\partial_t^{2}\psi-K^{2}\nabla^{2}\psi-K^{-1}(\partial_tK)\,\partial_t\psi-K(\partial_iK)\,\partial_i\psi+\frac{m^{2}K^{4}}{\hbar^{2}}\psi=0}.
@@ -153,19 +153,19 @@ $$ {#eq-isd-kg}
 
 ### $K$ 为常数时极限严格存在
 
-设 $K$ 为常数 $K_0$，@eq-isd-kg-local 除以 $K_0^{2}$ 得到：
+设 $K$ 为常数 $K_0$，@eq-isd-kg-local 除以 $K_0^{2}$ 得到
 
 $$
 \frac{1}{K_0^{2}}\partial_t^{2}\psi-\nabla^{2}\psi+\frac{m^{2}K_0^{2}}{\hbar^{2}}\psi=0.
 $$ {#eq-isd-kg-const}
 
-抽出快变相位，令：
+抽出快变相位，令
 
 $$
 \psi=e^{i\theta}\varphi,\qquad \theta:=-\frac{mK_0^{2}t}{\hbar}.
 $$
 
-将相位变换代入 @eq-isd-kg-const，先求时间导数：
+将相位变换代入 @eq-isd-kg-const，先求时间导数
 
 $$
 \partial_t\psi=e^{i\theta}\Bigl(\partial_t\varphi+i(\partial_t\theta)\varphi\Bigr)
@@ -181,7 +181,7 @@ $$
 \end{aligned}
 $$
 
-由相位对时间的导数 $\partial_t\theta = -\frac{mK_0^2}{\hbar}$，得乘积求导法则第一项中的 $\partial_t(e^{i\theta}) = i(\partial_t\theta)e^{i\theta} = -\frac{imK_0^2}{\hbar}e^{i\theta}$；第二项中对括号内求偏导得 $\partial_t^2\varphi - \frac{imK_0^2}{\hbar}\partial_t\varphi$。代入上式并合并同类项：
+由相位对时间的导数 $\partial_t\theta = -\frac{mK_0^2}{\hbar}$，得乘积求导法则第一项中的 $\partial_t(e^{i\theta}) = i(\partial_t\theta)e^{i\theta} = -\frac{imK_0^2}{\hbar}e^{i\theta}$；第二项中对括号内求偏导得 $\partial_t^2\varphi - \frac{imK_0^2}{\hbar}\partial_t\varphi$。代入上式并合并同类项
 
 $$
 \begin{aligned}
@@ -364,7 +364,7 @@ $$
 \end{aligned}
 $$ {#eq-isd-nr-field}
 
-考察 $K\to\infty$ 的极限，把 $K$ 写成 $K=K_0f(\mathbf{x})$，$K_0\to\infty$。则 $K$ 的各阶导数按 @eq-isd-kn-scaling 标度：
+考察 $K\to\infty$ 的极限，把 $K$ 写成 $K=K_0f(\mathbf{x})$，$K_0\to\infty$。则 $K$ 的各阶导数按 @eq-isd-kn-scaling 标度
 
 $$
 \partial_iK=K_0\,\partial_if,\qquad

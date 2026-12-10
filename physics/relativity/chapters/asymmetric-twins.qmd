@@ -110,7 +110,7 @@ $$
 
 : 转向段固定、只延长惯性飞行 {#tbl-at-scan}
 
-三行的转向段是同一个（$\Delta=\varepsilon=0$，线长为 $0$），只有惯性飞行的时长不同；两侧长度之差随 $t_1$ 线性增长。一般地，由 @eq-at-diff 对 $t_1$ 求导：
+三行的转向段是同一个（$\Delta=\varepsilon=0$，线长为 $0$），只有惯性飞行的时长不同；两侧长度之差随 $t_1$ 线性增长。一般地，由 @eq-at-diff 对 $t_1$ 求导
 
 $$
 \frac{\partial}{\partial t_1}\bigl(\Delta s_D-\Delta s_G\bigr)=2\Bigl(1-\frac{1}{\gamma}\Bigr)>0.

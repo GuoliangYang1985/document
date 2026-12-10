@@ -67,7 +67,7 @@ $$
 =\delta^{\lambda}_{\mu}+\partial_{\mu}\xi^{\lambda}+O(\xi^{2}).
 $$
 
-任一二阶张量场 $T$ 在这族坐标变换下，同一点的新分量与旧分量由链式法则相联系：
+任一二阶张量场 $T$ 在这族坐标变换下，同一点的新分量与旧分量由链式法则相联系
 
 $$
 T'_{\mu\nu}(x')
@@ -75,7 +75,7 @@ T'_{\mu\nu}(x')
 \frac{\partial x^{\sigma}}{\partial x'^{\nu}}\,T_{\lambda\sigma}(x).
 $$
 
-下面按“同一坐标值处比较分量”这一约定，把 $T'_{\mu\nu}(x')$ 在 $x'=x$ 处的取值（此时右端的自变量为 $x(x')=x+\xi(x)+O(\xi^{2})$）与 $T_{\mu\nu}(x)$ 相减。代入上式并展开到 $O(\xi)$：
+下面按“同一坐标值处比较分量”这一约定，把 $T'_{\mu\nu}(x')$ 在 $x'=x$ 处的取值（此时右端的自变量为 $x(x')=x+\xi(x)+O(\xi^{2})$）与 $T_{\mu\nu}(x)$ 相减。代入上式并展开到 $O(\xi)$
 
 $$
 \begin{aligned}
@@ -101,7 +101,7 @@ $$ {#eq-tensor-change}
 
 （@eq-tensor-change 的右端正是 $T$ 沿 $\xi$ 的李导数 $\mathcal{L}_{\xi}T$ 的分量式：前两项来自指标的变换，第三项来自坐标的改变。）
 
-把 $T=g=\eta+h$ 代入 @eq-tensor-change，并注意 $\partial\eta=0$：
+把 $T=g=\eta+h$ 代入 @eq-tensor-change，并注意 $\partial\eta=0$
 
 $$
 \begin{aligned}
@@ -118,7 +118,7 @@ $$
 \end{aligned}
 $$ {#eq-g-change}
 
-（第一个等号用到 $\partial_{\mu}\xi^{\lambda}\eta_{\lambda\nu}=\partial_{\mu}\xi_{\nu}$，因为 $\eta$ 的分量为常数。）右端括号内的三项各含一个 $h$，是 $h$ 的一阶小量。本章把 $\eta$ 固定为背景，即约定它的分量改变量为零（$\delta\eta:=0$），于是把 @eq-g-change 的全部改变都记到 $h$ 头上：
+（第一个等号用到 $\partial_{\mu}\xi^{\lambda}\eta_{\lambda\nu}=\partial_{\mu}\xi_{\nu}$，因为 $\eta$ 的分量为常数。）右端括号内的三项各含一个 $h$，是 $h$ 的一阶小量。本章把 $\eta$ 固定为背景，即约定它的分量改变量为零（$\delta\eta:=0$），于是把 @eq-g-change 的全部改变都记到 $h$ 头上
 
 $$
 \delta h_{\mu\nu}:=\delta g_{\mu\nu}.
@@ -150,7 +150,7 @@ $$
 \partial_{\rho}\xi_{\mu}+\partial_{\mu}\xi_{\rho}=0.
 $$ {#eq-killing-equations}
 
-对第二式求 $\partial_{\mu}$、对第三式求 $\partial_{\nu}$、对第一式求 $\partial_{\rho}$，再作线性组合（第二式 + 第三式 − 第一式）：
+对第二式求 $\partial_{\mu}$、对第三式求 $\partial_{\nu}$、对第一式求 $\partial_{\rho}$，再作线性组合（第二式 + 第三式 − 第一式）
 
 $$
 \begin{aligned}
@@ -174,7 +174,7 @@ $$
 
 与 @sec-maxwell-equations 的 $U(1)$ 情形相比，@eq-linear-gauge 的参数是一个**向量场**而不是一个函数。那里的规范群是阿贝尔群 $U(1)$，这里的参数由向量场充当。线性层上 $\delta_{\xi}$ 关于 $\xi$ 仍然是线性的，故线性层的规范变换整体仍构成一个阿贝尔群；参数上的李括号结构要到非线性完备化时才进入（@sec-fsg-bootstrap）。
 
-**注记（像与核）。** 参数空间是 $M$ 上的光滑向量场（逐点 $4$ 个分量），而 $\delta_{\xi}h$ 落在对称二阶张量场里（逐点 $10$ 个分量）。@def-linear-gauge 说明参数到算子的对应的核维数为 $10$。参数中有 $10$ 个自由度的改变不产生任何变化。另一方面，由 @prp-linearized-curvature，$\delta$ 的像整体落在 $R^{(1)}$ 的核内：
+**注记（像与核）。** 参数空间是 $M$ 上的光滑向量场（逐点 $4$ 个分量），而 $\delta_{\xi}h$ 落在对称二阶张量场里（逐点 $10$ 个分量）。@def-linear-gauge 说明参数到算子的对应的核维数为 $10$。参数中有 $10$ 个自由度的改变不产生任何变化。另一方面，由 @prp-linearized-curvature，$\delta$ 的像整体落在 $R^{(1)}$ 的核内
 
 $$
 \delta_{\xi}h\;\in\;\ker R^{(1)}
@@ -191,7 +191,7 @@ $$
 \Gamma^{\lambda}{}_{\mu\nu}=\frac{1}{2}g^{\lambda\kappa}\left(\partial_{\mu}g_{\nu\kappa}+\partial_{\nu}g_{\mu\kappa}-\partial_{\kappa}g_{\mu\nu}\right).
 $$
 
-中的 $g=\eta+h$ 代入。由于 $\partial\eta=0$，零阶项为零，一阶项只来自 $\eta^{\lambda\kappa}\partial h$；又因 $g^{\lambda\kappa}=\eta^{\lambda\kappa}+O(h)$，展开到一阶：
+中的 $g=\eta+h$ 代入。由于 $\partial\eta=0$，零阶项为零，一阶项只来自 $\eta^{\lambda\kappa}\partial h$；又因 $g^{\lambda\kappa}=\eta^{\lambda\kappa}+O(h)$，展开到一阶
 
 $$
 \Gamma^{(1)\lambda}{}_{\mu\nu}
@@ -200,7 +200,7 @@ $$
 \Gamma^{\lambda}{}_{\mu\nu}=\Gamma^{(1)\lambda}{}_{\mu\nu}+O(h^{2}).
 $$ {#eq-lin-christoffel}
 
-黎曼张量 $R^{\lambda}{}_{\sigma\mu\nu}=\partial_{\mu}\Gamma^{\lambda}{}_{\nu\sigma}-\partial_{\nu}\Gamma^{\lambda}{}_{\mu\sigma}+\Gamma^{\lambda}{}_{\mu\kappa}\Gamma^{\kappa}{}_{\nu\sigma}-\Gamma^{\lambda}{}_{\nu\kappa}\Gamma^{\kappa}{}_{\mu\sigma}$ 对 $\Gamma$ 是二次的，故 $\Gamma\Gamma$ 项是 $O(h^{2})$，一阶项只来自 $\partial\Gamma$：
+黎曼张量 $R^{\lambda}{}_{\sigma\mu\nu}=\partial_{\mu}\Gamma^{\lambda}{}_{\nu\sigma}-\partial_{\nu}\Gamma^{\lambda}{}_{\mu\sigma}+\Gamma^{\lambda}{}_{\mu\kappa}\Gamma^{\kappa}{}_{\nu\sigma}-\Gamma^{\lambda}{}_{\nu\kappa}\Gamma^{\kappa}{}_{\mu\sigma}$ 对 $\Gamma$ 是二次的，故 $\Gamma\Gamma$ 项是 $O(h^{2})$，一阶项只来自 $\partial\Gamma$
 
 $$
 \begin{aligned}
@@ -212,7 +212,7 @@ $$ {#eq-lin-riemann}
 
 （第二个等号把 @eq-lin-christoffel 代入并逐项求导：两组各得三项，其中含 $h_{\sigma\rho}$ 的两项相同而相消，余下四项恰为上式的右端。）这四个指标按 $(\mu,\nu,\rho,\sigma)$ 的次序书写，即得 @eq-lin-riemann。
 
-由 @eq-lin-riemann 直接读出（交换同名指标的次序，逐项比对）：
+由 @eq-lin-riemann 直接读出（交换同名指标的次序，逐项比对）
 
 $$
 R^{(1)}_{\mu\nu\rho\sigma}=-R^{(1)}_{\nu\mu\rho\sigma}=-R^{(1)}_{\mu\nu\sigma\rho},
@@ -220,7 +220,7 @@ R^{(1)}_{\mu\nu\rho\sigma}=-R^{(1)}_{\nu\mu\rho\sigma}=-R^{(1)}_{\mu\nu\sigma\rh
 R^{(1)}_{\mu\nu\rho\sigma}=R^{(1)}_{\rho\sigma\mu\nu}.
 $$ {#eq-riemann-symmetries}
 
-（第一式：交换 $\mu\leftrightarrow\nu$ 时四项互换并整体变号；交换 $\rho\leftrightarrow\sigma$ 同理。第二式：把 $(\mu,\nu)$ 与 $(\rho,\sigma)$ 两组指标互换，四项重新排列后不变。）此外第一比安基恒等式也成立：
+（第一式：交换 $\mu\leftrightarrow\nu$ 时四项互换并整体变号；交换 $\rho\leftrightarrow\sigma$ 同理。第二式：把 $(\mu,\nu)$ 与 $(\rho,\sigma)$ 两组指标互换，四项重新排列后不变。）此外第一比安基恒等式也成立
 
 $$
 R^{(1)}_{\mu\nu\rho\sigma}+R^{(1)}_{\mu\sigma\nu\rho}+R^{(1)}_{\mu\rho\sigma\nu}=0.
@@ -250,7 +250,7 @@ $$ {#eq-lin-gauge-invariance}
 即 $R^{(1)}_{\mu\nu\rho\sigma}$、$R^{(1)}_{\mu\nu}$、$R^{(1)}$、$G^{(1)}_{\mu\nu}$ 都是规范不变量。
 :::
 
-**证明** 记 $u_{\mu\nu}:=\delta_{\xi}h_{\mu\nu}=\partial_{\mu}\xi_{\nu}+\partial_{\nu}\xi_{\mu}$。把 $u$ 代入 @eq-lin-riemann，对四个源项逐一展开（@eq-lin-riemann 中的 $h_{\mu\sigma}$、$h_{\nu\rho}$、$h_{\nu\sigma}$、$h_{\mu\rho}$ 分别换成 $u_{\mu\sigma}$、$u_{\nu\rho}$、$u_{\nu\sigma}$、$u_{\mu\rho}$），再利用二阶偏导可交换把每项的三个求导指标排成同一顺序：
+**证明** 记 $u_{\mu\nu}:=\delta_{\xi}h_{\mu\nu}=\partial_{\mu}\xi_{\nu}+\partial_{\nu}\xi_{\mu}$。把 $u$ 代入 @eq-lin-riemann，对四个源项逐一展开（@eq-lin-riemann 中的 $h_{\mu\sigma}$、$h_{\nu\rho}$、$h_{\nu\sigma}$、$h_{\mu\rho}$ 分别换成 $u_{\mu\sigma}$、$u_{\nu\rho}$、$u_{\nu\sigma}$、$u_{\mu\rho}$），再利用二阶偏导可交换把每项的三个求导指标排成同一顺序
 
 $$
 \begin{aligned}
@@ -364,7 +364,7 @@ $$ {#eq-gauge-variation}
 
 右端是五个结构，依次记为 $S_{1},\dots,S_{5}$。
 
-**第三步：五个结构的线性无关性。** 由于 $E$ 是常系数算子，条件 3 只需对 $\xi_{\mu}=A_{\mu}e^{ikx}$ 这一族参数检验（$A_{\mu}$ 为常向量，$k_{\mu}$ 为常余向量）。这族参数线性张成全部光滑 $\xi$，而 @eq-gauge-variation 的两端对 $\xi$ 都是线性的。代入后（省略公共因子 $e^{ikx}$）：
+**第三步：五个结构的线性无关性。** 由于 $E$ 是常系数算子，条件 3 只需对 $\xi_{\mu}=A_{\mu}e^{ikx}$ 这一族参数检验（$A_{\mu}$ 为常向量，$k_{\mu}$ 为常余向量）。这族参数线性张成全部光滑 $\xi$，而 @eq-gauge-variation 的两端对 $\xi$ 都是线性的。代入后（省略公共因子 $e^{ikx}$）
 
 $$
 \begin{gathered}
@@ -387,7 +387,7 @@ $$
 +2(c+d)\,S_{4}=0.
 $$ {#eq-independence}
 
-三个张量 $S_{1}=i(k_{\mu}A_{\nu}+k_{\nu}A_{\mu})$、$S_{2}=i\eta_{\mu\nu}(k\cdot A)$、$S_{4}=-k_{\mu}k_{\nu}(k\cdot A)$ 对每个 $k$ 线性无关：取 $k=(k_{0},k_{1},0,0)$（$k_{0}k_{1}\neq0$）与 $A=(1,0,0,0)$，则 $(2,2)$ 元只含 $S_{2}$（值为 $-ik_{0}$），得 $S_{2}$ 的系数为零；把它代回 $(1,1)$ 元（$-ik_{0}$ 与 $-k_{0}k_{1}^{2}$ 两项）得 $S_{4}$ 的系数为零；再代回 $(0,1)$ 元（$ik_{1}$ 与 $-k_{0}^{2}k_{1}$ 两项）得 $S_{1}$ 的系数为零。由于 @eq-independence 对一切 $(A,k)$ 成立而 $A$ 可随 $k$ 任取，三个方括号对一切 $k$ 为零：
+三个张量 $S_{1}=i(k_{\mu}A_{\nu}+k_{\nu}A_{\mu})$、$S_{2}=i\eta_{\mu\nu}(k\cdot A)$、$S_{4}=-k_{\mu}k_{\nu}(k\cdot A)$ 对每个 $k$ 线性无关：取 $k=(k_{0},k_{1},0,0)$（$k_{0}k_{1}\neq0$）与 $A=(1,0,0,0)$，则 $(2,2)$ 元只含 $S_{2}$（值为 $-ik_{0}$），得 $S_{2}$ 的系数为零；把它代回 $(1,1)$ 元（$-ik_{0}$ 与 $-k_{0}k_{1}^{2}$ 两项）得 $S_{4}$ 的系数为零；再代回 $(0,1)$ 元（$ik_{1}$ 与 $-k_{0}^{2}k_{1}$ 两项）得 $S_{1}$ 的系数为零。由于 @eq-independence 对一切 $(A,k)$ 成立而 $A$ 可随 $k$ 任取，三个方括号对一切 $k$ 为零
 
 $$
 \begin{gathered}
@@ -438,7 +438,7 @@ A_{\mu\nu}=2R^{(1)}_{\mu\nu}
 =2G^{(1)}_{\mu\nu}+\eta_{\mu\nu}R^{(1)}=2G^{(1)}_{\mu\nu}+\eta_{\mu\nu}B.
 $$ {#eq-A-in-G}
 
-（第二个等号用了 $G^{(1)}_{\mu\nu}=R^{(1)}_{\mu\nu}-\frac{1}{2}\eta_{\mu\nu}R^{(1)}$。）再对 @eq-lin-ricci 取迹：
+（第二个等号用了 $G^{(1)}_{\mu\nu}=R^{(1)}_{\mu\nu}-\frac{1}{2}\eta_{\mu\nu}R^{(1)}$。）再对 @eq-lin-ricci 取迹
 
 $$
 R^{(1)}=\eta^{\mu\nu}R^{(1)}_{\mu\nu}
@@ -446,7 +446,7 @@ R^{(1)}=\eta^{\mu\nu}R^{(1)}_{\mu\nu}
 =\partial^{\mu}\partial^{\nu}h_{\mu\nu}-\partial^{2}h=B.
 $$ {#eq-B-equals-R}
 
-代入 $E_{\mu\nu}=cA_{\mu\nu}+f\eta_{\mu\nu}B$：
+代入 $E_{\mu\nu}=cA_{\mu\nu}+f\eta_{\mu\nu}B$
 
 $$
 E_{\mu\nu} = 2c\,G^{(1)}_{\mu\nu}+(c+f)\eta_{\mu\nu}R^{(1)}.
@@ -460,7 +460,7 @@ S_{\mu\nu}=G^{(1)}_{\mu\nu}+\frac{1}{4}\eta_{\mu\nu}R^{(1)}
 \eta_{\mu\nu}R^{(1)}=4\left(S_{\mu\nu}-G^{(1)}_{\mu\nu}\right).
 $$ {#eq-R-from-SG}
 
-（第一个等号：$R^{(1)}_{\mu\nu}=G^{(1)}_{\mu\nu}+\frac{1}{2}\eta_{\mu\nu}R^{(1)}$，减去 $\frac{1}{4}\eta_{\mu\nu}R^{(1)}$。）代入 @eq-fp-reduced：
+（第一个等号：$R^{(1)}_{\mu\nu}=G^{(1)}_{\mu\nu}+\frac{1}{2}\eta_{\mu\nu}R^{(1)}$，减去 $\frac{1}{4}\eta_{\mu\nu}R^{(1)}$。）代入 @eq-fp-reduced
 
 $$
 E_{\mu\nu}
@@ -508,7 +508,7 @@ $$
 \partial^{2}h_{\mu\nu}=8c_{0}\eta_{\mu\nu}.
 $$
 
-代入 @eq-lin-ricci：
+代入 @eq-lin-ricci
 
 $$
 R^{(1)}_{\mu\nu}
@@ -566,7 +566,7 @@ $$
 \partial^{\alpha}h_{\alpha\nu}=\frac{1}{2}\partial_{\nu}h.
 $$ {#eq-harmonic-condition}
 
-（第一个等号把 $\partial^{\mu}\bar h_{\mu\nu}$ 展开：$\partial^{\mu}h_{\mu\nu}-\frac{1}{2}\partial_{\nu}h$。）把 @eq-harmonic-condition 代入 @eq-lin-ricci：
+（第一个等号把 $\partial^{\mu}\bar h_{\mu\nu}$ 展开：$\partial^{\mu}h_{\mu\nu}-\frac{1}{2}\partial_{\nu}h$。）把 @eq-harmonic-condition 代入 @eq-lin-ricci
 
 $$
 R^{(1)}_{\mu\nu}
@@ -574,7 +574,7 @@ R^{(1)}_{\mu\nu}
 =-\frac{1}{2}\partial^{2}h_{\mu\nu}.
 $$ {#eq-ricci-harmonic}
 
-取迹得 $R^{(1)}=-\frac{1}{2}\partial^{2}h$。代入 @eq-lin-einstein：
+取迹得 $R^{(1)}=-\frac{1}{2}\partial^{2}h$。代入 @eq-lin-einstein
 
 $$
 G^{(1)}_{\mu\nu}
@@ -704,7 +704,7 @@ $$
 $$ {#eq-source-conservation}
 :::
 
-**证明** 由 @eq-lin-ricci 求散度：
+**证明** 由 @eq-lin-ricci 求散度
 
 $$
 \begin{aligned}
@@ -726,7 +726,7 @@ $$
 \end{aligned}
 $$ {#eq-ricci-divergence}
 
-（第二个等号把 $\partial^{\mu}\partial^{2}$ 写成 $\partial^{2}\partial^{\mu}$；第三个等号中第二项与第四项相同、相消，余下两项恰好是 $\frac{1}{2}\partial_{\nu}R^{(1)}$。）代入 @eq-lin-einstein 的定义：
+（第二个等号把 $\partial^{\mu}\partial^{2}$ 写成 $\partial^{2}\partial^{\mu}$；第三个等号中第二项与第四项相同、相消，余下两项恰好是 $\frac{1}{2}\partial_{\nu}R^{(1)}$。）代入 @eq-lin-einstein 的定义
 
 $$
 \partial^{\mu}G^{(1)}_{\mu\nu}

@@ -23,7 +23,7 @@ $$ {#eq-gal-transform}
 ::: {#def-standard-system}
 ## 标准系统
 
-称以下四条方程为**标准系统**（即通常所说的真空麦克斯韦方程组，此处仅作为数学对象引用）：
+称以下四条方程为**标准系统**（即通常所说的真空麦克斯韦方程组，此处仅作为数学对象引用）
 
 $$
 \nabla\cdot\mathbf{E} = 0, \qquad
@@ -61,7 +61,7 @@ $$ {#eq-standard-maxwell}
 
 ### 两个基本恒等式
 
-对 @eq-gal-transform 直接求导（注意 $t=t'$，$\mathbf{x} = \mathbf{x}' + \mathbf{u}t'$）：
+对 @eq-gal-transform 直接求导（注意 $t=t'$，$\mathbf{x} = \mathbf{x}' + \mathbf{u}t'$）
 
 $$
 \nabla' = \nabla,
@@ -124,7 +124,7 @@ $$ {#eq-convective-proof}
 
 即：$\mathcal{D}_t^{(\mathbf{w})}$ 作用在场上，与“在带撇坐标系中用 @eq-w-transform 写出的对流导数”是同一个算子。这正是 @lem-operator-classification 的出路 2：**$\partial_t$ 不变不了，就让 $\mathbf{w}$ 替它变。**
 
-**证明** 将 @eq-operator-transform 与 @eq-w-transform 代入 @eq-convective-def 的右端：
+**证明** 将 @eq-operator-transform 与 @eq-w-transform 代入 @eq-convective-def 的右端
 
 $$
 \partial_{t'} + \mathbf{w}'\cdot\nabla'
@@ -290,7 +290,7 @@ $$ {#eq-change-of-variables}
 
 ### 波动方程与色散关系
 
-对 @eq-mod-curl 的安培型取旋度、用法拉第型消去 $\mathbf{E}$（$\mathbf{w}$ 为常向量，@lem-commutation 保证算子可自由交换）：
+对 @eq-mod-curl 的安培型取旋度、用法拉第型消去 $\mathbf{E}$（$\mathbf{w}$ 为常向量，@lem-commutation 保证算子可自由交换）
 
 $$
 \nabla^{2}\mathbf{B} - \frac{1}{c^{2}}\left(\mathcal{D}_{t}^{(\mathbf{w})}\right)^{2}\mathbf{B} = \mathbf{0}.
@@ -308,7 +308,7 @@ $$ {#eq-dispersion}
 
 ### 相速度与群速度：叠加的两种表现
 
-由 @eq-dispersion 直接求导：
+由 @eq-dispersion 直接求导
 
 $$
 v_{\mathrm{ph}} = \frac{\omega}{\lVert\mathbf{k}\rVert} = c + \mathbf{w}\cdot\hat{\mathbf{k}},
@@ -346,7 +346,7 @@ $$ {#eq-galilean-wave-transform}
 
 设仍要求场做非平凡变换 $\mathbf{E}' = \mathbf{E} + a\,\mathbf{u}\times\mathbf{B}$、$\mathbf{B}'=\mathbf{B}$（$a$ 待定），并要求标准系统 @eq-standard-maxwell 在伽利略变换下共变。用 @eq-operator-transform 逐条检验：
 
-**法拉第型**要求 $a=1$：
+**法拉第型**要求 $a=1$
 
 $$
 \underbrace{\nabla\times\left(\mathbf{E}+a\,\mathbf{u}\times\mathbf{B}\right)}_{\nabla\times\mathbf{E}-a\left(\mathbf{u}\cdot\nabla\right)\mathbf{B}}
@@ -354,7 +354,7 @@ $$
 \;\Longrightarrow\; a = 1.
 $$ {#eq-nogo-faraday}
 
-**高斯型**要求 $a=0$：
+**高斯型**要求 $a=0$
 
 $$
 \nabla\cdot\mathbf{E}' = \nabla\cdot\mathbf{E} - a\,\mathbf{u}\cdot\left(\nabla\times\mathbf{B}\right)

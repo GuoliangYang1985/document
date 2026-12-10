@@ -67,7 +67,7 @@ $K$ 在 $M$ 上取有限实值，是通常的光滑实值函数。凡言及 $K\t
 
 ### 齐次群与非齐次群
 
-@sec-invariant-speed-group 章的 $G_\chi$ 只含推动（参数 $v$），是齐次的，保持原点不动。完整的李代数结构，还需把平移纳入。加入时间平移 $a$ 与空间平移 $b$，得非齐次群 $IG_\chi$，作用于 $(t,x)$：
+@sec-invariant-speed-group 章的 $G_\chi$ 只含推动（参数 $v$），是齐次的，保持原点不动。完整的李代数结构，还需把平移纳入。加入时间平移 $a$ 与空间平移 $b$，得非齐次群 $IG_\chi$，作用于 $(t,x)$
 
 $$
 t'=A(v)\Bigl(t-\frac{v\,x}{K^{2}}\Bigr)+a,\qquad
@@ -85,7 +85,7 @@ $$
 \left.\frac{\partial x'}{\partial v}\right|_{v=0}=-t,
 $$
 
-即推动与时间、空间平移三个生成元的向量场形式为：
+即推动与时间、空间平移三个生成元的向量场形式为
 
 $$
 B = -\frac{x}{K^2}\partial_t - t\partial_x, \qquad H = \partial_t, \qquad P = \partial_x.
@@ -96,7 +96,7 @@ $$
 B^t = -\frac{x}{K^2}, \quad B^x = -t; \qquad H^t = 1, \quad H^x = 0; \qquad P^t = 0, \quad P^x = 1,
 $$
 
-李括号按 $[U,V]=UV-VU$ 定义。在坐标基 $(t,x)$ 下，两个向量场 $U$、$V$ 的括号的分量为 $[U,V]^t = U^t\partial_t V^t + U^x\partial_x V^t - (V^t\partial_t U^t + V^x\partial_x U^t)$，空间分量把上标 $t$ 换成 $x$。先算 $[B, H]$ 的时间分量：
+李括号按 $[U,V]=UV-VU$ 定义。在坐标基 $(t,x)$ 下，两个向量场 $U$、$V$ 的括号的分量为 $[U,V]^t = U^t\partial_t V^t + U^x\partial_x V^t - (V^t\partial_t U^t + V^x\partial_x U^t)$，空间分量把上标 $t$ 换成 $x$。先算 $[B, H]$ 的时间分量
 
 $$
 \begin{aligned}
@@ -106,7 +106,7 @@ $$
 \end{aligned}
 $$ {#eq-ifg-BH-T}
 
-同理计算其空间分量：
+同理计算其空间分量
 
 $$
 \begin{aligned}
@@ -116,13 +116,13 @@ $$
 \end{aligned}
 $$ {#eq-ifg-BH-X}
 
-该结果与平移生成元 $P$ 的分量完全一致，故得出关系：
+该结果与平移生成元 $P$ 的分量完全一致，故得出关系
 
 $$
 [B,H]=P.
 $$ {#eq-ifg-BH}
 
-采用相同的分量运算规则，继续计算 $[B, P]$ 的时间分量：
+采用相同的分量运算规则，继续计算 $[B, P]$ 的时间分量
 
 $$
 \begin{aligned}
@@ -132,7 +132,7 @@ $$
 \end{aligned}
 $$ {#eq-ifg-BP-T}
 
-其空间分量为：
+其空间分量为
 
 $$
 \begin{aligned}
@@ -187,13 +187,13 @@ $\Lambda\in G_{\chi(p)}$ 与 $\Lambda'\in G_{\chi(q)}$ 作用在不同的向量�
 
 取定坐标卡之后，可以把逐点的生成元当作向量场求括号。这一做法依赖坐标的选取，不是内禀的，它的作用只是把不封闭的量显式写出。
 
-取 1+1 维，坐标 $(t,x)$。把 $B$ 的分量中的 $K$ 换成 $K(t,x)$，重算括号：
+取 1+1 维，坐标 $(t,x)$。把 $B$ 的分量中的 $K$ 换成 $K(t,x)$，重算括号
 
 $$
 B^{t}=-\frac{x}{K(t,x)^{2}},\qquad B^{x}=-t.
 $$
 
-*$[B,H]$ 的时间分量*：
+*$[B,H]$ 的时间分量*
 
 $$
 [B,H]^{t}=-\partial_t\!\left(-\frac{x}{K^{2}}\right)
@@ -208,7 +208,7 @@ $$
 [B,H]=P-\frac{2x\,\partial_tK}{K^{3}}\,H.
 $$ {#eq-ifg-BH-field}
 
-*$[B,P]$ 的时间分量*：
+*$[B,P]$ 的时间分量*
 
 $$
 [B,P]^{t}=-\partial_x\!\left(-\frac{x}{K^{2}}\right)
@@ -251,7 +251,7 @@ $$ {#eq-ifg-metric}
 
 其中 $K=K(t,x^{1},\dots,x^{n})$ 即恒速场，$\delta_{ij}$ 为欧氏空间的度规分量，即克罗内克符号，当 $i=j$ 时取 $1$，当 $i\neq j$ 时取 $0$。
 
-度规分量及其逆：
+度规分量及其逆
 
 $$
 g_{00}=K^{2},\qquad g_{0i}=0,\qquad g_{ij}=-\delta_{ij},
@@ -261,7 +261,7 @@ $$
 g^{00}=\frac{1}{K^{2}},\qquad g^{0i}=0,\qquad g^{ij}=-\delta^{ij}.
 $$ {#eq-ifg-g-contra}
 
-取 $n=3$，按坐标次序 $(t,x^1,x^2,x^3)$ 排列，协变度规与逆度规的矩阵为：
+取 $n=3$，按坐标次序 $(t,x^1,x^2,x^3)$ 排列，协变度规与逆度规的矩阵为
 
 $$
 g_{\mu\nu} =
@@ -339,7 +339,7 @@ $$
 \Gamma^{k}{}_{ij}=\frac{1}{2}g^{kl}\bigl(\partial_ig_{jl}+\partial_jg_{il}-\partial_lg_{ij}\bigr)=0.
 $$
 
-汇总（其余为零）：
+汇总（其余为零）
 
 $$
 \Gamma^{0}{}_{00}=\frac{\partial_0K}{K},\qquad
@@ -401,7 +401,7 @@ $$
 K_0:=\partial_0K.
 $$ {#eq-ricci-notation-def}
 
-在三维空间坐标 $(x^1,x^2,x^3)=(x,y,z)$ 下，前两个记号可展开为分量形式：
+在三维空间坐标 $(x^1,x^2,x^3)=(x,y,z)$ 下，前两个记号可展开为分量形式
 
 $$
 \begin{aligned}
@@ -435,7 +435,7 @@ R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
 -\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
 $$ {#eq-ifg-ricci-def}
 
-将里奇张量定义式中前两项的哑指标全部展开。在诸如 $\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}$ 的通用项中，上下重复的 $\rho$ 为哑指标，按爱因斯坦求和约定遍历四维坐标：
+将里奇张量定义式中前两项的哑指标全部展开。在诸如 $\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}$ 的通用项中，上下重复的 $\rho$ 为哑指标，按爱因斯坦求和约定遍历四维坐标
 
 $$
 \partial_\rho\Gamma^{\rho}{}_{\nu\sigma} = \partial_0\Gamma^{0}{}_{\nu\sigma} + \partial_1\Gamma^{1}{}_{\nu\sigma} + \partial_2\Gamma^{2}{}_{\nu\sigma} + \partial_3\Gamma^{3}{}_{\nu\sigma}.
@@ -451,7 +451,7 @@ $$
 
 **(a) $R_{00}$** 的四项依次为。
 
-第一项：
+第一项
 
 $$
 \begin{aligned}
@@ -464,7 +464,7 @@ $$
 \end{aligned}
 $$
 
-第二项，$\Gamma^{k}{}_{k0}=0$，故只保留时间分量：
+第二项，$\Gamma^{k}{}_{k0}=0$，故只保留时间分量
 
 $$
 \begin{aligned}
@@ -476,7 +476,7 @@ $$
 \end{aligned}
 $$
 
-第三项，对 $\lambda$ 求和只有 $\lambda=0$ 与 $\lambda=i$ 两类：
+第三项，对 $\lambda$ 求和只有 $\lambda=0$ 与 $\lambda=i$ 两类
 
 $$
 \begin{aligned}
@@ -490,7 +490,7 @@ $$
 \end{aligned}
 $$
 
-第四项，$(\rho,\lambda)$ 的四种组合 $(0,0)$、$(0,i)$、$(k,0)$、$(k,i)$：
+第四项，$(\rho,\lambda)$ 的四种组合 $(0,0)$、$(0,i)$、$(k,0)$、$(k,i)$
 
 $$
 \begin{aligned}
@@ -510,7 +510,7 @@ $$
 \end{aligned}
 $$
 
-将四项代入 @eq-ifg-ricci-def：
+将四项代入 @eq-ifg-ricci-def
 
 $$
 R_{00}=\bigl[\lVert\nabla K\rVert^{2}+K\,\Delta K\bigr]
@@ -525,7 +525,7 @@ $$
 \boxed{R_{00}=K\,\Delta K}.
 $$ {#eq-ifg-R00}
 
-**(b) $R_{0i}$** 的四项分别为：
+**(b) $R_{0i}$** 的四项分别为
 
 $$
 \partial_\rho\Gamma^{\rho}{}_{i0}
@@ -547,7 +547,7 @@ $$
 \Gamma^{\rho}{}_{i\lambda}\Gamma^{\lambda}{}_{\rho0}=\frac{\partial_iK}{K}\cdot\frac{K_0}{K}.
 $$
 
-将四项代入 @eq-ifg-ricci-def：
+将四项代入 @eq-ifg-ricci-def
 
 $$
 \boxed{R_{0i}=0}.
@@ -555,13 +555,13 @@ $$ {#eq-ifg-R0i}
 
 **(c) $R_{ij}$** 的四项分别为：
 
-第一项，因 $\Gamma^{0}{}_{ij}=\Gamma^{k}{}_{ij}=0$：
+第一项，因 $\Gamma^{0}{}_{ij}=\Gamma^{k}{}_{ij}=0$
 
 $$
 \partial_\rho\Gamma^{\rho}{}_{ji}=0.
 $$
 
-第二项：
+第二项
 
 $$
 \partial_j\Gamma^{\rho}{}_{\rho i}
@@ -569,13 +569,13 @@ $$
 =\frac{\partial_i\partial_jK}{K}-\frac{\partial_iK\,\partial_jK}{K^{2}}.
 $$
 
-第三项，因 $\Gamma^{\lambda}{}_{ij}=0$：
+第三项，因 $\Gamma^{\lambda}{}_{ij}=0$
 
 $$
 \Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{ji}=0.
 $$
 
-第四项，只有 $(\rho,\lambda)=(0,0)$ 非零：
+第四项，只有 $(\rho,\lambda)=(0,0)$ 非零
 
 $$
 \Gamma^{\rho}{}_{j\lambda}\Gamma^{\lambda}{}_{\rho i}
@@ -583,7 +583,7 @@ $$
 =\frac{\partial_jK}{K}\cdot\frac{\partial_iK}{K}.
 $$
 
-将四项代入 @eq-ifg-ricci-def：
+将四项代入 @eq-ifg-ricci-def
 
 $$
 R_{ij}
@@ -596,7 +596,7 @@ $$
 \boxed{R_{ij}=-\frac{\partial_i\partial_jK}{K}}.
 $$ {#eq-ifg-Rij}
 
-将 @eq-ifg-R00、@eq-ifg-R0i 与 @eq-ifg-Rij 汇总。$R_{\mu\nu}$ 对称且交叉项 $R_{0i}=0$，矩阵呈时间与空间分块的块对角形式：
+将 @eq-ifg-R00、@eq-ifg-R0i 与 @eq-ifg-Rij 汇总。$R_{\mu\nu}$ 对称且交叉项 $R_{0i}=0$，矩阵呈时间与空间分块的块对角形式
 
 $$
 R_{\mu\nu}
@@ -606,7 +606,7 @@ K \Delta K & 0_{1\times3} \\[1ex]
 \end{pmatrix}.
 $$ {#eq-ricci-matrix-blocks}
 
-其中右下角的空间部分是一个完整的 $3\times3$ 对称矩阵。将其按空间坐标 $(x^1,x^2,x^3)$ 完全展开，整个 $4\times4$ 里奇张量即为：
+其中右下角的空间部分是一个完整的 $3\times3$ 对称矩阵。将其按空间坐标 $(x^1,x^2,x^3)$ 完全展开，整个 $4\times4$ 里奇张量即为
 
 $$
 R_{\mu\nu} =
@@ -641,26 +641,26 @@ $$ {#eq-ifg-R}
 
 ### 爱因斯坦张量
 
-再组合出爱因斯坦张量，它的协变散度由比安基恒等式恒为零：
+再组合出爱因斯坦张量，它的协变散度由比安基恒等式恒为零
 
 $$
 G_{\mu\nu}=R_{\mu\nu}-\frac{1}{2}R\,g_{\mu\nu}.
 $$
 
-代入 @eq-ifg-R00、@eq-ifg-R 和 @eq-ifg-g-cov：
+代入 @eq-ifg-R00、@eq-ifg-R 和 @eq-ifg-g-cov
 
 $$
 G_{00}=K\,\Delta K-\frac{1}{2}\cdot\frac{2\,\Delta K}{K}\cdot K^{2}
 =K\,\Delta K-K\,\Delta K=0,
 $$
 
-代入 @eq-ifg-R0i、@eq-ifg-R 和 @eq-ifg-g-cov：
+代入 @eq-ifg-R0i、@eq-ifg-R 和 @eq-ifg-g-cov
 
 $$
 G_{0i}=0-\frac{1}{2}R\cdot 0=0,
 $$
 
-代入 @eq-ifg-Rij、@eq-ifg-R 和 @eq-ifg-g-cov：
+代入 @eq-ifg-Rij、@eq-ifg-R 和 @eq-ifg-g-cov
 
 $$
 G_{ij}=-\frac{\partial_i\partial_jK}{K}
@@ -695,7 +695,7 @@ $$
 \partial_i\partial_jK=\Delta K\,\delta_{ij}.
 $$
 
-对 $i=j$ 求和，$n$ 个空间维，$\delta_{ii}=n$，代入 @eq-ricci-notation-def：
+对 $i=j$ 求和，$n$ 个空间维，$\delta_{ii}=n$，代入 @eq-ricci-notation-def
 
 $$
 \Delta K=\Delta K\cdot n

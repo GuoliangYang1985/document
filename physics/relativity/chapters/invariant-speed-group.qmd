@@ -74,7 +74,7 @@ $$ {#eq-isg-mat}
 
 ### $S'$ 原点在 $S$ 中的轨迹
 
-$S'$ 的原点满足 $x'=0$。设其在 $S$ 系中速度为 $v$，即 $x=vt$。由 @eq-isg-mat 第二行：
+$S'$ 的原点满足 $x'=0$。设其在 $S$ 系中速度为 $v$，即 $x=vt$。由 @eq-isg-mat 第二行
 
 $$
 C\,t+D\,(vt)=0\quad\Longrightarrow\quad C=-vD.
@@ -82,19 +82,19 @@ $$ {#eq-isg-C}
 
 ### $S$ 原点在 $S'$ 中的轨迹
 
-$S$ 的原点满足 $x=0$。由 (A2)，其在 $S'$ 系中速度为 $-v$：
+$S$ 的原点满足 $x=0$。由 (A2)，其在 $S'$ 系中速度为 $-v$
 
 $$
 x'=-v\,t'.
 $$ {#eq-isg-S-origin}
 
-把 $x=0$ 代入 @eq-isg-mat：
+把 $x=0$ 代入 @eq-isg-mat
 
 $$
 t'=A\,t,\qquad x'=C\,t.
 $$
 
-代入 @eq-isg-S-origin：
+代入 @eq-isg-S-origin
 
 $$
 C\,t=-v\,(A\,t)\quad\Longrightarrow\quad C=-vA.
@@ -108,7 +108,7 @@ $$
 -vD=-vA\quad\Longrightarrow\quad D=A.
 $$ {#eq-isg-AD}
 
-代回 @eq-isg-C：
+代回 @eq-isg-C
 
 $$
 C=-vA.
@@ -124,7 +124,7 @@ $$ {#eq-isg-form}
 
 ### 由保慢度确定 $\beta$
 
-对 @eq-isg-form 取微分：
+对 @eq-isg-form 取微分
 
 $$
 \mathrm{d}t'=A(v)\,(\mathrm{d}t+\beta\,\mathrm{d}x),\qquad
@@ -138,7 +138,7 @@ $$
 \mathrm{d}x'=A(v)\,(1-v\chi)\,\mathrm{d}x.
 $$
 
-由 (A4)，$(\mathrm{d}t')^{2}=\chi^{2}(\mathrm{d}x')^{2}$：
+由 (A4)，$(\mathrm{d}t')^{2}=\chi^{2}(\mathrm{d}x')^{2}$
 
 $$
 A(v)^{2}\,(\chi+\beta)^{2}\,(\mathrm{d}x)^{2}=\chi^{2}\,A(v)^{2}\,(1-v\chi)^{2}\,(\mathrm{d}x)^{2}.
@@ -169,7 +169,7 @@ $$ {#eq-isg-family}
 
 ### 由群结构确定 $A(v)$
 
-把 @eq-isg-family 写成矩阵：
+把 @eq-isg-family 写成矩阵
 
 $$
 \Lambda(v)=A(v)
@@ -179,7 +179,7 @@ $$
 \end{pmatrix}.
 $$ {#eq-isg-Lambda}
 
-记 $M(v):=\begin{pmatrix}1&-v\chi^{2}\\-v&1\end{pmatrix}$，复合两个变换，先算矩阵部分：
+记 $M(v):=\begin{pmatrix}1&-v\chi^{2}\\-v&1\end{pmatrix}$，复合两个变换，先算矩阵部分
 
 $$
 M(v)\,M(u)
@@ -213,13 +213,13 @@ $$
 A(v)A(u)\Bigl(1+uv\chi^{2}\Bigr)M(w)=A(w)M(w).
 $$
 
-比较系数：
+比较系数
 
 $$
 A(v)\,A(u)\Bigl(1+uv\chi^{2}\Bigr)=A(w).
 $$ {#eq-isg-func}
 
-取 $u=-v$，则 $w=0$，且 $A(0)=1$（恒等变换），代入 @eq-isg-func：
+取 $u=-v$，则 $w=0$，且 $A(0)=1$（恒等变换），代入 @eq-isg-func
 
 $$
 A(v)\,A(-v)\Bigl(1-v^{2}\chi^{2}\Bigr)=1.
@@ -277,7 +277,7 @@ Q_K(t',x')
 =\frac{K^{2}\left(t-\dfrac{vx}{K^{2}}\right)^{2}-(x-vt)^{2}}{1-\dfrac{v^{2}}{K^{2}}}.
 $$
 
-分子逐项展开：
+分子逐项展开
 
 $$
 \begin{aligned}
@@ -289,7 +289,7 @@ $$
 \end{aligned}
 $$
 
-代回：
+代回
 
 $$
 Q_K(t',x')
@@ -326,7 +326,7 @@ $\chi\in\mathbb{R}$ 时，$|\chi|$ 定出变换的具体形式：$\chi\neq0$ 对
 
 ### $\chi=0$（$|K|\to\infty$）的伽利略极限
 
-$\chi=0$ 在 (A4) 的范围之内，$G_0$ 由公理直接给出（@eq-isg-galilei）。作为对照，同一结果也是 $K$ 有限一支的极限。在 @eq-isg-final 中取极限 $K\to\infty$：
+$\chi=0$ 在 (A4) 的范围之内，$G_0$ 由公理直接给出（@eq-isg-galilei）。作为对照，同一结果也是 $K$ 有限一支的极限。在 @eq-isg-final 中取极限 $K\to\infty$
 
 $$
 \lim_{K\to\infty}\sqrt{1-\frac{v^{2}}{K^{2}}}=1,\qquad
@@ -349,7 +349,7 @@ $$
 vt=K^{2}\beta t,\qquad \lim_{K\to0}vt=0.
 $$
 
-代入 @eq-isg-final：
+代入 @eq-isg-final
 
 $$
 \boxed{t'=t-\beta x,\qquad x'=x}.

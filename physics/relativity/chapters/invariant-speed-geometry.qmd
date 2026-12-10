@@ -95,14 +95,14 @@ $$ {#eq-isg2-adm}
 
 ### 本章的计算族
 
-取稳态、轴对称、含拖曳与剪切的族（$F$、$A$、$\Omega$ 为 $r$ 的函数）：
+取稳态、轴对称、含拖曳与剪切的族（$F$、$A$、$\Omega$ 为 $r$ 的函数）
 
 $$
 \mathrm{d}s^{2}=F\,\mathrm{d}t^{2}-A\,\mathrm{d}r^{2}-r^{2}\mathrm{d}\theta^{2}
 -r^{2}\sin^{2}\theta\,\bigl(\mathrm{d}\phi+\Omega\,\mathrm{d}t\bigr)^{2},
 $$ {#eq-isg2-family}
 
-与 @eq-isg2-adm 的对应：
+与 @eq-isg2-adm 的对应
 
 $$
 K^{2}=F,\qquad h_{ij}=\mathrm{diag}\bigl(A,\ r^{2},\ r^{2}\sin^{2}\theta\bigr),\qquad
@@ -145,7 +145,7 @@ $K$ 为常数时，度规应为闵可夫斯基度规以常数重新标度时间�
 
 ### 常数 $K$ 的情形
 
-取 $F=K^{2}$、$A=1$、$\Omega=0$，其中 $K$ 为常数，即 $\beta^{i}=0$，$h_{ij}$ 为球坐标下的欧氏度规。代入 @eq-isg2-family 得：
+取 $F=K^{2}$、$A=1$、$\Omega=0$，其中 $K$ 为常数，即 $\beta^{i}=0$，$h_{ij}$ 为球坐标下的欧氏度规。代入 @eq-isg2-family 得
 
 $$
 \mathrm{d}s^{2}=K^{2}\mathrm{d}t^{2}-\mathrm{d}r^{2}-r^{2}\mathrm{d}\theta^{2}-r^{2}s^{2}\mathrm{d}\phi^{2}.
@@ -180,7 +180,7 @@ $$
 \bigl(\partial_\mu g_{\nu\sigma}+\partial_\nu g_{\mu\sigma}-\partial_\sigma g_{\mu\nu}\bigr).
 $$
 
-逐项代入 @eq-isg2-g00—@eq-isg2-ginv，得 $15$ 个非零分量：
+逐项代入 @eq-isg2-g00—@eq-isg2-ginv，得 $15$ 个非零分量
 
 $$
 \Gamma^{0}{}_{01}=\frac{F'-r^{2}s^{2}\Omega\,\Omega'}{2F},
@@ -232,7 +232,7 @@ R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
 -\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
 $$
 
-代入 @eq-isg2-gamma，$5$ 个独立非零分量：
+代入 @eq-isg2-gamma，$5$ 个独立非零分量
 
 $$
 \begin{aligned}
@@ -272,7 +272,7 @@ $$
 R=g^{\mu\nu}R_{\mu\nu}.
 $$
 
-代入 @eq-isg2-ginv 与 @eq-isg2-R00—@eq-isg2-R33（注意 $g^{03}\neq0$，故 $R_{03}$ 项亦参与）：
+代入 @eq-isg2-ginv 与 @eq-isg2-R00—@eq-isg2-R33（注意 $g^{03}\neq0$，故 $R_{03}$ 项亦参与）
 
 $$
 \boxed{R=
@@ -294,7 +294,7 @@ $$
 G_{\mu\nu}=R_{\mu\nu}-\frac{1}{2}R\,g_{\mu\nu}.
 $$
 
-$G_{00}$ 的表达式同时含 $K$ 的梯度与拖曳：
+$G_{00}$ 的表达式同时含 $K$ 的梯度与拖曳
 
 $$
 \begin{aligned}
@@ -511,7 +511,7 @@ $$ {#eq-isg2-I}
 
 ### 两个不同的曲面
 
-由 @eq-isg2-adm：
+由 @eq-isg2-adm
 
 $$
 g_{00}=K^{2}-h_{ij}\beta^{i}\beta^{j}.
@@ -519,7 +519,7 @@ $$
 
 在本章的族中 $h_{ij}\beta^{i}\beta^{j}=r^{2}s^{2}\Omega^{2}=:\lvert\beta\rvert^{2}_{h}$。
 
-**(a) 静止限（无限红移面）**：
+**(a) 静止限（无限红移面）**
 
 $$
 g_{00}=0\quad\Longleftrightarrow\quad K^{2}=\lvert\beta\rvert^{2}_{h}\quad\Longleftrightarrow\quad \boxed{\lvert\beta\rvert_{h}=K},
@@ -541,13 +541,13 @@ $$
 K=0.
 $$
 
-两条判据在 $\Omega=0$ 时给出同一个曲面。由 $K^{2}=1-\dfrac{2M}{r}$：
+两条判据在 $\Omega=0$ 时给出同一个曲面。由 $K^{2}=1-\dfrac{2M}{r}$
 
 $$
 K(r_s)=0\quad\Longrightarrow\quad 1-\frac{2M}{r_s}=0\quad\Longrightarrow\quad r_s=2M.
 $$
 
-恢复量纲（$M\to GM/c^{2}$）：
+恢复量纲（$M\to GM/c^{2}$）
 
 $$
 \boxed{r_s=\frac{2GM}{c^{2}},\qquad K(r)=\sqrt{1-\frac{2GM}{c^{2}r}}}.
@@ -557,26 +557,26 @@ $$ {#eq-isg2-rs}
 
 ### 真空方程定出史瓦西解 {#sec-isg2-derive}
 
-静态球对称情形取 $\Omega=0$，$F$ 与 $A$ 待定。以 $A$ 乘 @eq-isg2-R00、$F$ 乘 @eq-isg2-R11，相加得 $\dfrac{(AF)'}{rA}$，真空要求 $AF$ 为常数；无穷远处取闵可夫斯基边界条件 $F\to1$、$A\to1$，常数为 $1$，即 $A=1/F$。再由 @eq-isg2-R22，代入 $A'=-F'/F^{2}$：
+静态球对称情形取 $\Omega=0$，$F$ 与 $A$ 待定。以 $A$ 乘 @eq-isg2-R00、$F$ 乘 @eq-isg2-R11，相加得 $\dfrac{(AF)'}{rA}$，真空要求 $AF$ 为常数；无穷远处取闵可夫斯基边界条件 $F\to1$、$A\to1$，常数为 $1$，即 $A=1/F$。再由 @eq-isg2-R22，代入 $A'=-F'/F^{2}$
 
 $$
 R_{22}=-\frac{rF'}{2}+\frac{r}{2}\cdot\frac{-F'/F^{2}}{1/F^{2}}+1-F
 =-\frac{rF'}{2}-\frac{rF'}{2}+1-F=1-F-rF'.
 $$
 
-真空要求 $R_{22}=0$：
+真空要求 $R_{22}=0$
 
 $$
 1-F-rF'=0\quad\Longleftrightarrow\quad rF'+F=1\quad\Longleftrightarrow\quad (rF)'=1.
 $$
 
-积分：
+积分
 
 $$
 rF=r+C\quad\Longrightarrow\quad F=1+\frac{C}{r}.
 $$
 
-积分常数记作 $C=-2M$；$r\to\infty$ 时 $F\to1$，与 $C$ 无关，即渐近处 $K\to1$：
+积分常数记作 $C=-2M$；$r\to\infty$ 时 $F\to1$，与 $C$ 无关，即渐近处 $K\to1$
 
 $$
 \boxed{F=K^{2}=1-\frac{2M}{r}}.

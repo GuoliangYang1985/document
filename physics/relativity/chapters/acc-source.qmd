@@ -90,7 +90,7 @@ $$ {#eq-as-sum}
 
 **证明** 缩并的比安基恒等式逐点成立；代入 @eq-as-field 并除以 $\kappa_{0}\neq0$。$\quad\square$
 
-@eq-as-sum 允许多种拆分。取其中一种，使两部门的散度等值反号：
+@eq-as-sum 允许多种拆分。取其中一种，使两部门的散度等值反号
 
 $$
 \nabla_{\mu}A^{\mu\nu}=+\mathcal X^{\nu},\qquad
@@ -98,7 +98,7 @@ $$
 \mathcal X^{\nu}:=\lambda\,\varepsilon_{a}\nabla^{\nu}\psi.
 $$ {#eq-as-exchange}
 
-第一式可独立算出，它是标量场的恒等式：
+第一式可独立算出，它是标量场的恒等式
 
 $$
 \nabla_{\mu}A^{\mu\nu}=\bigl(\nabla_{\alpha}\nabla^{\alpha}\psi+\mu^{2}\psi\bigr)\nabla^{\nu}\psi=\lambda\,\varepsilon_{a}\nabla^{\nu}\psi.
@@ -106,7 +106,7 @@ $$ {#eq-as-verify}
 
 末一步用 @eq-as-psi，中间一步用 $\nabla_{\mu}\nabla^{\nu}\psi=\nabla^{\nu}\nabla_{\mu}\psi$。第二式由 @eq-as-sum 减去第一式得到，不是新增的假设。
 
-第三部门是曲率自身的贡献。该项不构成张量，只能在渐近平直的坐标下以朗道-利夫希茨形式表述：
+第三部门是曲率自身的贡献。该项不构成张量，只能在渐近平直的坐标下以朗道-利夫希茨形式表述
 
 $$
 \partial_{\mu}\Bigl[\sqrt{-g}\,\bigl(T^{\mu\nu}+A^{\mu\nu}+t^{\mu\nu}_{\mathrm{LL}}\bigr)\Bigr]=0.

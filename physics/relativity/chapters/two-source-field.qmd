@@ -68,7 +68,7 @@ $$ {#eq-galilei-matrix}
 
 逐条验证其代数性质。
 
-**（1）群律** 计算 $\Gamma(\mathbf{u})\Gamma(\mathbf{w})$ 的第 $i$ 行第 $0$ 列元（$i=1,2,3$）：
+**（1）群律** 计算 $\Gamma(\mathbf{u})\Gamma(\mathbf{w})$ 的第 $i$ 行第 $0$ 列元（$i=1,2,3$）
 
 $$
 \bigl(\Gamma(\mathbf{u})\Gamma(\mathbf{w})\bigr)_{i0}
@@ -83,7 +83,7 @@ $$
 \Gamma(\mathbf{u})\Gamma(\mathbf{w})=\Gamma(\mathbf{u}+\mathbf{w}).
 $$ {#eq-group-law}
 
-**（2）逆元** 在 @eq-group-law 中取 $\mathbf{w}=-\mathbf{u}$：
+**（2）逆元** 在 @eq-group-law 中取 $\mathbf{w}=-\mathbf{u}$
 
 $$
 \Gamma(\mathbf{u})^{-1}=\Gamma(-\mathbf{u}).
@@ -91,7 +91,7 @@ $$ {#eq-inverse}
 
 逆变换即 $t=t'$、$\mathbf{x}=\mathbf{x}'+\mathbf{u}t'$，与 $\Gamma(-\mathbf{u})$ 相符。
 
-**（3）交换性** 由 @eq-group-law 与向量加法的交换性：
+**（3）交换性** 由 @eq-group-law 与向量加法的交换性
 
 $$
 \Gamma(\mathbf{u})\Gamma(\mathbf{w})=\Gamma(\mathbf{u}+\mathbf{w})=\Gamma(\mathbf{w}+\mathbf{u})=\Gamma(\mathbf{w})\Gamma(\mathbf{u}),
@@ -105,7 +105,7 @@ $$
 \det\Gamma(\mathbf{u})=1.
 $$ {#eq-det}
 
-**（5）雅可比矩阵与导数变换** 由 $\mathbf{x}=\mathbf{x}'+\mathbf{u}t'$、$t=t'$，对 $\varphi(\mathbf{x},t)=\varphi'(\mathbf{x}',t')$ 用链式法则：
+**（5）雅可比矩阵与导数变换** 由 $\mathbf{x}=\mathbf{x}'+\mathbf{u}t'$、$t=t'$，对 $\varphi(\mathbf{x},t)=\varphi'(\mathbf{x}',t')$ 用链式法则
 
 $$
 \partial_{t'}\Big|_{\mathbf{x}'}
@@ -123,7 +123,7 @@ $$
 \nabla'=\nabla,\qquad \partial_{t'}=\partial_{t}+\mathbf{u}\cdot\nabla.
 $$ {#eq-derivative-transform}
 
-取逆（把 $\mathbf{u}$ 换成 $-\mathbf{u}$）：
+取逆（把 $\mathbf{u}$ 换成 $-\mathbf{u}$）
 
 $$
 \nabla=\nabla',\qquad \partial_{t}=\partial_{t'}-\mathbf{u}\cdot\nabla'.
@@ -178,7 +178,7 @@ $$
 \omega^{2}=-\frac{a_{s}}{a_{0}}\lVert\boldsymbol{\xi}\rVert^{2}.
 $$
 
-相速度为 $|\omega|/\lVert\boldsymbol{\xi}\rVert=\sqrt{-a_{s}/a_{0}}$，要求它等于 $c>0$：
+相速度为 $|\omega|/\lVert\boldsymbol{\xi}\rVert=\sqrt{-a_{s}/a_{0}}$，要求它等于 $c>0$
 
 $$
 -\frac{a_{s}}{a_{0}}=c^{2}\quad\Longrightarrow\quad a_{s}=-c^{2}a_{0}.
@@ -215,7 +215,7 @@ $$
 $$ {#eq-kirchhoff}
 :::
 
-**证明** 对空间变量作傅里叶变换 $\widehat{\varphi}(\boldsymbol{\xi},t)=\int e^{-i\boldsymbol{\xi}\cdot\mathbf{x}}\varphi(\mathbf{x},t)\,\mathrm{d}^{3}x$：
+**证明** 对空间变量作傅里叶变换 $\widehat{\varphi}(\boldsymbol{\xi},t)=\int e^{-i\boldsymbol{\xi}\cdot\mathbf{x}}\varphi(\mathbf{x},t)\,\mathrm{d}^{3}x$
 
 $$
 \partial_{t}^{2}\widehat{\varphi}+c^{2}\lVert\boldsymbol{\xi}\rVert^{2}\widehat{\varphi}=0,\qquad
@@ -235,7 +235,7 @@ h_{t}(\mathbf{z}):=\frac{1}{(2\pi)^{3}}\int_{\mathbb{R}^{3}}e^{i\boldsymbol{\xi}
 \frac{\sin\bigl(c\lVert\boldsymbol{\xi}\rVert\,t\bigr)}{c\lVert\boldsymbol{\xi}\rVert}\,\mathrm{d}^{3}\xi,
 $$
 
-则 $\varphi(\cdot,t)=\psi*h_{t}$。计算 $h_{t}$：被积函数只依赖 $\lVert\boldsymbol{\xi}\rVert$，取 $\boldsymbol{\xi}$ 空间的球坐标，令 $k=\lVert\boldsymbol{\xi}\rVert$、$r=\lVert\mathbf{z}\rVert$，并把 $\mathbf{z}$ 取为极轴：
+则 $\varphi(\cdot,t)=\psi*h_{t}$。计算 $h_{t}$：被积函数只依赖 $\lVert\boldsymbol{\xi}\rVert$，取 $\boldsymbol{\xi}$ 空间的球坐标，令 $k=\lVert\boldsymbol{\xi}\rVert$、$r=\lVert\mathbf{z}\rVert$，并把 $\mathbf{z}$ 取为极轴
 
 $$
 \int_{S^{2}}e^{ikr\cos\theta}\,d\Omega=2\pi\int_{-1}^{1}e^{ikr\mu}\,d\mu=4\pi\,\frac{\sin(kr)}{kr}.
@@ -248,7 +248,7 @@ h_{t}(\mathbf{z})=\frac{1}{(2\pi)^{3}}\int_{0}^{\infty}k^{2}\frac{\sin(ckt)}{ck}
 =\frac{1}{2\pi^{2}cr}\int_{0}^{\infty}\sin(ckt)\sin(kr)\,dk.
 $$
 
-用恒等式 $\int_{0}^{\infty}\sin(ak)\sin(bk)\,dk=\frac{\pi}{2}\delta(a-b)$（$a,b>0$），取 $a=ct$、$b=r$：
+用恒等式 $\int_{0}^{\infty}\sin(ak)\sin(bk)\,dk=\frac{\pi}{2}\delta(a-b)$（$a,b>0$），取 $a=ct$、$b=r$
 
 $$
 h_{t}(\mathbf{z})=\frac{1}{2\pi^{2}cr}\cdot\frac{\pi}{2}\,\delta(ct-r)
@@ -261,7 +261,7 @@ $$
 h_{t}(\mathbf{z})=\frac{\delta\bigl(t-\lVert\mathbf{z}\rVert/c\bigr)}{4\pi c^{2}\lVert\mathbf{z}\rVert}.
 $$
 
-代回卷积并在 $\mathbf{x}-\mathbf{y}$ 处取球坐标（$r=\lVert\mathbf{x}-\mathbf{y}\rVert$，$\mathrm{d}^{3}y=r^{2}\,dr\,d\Omega$，且 $\mathbf{y}=\mathbf{x}-r\boldsymbol{\omega}$）：
+代回卷积并在 $\mathbf{x}-\mathbf{y}$ 处取球坐标（$r=\lVert\mathbf{x}-\mathbf{y}\rVert$，$\mathrm{d}^{3}y=r^{2}\,dr\,d\Omega$，且 $\mathbf{y}=\mathbf{x}-r\boldsymbol{\omega}$）
 
 $$
 \varphi(\mathbf{x},t)=\int_{\mathbb{R}^{3}}\psi(\mathbf{y})\,\frac{\delta\bigl(t-\lVert\mathbf{x}-\mathbf{y}\rVert/c\bigr)}{4\pi c^{2}\lVert\mathbf{x}-\mathbf{y}\rVert}\,\mathrm{d}^{3}y,
@@ -271,7 +271,7 @@ $$
 =\frac{1}{4\pi c^{2}}\int_{0}^{\infty}\delta(t-r/c)\,r\,dr\int_{S^{2}}\psi(\mathbf{x}-r\boldsymbol{\omega})\,d\Omega.
 $$
 
-换元 $r=cu$，$dr=c\,du$：
+换元 $r=cu$，$dr=c\,du$
 
 $$
 =\frac{1}{4\pi c^{2}}\int_{0}^{\infty}\delta(t-u)\,cu\cdot c\,du\int_{S^{2}}\psi(\mathbf{x}-cu\boldsymbol{\omega})\,d\Omega
@@ -289,14 +289,14 @@ $$
 
 ## 非齐次方程的推迟解 {#sec-tsf-retarded}
 
-由杜阿梅尔原理：若 $K(\sigma)$ 是把初速度 $\psi$ 映射为 $\sigma$ 时刻齐次问题解的算子，则零初值非齐次问题的解为 $\varphi(t)=\int_{0}^{t}K(t-s)f(\cdot,s)\,\mathrm{d}s$。代入 @eq-kirchhoff：
+由杜阿梅尔原理：若 $K(\sigma)$ 是把初速度 $\psi$ 映射为 $\sigma$ 时刻齐次问题解的算子，则零初值非齐次问题的解为 $\varphi(t)=\int_{0}^{t}K(t-s)f(\cdot,s)\,\mathrm{d}s$。代入 @eq-kirchhoff
 
 $$
 \varphi(\mathbf{x},t)=\frac{1}{4\pi c^{2}}\int_{0}^{t}\frac{\mathrm{d}s}{t-s}
 \int_{\lVert\mathbf{y}-\mathbf{x}\rVert=c(t-s)}f(\mathbf{y},s)\,dS(\mathbf{y}).
 $$ {#eq-duhamel}
 
-把它化成推迟形式。令 $r=c(t-s)$，则 $s=t-r/c$、$\mathrm{d}s=-dr/c$、$(t-s)=r/c$，且 $dS=(c(t-s))^{2}d\Omega=r^{2}d\Omega$。$s$ 从 $0$ 到 $t$ 对应 $r$ 从 $ct$ 到 $0$：
+把它化成推迟形式。令 $r=c(t-s)$，则 $s=t-r/c$、$\mathrm{d}s=-dr/c$、$(t-s)=r/c$，且 $dS=(c(t-s))^{2}d\Omega=r^{2}d\Omega$。$s$ 从 $0$ 到 $t$ 对应 $r$ 从 $ct$ 到 $0$
 
 $$
 \varphi(\mathbf{x},t)
@@ -308,7 +308,7 @@ $$
 =\frac{1}{4\pi c^{2}}\int_{0}^{ct}r\,dr\int_{S^{2}}f\bigl(\mathbf{x}-r\boldsymbol{\omega},\,t-r/c\bigr)\,d\Omega.
 $$
 
-由于 $\mathrm{d}^{3}y=r^{2}dr\,d\Omega$、$\lVert\mathbf{x}-\mathbf{y}\rVert=r$，且被积函数在 $r>ct$ 时取 $f$ 的负时刻值（本章取 $f(\cdot,s)=0$ 对 $s<0$），可把上限延至 $\infty$：
+由于 $\mathrm{d}^{3}y=r^{2}dr\,d\Omega$、$\lVert\mathbf{x}-\mathbf{y}\rVert=r$，且被积函数在 $r>ct$ 时取 $f$ 的负时刻值（本章取 $f(\cdot,s)=0$ 对 $s<0$），可把上限延至 $\infty$
 
 $$
 \varphi(\mathbf{x},t)=\frac{1}{4\pi c^{2}}\int_{\mathbb{R}^{3}}
@@ -335,7 +335,7 @@ $$
 1=\int_{-\infty}^{\infty}\delta\bigl(t-\tau-\lVert\mathbf{x}-\mathbf{y}\rVert/c\bigr)\,\mathrm{d}\tau.
 $$
 
-把 $\tau$ 积分移到外层：
+把 $\tau$ 积分移到外层
 
 $$
 \varphi(\mathbf{x},t)=\frac{1}{4\pi c^{2}}\iint
@@ -357,7 +357,7 @@ $$
 \frac{\delta\bigl(g(\tau)\bigr)}{R(\tau)}\,\mathrm{d}\tau,
 $$ {#eq-retarded-integral}
 
-再用一维换元公式 $\delta\bigl(g(\tau)\bigr)=\sum_{g(\tau^{*})=0}\dfrac{\delta(\tau-\tau^{*})}{|g'(\tau^{*})|}$：
+再用一维换元公式 $\delta\bigl(g(\tau)\bigr)=\sum_{g(\tau^{*})=0}\dfrac{\delta(\tau-\tau^{*})}{|g'(\tau^{*})|}$
 
 $$
 \varphi(\mathbf{x},t)=\frac{1}{4\pi c^{2}}\sum_{\tau^{*}}\,
@@ -380,7 +380,7 @@ $$
 \tau^{*}=t-\frac{R_{A}}{c}.
 $$
 
-代入 @eq-retarded-sum：
+代入 @eq-retarded-sum
 
 $$
 \varphi_{A}(\mathbf{x},t)=\frac{q_{A}\!\left(t-\dfrac{R_{A}}{c}\right)}{4\pi c^{2}R_{A}},
@@ -411,7 +411,7 @@ $$
 |\mathbf{d}+\mathbf{v}s|^{2}=c^{2}s^{2}.
 $$
 
-展开：
+展开
 
 $$
 |\mathbf{d}|^{2}+2s(\mathbf{d}\cdot\mathbf{v})+s^{2}|\mathbf{v}|^{2}=c^{2}s^{2},
@@ -476,7 +476,7 @@ $$ {#eq-jacobian}
 
 ### 结果
 
-取 $v<c$，$\tau^{*}=t-s_{+}$，代入 @eq-retarded-sum：
+取 $v<c$，$\tau^{*}=t-s_{+}$，代入 @eq-retarded-sum
 
 $$
 \varphi_{B}(\mathbf{x},t)=\frac{q_{B}(\tau^{*})}{4\pi c^{2}\,R_{B}^{*}\left(1-\dfrac{\hat{\mathbf{n}}\cdot\mathbf{v}}{c}\right)},
@@ -497,13 +497,13 @@ $$
 
 ### 瞬时同时发射
 
-取两个源都在 $\tau=0$ 时刻发出一次瞬时扰动：
+取两个源都在 $\tau=0$ 时刻发出一次瞬时扰动
 
 $$
 q_{A}(\tau)=Q_{A}\delta(\tau),\qquad q_{B}(\tau)=Q_{B}\delta(\tau).
 $$
 
-此时不必解 @eq-quadratic，直接在 @eq-retarded-integral 中令 $\tau=0$：
+此时不必解 @eq-quadratic，直接在 @eq-retarded-integral 中令 $\tau=0$
 
 $$
 R_{A}(0)=\lVert\mathbf{x}-\mathbf{a}\rVert,\qquad R_{B}(0)=\lVert\mathbf{x}-\mathbf{b}\rVert,
@@ -528,7 +528,7 @@ $$ {#eq-total-impulse}
 
 **$\mathbf{v}$ 不出现在 @eq-total-impulse 中。** 原因是代数的：$q_{B}=Q_{B}\delta(\tau)$ 使 @eq-retarded-integral 只在 $\tau=0$ 处取样，而 $R_{B}(0)=\lVert\mathbf{x}-\mathbf{b}\rVert$ 与 $\mathbf{v}$ 无关。源 B 在 $\tau>0$ 时的位置不被取样。
 
-由 @eq-total-impulse，$\varphi(\cdot,t)$ 的支撑为两个球面的并：
+由 @eq-total-impulse，$\varphi(\cdot,t)$ 的支撑为两个球面的并
 
 $$
 \operatorname{supp}\varphi(\cdot,t)=S_{ct}(\mathbf{a})\cup S_{ct}(\mathbf{b}).
@@ -536,7 +536,7 @@ $$
 
 ### 连续发射
 
-若 $q_{A},q_{B}$ 为一般函数（支撑在 $[0,\infty)$），总场为 @eq-field-A 与 @eq-field-B 之和：
+若 $q_{A},q_{B}$ 为一般函数（支撑在 $[0,\infty)$），总场为 @eq-field-A 与 @eq-field-B 之和
 
 $$
 \varphi(\mathbf{x},t)=\frac{1}{4\pi c^{2}}\left[
@@ -549,7 +549,7 @@ $$ {#eq-total-continuous}
 
 ## 在运动系中的形式 {#sec-tsf-moving-frame}
 
-把 @eq-derivative-inverse 代入 $L\varphi=0$：
+把 @eq-derivative-inverse 代入 $L\varphi=0$
 
 $$
 \bigl(\partial_{t'}-\mathbf{u}\cdot\nabla'\bigr)^{2}\varphi-c^{2}\nabla'^{2}\varphi=0.
@@ -578,7 +578,7 @@ $$
 
 与 @eq-field-A 在 $\mathbf{a}\to\mathbf{b}$ 时一致。
 
-**检验 2（平面波与速度叠加）** 对 @eq-moving-pde 取平面波 $\varphi=e^{i(\mathbf{k}\cdot\mathbf{x}'-\omega't')}$：
+**检验 2（平面波与速度叠加）** 对 @eq-moving-pde 取平面波 $\varphi=e^{i(\mathbf{k}\cdot\mathbf{x}'-\omega't')}$
 
 $$
 \bigl(\partial_{t'}-\mathbf{u}\cdot\nabla'\bigr)\mapsto-i(\omega'+\mathbf{u}\cdot\mathbf{k}),\qquad \nabla'^{2}\mapsto-\lVert\mathbf{k}\rVert^{2},
@@ -678,7 +678,7 @@ $$ {#eq-measure-core}
 
 ### 两种源的显式解
 
-**静止源（$k=A$）** $\mathbf{p}_{A}\equiv\mathbf{a}$，@eq-measure-core 对 $\tau$ 是线性的：
+**静止源（$k=A$）** $\mathbf{p}_{A}\equiv\mathbf{a}$，@eq-measure-core 对 $\tau$ 是线性的
 
 $$
 \widehat{\tau}^{(i)}_{A}=t^{(i)}_{A}-\frac{\bigl\lVert\mathbf{x}_{i}(t^{(i)}_{A})-\mathbf{a}\bigr\rVert}{c}.
@@ -739,13 +739,13 @@ $$
 c\,\mathbf{n}=\mathbf{u}_{i}+\lambda\mathbf{m}.
 $$
 
-两边取模平方，由 $\lVert\mathbf{n}\rVert=1$、$\lVert\mathbf{m}\rVert=1$：
+两边取模平方，由 $\lVert\mathbf{n}\rVert=1$、$\lVert\mathbf{m}\rVert=1$
 
 $$
 \lambda^{2}+2(\mathbf{m}\cdot\mathbf{u}_{i})\lambda+\lVert\mathbf{u}_{i}\rVert^{2}-c^{2}=0.
 $$
 
-取正根（当 $\lVert\mathbf{u}_{i}\rVert<c$ 时判别式恒正且仅一根为正）：
+取正根（当 $\lVert\mathbf{u}_{i}\rVert<c$ 时判别式恒正且仅一根为正）
 
 $$
 \lambda=-(\mathbf{m}\cdot\mathbf{u}_{i})+\sqrt{(\mathbf{m}\cdot\mathbf{u}_{i})^{2}+c^{2}-\lVert\mathbf{u}_{i}\rVert^{2}},
@@ -761,13 +761,13 @@ $$
 
 取 @sec-tsf-total 的设定：两源都在 $\tau=0$ 时刻发出瞬时扰动。
 
-**地面参与方，静止源**：接收时刻由 $\lVert\mathbf{g}-\mathbf{a}\rVert=c\,t^{(G)}_{A}$ 定出，代入 @eq-measure-A：
+**地面参与方，静止源**：接收时刻由 $\lVert\mathbf{g}-\mathbf{a}\rVert=c\,t^{(G)}_{A}$ 定出，代入 @eq-measure-A
 
 $$
 \widehat{\tau}^{(G)}_{A}=t^{(G)}_{A}-\frac{\lVert\mathbf{g}-\mathbf{a}\rVert}{c}=t^{(G)}_{A}-\frac{c\,t^{(G)}_{A}}{c}=0.
 $$
 
-**火车参与方，静止源**：接收时刻由 $\lVert\mathbf{x}_{T}(t^{(T)}_{A})-\mathbf{a}\rVert=c\,t^{(T)}_{A}$ 定出，代入 @eq-measure-A：
+**火车参与方，静止源**：接收时刻由 $\lVert\mathbf{x}_{T}(t^{(T)}_{A})-\mathbf{a}\rVert=c\,t^{(T)}_{A}$ 定出，代入 @eq-measure-A
 
 $$
 \widehat{\tau}^{(T)}_{A}=t^{(T)}_{A}-\frac{\lVert\mathbf{x}_{T}(t^{(T)}_{A})-\mathbf{a}\rVert}{c}=t^{(T)}_{A}-\frac{c\,t^{(T)}_{A}}{c}=0.
