@@ -338,9 +338,12 @@ $$
 九项相加
 
 $$
+\begin{aligned}
 \Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\mu}
-=(1+4-1+1+1-1+1)\,\partial_{\mu}u\,\partial_{\nu}u-2\,\eta_{\mu\nu}\,\lVert\nabla u\rVert^{2}_{\eta}
-=6\,\partial_{\mu}u\,\partial_{\nu}u-2\,\eta_{\mu\nu}\,\lVert\nabla u\rVert^{2}_{\eta}.
+&=(1+4-1+1+1-1+1)\,\partial_{\mu}u\,\partial_{\nu}u
+-2\,\eta_{\mu\nu}\,\lVert\nabla u\rVert^{2}_{\eta}\\
+&=6\,\partial_{\mu}u\,\partial_{\nu}u-2\,\eta_{\mu\nu}\,\lVert\nabla u\rVert^{2}_{\eta}.
+\end{aligned}
 $$
 
 合并四项，第一三项取正号、第二四项取负号

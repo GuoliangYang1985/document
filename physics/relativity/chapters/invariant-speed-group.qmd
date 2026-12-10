@@ -320,11 +320,11 @@ $$
 
 $\chi\in\mathbb{R}$ 时，$|\chi|$ 定出变换的具体形式：$\chi\neq0$ 对应 $K=1/\chi$ 有限，$\chi=0$ 对应 $|K|\to\infty$。$K=0$ 对应 $\chi\to\infty$，超出 $\chi$ 的取值范围，是族外的极限，且须先重新参数化。
 
-### $\chi\neq0$
+### $\chi\neq0$ 的洛伦兹型情形
 
 此时 $K=1/\chi$ 有限，@eq-isg-final 给出洛伦兹型变换，取 $K=c$ 即得狭义相对论中的洛伦兹变换。$c$ 是 $K$ 的一个取值，不是 $K$ 本身。在保慢度群族中，$K=c$、$K=2c$ 与 $K=0.5c$ 给出同构的群，只是单位尺度不同。
 
-### $\chi=0$（$|K|\to\infty$）的伽利略极限
+### $\chi=0$ 的伽利略极限
 
 $\chi=0$ 在 (A4) 的范围之内，$G_0$ 由公理直接给出（@eq-isg-galilei）。作为对照，同一结果也是 $K$ 有限一支的极限。在 @eq-isg-final 中取极限 $K\to\infty$
 
@@ -335,7 +335,7 @@ $$
 
 故 @eq-isg-galilei；对 $K\to-\infty$ 同样成立。这就是伽利略变换，@eq-isg-w 的合成律相应为 $w=u+v$。直接代入与取极限的结果一致。@eq-isg-galilei 满足 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，正是 @def-isg-group 中 $\chi=0$ 的条件，也即 @cnj-invariant-time，故所得变换群 $G_0$ 满足 @def-isg-group 中 $\chi=0$ 的保慢度条件，为族内的成员，不变时间 $t'=t$ 在该点成立。由 @eq-isg-galilei 有 $\Delta t'=\Delta t$；当 $\Delta t=0$ 时还有 $\Delta x'=\Delta x$。时间差的不变与前述秩为 $1$ 的极限一致，空间距离则只在同时事件的切片上保持不变。
 
-### $K\to0$ 的卡罗尔极限
+### $\chi\to\infty$ 的卡罗尔极限
 
 由于 @eq-isg-final 中根号要求 $1-v^{2}/K^{2}>0$，即 $|v|<|K|$，当 $K\to0$ 时允许的速度范围收缩到 $\{0\}$，变换成为恒等变换。非平凡的极限须重新参数化后才能得到。令 $v=K^{2}\beta$，在 $\beta$ 保持有限的条件下取 $K\to0$，此时
 
