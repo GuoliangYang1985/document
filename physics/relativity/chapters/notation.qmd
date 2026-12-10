@@ -27,13 +27,13 @@
 
 **约定**：指标由所在章指定的度规升降（@sec-flat-space-gravity 章明确用 $\eta$ 升降）；$\partial_{\mu}$ 与 $\partial_{0}$ 在同一章内不混用。
 
-## 慢度、恒速场与保慢度群 {#sec-notation-K}
+## 慢度、恒速场与保慢度群族 {#sec-notation-K}
 
 | 符号 | 含义 | 主要出处 |
 |------|------|------|
 | $\chi$ | **慢度**，待定参数，取遍 $\mathbb{R}$；$\chi\neq0$ 时 $K=1/\chi$ 为恒速，$\chi=0$ 时群保持同时性 | @sec-invariant-speed-group 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
 | $K$ | **恒速场**，$K=1/\chi$（$\chi\neq0$）；公式层以此记号书写，以恒速 $K$ 运动物体的速率为 $\lvert K\rvert$，$K=c$ 为洛伦兹支，$K\to\infty$ 对应 $\chi=0$，$K\to0$ 对应 $\chi\to\infty$ |
-| $G_{\chi}$ | 保慢度群；$\chi$ 取遍 $\mathbb{R}$ 时构成群族 $\{G_\chi\}$ | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
+| $G_{\chi}$ | 保慢度群族中慢度为 $\chi$ 的成员：$G_0$ 为伽利略群，$\chi\neq0$ 时为洛伦兹型群 | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
 | $c$ | $K$ 取有限值时的记号；$c$ **不是**独立于 $K$ 的常数，$K=c$ 只是这一支的写法 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $u$ | 坐标变换（推动）的变换速度参数 | @sec-transform-derivation 章、@sec-invariant-speed-group 章 |
 | $v$ | 两系相对速度，或源相对介质的速度（按章在首次使用时说明） | @sec-transform-derivation 章、@sec-two-source-field 章 |

@@ -1,8 +1,8 @@
 # 量子相态的代数生成 {#sec-quantum-phase}
 
-取定相态参数（$K\to\infty$ 且 $\nabla K=0$），从保慢度群 $G_\chi$ 出发，经李代数收缩、射影表示与中央扩张，把非相对论量子力学的代数结构（质量作为中央荷、$[q_i,p_j]=i\hbar\delta_{ij}$、薛定谔方程）逐项推导出来；最后用反证法说明这套结构的定义域条件：在 $\nabla K\neq0$ 处，本章所用的极限程序不收敛。
+取定相态参数（$K\to\infty$ 且 $\nabla K=0$），从群族成员 $G_\chi$ 出发，经李代数收缩、射影表示与中央扩张，把非相对论量子力学的代数结构（质量作为中央荷、$[q_i,p_j]=i\hbar\delta_{ij}$、薛定谔方程）逐项推导出来；最后用反证法说明这套结构的定义域条件：在 $\nabla K\neq0$ 处，本章所用的极限程序不收敛。
 
-链条是：保慢度群 $G_\chi$ 经 $|K|\to\infty$、$\nabla K=0$ 的相态参数到达伽利略群，再经射影表示与中央扩张得到巴格曼代数，末端落在波动力学与量子力学骨架。
+链条是：群族成员 $G_\chi$ 经 $|K|\to\infty$、$\nabla K=0$ 的相态参数到达伽利略群，再经射影表示与中央扩张得到巴格曼代数，末端落在波动力学与量子力学骨架。
 
 本章全程在常数相态上讨论。按 @sec-invariant-speed-group 章的分层，$\chi$ 是待定慢度，$K=1/\chi$ 是恒速，公式仍以 $K$ 书写。相态参数 $|K|\to\infty$ 对应 $\chi=0$：伽利略群是保慢度群族在该处的成员，由这一极限得出，不是族外的结构；$K\to0$ 对应 $\chi\to\infty$，为族外的卡罗尔极限。$\nabla K=0$ 是本章要求的空间均匀条件。
 
@@ -12,7 +12,7 @@
 
 ### 三条范围限定
 
-1. **不出现弯曲度规**。本章全程 $K$ 为常数，只用保慢度群的不变二次型 $Q_K=K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}$ 及其对偶算符；不用任何 $g_{\mu\nu}(x)$、不用克里斯托弗尔符号、不做度规量子化。
+1. **不出现弯曲度规**。本章全程 $K$ 为常数，只用群族成员 $G_\chi$ 的不变二次型 $Q_K=K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}$ 及其对偶算符；不用任何 $g_{\mu\nu}(x)$、不用克里斯托弗尔符号、不做度规量子化。
 2. **不出现引力**。$\nabla K\neq0$ 只在第四部分作为**反证法的假设**出现，且立即导致矛盾。
 3. **不出现“量子引力”**。本章不构造任何“引力的量子理论”。第四部分的结论恰恰是：那样的对象在本框架内没有定义域。这一结论的范围限定见 @sec-qp-scope-limit。
 
@@ -38,11 +38,11 @@
 
 ## 第一部分：相态参数 $K\to\infty$ 与 $\nabla K=0$ {#sec-qp-part1}
 
-第一部分取定相态参数。从保慢度群出发做 $K\to\infty$ 极限。
+第一部分取定相态参数。从群族成员 $G_\chi$ 出发做 $K\to\infty$ 极限。
 
 ### 保慢度群族的 $K\to\infty$ 极限
 
-@sec-invariant-speed-group 章的保慢度群 $G_\chi$（取 $1+1$ 维，空间部分同理）：
+@sec-invariant-speed-group 章的群族成员 $G_\chi$，$\chi=1/K$（取 $1+1$ 维，空间部分同理）：
 
 $$
 t'=\frac{t-\dfrac{vx}{K^{2}}}{\sqrt{1-\dfrac{v^{2}}{K^{2}}}},\qquad
@@ -66,7 +66,7 @@ $$
 
 ### 不变量个数从 $1$ 个到 $2$ 个
 
-保慢度群的不变量为
+$G_\chi$ 的不变量为
 
 $$
 Q_K=K^{2}(\Delta t)^{2}-\lVert\Delta\mathbf{x}\rVert^{2}.
@@ -110,7 +110,7 @@ $$
 
 ### 不变算符与色散关系
 
-由不变量 $Q_K$ 的对偶（逆）二次型 $\mathrm{diag}(K^{-2},-1,-1,-1)$，保慢度群的不变算符为
+由不变量 $Q_K$ 的对偶（逆）二次型 $\mathrm{diag}(K^{-2},-1,-1,-1)$，$G_\chi$ 的不变算符为
 
 $$
 \Box_K:=\frac{1}{K^{2}}\partial_t^{2}-\nabla^{2}.
@@ -124,7 +124,7 @@ $$
 -\frac{\omega^{2}}{K^{2}}+\lVert\mathbf{k}\rVert^{2}=-\frac{m^{2}K^{2}}{\hbar^{2}}.
 $$
 
-以 $E=\hbar\omega$、$p=\hbar\lVert\mathbf{k}\rVert$ 写出，得**保慢度群的质量壳关系**：
+以 $E=\hbar\omega$、$p=\hbar\lVert\mathbf{k}\rVert$ 写出，得**群族成员 $G_\chi$ 的质量壳关系**：
 
 $$
 \boxed{\frac{E^{2}}{K^{2}}-\lVert\mathbf{p}\rVert^{2}=m^{2}K^{2}}
@@ -136,11 +136,11 @@ $$ {#eq-qp-m2}
 
 ## 第二部分：伽利略代数与中央扩张 {#sec-qp-part2}
 
-第二部分处理代数。把保慢度群代数收缩到伽利略代数，再走射影表示与中央扩张，定出 $m$ 的代数身份。
+第二部分处理代数。把 $G_\chi$ 的李代数收缩到伽利略代数，再走射影表示与中央扩张，定出 $m$ 的代数身份。
 
-### 保慢度群代数的收缩
+### $G_\chi$ 的李代数的收缩
 
-保慢度群的生成元（向量场）：$H=\partial_t$、$P_i=\partial_i$、$B_i=-\dfrac{x_i}{K^{2}}\partial_t-t\partial_i$。其对易关系为
+$G_\chi$ 的生成元（向量场）：$H=\partial_t$、$P_i=\partial_i$、$B_i=-\dfrac{x_i}{K^{2}}\partial_t-t\partial_i$。其对易关系为
 
 $$
 [B_i,P_j]=\frac{\delta_{ij}}{K^{2}}H,\qquad [B_i,H]=P_i,\qquad [H,P_i]=0.
@@ -212,7 +212,7 @@ $$
 所得的代数**不是** @eq-qp-gal，而是带中央扩张的 **巴格曼代数**。
 :::
 
-**出处**：伽利略群的射线表示、质量以中央荷的身份出现、以及由此而来的质量超选择规则，原始处理见巴格曼 1954 [@bargmann1954]；本章用保慢度群 $G_\chi$ 的收缩重做这条链，目的是把它的**定义域条件**（$K\to\infty$ 且 $\nabla K=0$）显式写出来，见 @sec-qp-scope-limit。
+**出处**：伽利略群的射线表示、质量以中央荷的身份出现、以及由此而来的质量超选择规则，原始处理见巴格曼 1954 [@bargmann1954]；本章用群族成员 $G_\chi$ 的收缩重做这条链，目的是把它的**定义域条件**（$K\to\infty$ 且 $\nabla K=0$）显式写出来，见 @sec-qp-scope-limit。
 
 **证明**：第一式用 $\hat H=mK^{2}\mathbf 1+\hat H_{\text{nr}}$ 代入 @eq-qp-algK；第二式用 $[mK^{2}\mathbf 1,\cdot]=0$。又 $\lim_{K\to\infty}\hat H_{\text{nr}}/K^{2}=0$。$\quad\square$
 
@@ -401,7 +401,7 @@ $$
 
 **证明（对照两条路）**：
 
-**(a) $K$ 有限（保慢度群，含 $K=c$ 的洛伦兹情形）**。由 @eq-qp-m2，
+**(a) $K$ 有限（群族成员 $G_\chi$，含 $K=c$ 的洛伦兹情形）**。由 @eq-qp-m2，
 
 $$
 \hat C:=\frac{\hat H^{2}}{K^{2}}-\lVert\hat{\mathbf P}\rVert^{2}=m^{2}K^{2}\mathbf 1.
@@ -484,7 +484,7 @@ $$ {#eq-qp-schrodinger}
 
 ### 路线二：从不变波动方程取极限
 
-由 @eq-qp-box 与质量壳 @eq-qp-m2，保慢度群的不变波动方程为
+由 @eq-qp-box 与质量壳 @eq-qp-m2，$G_\chi$ 的不变波动方程为
 
 $$
 \left(\frac{1}{K^{2}}\partial_t^{2}-\nabla^{2}+\frac{m^{2}K^{2}}{\hbar^{2}}\right)\psi=0.
@@ -758,7 +758,7 @@ $$
 
 (C) 行的断言要成立，需要外加一条前提：$G_\chi$ 框架是任何关于量子与引力的理论都必须落在其上的底层结构。这条前提本章没有给出——它不来自 @thm-qp-jacobi，也不来自 @eq-qp-residual，因为那两条的**输入**就是 $(G_\chi,\ \nabla K)$ 这一套处置；用它们去推出 (C)，等于以一个结构的成员身份去否认该结构之外的结构。
 
-本书自己在 @sec-invariant-speed-group 章把保慢度群写成以慢度 $\chi$ 为参数的族 $\{G_\chi\}$，$\chi=1/c$ 只是其中一个取值；@sec-twins-comparison 章又列出三组自洽的输入（对称、洛伦兹、伽利略），对同一实验给出不同的数。$G_\chi$ 的框架本身只是可能结构中的一族，本书不据它宣称“唯一真理”——这一条与前言的立场是同一条。
+本书自己在 @sec-invariant-speed-group 章把保慢度群族写成以慢度 $\chi$ 为参数的族 $\{G_\chi\}$，$\chi=1/c$ 只是其中一个取值；@sec-twins-comparison 章又列出三组自洽的输入（对称、洛伦兹、伽利略），对同一实验给出不同的数。$G_\chi$ 的框架本身只是可能结构中的一族，本书不据它宣称“唯一真理”——这一条与前言的立场是同一条。
 
 具体地说，以下进路**不以 (A) 的前提为出发点**，因此本节的结论对它们既不支持也不反对：弯曲时空上的量子场论（不以非相对论极限为前提，也不输出薛定谔方程）、半经典引力 $G_{\mu\nu}=8\pi G\,\langle T_{\mu\nu}\rangle$、广义相对论的有效场论处理、弦论、圈量子引力。@sec-invariant-speed-group 章 @sec-isg-newton-cartan 的固定背景量子理论同属此类：它不取极限，直接在弯曲背景上定义。它们是否成立是另一个问题；本节的输入不足以对它们作出判断。
 
@@ -771,7 +771,7 @@ $$
 | $K\to\infty$ 逐项给出伽利略变换 | @prp-qp-galileo |
 | 不变量成为 $\Delta t$ 与同时事件的 $\lVert\Delta\mathbf{x}\rVert$ 两个 | @eq-qp-two-invariants |
 | 零锥成为 $t=$ 常数 | @sec-qp-part1 |
-| 保慢度群代数 $[\hat B_i,\hat P_j]=\frac{i\hbar}{K^{2}}\delta_{ij}\hat H$ 的收缩 | @eq-qp-algK、@thm-qp-contraction |
+| $G_\chi$ 的李代数 $[\hat B_i,\hat P_j]=\frac{i\hbar}{K^{2}}\delta_{ij}\hat H$ 的收缩 | @eq-qp-algK、@thm-qp-contraction |
 | 静能 $mK^{2}$ 发散与 $1/K^{2}$ 相抵 $\Longrightarrow$ 中央荷 $\hat M=m\mathbf 1$ | @thm-qp-central |
 | 经典实现 $\{K_i,p_j\}=m\delta_{ij}$ 已带中央荷 | @eq-qp-poisson |
 | $H^{2}(\mathfrak{gal},\mathbb R)=\mathbb R$，唯一代表元 $c(\hat B_i,\hat P_j)=\delta_{ij}$ | @thm-qp-extension |
@@ -786,5 +786,5 @@ $$
 
 : 本章各命题及其依据 {#tbl-qp-conclusion}
 
-取定相态参数 $K\to\infty$、$\nabla K=0$ 后，保慢度群的李代数经重整化收缩（静能发散与结构常数消失相抵）产生唯一的中央扩张，中央荷即质量 $m$；由此解出 $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$，并由卡西米尔或德布罗意色散关系生成薛定谔方程；而雅可比恒等式反过来要求 $\nabla K=0$——在本章这套结构里，量子相态与引力相态的定义域不相交，没有二者共有的定义域。本章是同一底座上两条派生路线中量子路线的那一端，引力路线见 @sec-invariant-speed-geometry 章。
+取定相态参数 $K\to\infty$、$\nabla K=0$ 后，$G_\chi$ 的李代数经重整化收缩（静能发散与结构常数消失相抵）产生唯一的中央扩张，中央荷即质量 $m$；由此解出 $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$，并由卡西米尔或德布罗意色散关系生成薛定谔方程；而雅可比恒等式反过来要求 $\nabla K=0$——在本章这套结构里，量子相态与引力相态的定义域不相交，没有二者共有的定义域。本章是同一底座上两条派生路线中量子路线的那一端，引力路线见 @sec-invariant-speed-geometry 章。
 

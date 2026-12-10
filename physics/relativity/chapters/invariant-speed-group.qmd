@@ -1,15 +1,15 @@
-# 保慢度群 {#sec-invariant-speed-group}
+# 保慢度群族 {#sec-invariant-speed-group}
 
 @sec-transform-derivation 章从三条公理出发，以不变对象为起点，取“存在不变时间”推导出了伽利略变换，取“存在不变速度”推导出了洛伦兹变换。本章把这两种情况归入同一个框架：以“保慢度”为公理，慢度 $\chi$ 取遍 $\mathbb{R}$。给定有限非零 $K$，即$\chi=1/K$，得到洛伦兹型变换；给定无限 $|K|\to\infty$，即 $\chi=0$，不变时间 $t'=t$ 出现，得到伽利略变换。两种方式的差别是“不变时间”是一条独立的公理，还是“保慢度”在 $\chi=0$ 处的性质。
 
-## 保慢度群 {#sec-isg-def}
+## 保慢度群族 {#sec-isg-def}
 
-本节给出保慢度群的定义，再由逐个取定给出保慢度群族的定义。先约定本节共用的记号。
+本节先给出保慢度条件，再由逐个取定给出保慢度群族的定义。先约定本节共用的记号。
 
 **记号。** 取 $n\geq2$，坐标空间为 $\mathbb{R}^n$，坐标为 $(x^0,\dots,x^{n-1})$，其中 $x^0=t$。点 $q$ 处的增量记作 $\mathrm{d}x=(\mathrm{d}x^{0},\dots,\mathrm{d}x^{n-1})$，其中时间分量记作 $\mathrm{d}x^{0}=\mathrm{d}t$，空间部分记作 $\mathrm{d}\mathbf{x}:=(\mathrm{d}x^{1},\dots,\mathrm{d}x^{n-1})$，于是 $\lVert\mathrm{d}\mathbf{x}\rVert^{2}=\sum_{a=1}^{n-1}(\mathrm{d}x^{a})^{2}$。变换 $T:x\mapsto x'$ 只更换坐标，同一个增量在新坐标下的分量记作 $\mathrm{d}x'=(\mathrm{d}x'^{0},\dots,\mathrm{d}x'^{n-1})$，其中 $\mathrm{d}x'^{0}=\mathrm{d}t'$、$\mathrm{d}\mathbf{x}':=(\mathrm{d}x'^{1},\dots,\mathrm{d}x'^{n-1})$；由链式法则 $\mathrm{d}x'^{\mu}=\sum_{\nu=0}^{n-1}\frac{\partial x'^{\mu}}{\partial x^{\nu}}\mathrm{d}x^{\nu}$，偏导数在 $q$ 处取值。
 
 ::: {#def-isg-group}
-## 保慢度群
+## 保慢度条件
 
 设 $G$ 是 $\mathbb{R}^n$ 上由 $C^1$ 变换构成的群。取 $\chi\in\mathbb{R}$，若对 $G$ 中每个变换、每点 $q$ 及 $q$ 处每个增量 $\mathrm{d}x$，恒有
 
@@ -17,7 +17,7 @@ $$
 (\mathrm{d}t)^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}\rVert^{2}\ \Longrightarrow\ (\mathrm{d}t')^{2}=\chi^{2}\lVert\mathrm{d}\mathbf{x}'\rVert^{2},
 $$
 
-则称 $(G,\chi)$ 为**保慢度群**，$\chi$ 称为该群的**慢度**。
+则称 $G$ **保持慢度 $\chi$**，$(G,\chi)$ 满足**保慢度条件**，$\chi$ 称为该群的**慢度**。
 :::
 
 @def-ifg-field 用切向量 $v\in T_pM$ 与线性映射 $\Lambda:T_pM\to T_pM$ 陈述同一条件：本章的增量 $\mathrm{d}x$ 对应 $q$ 处切向量在坐标基底下的分量组，变换规则中的雅可比矩阵 $\bigl(\partial x'^{\mu}/\partial x^{\nu}\bigr)$ 对应 $\Lambda$ 的矩阵。两处条件相同，只是记号不同。
@@ -27,10 +27,10 @@ $\mathrm{d}t\neq0$ 时，比值 $\lVert\mathrm{d}\mathbf{x}\rVert/\lvert\mathrm{
 ::: {#def-isg-family}
 ## 保慢度群族
 
-固定 $n\geq2$。若对每个 $\chi\in\mathbb{R}$，都取定一个以 $\chi$ 为慢度的保慢度群 $(G_\chi,\chi)$，则称 $\{G_\chi\}_{\chi\in\mathbb{R}}$ 为一个**保慢度群族**。
+固定 $n\geq2$。若对每个 $\chi\in\mathbb{R}$，都取定一个满足 @def-isg-group 中保慢度条件、慢度为 $\chi$ 的群 $G_\chi$，则称 $\{G_\chi\}_{\chi\in\mathbb{R}}$ 为一个**保慢度群族**。
 :::
 
-$\chi$ 是自由参数，取遍 $\mathbb{R}$；以 $\chi$ 为慢度的保慢度群不止一个，$G_\chi$ 记族中取定的那一个。指定其中一个群时，$\chi$ 可由 $K$ 给出
+$\chi$ 是自由参数，取遍 $\mathbb{R}$；保持慢度 $\chi$ 的群不止一个，$G_\chi$ 记族中取定的那一个。指定其中一个群时，$\chi$ 可由 $K$ 给出
 
 $$
 \chi=\begin{cases}\dfrac{1}{K}, & K\in\mathbb{R}\setminus\{0\},\\[4pt]\lim\limits_{|K|\to\infty}\dfrac{1}{K}=0, & |K|\to\infty,\end{cases}.
@@ -235,7 +235,7 @@ $$ {#eq-isg-A}
 
 取正根，使 $v\to0$ 时 $A\to1$。$\chi\neq0$ 时根号内为 $1-v^{2}/K^{2}$，要求 $|v|<|K|$；$\chi=0$ 时 $A(v)\equiv1$，对 $v$ 无限制。
 
-### 保慢度群
+### 洛伦兹型变换与伽利略变换
 
 $\chi\neq0$ 时 $\chi^{2}=1/K^{2}$，代入 @eq-isg-family 得
 
@@ -253,7 +253,7 @@ $$ {#eq-isg-galilei}
 
 两式出自同一推导：@eq-isg-beta、@eq-isg-w 与 @eq-isg-A 对 $\chi\in\mathbb{R}$ 成立，$\chi=0$ 只是其中一个取值。@eq-isg-final 与 @eq-isg-galilei 合起来只含一个自由参数，即待定的慢度 $\chi$。
 
-把 @eq-isg-family 用于微分：$\mathrm{d}t=\chi\,\mathrm{d}x$ 时，$\mathrm{d}x'=A(v)\,(1-v\chi)\,\mathrm{d}x$，$\mathrm{d}t'=A(v)\,\chi\,(1-v\chi)\,\mathrm{d}x$，故 $\mathrm{d}t'=\chi\,\mathrm{d}x'$，对 $\chi=0$ 亦成立。变换的全体记作 $G_\chi$。$G_\chi$ 又构成群（@sec-isg-invariants）。取 $n=2$，$(G_\chi,\chi)$ 即 @def-isg-group 中的保慢度群，$\chi$ 为其慢度，$\chi\neq0$ 时 $K=1/\chi$ 为其恒速。
+把 @eq-isg-family 用于微分：$\mathrm{d}t=\chi\,\mathrm{d}x$ 时，$\mathrm{d}x'=A(v)\,(1-v\chi)\,\mathrm{d}x$，$\mathrm{d}t'=A(v)\,\chi\,(1-v\chi)\,\mathrm{d}x$，故 $\mathrm{d}t'=\chi\,\mathrm{d}x'$，对 $\chi=0$ 亦成立。变换的全体记作 $G_\chi$。$G_\chi$ 又构成群（@sec-isg-invariants）。取 $n=2$，$G_\chi$ 满足 @def-isg-group 中的保慢度条件，$\chi$ 为其慢度，$\chi\neq0$ 时 $K=1/\chi$ 为其恒速。
 
 由 @eq-isg-family 给出的变换对 $\chi$ 的依赖只通过 $\chi^{2}$，故对每个 $\chi>0$，$G_{\chi}=G_{-\chi}$：二者的差别只在恒速的符号，不在群的结构。
 
@@ -322,7 +322,7 @@ $\chi\in\mathbb{R}$ 时，$|\chi|$ 定出变换的具体形式：$\chi\neq0$ 对
 
 ### $\chi\neq0$
 
-此时 $K=1/\chi$ 有限，@eq-isg-final 给出洛伦兹型变换，取 $K=c$ 即得狭义相对论中的洛伦兹变换。$c$ 是 $K$ 的一个取值，不是 $K$ 本身。在保慢度群的框架里，$K=c$、$K=2c$ 与 $K=0.5c$ 给出同构的群，只是单位尺度不同。
+此时 $K=1/\chi$ 有限，@eq-isg-final 给出洛伦兹型变换，取 $K=c$ 即得狭义相对论中的洛伦兹变换。$c$ 是 $K$ 的一个取值，不是 $K$ 本身。在保慢度群族中，$K=c$、$K=2c$ 与 $K=0.5c$ 给出同构的群，只是单位尺度不同。
 
 ### $\chi=0$（$|K|\to\infty$）的伽利略极限
 
@@ -333,7 +333,7 @@ $$
 \lim_{K\to\infty}\frac{v}{K^{2}}=0.
 $$
 
-故 @eq-isg-galilei；对 $K\to-\infty$ 同样成立。这就是伽利略变换，@eq-isg-w 的合成律相应为 $w=u+v$。直接代入与取极限的结果一致。@eq-isg-galilei 满足 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，正是 @def-isg-group 中 $\chi=0$ 的条件，也即 @cnj-invariant-time，故所得变换群是 @def-isg-group 中 $\chi=0$ 的保慢度群 $G_0$，为族内的成员，不变时间 $t'=t$ 在该点成立。由 @eq-isg-galilei 有 $\Delta t'=\Delta t$；当 $\Delta t=0$ 时还有 $\Delta x'=\Delta x$。时间差的不变与前述秩为 $1$ 的极限一致，空间距离则只在同时事件的切片上保持不变。
+故 @eq-isg-galilei；对 $K\to-\infty$ 同样成立。这就是伽利略变换，@eq-isg-w 的合成律相应为 $w=u+v$。直接代入与取极限的结果一致。@eq-isg-galilei 满足 $\mathrm{d}t=0\ \Longrightarrow\ \mathrm{d}t'=0$，正是 @def-isg-group 中 $\chi=0$ 的条件，也即 @cnj-invariant-time，故所得变换群 $G_0$ 满足 @def-isg-group 中 $\chi=0$ 的保慢度条件，为族内的成员，不变时间 $t'=t$ 在该点成立。由 @eq-isg-galilei 有 $\Delta t'=\Delta t$；当 $\Delta t=0$ 时还有 $\Delta x'=\Delta x$。时间差的不变与前述秩为 $1$ 的极限一致，空间距离则只在同时事件的切片上保持不变。
 
 ### $K\to0$ 的卡罗尔极限
 
@@ -375,7 +375,7 @@ $$ {#eq-isg-carroll}
 
 @fig-invariant-speed 中纵轴 $\gamma_K(v):=A(v)$（@eq-isg-A），$K=c$ 时即狭义相对论的洛伦兹因子 $\gamma$；横轴为 $v/c$，速度以 $c$ 为单位，三条虚线分别标出 $K=c$、$2c$、$3c$ 时曲线的发散位置 $v=K$。$\chi=0$（$|K|\to\infty$）对应水平线 $\gamma_K\equiv1$，即伽利略变换。$K$ 有限时曲线在 $v\to K$ 处发散，$K$ 越小，发散位置越靠左，曲线也就在越低的速度上偏离 $1$；反之 $K$ 越大，曲线在越宽的速度范围内贴近 $1$。
 
-## 保慢度群与狭义洛伦兹变换的关系 {#sec-isg-not-same}
+## 保慢度群族与狭义洛伦兹变换的关系 {#sec-isg-not-same}
 
 $K=c$ 时，族中 $\chi=1/c$ 的那个群与狭义洛伦兹变换作为变换群相同，但两者的公理起点与解释不同；不能把整个族说成狭义洛伦兹变换。
 
@@ -390,7 +390,7 @@ $K=c$ 时，族中 $\chi=1/c$ 的那个群与狭义洛伦兹变换作为变换�
 | $\infty$ 的处理 | 伽利略群是 $\chi=0$ 处的成员；$\chi$ 不取 $\infty$ 为值 | $c$ 有限 |
 | $t$ 的地位 | 随 $\chi$ 而定：$\chi\neq0$ 时随系变，$\chi=0$ 时不变 | 随系改变 |
 
-保慢度群构成一个族，狭义洛伦兹变换是族中的一个群。取 $K=c$ 得到那个群；$\chi=0$ 处是伽利略群，它也是族中的成员，但群结构与前者不同。
+保慢度群族由这些群组成，狭义洛伦兹变换是族中的一个群。取 $K=c$ 得到那个群；$\chi=0$ 处是伽利略群，它也是族中的成员，但群结构与前者不同。
 
 ### 变换群相同而框架不同
 
@@ -398,7 +398,7 @@ $K=c$ 时，族中 $\chi=1/c$ 的那个群与狭义洛伦兹变换作为变换�
 
 ::: {#prp-isg-superposition}
 
-## 保慢度群是一个族而非单个群
+## 保慢度群族是一个族而非单个群
 
 以 $\chi\in\mathbb{R}$ 为参数的保慢度群族由各个 $(G_\chi,\chi)$ 组成；$\chi\neq0$（含 $K=c$）对应相对时空结构，$\chi=0$ 对应绝对时空结构（同时性不随系改变），$K\to0$（$\chi\to\infty$）的极限给出卡罗尔结构（族外，须重新参数化）。在 $\chi$ 未取定时，族本身不偏向其中任何一种。
 :::
@@ -500,7 +500,7 @@ $\Phi$ 为引力势。在这条路线上，“把引力放进几何”等于“�
 | 变换构成以 $\chi$ 为参数的群族 | A1—A4（@eq-isg-final、@eq-isg-galilei），对 $\chi\in\mathbb{R}$ 成立 |
 | $t'=t$ 在 $\chi=0$ 处成立 | @eq-isg-galilei |
 | $\chi$ 不取 $\infty$ 为值；伽利略群是 $\chi=0$ 处的成员，由 (A4) 在 $\chi=0$ 时直接给出，并与 $|K|\to\infty$ 的极限一致，不是拿 $c$ 充当无穷 | @eq-isg-galilei；$\lim_{K\to\infty}\gamma_K=1$ 与 $\lim_{K\to\infty}v/K^{2}=0$ 同时成立 |
-| 保慢度群是一个族，狭义洛伦兹变换是族中的一个群 | @prp-isg-superposition |
+| 保慢度群族是一个族，狭义洛伦兹变换是族中的一个群 | @prp-isg-superposition |
 | 量子力学的两类方程分别对应 $\chi=0$ 与 $\chi=1/c$ | 群表示与极限 |
 | $\chi=0$ 时无事件视界 | 光锥不界定因果范围，无单向膜 |
 

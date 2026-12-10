@@ -8,7 +8,7 @@
 
 ## 局域李代数 {#sec-isd-lie}
 
-慢度场 $\chi(p)$ 逐点给出群 $G_{\chi(p)}$，保慢度群便随点而变，每一点 $p$ 有其自身的李代数。以下在 $\chi(p)\neq0$ 的区域工作，以 $K(p)=1/\chi(p)$ 记该点的恒速。固定一点时 $K(p)$ 可作为常数处理，生成元仍取向量场形式，李括号逐项可算。参数 $\chi(p)$ 改变时结构常数随之改变，取 $K\to\infty$ 便得到群收缩。
+慢度场 $\chi(p)$ 逐点给出群 $G_{\chi(p)}$，群族的成员便随点而变，每一点 $p$ 有其自身的李代数。以下在 $\chi(p)\neq0$ 的区域工作，以 $K(p)=1/\chi(p)$ 记该点的恒速。固定一点时 $K(p)$ 可作为常数处理，生成元仍取向量场形式，李括号逐项可算。参数 $\chi(p)$ 改变时结构常数随之改变，取 $K\to\infty$ 便得到群收缩。
 
 @sec-invariant-speed-field-group 章在 1+1 维用向量场逐项算出了括号；本节把同一计算推到 3+1 维。$K$ 视为该点的常数 $K(p)$，生成元取向量场
 
@@ -390,7 +390,7 @@ $$ {#eq-isd-kn-scaling}
 - 若 $\nabla K\equiv0$，即 $K$ 空间均匀，@tbl-isd-nr-limit 中所有含 $\nabla f$ 的项恒为零。令 $K=K_0$，@eq-isd-nr-field 化为 @eq-isd-kg-const-cancel。取 $K_0\to\infty$ 即得 @eq-isd-sch，极限严格存在；
 - 若 $\nabla K\neq0$，@tbl-isd-nr-limit 中三项按 $K_0^{2}$ 发散，末一项按 $K_0^{4}$ 发散，**非相对论极限不存在**。
 
-上述结论针对 @eq-isd-nr-phase 的相位抽取与 $K=K_0f(\mathbf{x})$ 的极限程序。固定 $\nabla f\neq0$ 时，残留项按 $K_0$ 的正幂发散，不能在该程序中得到 @eq-isd-sch。它不表示 $\nabla K\neq0$ 的点上不存在局域保慢度群，也不排除其他相位或极限程序；后两者不在本节的计算范围内。
+上述结论针对 @eq-isd-nr-phase 的相位抽取与 $K=K_0f(\mathbf{x})$ 的极限程序。固定 $\nabla f\neq0$ 时，残留项按 $K_0$ 的正幂发散，不能在该程序中得到 @eq-isd-sch。它不表示 $\nabla K\neq0$ 的点上不存在满足保慢度条件的局域群，也不排除其他相位或极限程序；后两者不在本节的计算范围内。
 
 ## 中央扩张 {#sec-isd-bargmann}
 
