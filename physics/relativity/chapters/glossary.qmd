@@ -6,8 +6,8 @@
 
 | 术语 | 含义 | 主要出现章 |
 |------|------|------|
-| 速率 | 增量 $\mathrm{d}x$（$\mathrm{d}t\neq0$）的空间长度与时间之比 $\lVert\mathrm{d}\mathbf{x}\rVert/\lvert\mathrm{d}t\rvert$，空间长度按欧氏范数计算；以恒速 $K$ 运动的物体速率为 $\lvert K\rvert$（@def-isg-group） | @sec-invariant-speed-group 章、@sec-invariant-speed-field-group 章 |
-| 慢度 $\chi$ | 由保慢度公理引入的待定参数，取遍 $\mathbb{R}$；$\chi\neq0$ 时 $K=1/\chi$ 为恒速，$\chi=0$ 时群保持同时性（伽利略群，族内成员） | @sec-transform-derivation 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
+| 速率 | 增量 $\mathrm{d}x$（$\mathrm{d}t\neq0$）的空间长度与时间之比 $\lVert\mathrm{d}\mathbf{x}\rVert/\lvert\mathrm{d}t\rvert$，空间长度按欧氏范数计算；以恒速 $K$ 运动的物体速率为 $\lvert K\rvert$（@sec-isg-notation） | @sec-invariant-speed-group 章、@sec-invariant-speed-field-group 章 |
+| 慢度 $\chi$ | 速率的倒数，由慢度不变公理 (A4) 引入的待定参数，取遍 $\mathbb{R}$；$\chi\neq0$ 时 $K=1/\chi$ 为恒速，$\chi=0$ 时群保持同时性（伽利略群，族内成员） | @sec-transform-derivation 章—@sec-maxwell-equations 章、@sec-twins-noninertial 章 |
 | 保慢度群族 $\{G_\chi\}$ | 对每个 $\chi$ 取定一个满足保慢度条件、慢度为 $\chi$ 的群所得的族（@def-isg-family；条件见 @def-isg-group）；单个成员记 $G_\chi$：$\chi\neq0$ 时为洛伦兹型群，$\chi=0$ 时为伽利略群，二者群结构不同；$|\chi|$ 定出群律，$\chi$ 与 $-\chi$ 给出同一个群 | @sec-invariant-speed-group 章、@sec-quantum-phase 章 |
 | 恒速场 | $K(p)=1/\chi(p)$，逐点指定的恒速；仅在 $\chi(p)\neq0$ 处有定义 | @sec-invariant-speed-field-group 章 |
 | 慢度场 | 定义在流形上的函数 $\chi:M\to\mathbb{R}$，逐点指定该点的慢度；本书物理应用取 $\chi\in(0,\infty)$ | @sec-invariant-speed-field-group 章 |
