@@ -21,21 +21,21 @@ $$
 则 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$，从而外尔张量恒为零。
 :::
 
-**证明** 由 $e^{a}{}_{\mu}=K\Lambda^{a}{}_{\mu}$ 得
+**证明** 记 $\Lambda^{a}{}_{\mu}:=\Lambda^{a}{}_{b}\,\delta^{b}{}_{\mu}$，即矩阵 $\Lambda$ 的 $(a,\mu)$ 元，于是 $e^{a}{}_{\mu}=K\,\Lambda^{a}{}_{\mu}$。由标架约定 @def-isd-tetrad，$g_{\mu\nu}=e^{a}{}_{\mu}e^{b}{}_{\nu}\eta_{ab}$，故
 
 $$
-g_{\mu\nu}=e^{a}{}_{\mu}e^{b}{}_{\nu}\eta_{ab}
-=K^{2}\,\Lambda^{a}{}_{\mu}\Lambda^{b}{}_{\nu}\eta_{ab}
-=K^{2}\,(\Lambda^{\mathsf{T}}\eta\Lambda)_{\mu\nu}.
+g_{\mu\nu}=K^{2}\,\Lambda^{a}{}_{\mu}\Lambda^{b}{}_{\nu}\eta_{ab}.
 $$
 
-由 $\Lambda\in SO(1,3)$ 的定义 $\Lambda^{\mathsf{T}}\eta\Lambda=\eta$，故
+$SO(1,3)$ 由满足 $\Lambda^{\mathsf{T}}\eta\Lambda=\eta$ 与 $\det\Lambda=1$ 的矩阵组成；写成分量，前一条件即 $\Lambda^{a}{}_{\mu}\eta_{ab}\Lambda^{b}{}_{\nu}=\eta_{\mu\nu}$，下面只用到它。代入上式得
 
 $$
 g_{\mu\nu}=K^{2}\eta_{\mu\nu}.
 $$
 
-这是共形平坦度规。外尔张量的 $(1,3)$ 型在共形变换下不变，而闵可夫斯基度规的外尔张量为零，故 $C^{\rho}{}_{\sigma\mu\nu}\equiv0$。$\quad\square$
+故 $\Lambda(x)$ 逐点任取，$g_{\mu\nu}$ 都不含它；$K\neq0$ 处 $g$ 为洛伦兹型，与 $\eta$ 同号差。标架中进入度规的只有 $K$。
+
+这是共形平坦度规。$(1,3)$ 型外尔张量在共形变换 $g\mapsto\Omega^{2}g$ 下不变，而闵可夫斯基度规的外尔张量为零，故 $C^{\rho}{}_{\sigma\mu\nu}\equiv0$（@eq-isd-weyl-zero，见 @sec-isd-weyl-zero）。$K\neq0$ 处指标升降不改变其为零。$\quad\square$
 
 **推论** 局部洛伦兹变换，即 $G_{\chi(p)}$ 的全部内容，不携带任何几何信息；共形因子只给出尺度；潮汐效应由外尔张量刻画。标架若只取这一形式，得到的必然是 @sec-invariant-speed-dynamics 章那种外尔$\equiv0$ 的共形平坦几何。
 
@@ -349,11 +349,11 @@ $$
 C_{abcd}=R_{abcd}
 -\frac{1}{2}\bigl(g_{ac}R_{db}-g_{ad}R_{cb}-g_{bc}R_{da}+g_{bd}R_{ca}\bigr)
 +\frac{R}{6}\bigl(g_{ac}g_{db}-g_{ad}g_{cb}\bigr).
-$$
+$$ {#eq-isg2-weyl}
 
 ### 含拖曳的一般族分量
 
-代入 @eq-isg2-gamma 与里奇分量，独立非零分量共 $12$ 个，其余分量由指标对称性与第一比安基恒等式给出。
+把 @eq-isg2-gamma 与里奇分量代入 @eq-isg2-weyl 的定义，独立非零分量共 $12$ 个，其余分量由指标对称性与第一比安基恒等式给出。
 
 $$
 \begin{aligned}
