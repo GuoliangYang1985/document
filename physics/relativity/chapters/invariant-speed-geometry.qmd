@@ -56,12 +56,12 @@ $$ {#eq-isg2-adm}
 
 其中 $K$ 为时移函数，$\beta^{i}$ 为拖曳，$h_{ij}$ 为空间度规。
 
-当 $\beta^{i}=0$、$h_{ij}=\delta_{ij}$ 时，@eq-isg2-adm 化为 $K^{2}\mathrm{d}t^{2}-\lVert\mathrm{d}\mathbf{x}\rVert^{2}$，零锥为 $\lVert\mathrm{d}\mathbf{x}/\mathrm{d}t\rVert=K$。故在这一族里 $K$ 是不变速度，即恒速场。$K$ 是取值待定的实参数，只有取 $K=c$ 时，才等于真空光速，零锥才成为光锥。
+当 $\beta^{i}=0$、$h_{ij}=\delta_{ij}$ 时，@eq-isg2-adm 化为 $\mathrm{d}s^{2}=K^{2}\mathrm{d}t^{2}-\lVert\mathrm{d}\mathbf{x}\rVert^{2}$；令 $\mathrm{d}s^{2}=0$ 得零锥 $\lVert\mathrm{d}\mathbf{x}/\mathrm{d}t\rVert=K$。故在这一族里 $K$ 是不变速度，即恒速场。$K$ 是取值待定的实参数，只有取 $K=c$ 时，才等于真空光速，零锥才成为光锥。
 
 一般情形下，$K$ 的数值与三种不同含义的速度相联系，须加以区分。
 
-- **时移函数**：沿 $x^{i}=$ 常数的曲线有 $\mathrm{d}s=K\,\mathrm{d}t$，即静止钟的读数增量。这是 $K$ 在任何分解里的身份，也是本书称它为恒速场的由来。
-- **坐标速度**：零锥沿 $x^{i}$ 方向的坐标速度为 $K/\sqrt{h_{ii}}$，不是 $K$。本章的史瓦西情形取 $A=1/F$（@eq-isg2-family），径向坐标速度因而是 $K^{2}$ 而非 $K$。
+- **时移函数**：沿 $\mathrm{d}x^{i}+\beta^{i}\mathrm{d}t=0$ 的曲线有 $\mathrm{d}s=K\,\mathrm{d}t$，即静止钟的读数增量。这是 $K$ 在任何分解里的身份，也是本书称它为恒速场的由来。
+- **坐标速度**：在 $h_{ij}$ 对角、且仅 $x^{i}$ 方向有拖曳时，沿 $x^{i}$ 方向取 $\mathrm{d}x^{j}=0\ (j\neq i)$，@eq-isg2-adm 化为 $\mathrm{d}s^{2}=K^{2}\mathrm{d}t^{2}-h_{ii}(\mathrm{d}x^{i}+\beta^{i}\mathrm{d}t)^{2}$；令 $\mathrm{d}s^{2}=0$ 得 $(\mathrm{d}x^{i}/\mathrm{d}t+\beta^{i})^{2}=K^{2}/h_{ii}$，故 $\mathrm{d}x^{i}/\mathrm{d}t=-\beta^{i}\pm K/\sqrt{h_{ii}}$。再令 $\beta^{i}=0$，沿 $x^{i}$ 方向的坐标速度大小才是 $K/\sqrt{h_{ii}}$；再令 $h_{ij}=\delta_{ij}$，坐标速度大小才是 $K$。其余拖曳分量也进入零锥条件，按 @eq-isg2-adm 处理即可。本章的史瓦西情形取 $F=K^{2}$、$A=1/F$、$\Omega=0$（@eq-isg2-family），径向坐标速度因而是 $K^{2}$ 而非 $K$。
 - **局域零锥速度**：用本地尺与本地钟测得，恒为 $1$，与 $K$ 取什么值无关。这是洛伦兹签名度规的性质，不表示 $K$ 等于光速。
 
 后文三种含义并用，各处注明所指。

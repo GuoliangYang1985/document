@@ -33,7 +33,7 @@ $\chi$ 由常数升级为慢度场之后，逐点的 $G_{\chi(p)}$ 仍成群，�
 
 **版本**：2.0
 
-**新版网址**：<https://github.com/GuoliangYang1985/document/tree/main/physics/relativity/_book/理论测量的边界.pdf>
+**新版网址**：<https://github.com/GuoliangYang1985/document/tree/main/physics/relativity/_book>
 
 :::
 
