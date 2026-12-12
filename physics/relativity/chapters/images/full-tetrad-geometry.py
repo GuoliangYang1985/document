@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """第 6 章：含拖曳与剪切的完整族
 ds^2 = F(r) dt^2 - A(r) dr^2 - r^2 dtheta^2 - r^2 sin^2(theta) (dphi + Omega(r) dt)^2
-其中 F = K^2, K 为恒速场（局部光速上限）。
+其中 F = K^2, K 为恒速场（取值待定；仅当 K=c 时才等于真空光速）。
 严格计算 Christoffel / Ricci / R / Einstein / Weyl。
 """
 import sympy as sp

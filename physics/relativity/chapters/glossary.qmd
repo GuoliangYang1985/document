@@ -16,7 +16,7 @@
 | 纤维 | 群丛在底流形一点上的一份结构；每根纤维上是一个作用于该点切空间 $T_pM$ 的群 $G_{\chi(p)}$ | @sec-invariant-speed-field-group 章 |
 | 李代数丛 | 逐点一个李代数，结构常数随点变化 | @sec-invariant-speed-field-group 章 |
 | 群收缩（文献术语） | $K\to\infty$（$\chi\to0$）或 $K\to0$（$\chi\to\infty$）的极限操作（伊诺努-维格纳意义），本书称极限，见 @sec-isg-known | @sec-invariant-speed-group 章 |
-| 卡罗尔结构 | $K\to0$（$\chi\to\infty$）端的族外极限：光锥成为 $t=$ 常数 | @sec-invariant-speed-group 章 |
+| 卡罗尔结构 | $K\to0$（$\chi\to\infty$）端的族外极限：零锥收缩为时间轴（$t=$ 常数是 $K\to\infty$ 的伽利略极限） | @sec-invariant-speed-group 章 |
 | 牛顿-嘉当几何 | $\chi=0$（由 $|K|\to\infty$ 的极限得出）对应的度规形式：度规不可逆，时间一形式（秩 $1$）与空间度规（秩 $3$）分为两个对象 | @sec-invariant-speed-group 章 |
 | 巴格曼群 | 伽利略群的中央扩张，多一个中心坐标 $\zeta$，扩张参数为质量；质量即由该扩张导出 | @sec-invariant-speed-group 章、@sec-invariant-speed-field-group 章、@sec-wave-mechanics 章、@sec-quantum-phase 章 |
 | 中央扩张 | 给李代数添一个与所有元素对易的中心方向；伽利略代数有，庞加莱型代数无；量子部分中该方向唯一，由质量标记 | @sec-invariant-speed-field-group 章、@sec-wave-mechanics 章、@sec-quantum-phase 章 |
@@ -36,7 +36,7 @@
 
 | 术语 | 含义 | 主要出现章 |
 |------|------|------|
-| 时移函数 $K$ | ADM 分解中的时间尺度因子；本书取时移函数即恒速场（$h=\delta$ 时等于坐标光速，一般情形见 @sec-isg2-dof 的三行区分） | @sec-invariant-speed-geometry 章 |
+| 时移函数 $K$ | ADM 分解中的时间尺度因子；本书取时移函数即恒速场（$h=\delta$ 时等于坐标速度，一般情形见 @sec-isg2-dof 的三行区分） | @sec-invariant-speed-geometry 章 |
 | 拖曳 $\beta^{i}$ | 空间坐标随时间的漂移（拖曳），产生 $g_{0i}\neq0$ | @sec-invariant-speed-geometry 章 |
 | 剪切 | $h_{ij}$ 中不可由共形因子吸收的各向异性部分 | @sec-invariant-speed-geometry 章 |
 | 静止限 | $g_{00}=0$ 的曲面，等价于 $\lvert\beta\rvert_h=K$ | @sec-invariant-speed-geometry 章 |
