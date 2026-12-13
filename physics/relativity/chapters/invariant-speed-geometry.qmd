@@ -113,6 +113,16 @@ $$
 
 ### 含非对角项的全部非零分量
 
+把 @eq-isg2-family 的括号展开，并用 $s=\sin\theta$，得
+
+$$
+\mathrm{d}s^{2}=(F-r^{2}s^{2}\Omega^{2})\,\mathrm{d}t^{2}
+-2r^{2}s^{2}\Omega\,\mathrm{d}t\,\mathrm{d}\phi
+-A\,\mathrm{d}r^{2}-r^{2}\mathrm{d}\theta^{2}-r^{2}s^{2}\mathrm{d}\phi^{2}.
+$$ {#eq-isg2-family-expanded}
+
+与 $\mathrm{d}s^{2}=g_{\mu\nu}\mathrm{d}x^{\mu}\mathrm{d}x^{\nu}$ 逐项比较。$(\mathrm{d}t)^{2}$ 的系数给出 $g_{00}=F-r^{2}s^{2}\Omega^{2}$；交叉项须写成 $2g_{03}\mathrm{d}t\,\mathrm{d}\phi$，故 $g_{03}=g_{30}=-r^{2}s^{2}\Omega$，其中一半来自 $g_{03}$、一半来自对称的 $g_{30}$。空间对角项直接给出 $g_{11}=-A$、$g_{22}=-r^{2}$、$g_{33}=-r^{2}s^{2}$，即以下两式。
+
 $$
 g_{00}=F-r^{2}s^{2}\Omega^{2},\qquad
 g_{03}=g_{30}=-r^{2}s^{2}\Omega,
