@@ -120,7 +120,7 @@ for a, book_ly, book_yr in ((9.8, 0.97, 0.67), (0.98, 9.7, 6.7), (0.098, 97, 67)
     report("a=%g m/s^2 的 (c/a)ln2（年）" % a, book_yr, s / yr)
 
 print("=" * 100)
-print("第 9 章 时钟耦合：量级估计")
+print("演化速率耦合框架：量级估计")
 print("=" * 100)
 report("sigma(alpha) = 1e-18 / 1.1e-13（量级）", 1e-5, 1e-18 / 1.1e-13, mag=True)
 

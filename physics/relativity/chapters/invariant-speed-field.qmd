@@ -449,7 +449,7 @@ $$
 
 其中空间部分 $\partial_k\Gamma^{k}{}_{\nu\sigma}$ 合并了上式后三项。当具体计算 $R_{00}$ 时，自由指标 $\nu$ 与 $\sigma$ 均取为 $0$，拆分式即化为 $\partial_\rho\Gamma^{\rho}{}_{00} = \partial_0\Gamma^{0}{}_{00} + \partial_k\Gamma^{k}{}_{00}$；代入 @eq-ifg-christoffel 与 @eq-ricci-notation-def 后逐项计算。
 
-**(a) $R_{00}$** 的四项依次为。
+**(a) $R_{00}$** 的四项依次计算如下。
 
 第一项
 

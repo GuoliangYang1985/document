@@ -51,7 +51,10 @@
 % \CTEXsetup 在 ctex 2.x 已弃用，编译时逐次告警；改用 \ctexset。
 \ctexset{
     chapter/name = {第,章},
-    chapter/number = \arabic{chapter}
+    chapter/number = \arabic{chapter},
+    % 篇扉页排印“第一篇”。不用“部分”：第 7 章以“第一部分……第四部分”称呼
+    % 本章的四节（正文与交叉引用共 25 处），书级分部若同名，读者会把两者混在一起。
+    part/name = {第,篇}
 }
 % 章号自动改为"第N章"（ctexbook 内置），并按 display 样式居中。
 \titleformat{\chapter}

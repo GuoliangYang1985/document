@@ -76,10 +76,6 @@ PAIRS = [
     ("chapters/notation.qmd", "按退化边界理解", "按边界点理解", 1),
     ("chapters/notation.qmd", "$K=\\infty$ 时退化为 $\\mathrm{d}t^{2}$", "$K=\\infty$ 时取 $\\mathrm{d}t^{2}$", 1),
 
-    # 导览
-    ("chapters/reading-guide.qmd", "$K$ 无梯度时度规退化为 Minkowski", "$K$ 无梯度时度规成为 Minkowski 度规", 1),
-    ("chapters/reading-guide.qmd", "当补偿速度取零时退化为标准麦克斯韦方程组", "当补偿速度取零时成为标准麦克斯韦方程组", 1),
-
     # 量子相位
     ("chapters/quantum-phase.qmd", "### 不变量的退化：从 $1$ 个到 $2$ 个", "### 不变量的个数：从 $1$ 个到 $2$ 个", 1),
     ("chapters/quantum-phase.qmd", "### 零锥的退化", "### 零锥的形状", 1),

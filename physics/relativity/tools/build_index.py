@@ -22,17 +22,25 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PDF = os.path.join(ROOT, "_book", "理论测量的边界.pdf")
 
 # ---- 0. 章号：按 _quarto.yml 的章节顺序编号，前置件与附录取名不计号
-FRONT = {"index.qmd", "reading-guide.qmd", "notation.qmd", "glossary.qmd",
+FRONT = {"index.qmd", "notation.qmd", "glossary.qmd",
          "term-index.qmd", "references.qmd", "acc-source.qmd", "sector-metrics.qmd"}
 
 
 def chapter_map():
     """返回 {文件名: 章序号}，只含正文各章。"""
-    yml = io.open(os.path.join(ROOT, "_quarto.yml"), encoding="utf-8").read()
-    m = re.search(r"\n\s*chapters:\s*\n((?:\s*-\s*\S+\n)+)", yml)
-    if not m:
+    lines = io.open(os.path.join(ROOT, "_quarto.yml"), encoding="utf-8").read().split("\n")
+    start = next((i for i, l in enumerate(lines) if re.match(r"\s*chapters:\s*$", l)), None)
+    if start is None:
         return {}
-    files = re.findall(r"-\s*(\S+)", m.group(1))
+    # 逐行读取 book.chapters 列表：分部条目（- part: …）及其嵌套的 chapters: 键
+    # 不是章，不计号；章的先后以列表顺序为准，与 PDF 的实际章号一致。
+    files = []
+    for l in lines[start + 1:]:
+        if l.strip() and not l.startswith(" "):
+            break
+        m2 = re.match(r"\s*-\s*(\S+)\s*$", l)
+        if m2:
+            files.append(m2.group(1))
     out, n = {}, 0
     for f in files:
         base = os.path.basename(f)

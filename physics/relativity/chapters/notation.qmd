@@ -111,18 +111,12 @@ $$
 
 **$\hbar$ 与 $h$**：$\hbar$ 恒为约化普朗克常数；$h$ 另有两种含义（见下），与 $\hbar$ 无关。
 
-## @sec-flat-space-gravity 章—@sec-clock-coupling 章 {#sec-notation-later}
+## @sec-flat-space-gravity 章的符号 {#sec-notation-later}
 
 | 符号 | 含义 | 主要出处 |
 |------|------|------|
-| $h$、$h_{\mu\nu}$ | 度规扰动，$g=\eta+h$；@sec-clock-coupling 章的 $h_{i}$ 是**函数**（另一含义） | @sec-flat-space-gravity 章、@sec-clock-coupling 章 |
+| $h$、$h_{\mu\nu}$ | 度规扰动，$g=\eta+h$ | @sec-flat-space-gravity 章 |
 | $\Phi$ | 背景场（@sec-clock-coupling 章中为**给定的自变量**，不由方程决定） | @sec-two-source-field 章、@sec-clock-coupling 章 |
-| $f_{i}$ | 第 $i$ 类钟的速率函数 | @sec-clock-coupling 章 |
-| $X_{ij}=f_{i}/f_{j}$ | 两类钟的比值 | @sec-clock-coupling 章 |
-| $Q_{ij}$、$P_{i}$ | 两点比较量；$Q_{ij}$ 落在 $\mathscr{M}$ 上，$P_{i}$ 依赖代表 | @sec-clock-coupling 章 |
-| $\mathscr{M}$ | 模空间（等价类空间） | @sec-clock-coupling 章 |
-| $\mathscr{C}$ | 约束算子 $A_{R}\otimes 1-1\otimes A_{C}$ | @sec-clock-coupling 章 |
-| $E$、$E_{C}$ | 正算子值测度、时钟子系统的正算子值测度 | @sec-clock-coupling 章 |
 
 ## 双生子实验 {#sec-notation-twins}
 
@@ -136,6 +130,18 @@ $$
 | $d$ | 单程距离；@sec-asymmetric-twins 章中 $d=vt_1$ |
 | $t_1$、$\Delta$、$\varepsilon$ | 惯性段的坐标时、转向段占的坐标时、转向段的线长（@sec-asymmetric-twins 章） |
 | $T$ | 全程坐标时；@sec-asymmetric-twins 章中 $T=2t_1+\Delta$ |
+
+## @sec-clock-coupling 章的符号 {#sec-notation-clock}
+
+| 符号 | 含义 |
+|------|------|
+| $h_{i}$ | 余循环平凡性判据中的函数（$X_{ij}=h_{i}/h_{j}$）；与上文作为度规扰动的 $h_{\mu\nu}$ 同形不同义 |
+| $f_{i}$ | 第 $i$ 类钟的速率函数 |
+| $X_{ij}=f_{i}/f_{j}$ | 两类钟的比值 |
+| $Q_{ij}$、$P_{i}$ | 两点比较量；$Q_{ij}$ 落在 $\mathscr{M}$ 上，$P_{i}$ 依赖代表 |
+| $\mathscr{M}$ | 模空间（等价类空间） |
+| $\mathscr{C}$ | 约束算子 $A_{R}\otimes 1-1\otimes A_{C}$ |
+| $E$、$E_{C}$ | 正算子值测度、时钟子系统的正算子值测度 |
 
 ## 书末两章的符号 {#sec-notation-acc}
 
