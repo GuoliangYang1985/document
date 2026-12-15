@@ -136,6 +136,50 @@ $g_{03}$ 是拖曳给出的非对角项，$\Omega\neq0$ 时不为零。
 
 ### 逆度规与行列式
 
+把 @eq-isg2-g00—@eq-isg2-gij 按 $t,r,\theta,\phi$ 排成矩阵（$s=\sin\theta$）
+
+$$
+(g_{\mu\nu})=
+\begin{pmatrix}
+F-r^{2}s^{2}\Omega^{2} & 0 & 0 & -r^{2}s^{2}\Omega\\
+0 & -A & 0 & 0\\
+0 & 0 & -r^{2} & 0\\
+-r^{2}s^{2}\Omega & 0 & 0 & -r^{2}s^{2}
+\end{pmatrix}.
+$$
+
+$g_{11}$、$g_{22}$ 是孤立对角元，取倒数即得其逆。非对角部分只落在 $(t,\phi)$ 上，把该 $2\times2$ 块记作
+
+$$
+M=\begin{pmatrix}
+F-r^{2}s^{2}\Omega^{2} & -r^{2}s^{2}\Omega\\
+-r^{2}s^{2}\Omega & -r^{2}s^{2}
+\end{pmatrix}.
+$$
+
+由二阶逆矩阵公式 $M^{-1}=\dfrac{1}{\det M}\begin{pmatrix}m_{22}&-m_{12}\\-m_{21}&m_{11}\end{pmatrix}$，先算
+
+$$
+\begin{aligned}
+\det M
+&=\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)\bigl(-r^{2}s^{2}\bigr)-\bigl(-r^{2}s^{2}\Omega\bigr)^{2}\\
+&=-r^{2}s^{2}F+r^{4}s^{4}\Omega^{2}-r^{4}s^{4}\Omega^{2}
+=-r^{2}s^{2}F,
+\end{aligned}
+$$
+
+其中含 $\Omega^{2}$ 的两项抵消，拖曳不进入这一因子。于是
+
+$$
+M^{-1}=\frac{1}{-r^{2}s^{2}F}
+\begin{pmatrix}
+-r^{2}s^{2} & r^{2}s^{2}\Omega\\
+r^{2}s^{2}\Omega & F-r^{2}s^{2}\Omega^{2}
+\end{pmatrix},
+$$
+
+逐项读出即以下两式。
+
 $$
 g^{00}=\frac{1}{F},\qquad g^{03}=g^{30}=-\frac{\Omega}{F},\qquad
 g^{11}=-\frac{1}{A},\qquad g^{22}=-\frac{1}{r^{2}},
@@ -144,6 +188,18 @@ $$
 $$
 g^{33}=\frac{\Omega^{2}}{F}-\frac{1}{r^{2}s^{2}},
 $$ {#eq-isg2-ginv}
+
+把指标重排为 $(t,\phi,r,\theta)$，矩阵成为分块对角 $\mathrm{diag}\bigl(M,-A,-r^{2}\bigr)$；行与列各作一次同样的置换，两个符号相消，行列式不变。故
+
+$$
+\begin{aligned}
+\det g&=\det M\cdot g_{11}\,g_{22}\\
+&=\bigl(-r^{2}s^{2}F\bigr)(-A)\bigl(-r^{2}\bigr)
+=-r^{4}AF\,s^{2}.
+\end{aligned}
+$$
+
+取 $A>0$、$F>0$、$s=\sin\theta\geq0$ 的正根，得 $\sqrt{-g}=r^{2}s\sqrt{AF}$，合写为下式。
 
 $$
 \det g=-r^{4}AF\,s^{2},\qquad \sqrt{-g}=r^{2}s\,\sqrt{AF}.
