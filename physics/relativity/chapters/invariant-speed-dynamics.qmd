@@ -609,7 +609,7 @@ $$
 
 ## 与对角约定的对照 {#sec-isd-diag}
 
-本节的标架约定与 @sec-invariant-speed-field-group 章的对角约定作一对照。取 $K$ 为常数，@eq-isd-metric-tetrad 的二次型为 $K^{2}(t^{2}-\lVert\mathbf{x}\rVert^{2})$；@sec-invariant-speed-field-group 章对角约定的二次型为 $K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}$，即 @sec-invariant-speed-group 章的不变量 $Q_K$。二者相差一次空间坐标重标度。令 $\mathbf{y}:=K\mathbf{x}$，则
+本节的标架约定与 @sec-invariant-speed-field-group 章的对角约定作一对照。取 $K$ 为常数，@eq-isd-metric-tetrad 的二次型为 $K^{2}(t^{2}-\lVert\mathbf{x}\rVert^{2})$；@sec-invariant-speed-field-group 章对角约定的二次型即 @sec-invariant-speed-group 章的不变量 $Q_K$（@eq-isg-qK）。二者相差一次空间坐标重标度。令 $\mathbf{y}:=K\mathbf{x}$，则
 
 $$
 K^{2}\bigl(t^{2}-\lVert\mathbf{x}\rVert^{2}\bigr)=K^{2}t^{2}-\lVert\mathbf{y}\rVert^{2},

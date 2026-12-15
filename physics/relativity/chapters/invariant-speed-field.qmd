@@ -282,7 +282,7 @@ g^{\mu\nu} =
 $$ {#eq-ifg-matrices}
 :::
 
-$K$ 为常数时，@eq-ifg-metric 的系数与 @sec-invariant-speed-group 章的不变量 $Q_K=K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}$ 相同，@eq-ifg-metric 即把二次型 $Q_K$ 用于坐标微分 $(\mathrm{d}t,\mathrm{d}x^{1},\dots,\mathrm{d}x^{n})$。$g_{ij}=-\delta_{ij}$ 是常数，故 $\partial_\mu g_{ij}=0$；唯一的非零导数是 $\partial_\mu g_{00}=2K\,\partial_\mu K$。后续各项计算均以此简化为基础。
+$K$ 为常数时，@eq-ifg-metric 的系数与 @sec-invariant-speed-group 章的不变量 $Q_K$（@eq-isg-qK）相同，@eq-ifg-metric 即把二次型 $Q_K$ 用于坐标微分 $(\mathrm{d}t,\mathrm{d}x^{1},\dots,\mathrm{d}x^{n})$。$g_{ij}=-\delta_{ij}$ 是常数，故 $\partial_\mu g_{ij}=0$；唯一的非零导数是 $\partial_\mu g_{00}=2K\,\partial_\mu K$。后续各项计算均以此简化为基础。
 
 ### 联络的逐项计算
 

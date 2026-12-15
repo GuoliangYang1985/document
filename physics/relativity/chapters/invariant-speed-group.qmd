@@ -306,7 +306,13 @@ Q_\chi(t',x')
 =Q_\chi(t,x),
 $$
 
-即 $Q_\chi$ 不变。$\chi=0$ 时 $Q_\chi=t^{2}$，秩由 $2$ 变 $1$，只固定时间方向的度量，空间距离不再受这一个二次型的约束；在 $\chi=0$ 处不变对象须改用分离的两种结构来记，其几何形式见 @sec-isg-newton-cartan。$\chi\neq0$ 时 $Q_K:=K^{2}Q_\chi=K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}$ 与 $Q_\chi$ 同时不变，只差常数因子 $K^{2}$；@sec-invariant-speed-field-group 章起以 $Q_K$ 为不变量，它在 $\chi\to0$ 处没有有限极限。
+即 $Q_\chi$ 不变。$\chi=0$ 时 $Q_\chi=t^{2}$，秩由 $2$ 变 $1$，只固定时间方向的度量，空间距离不再受这一个二次型的约束；在 $\chi=0$ 处不变对象须改用分离的两种结构来记，其几何形式见 @sec-isg-newton-cartan。$\chi\neq0$ 时记
+
+$$
+Q_K:=K^{2}Q_\chi=K^{2}t^{2}-\lVert\mathbf{x}\rVert^{2}.
+$$ {#eq-isg-qK}
+
+它与 $Q_\chi$ 同时不变，只差常数因子 $K^{2}$；@sec-invariant-speed-field-group 章起以 $Q_K$ 为不变量，它在 $\chi\to0$ 处没有有限极限。
 
 在 $n$ 维上，沿 $x$ 轴的推动不改变其余空间坐标，上面的计算逐项适用；由 (A2)，沿其余方向的推动由空间旋转得到，而旋转保持 $t$ 与 $\lVert\mathbf{x}\rVert^{2}$，故 $G_\chi$ 保持 $Q_\chi$。@def-isg-group 只要求保持 (A4) 中的条件，不要求 $Q_\chi$ 的数值不变：公理 (A1)—(A4) 不排除伸缩 $(t,\mathbf{x})\mapsto(\lambda t,\lambda\mathbf{x})$（$\lambda\neq0$），它线性、可逆、满足该条件，相对速度为零，却把 $Q_\chi$ 换成 $\lambda^{2}Q_\chi$。推导以相对速度 $v$ 为参数，并取 $v=0$ 的变换为恒等变换，所得的 $G_\chi$ 不含伸缩，$Q_\chi$ 的数值不变有赖于这一取定。
 
