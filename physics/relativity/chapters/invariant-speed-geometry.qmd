@@ -319,13 +319,13 @@ $$
 =\frac{1}{A}\Bigl(\tfrac12F'-r\,s^{2}\Omega^{2}-r^{2}s^{2}\Omega\,\Omega'\Bigr),\\
 \Gamma^{1}{}_{03}&=-\tfrac{1}{A}\Gamma_{103}=\tfrac{1}{A}\Gamma_{013}
 =-\frac{r\,s^{2}(r\Omega'+2\Omega)}{2A},\\
-\Gamma^{1}{}_{11}&=-\tfrac{1}{A}\Gamma_{111}=\frac{A'}{2A},\qquad
-\Gamma^{1}{}_{22}=-\tfrac{1}{A}\Gamma_{122}=-\frac{r}{A},\qquad
-\Gamma^{1}{}_{33}=-\tfrac{1}{A}\Gamma_{133}=-\frac{r\,s^{2}}{A};\\[3pt]
-\Gamma^{2}{}_{00}&=-\tfrac{1}{r^{2}}\Gamma_{200}=-\tfrac12\Omega^{2}\sin 2\theta,\qquad
-\Gamma^{2}{}_{03}=-\tfrac{1}{r^{2}}\Gamma_{203}=-\tfrac12\Omega\sin 2\theta,\\
-\Gamma^{2}{}_{12}&=-\tfrac{1}{r^{2}}\Gamma_{212}=\frac{1}{r},\qquad
-\Gamma^{2}{}_{33}=-\tfrac{1}{r^{2}}\Gamma_{233}=-\tfrac12\sin 2\theta.
+\Gamma^{1}{}_{11}&=-\tfrac{1}{A}\Gamma_{111}=\frac{A'}{2A},\\
+\Gamma^{1}{}_{22}&=-\tfrac{1}{A}\Gamma_{122}=-\frac{r}{A},\\
+\Gamma^{1}{}_{33}&=-\tfrac{1}{A}\Gamma_{133}=-\frac{r\,s^{2}}{A};\\[3pt]
+\Gamma^{2}{}_{00}&=-\tfrac{1}{r^{2}}\Gamma_{200}=-\tfrac12\Omega^{2}\sin 2\theta,\\
+\Gamma^{2}{}_{03}&=-\tfrac{1}{r^{2}}\Gamma_{203}=-\tfrac12\Omega\sin 2\theta,\\
+\Gamma^{2}{}_{12}&=-\tfrac{1}{r^{2}}\Gamma_{212}=\frac{1}{r},\\
+\Gamma^{2}{}_{33}&=-\tfrac{1}{r^{2}}\Gamma_{233}=-\tfrac12\sin 2\theta.
 \end{aligned}
 $$
 
@@ -388,11 +388,11 @@ $$
 $$
 
 $$
-\Gamma^{3}{}_{01}=\frac{r^{2}s^{2}\Omega^{2}\Omega'}{2F}+\frac{\Omega'}{2}-\frac{\Omega\,F'}{2F}+\frac{\Omega}{r},
+\Gamma^{3}{}_{01}=\frac{r^{2}s^{2}\Omega^{2}\Omega'}{2F}+\frac{\Omega'}{2}-\frac{\Omega\,F'}{2F}+\frac{\Omega}{r},\qquad
+\Gamma^{3}{}_{02}=\Omega\cot\theta,
 $$
 
 $$
-\Gamma^{3}{}_{02}=\Omega\cot\theta,\qquad
 \Gamma^{3}{}_{13}=\frac{r^{2}s^{2}\Omega\,\Omega'}{2F}+\frac{1}{r},\qquad
 \Gamma^{3}{}_{23}=\cot\theta.
 $$ {#eq-isg2-gamma}
