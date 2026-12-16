@@ -4,7 +4,7 @@
 
 本章沿用 @sec-invariant-speed-field-group 章的分层：$\chi$ 是待定慢度，$K=1/\chi$ 是恒速，公式与场方程仍以 $K$ 书写，只在 $\chi\neq0$ 处成立。$|K|\to\infty$ 对应 $\chi=0$，所得的伽利略群是族内的成员，由该极限得出；$K\to0$ 对应 $\chi\to\infty$，是族外的卡罗尔极限。
 
-本章不在强引力背景下使用非相对论量子力学，理由见 @sec-isg2-qm。全章记 $F:=K^{2}$、$s:=\sin\theta$，撇号表示 $\mathrm{d}/\mathrm{d}r$。
+本章不在强引力背景下使用非相对论量子力学，理由见 @sec-isg2-qm。全章记 $F:=K^{2}$、$s:=\sin\theta$，撇号表示 $\mathrm{d}/\mathrm{d}r$，坐标次序为 $(t,r,\theta,\phi)=(x^{0},x^{1},x^{2},x^{3})$。
 
 ## 共形平坦不满足要求 {#sec-isg2-nogo}
 
@@ -178,15 +178,13 @@ r^{2}s^{2}\Omega & F-r^{2}s^{2}\Omega^{2}
 \end{pmatrix},
 $$
 
-逐项读出即以下两式。
+逐项读出即下式。
 
 $$
-g^{00}=\frac{1}{F},\qquad g^{03}=g^{30}=-\frac{\Omega}{F},\qquad
-g^{11}=-\frac{1}{A},\qquad g^{22}=-\frac{1}{r^{2}},
-$$
-
-$$
-g^{33}=\frac{\Omega^{2}}{F}-\frac{1}{r^{2}s^{2}},
+\begin{aligned}
+g^{00}=\frac{1}{F},\qquad &g^{03}=g^{30}=-\frac{\Omega}{F},\\[3pt]
+g^{11}=-\frac{1}{A},\qquad &g^{22}=-\frac{1}{r^{2}},\qquad g^{33}=\frac{\Omega^{2}}{F}-\frac{1}{r^{2}s^{2}}.
+\end{aligned}
 $$ {#eq-isg2-ginv}
 
 把指标重排为 $(t,\phi,r,\theta)$，矩阵成为分块对角 $\mathrm{diag}\bigl(M,-A,-r^{2}\bigr)$；行与列各作一次同样的置换，两个符号相消，行列式不变。故
@@ -246,21 +244,133 @@ $$
 \bigl(\partial_\mu g_{\nu\sigma}+\partial_\nu g_{\mu\sigma}-\partial_\sigma g_{\mu\nu}\bigr).
 $$
 
-逐项代入 @eq-isg2-g00—@eq-isg2-ginv，得 $15$ 个非零分量
+在 @eq-isg2-family 所取的族中，$F$、$A$、$\Omega$ 只依赖 $r$，故 $\partial_0 g_{\mu\nu}=\partial_3 g_{\mu\nu}=0$；把 @eq-isg2-g00—@eq-isg2-gij 对 $r$、$\theta$ 求导，非零者只有（用 $\partial_\theta s^{2}=\sin 2\theta$）
 
 $$
-\Gamma^{0}{}_{01}=\frac{F'-r^{2}s^{2}\Omega\,\Omega'}{2F},
-$$
+\begin{aligned}
+\partial_1 g_{00}&=F'-2rs^{2}\Omega^{2}-2r^{2}s^{2}\Omega\Omega',
+&\partial_2 g_{00}&=-r^{2}\Omega^{2}\sin 2\theta,\\
+\partial_1 g_{03}&=-rs^{2}\bigl(r\Omega'+2\Omega\bigr),
+&\partial_2 g_{03}&=-r^{2}\Omega\sin 2\theta,\\
+\partial_1 g_{11}&=-A',\qquad \partial_1 g_{22}=-2r,
+&\partial_2 g_{33}&=-r^{2}\sin 2\theta.\\
+\partial_1 g_{33}&=-2rs^{2}.
+\end{aligned}
+$$ {#eq-isg2-deriv}
+
+记第一类克里斯托弗尔符号 $\Gamma_{\lambda\mu\nu}:=\tfrac12\bigl(\partial_\mu g_{\nu\lambda}+\partial_\nu g_{\mu\lambda}-\partial_\lambda g_{\mu\nu}\bigr)$，则 $\Gamma^{\rho}{}_{\mu\nu}=g^{\rho\lambda}\Gamma_{\lambda\mu\nu}$。由 @eq-isg2-ginv，逆度规在 $\rho=0,3$ 时只在 $(t,\phi)$ 块内非零，$\rho=1,2$ 时各只有一个对角元，故全部计算只需下面四个组合
 
 $$
+\begin{aligned}
+\Gamma^{0}{}_{\mu\nu}&=\frac{1}{F}\Gamma_{0\mu\nu}-\frac{\Omega}{F}\Gamma_{3\mu\nu},
+&\Gamma^{3}{}_{\mu\nu}&=-\frac{\Omega}{F}\Gamma_{0\mu\nu}
++\Bigl(\frac{\Omega^{2}}{F}-\frac{1}{r^{2}s^{2}}\Bigr)\Gamma_{3\mu\nu},\\
+\Gamma^{1}{}_{\mu\nu}&=-\frac{1}{A}\Gamma_{1\mu\nu},
+&\Gamma^{2}{}_{\mu\nu}&=-\frac{1}{r^{2}}\Gamma_{2\mu\nu}.
+\end{aligned}
+$$ {#eq-isg2-gamma-combo}
+
+由 @eq-isg2-deriv 读出非零的 $\Gamma_{\lambda\mu\nu}$，按 $\lambda$ 分组（对 $\mu\nu$ 对称，只列 $\mu\leq\nu$）
+
+$$
+\begin{aligned}
+\lambda=0:\quad
+&\Gamma_{001}=\tfrac12F'-rs^{2}\Omega^{2}-r^{2}s^{2}\Omega\Omega',
+\quad \Gamma_{002}=-\tfrac12r^{2}\Omega^{2}\sin 2\theta,\\
+&\Gamma_{013}=-\tfrac12rs^{2}\bigl(r\Omega'+2\Omega\bigr),
+\quad \Gamma_{023}=-\tfrac12r^{2}\Omega\sin 2\theta;\\[3pt]
+\lambda=1:\quad
+&\Gamma_{100}=-\Gamma_{001},\quad \Gamma_{103}=-\Gamma_{013},
+\quad \Gamma_{111}=-\tfrac12A',\\
+&\Gamma_{122}=r,\quad \Gamma_{133}=rs^{2};\\[3pt]
+\lambda=2:\quad
+&\Gamma_{200}=\tfrac12r^{2}\Omega^{2}\sin 2\theta,
+\quad \Gamma_{203}=\tfrac12r^{2}\Omega\sin 2\theta,\\
+&\Gamma_{212}=-r,\quad \Gamma_{233}=\tfrac12r^{2}\sin 2\theta;\\[3pt]
+\lambda=3:\quad
+&\Gamma_{301}=\Gamma_{013},\quad \Gamma_{302}=\Gamma_{023},
+\quad \Gamma_{313}=-rs^{2},\\
+&\Gamma_{323}=-\tfrac12r^{2}\sin 2\theta.
+\end{aligned}
+$$ {#eq-isg2-gamma1}
+
+@eq-isg2-gamma1 里那些相等、反号的关系，原因其实很简单：度规不依赖 $t$ 和 $\phi$，对这两个坐标求导都得到零，第一类克里斯托弗尔符号的三项里便只剩 $-\partial_\lambda g_{\mu\nu}$ 或 $\partial_\mu g_{\nu\lambda}$。比如 $\Gamma_{001}=\tfrac12\partial_1 g_{00}$，正是 $-\Gamma_{100}$；$\Gamma_{301}=\tfrac12\partial_1 g_{03}$，正是 $\Gamma_{013}$。
+
+以 $\Gamma^{0}{}_{01}$ 为例，代入 @eq-isg2-gamma-combo 中 $\Gamma^{0}{}_{\mu\nu}$ 的组合；含 $\Omega^{2}$ 的两项相消。$\rho=0$ 支的另一分量同样代入：
+
+$$
+\begin{aligned}
+\Gamma^{0}{}_{01}
+&=\frac{1}{F}\Bigl(\tfrac12F'-rs^{2}\Omega^{2}-r^{2}s^{2}\Omega\Omega'\Bigr)
+-\frac{\Omega}{F}\Bigl(-\tfrac12rs^{2}\bigl(r\Omega'+2\Omega\bigr)\Bigr)\\
+&=\frac{F'-r^{2}s^{2}\Omega\Omega'}{2F},\\
+\Gamma^{0}{}_{13}
+&=\frac{1}{F}\Gamma_{013}-\frac{\Omega}{F}\Gamma_{313}
+=-\frac{r\,s^{2}(r\Omega'+2\Omega)}{2F}+\frac{r\,s^{2}\Omega}{F}
+=-\frac{r^{2}s^{2}\Omega'}{2F}.
+\end{aligned}
+$$
+
+$\rho=1$ 支只有 $\Gamma_{1\mu\nu}$ 一项，按组合式乘 $-1/A$；$\rho=2$ 支只有 $\Gamma_{2\mu\nu}$ 一项，乘 $-1/r^{2}$。用 @eq-isg2-gamma1 的对称关系 $\Gamma_{100}=-\Gamma_{001}$、$\Gamma_{103}=-\Gamma_{013}$，逐项代入得
+
+$$
+\begin{aligned}
+\Gamma^{1}{}_{00}&=-\tfrac{1}{A}\Gamma_{100}=\tfrac{1}{A}\Gamma_{001}
+=\frac{1}{A}\Bigl(\tfrac12F'-r\,s^{2}\Omega^{2}-r^{2}s^{2}\Omega\,\Omega'\Bigr),\\
+\Gamma^{1}{}_{03}&=-\tfrac{1}{A}\Gamma_{103}=\tfrac{1}{A}\Gamma_{013}
+=-\frac{r\,s^{2}(r\Omega'+2\Omega)}{2A},\\
+\Gamma^{1}{}_{11}&=-\tfrac{1}{A}\Gamma_{111}=\frac{A'}{2A},\qquad
+\Gamma^{1}{}_{22}=-\tfrac{1}{A}\Gamma_{122}=-\frac{r}{A},\qquad
+\Gamma^{1}{}_{33}=-\tfrac{1}{A}\Gamma_{133}=-\frac{r\,s^{2}}{A};\\[3pt]
+\Gamma^{2}{}_{00}&=-\tfrac{1}{r^{2}}\Gamma_{200}=-\tfrac12\Omega^{2}\sin 2\theta,\qquad
+\Gamma^{2}{}_{03}=-\tfrac{1}{r^{2}}\Gamma_{203}=-\tfrac12\Omega\sin 2\theta,\\
+\Gamma^{2}{}_{12}&=-\tfrac{1}{r^{2}}\Gamma_{212}=\frac{1}{r},\qquad
+\Gamma^{2}{}_{33}=-\tfrac{1}{r^{2}}\Gamma_{233}=-\tfrac12\sin 2\theta.
+\end{aligned}
+$$
+
+$\rho=3$ 支的四个分量同样代入；其中 $\Gamma^{3}{}_{01}$ 的 $rs^{2}\Omega^{3}$ 项相消、两个 $\Omega^{2}\Omega'$ 项合并，$\Gamma^{3}{}_{02}$ 与 $\Gamma^{3}{}_{23}$ 的 $\Omega^{2}$ 项相消，再用 $\sin 2\theta=2\sin\theta\cos\theta$ 与 $s=\sin\theta$ 化简：
+
+$$
+\begin{aligned}
+\Gamma^{3}{}_{01}
+&=-\tfrac{\Omega}{F}\Gamma_{001}
++\Bigl(\tfrac{\Omega^{2}}{F}-\tfrac{1}{r^{2}s^{2}}\Bigr)\Gamma_{301}\\
+&=-\tfrac{\Omega F'}{2F}+\tfrac{r\,s^{2}\Omega^{3}}{F}+\tfrac{r^{2}s^{2}\Omega^{2}\Omega'}{F}
+-\tfrac{r^{2}s^{2}\Omega^{2}\Omega'}{2F}-\tfrac{r\,s^{2}\Omega^{3}}{F}
++\tfrac{\Omega'}{2}+\tfrac{\Omega}{r}\\
+&=\tfrac{r^{2}s^{2}\Omega^{2}\Omega'}{2F}+\tfrac{\Omega'}{2}-\tfrac{\Omega F'}{2F}+\tfrac{\Omega}{r},\\
+\Gamma^{3}{}_{02}
+&=-\tfrac{\Omega}{F}\Gamma_{002}
++\Bigl(\tfrac{\Omega^{2}}{F}-\tfrac{1}{r^{2}s^{2}}\Bigr)\Gamma_{302}\\
+&=\frac{r^{2}\Omega^{3}\sin 2\theta}{2F}
+-\frac{r^{2}\Omega^{3}\sin 2\theta}{2F}
++\frac{\Omega\sin 2\theta}{2s^{2}}
+=\Omega\cot\theta,\\
+\Gamma^{3}{}_{13}
+&=-\tfrac{\Omega}{F}\Gamma_{013}
++\Bigl(\tfrac{\Omega^{2}}{F}-\tfrac{1}{r^{2}s^{2}}\Bigr)\Gamma_{313}\\
+&=\frac{r\,s^{2}\Omega(r\Omega'+2\Omega)}{2F}
+-\frac{r\,s^{2}\Omega^{2}}{F}+\frac{1}{r}
+=\frac{r^{2}s^{2}\Omega\,\Omega'}{2F}+\frac{1}{r},\\
+\Gamma^{3}{}_{23}
+&=-\tfrac{\Omega}{F}\Gamma_{023}
++\Bigl(\tfrac{\Omega^{2}}{F}-\tfrac{1}{r^{2}s^{2}}\Bigr)\Gamma_{323}\\
+&=\frac{r^{2}\Omega^{2}\sin 2\theta}{2F}
+-\frac{r^{2}\Omega^{2}\sin 2\theta}{2F}
++\frac{\sin 2\theta}{2s^{2}}=\cot\theta.
+\end{aligned}
+$$
+
+合并 $\mu\nu$ 的对称项，得 $15$ 个非零分量
+
+$$
+\Gamma^{0}{}_{01}=\frac{F'-r^{2}s^{2}\Omega\,\Omega'}{2F},\qquad
 \Gamma^{0}{}_{13}=-\frac{r^{2}s^{2}\,\Omega'}{2F},
 $$
 
 $$
-\Gamma^{1}{}_{00}=\frac{1}{A}\left(\frac{F'}{2}-r\,s^{2}\Omega^{2}-r^{2}s^{2}\Omega\,\Omega'\right),
-$$
-
-$$
+\Gamma^{1}{}_{00}=\frac{1}{A}\left(\frac{F'}{2}-r\,s^{2}\Omega^{2}-r^{2}s^{2}\Omega\,\Omega'\right),\qquad
 \Gamma^{1}{}_{03}=-\frac{r\,s^{2}\bigl(r\,\Omega'+2\Omega\bigr)}{2A},
 $$
 
