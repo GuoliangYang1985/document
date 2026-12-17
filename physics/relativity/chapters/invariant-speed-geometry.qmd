@@ -56,7 +56,7 @@ $$ {#eq-isg2-adm}
 
 其中 $K$ 为时移函数，$\beta^{i}$ 为拖曳，$h_{ij}$ 为空间度规。
 
-当 $\beta^{i}=0$、$h_{ij}=\delta_{ij}$ 时，@eq-isg2-adm 化为 $\mathrm{d}s^{2}=K^{2}\mathrm{d}t^{2}-\lVert\mathrm{d}\mathbf{x}\rVert^{2}$；令 $\mathrm{d}s^{2}=0$ 得零锥 $\lVert\mathrm{d}\mathbf{x}/\mathrm{d}t\rVert=K$。故在这一族里 $K$ 是不变速度，即恒速场。$K$ 是取值待定的实参数，只有取 $K=c$ 时，才等于真空光速，零锥才成为光锥。
+在 @eq-isg2-adm 中取 $\beta^{i}=0$、$h_{ij}=\delta_{ij}$，得 $\mathrm{d}s^{2}=K^{2}\mathrm{d}t^{2}-\lVert\mathrm{d}\mathbf{x}\rVert^{2}$；令 $\mathrm{d}s^{2}=0$ 得零锥 $\lVert\mathrm{d}\mathbf{x}/\mathrm{d}t\rVert=K$。所以在这个特例里 $K$ 是不变速度，即恒速场；它是取值待定的实参数，只有取 $K=c$ 时才是真空光速，零锥才成为光锥。这个特例正是对角约定（@def-ifg-diagonal）：$g_{ij}=-\delta_{ij}$，空间标架与 $K$ 无关。若不取拖曳而令 $h_{ij}=K^{2}\delta_{ij}$，则得到标架约定（@def-isd-tetrad），度规即 @eq-isd-metric-tetrad。两种约定都是 @eq-isg2-adm 在 $\beta^{i}=0$ 下的成员，差别只在 $h_{ij}$ 是否随 $K$ 伸缩：对角约定中空间尺度与 $K$ 无关，标架约定中时间与空间尺度同由 $K$ 给出（@sec-isd-diag）。本章不再固定 $h_{ij}$ 与 $\beta^{i}$，才补足到 $10$ 个自由度。
 
 一般情形下，$K$ 的数值与三种不同含义的速度相联系，须加以区分。
 
