@@ -659,17 +659,11 @@ $$ {#eq-isd-weyl-zero}
 
 ## 结论 {#sec-isd-conclusion}
 
-| 命题 | 依据 |
-|---|---|
-| 标架约定给出 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$ | @eq-isd-g |
-| 克里斯托弗尔闭式 $\Gamma=\frac1K(\delta\partial K+\delta\partial K-\eta\,\partial K)$ | @eq-isd-gamma |
-| 里奇标量 $R=-6\Box_\eta K/K^{3}$ | @eq-isd-R |
-| $G_{00}=\dfrac{3(\partial_tK)^{2}+\lVert\nabla K\rVert^{2}}{K^{2}}-\dfrac{2\nabla^{2}K}{K}\neq0$ | @eq-isd-G00 |
-| $G_{\mu\nu}$ 通式（$u=\ln K$ 形式） | @eq-isd-G-u |
-| 球对称例 $K=K_0+\alpha/r$ 给出 $G_{00}=\dfrac{\alpha^{2}}{r^{2}(K_0r+\alpha)^{2}}>0$ | @eq-isd-density |
-| 外尔张量 $\equiv0$，史瓦西不在其内 | @sec-isd-limit |
+本章在标架约定 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$（@eq-isd-g）下把曲率完全写成 $K$ 的泛函。克里斯托弗尔符号有闭式 $\Gamma=\frac1K(\delta\partial K+\delta\partial K-\eta\,\partial K)$（@eq-isd-gamma），由此得里奇标量 $R=-6\Box_\eta K/K^{3}$（@eq-isd-R）与爱因斯坦张量的通式（@eq-isd-G-u，$u=\ln K$ 形式）。与对角约定不同，此时的时间分量非零：
+$$
+G_{00}=\frac{3(\partial_tK)^{2}+\lVert\nabla K\rVert^{2}}{K^{2}}-\frac{2\nabla^{2}K}{K}\neq0
+$$
+（@eq-isd-G00）。球对称例 $K=K_0+\alpha/r$ 进一步给出 $G_{00}=\dfrac{\alpha^{2}}{r^{2}(K_0r+\alpha)^{2}}>0$（@eq-isd-density）。外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度时，即对应 $T_{00}>0$。
 
-: 本章各命题及其依据 {#tbl-isd-conclusion}
-
-换用标架约定后，$K$ 场给出非零的 $G_{00}$（@eq-isd-G00；外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度时，对应 $T_{00}>0$）；但这类度规共形平坦、外尔张量恒为零，仍不能容纳真空外解，它只覆盖共形平坦的那一部分。
+这一约定的限制同样来自共形形式：$(1,3)$ 型外尔张量在 $g\mapsto\Omega^{2}g$ 下不变，而闵可夫斯基度规的外尔张量为零，故 $C^{\rho}{}_{\sigma\mu\nu}\equiv0$（@sec-isd-limit）。四维中里奇平坦且外尔为零的度规必平坦，一切非平坦的真空外解都不在这一类度规之内，史瓦西解尤其不能由任何 $K$ 场给出。换用标架约定后，$K$ 场给出非零的 $G_{00}$，但仍只覆盖共形平坦的那一部分，不能容纳真空外解；把标架完备化以补足自由度，是 @sec-invariant-speed-geometry 章的任务。
 

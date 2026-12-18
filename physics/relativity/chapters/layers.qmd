@@ -159,7 +159,7 @@
 |------|------|------|
 | @sec-twins-comparison 章 | 同一个问题的三个数（@tbl-tc-ratios） | (P1)、(P4) 与第 3 步的积分；三个数全是**线长增量之比**，不含关于钟的输入。(P2) 虽在（谁在 $\gamma_A$ 上），但本设定下换指定不产生新的情形（@sec-layers-swap-effect）。弱式 (P3a) 只在该章 @sec-tc-weak 作为可选读数被讨论，并在 @sec-tc-coord 与 (L1) 合用判定读数增量与坐标时增量不重合 |
 | @sec-twins-noninertial 章 | 换坐标核线长，再用校验线逐段切（@cor-tn-legs） | 只用第 3 步：全章只用 (M1)—(M4)，不补 (P3a)、(P3b) |
-| @sec-asymmetric-twins 章 | 非对称设定下两支各推结果（@tbl-ta-conclusion） | (P1)、(P2)、第 3 步；**未用 (P3a)、(P3b)、(P4)** |
+| @sec-asymmetric-twins 章 | 非对称设定下两支各推结果（@sec-at-conclusion） | (P1)、(P2)、第 3 步；**未用 (P3a)、(P3b)、(P4)** |
 | 本章 | 登记 | —— |
 
 第三行值得留意。@sec-asymmetric-twins 章算出的是**两条曲线的长度之差**，既没有把它读成钟的读数，也没有把两条曲线上的事件配成对。要把这个差说成“谁的钟少走了多少”，还要补入 (P3b)。本书在那章没有采用它。

@@ -766,25 +766,9 @@ $$
 
 ## 结论 {#sec-qp-conclusion}
 
-| 命题 | 依据 |
-|---|---|
-| $K\to\infty$ 逐项给出伽利略变换 | @prp-qp-galileo |
-| 不变量成为 $\Delta t$ 与同时事件的 $\lVert\Delta\mathbf{x}\rVert$ 两个 | @eq-qp-two-invariants |
-| 零锥成为 $t=$ 常数 | @sec-qp-part1 |
-| $G_\chi$ 的李代数 $[\hat B_i,\hat P_j]=\frac{i\hbar}{K^{2}}\delta_{ij}\hat H$ 的收缩 | @eq-qp-algK、@thm-qp-contraction |
-| 静能 $mK^{2}$ 发散与 $1/K^{2}$ 相抵 $\Longrightarrow$ 中央荷 $\hat M=m\mathbf 1$ | @thm-qp-central |
-| 经典实现 $\{K_i,p_j\}=m\delta_{ij}$ 已带中央荷 | @eq-qp-poisson |
-| $H^{2}(\mathfrak{gal},\mathbb R)=\mathbb R$，唯一代表元 $c(\hat B_i,\hat P_j)=\delta_{ij}$ | @thm-qp-extension |
-| 上闭链 $\xi=\mathbf v_2\cdot R_2\mathbf a_1+\frac12\lVert\mathbf v_2\rVert^{2}b_1$；巴格曼群 | @eq-qp-cocycle-explicit |
-| $m$ 是**中心元**（非卡西米尔本征值）$\Longrightarrow$ 质量超选择 | @thm-qp-mass |
-| $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$；$\hat M=0$ 时为 $0$ | @thm-qp-ccr |
-| 薛定谔方程的三条独立导出路线 | @eq-qp-schrodinger |
-| 静能项严格相消，余项 $O(K^{-2})$ | @eq-qp-preSch |
-| 协变性当且仅当带 $m$ 相位 | @eq-qp-boost |
-| 中央扩张 $\Longleftrightarrow\nabla K=0$（雅可比） | @thm-qp-jacobi |
-| $\nabla K\neq0$ $\Longrightarrow$ 残留项 C $\sim K_0^{2}$ 发散，极限算子不存在 | @eq-qp-residual |
+取定相态参数 $K\to\infty$、$\nabla K=0$ 后，$G_\chi$ 的李代数 $[\hat B_i,\hat P_j]=\frac{i\hbar}{K^{2}}\delta_{ij}\hat H$（@eq-qp-algK）经重整化收缩（@thm-qp-contraction）：静能 $mK^{2}$ 的发散与 $1/K^{2}$ 相抵，产生中央荷 $\hat M=m\mathbf 1$（@thm-qp-central），经典实现中的泊松括号 $\{K_i,p_j\}=m\delta_{ij}$ 已带这一中央荷（@eq-qp-poisson）。二阶上同调 $H^{2}(\mathfrak{gal},\mathbb R)=\mathbb R$ 给出唯一代表元 $c(\hat B_i,\hat P_j)=\delta_{ij}$（@thm-qp-extension），上闭链为 $\xi=\mathbf v_2\cdot R_2\mathbf a_1+\frac12\lVert\mathbf v_2\rVert^{2}b_1$（@eq-qp-cocycle-explicit），对应巴格曼群。
 
-: 本章各命题及其依据 {#tbl-qp-conclusion}
+$K\to\infty$ 逐项给出伽利略变换（@prp-qp-galileo），不变量成为 $\Delta t$ 与同时事件的 $\lVert\Delta\mathbf{x}\rVert$ 两个（@eq-qp-two-invariants），零锥成为 $t=$ 常数（@sec-qp-part1）。由 $m$ 作为中心元而非卡西米尔本征值得到质量超选择（@thm-qp-mass），并解出 $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$、$\hat M=0$ 时为 $0$（@thm-qp-ccr）；薛定谔方程有三条独立导出路线（@eq-qp-schrodinger），其中静能项严格相消、余项 $O(K^{-2})$（@eq-qp-preSch），且协变性当且仅当带 $m$ 相位（@eq-qp-boost）。
 
-取定相态参数 $K\to\infty$、$\nabla K=0$ 后，$G_\chi$ 的李代数经重整化收缩（静能发散与结构常数消失相抵）产生唯一的中央扩张，中央荷即质量 $m$；由此解出 $[\hat q_i,\hat P_j]=i\hbar\delta_{ij}$，并由卡西米尔或德布罗意色散关系生成薛定谔方程；而雅可比恒等式反过来要求 $\nabla K=0$——在本章这套结构里，量子相态与引力相态的定义域不相交，没有二者共有的定义域。本章是同一底座上两条派生路线中量子路线的那一端，引力路线见 @sec-invariant-speed-geometry 章。
+反过来，雅可比恒等式要求中央扩张与 $\nabla K=0$ 等价（@thm-qp-jacobi）；$\nabla K\neq0$ 时残留项 C 按 $K_0^{2}$ 发散，极限算子不存在（@eq-qp-residual）。在本章这套结构里，量子相态与引力相态的定义域不相交，没有二者共有的定义域。本章是同一底座上两条派生路线中量子路线的那一端，引力路线见 @sec-invariant-speed-geometry 章。
 

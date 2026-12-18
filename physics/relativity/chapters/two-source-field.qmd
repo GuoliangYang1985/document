@@ -788,17 +788,6 @@ $$
 
 ## 结果汇总 {#sec-tsf-summary}
 
-| 对象 | 表达式 | 出处 |
-|------|--------|------|
-| 变换矩阵 | $\Gamma(\mathbf{u})$，$4\times4$，$\det=1$ | @eq-galilei-matrix |
-| 群律 | $\Gamma(\mathbf{u})\Gamma(\mathbf{w})=\Gamma(\mathbf{u}+\mathbf{w})$，变换可交换 | @eq-group-law、@eq-boost-commute |
-| 导数变换 | $\nabla'=\nabla$，$\partial_{t'}=\partial_{t}+\mathbf{u}\cdot\nabla$ | @eq-derivative-transform |
-| 演化算子 | $L=\partial_{t}^{2}-c^{2}\nabla^{2}$（由 A1 唯一确定到常数倍） | @eq-operator |
-| 静止源 | $q_{A}(t-R_{A}/c)/(4\pi c^{2}R_{A})$ | @eq-field-A |
-| 运动源 | 推迟时间由 @eq-quadratic 定，含因子 $(1-\hat{\mathbf{n}}\cdot\mathbf{v}/c)^{-1}$ | @eq-field-B |
-| 双源总场（瞬时） | 两球面 $\delta$ 脉冲之和，$\mathbf{v}$ 不出现 | @eq-total-impulse |
-| 双源总场（连续） | 两式之和，$\mathbf{v}$ 出现在 $\tau^{*}$ 与雅可比因子中 | @eq-total-continuous |
-| 运动系中的方程 | $(\partial_{t'}-\mathbf{u}\cdot\nabla')^{2}\varphi-c^{2}\nabla'^{2}\varphi=0$ | @eq-moving-pde |
-| 测量程序 | 由接收时刻反解发射时刻；输出与参与方无关 | @prp-measurement-invariance |
+本章由伽利略变换的矩阵形式 $\Gamma(\mathbf{u})$（$4\times4$，$\det=1$，@eq-galilei-matrix）出发。群律 $\Gamma(\mathbf{u})\Gamma(\mathbf{w})=\Gamma(\mathbf{u}+\mathbf{w})$ 表明变换可交换（@eq-group-law、@eq-boost-commute），导数按 $\nabla'=\nabla$、$\partial_{t'}=\partial_{t}+\mathbf{u}\cdot\nabla$ 变换（@eq-derivative-transform）。由此 A1 把演化算子唯一确定到常数倍，$L=\partial_{t}^{2}-c^{2}\nabla^{2}$（@eq-operator）；在运动系中方程写作 $(\partial_{t'}-\mathbf{u}\cdot\nabla')^{2}\varphi-c^{2}\nabla'^{2}\varphi=0$（@eq-moving-pde）。
 
-: 本章结果汇总 {#tbl-summary}
+场方程的静止源解为 $q_{A}(t-R_{A}/c)/(4\pi c^{2}R_{A})$（@eq-field-A）；运动源解的推迟时间由 @eq-quadratic 定，并含因子 $(1-\hat{\mathbf{n}}\cdot\mathbf{v}/c)^{-1}$（@eq-field-B）。双源总场在瞬时情形下是两球面 $\delta$ 脉冲之和，$\mathbf{v}$ 不出现（@eq-total-impulse）；连续情形下为两式之和，$\mathbf{v}$ 出现在 $\tau^{*}$ 与雅可比因子中（@eq-total-continuous）。测量程序由接收时刻反解发射时刻，其输出与参与方无关（@prp-measurement-invariance）。
