@@ -446,10 +446,9 @@ $$
 \begin{aligned}
 \Gamma^{\rho}{}_{\rho0}&=\partial_t\ln\sqrt{-g}=0,\\
 \Gamma^{\rho}{}_{\rho1}&=\partial_r\ln\sqrt{-g}
-=\frac{2}{r}+\frac{1}{2}\frac{A'}{A}+\frac{1}{2}\frac{F'}{F}
 =\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F},\\
 \Gamma^{\rho}{}_{\rho2}&=\partial_\theta\ln\sqrt{-g}
-=\frac{\partial_\theta s}{s}=\frac{\cos\theta}{\sin\theta}=\cot\theta,\\
+=\frac{\partial_\theta s}{s}=\cot\theta,\\
 \Gamma^{\rho}{}_{\rho3}&=\partial_\phi\ln\sqrt{-g}=0.
 \end{aligned}
 $$ {#eq-isg2-trace-eval}
@@ -460,7 +459,7 @@ $$
 R_{00}=\partial_\rho\Gamma^{\rho}{}_{00}
 +\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}
 -\Gamma^{\rho}{}_{0\lambda}\Gamma^{\lambda}{}_{\rho0}.
-$$
+$$ {#eq-isg2-R00-split}
 
 **第一项是对角元对坐标的导数。** @eq-isg2-gamma 里 $\Gamma^{\rho}{}_{00}$ 只有 $\rho=1,2$ 非零：
 
@@ -478,14 +477,7 @@ $$
 =\partial_r\Gamma^{1}{}_{00}-\Omega^{2}\cos2\theta .
 $$
 
-**第二项要用到上面算好的联络的迹（@eq-isg2-trace-eval）。** 还要知道 $\Gamma^{\lambda}{}_{00}$ 哪些不为零。由 @eq-isg2-gamma1-def 及稳态条件（$\partial_0 g_{\mu\nu}=0$）给出
-
-$$
-\Gamma_{\lambda00}=\tfrac12\bigl(2\partial_0g_{0\lambda}-\partial_\lambda g_{00}\bigr)
-=-\tfrac12\partial_\lambda g_{00}.
-$$
-
-@eq-isg2-g00 的 $g_{00}=F-r^{2}s^{2}\Omega^{2}$ 只依赖 $r,\theta$，故 $\Gamma_{\lambda00}$ 只在 $\lambda=1,2$ 非零；又 @eq-isg2-ginv 的逆度规除 $(t,\phi)$ 块外为对角，$g^{01}=g^{02}=g^{31}=g^{32}=0$，故 $\Gamma^{0}{}_{00}=g^{0\sigma}\Gamma_{\sigma00}=0$、$\Gamma^{3}{}_{00}=0$。于是只剩 @eq-isg2-gamma00 所列的 $\Gamma^{1}{}_{00}$、$\Gamma^{2}{}_{00}$ 两个分量，@eq-isg2-ricci-def 第二项对 $\lambda$ 的求和相应只有两项（@eq-isg2-trace-eval）：
+**第二项要用到上面由 @eq-isg2-trace-eval 算好的联络的迹。** 由第一项 @eq-isg2-gamma00 所列的 $\Gamma^{1}{}_{00}$、$\Gamma^{2}{}_{00}$，$\Gamma^{\lambda}{}_{00}$ 只有 $\lambda=1,2$ 非零，故 @eq-isg2-R00-split 第二项对 $\lambda$ 的求和相应只有两项，其系数取 @eq-isg2-trace-eval 的值：
 
 $$
 \Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}
@@ -766,7 +758,7 @@ $$
 \Gamma^{3}{}_{23}=\cot\theta.
 $$ {#eq-isg2-gamma-ang}
 
-联络的迹不含 $\\Omega$，@eq-isg2-trace-eval 在 $\\Omega=0$ 时原样适用，后文直接引用。\n
+联络的迹不含 $\Omega$，@eq-isg2-trace-eval 在 $\Omega=0$ 时原样适用，后文直接引用。
 **(b) 里奇分量 $R_{00}$ 与 $R_{11}$**
 
 把 @eq-isg2-gamma-r、@eq-isg2-gamma-ang 与 @eq-isg2-trace-eval 代入 @eq-isg2-ricci-def，$R_{00}$ 的四项依次为
