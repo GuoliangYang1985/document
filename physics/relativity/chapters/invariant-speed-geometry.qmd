@@ -453,7 +453,20 @@ $$
 \end{aligned}
 $$ {#eq-isg2-trace-eval}
 
-先看 $R_{00}$。把 @eq-isg2-ricci-def 用于 $\sigma=\nu=0$，含 $\partial_0$ 的第二项因稳态消失，余下三项
+为便于逐分量计算，记 @eq-isg2-ricci-def 右端四项为
+
+$$
+\begin{aligned}
+T_1&=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma},&
+T_2&=-\partial_\nu\Gamma^{\rho}{}_{\rho\sigma},\\
+T_3&=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{\nu\sigma},&
+T_4&=-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
+\end{aligned}
+$$
+
+稳态与轴对称给出 $\partial_0=\partial_3=0$；由 @eq-isg2-trace-eval，迹只有 $\Gamma^{\rho}{}_{\rho1}$ 与 $\Gamma^{\rho}{}_{\rho2}$ 非零，故 $T_2$ 仅当 $\nu=1,2$ 时非零。以下展开统一用 $\partial_\theta\sin2\theta=2\cos2\theta$、$\cos2\theta=1-2s^{2}$、$\sin2\theta=2sc$（$c=\cos\theta$）、$\cot^{2}\theta=(1-s^{2})/s^{2}$ 与 $\partial_\theta\cot\theta=-1/s^{2}$。
+
+先看 $R_{00}$。取 $\sigma=\nu=0$，稳态使 $T_2=0$，故 $R_{00}=T_1+T_3+T_4$：
 
 $$
 R_{00}=\partial_\rho\Gamma^{\rho}{}_{00}
@@ -461,72 +474,124 @@ R_{00}=\partial_\rho\Gamma^{\rho}{}_{00}
 -\Gamma^{\rho}{}_{0\lambda}\Gamma^{\lambda}{}_{\rho0}.
 $$ {#eq-isg2-R00-split}
 
-**第一项是对角元对坐标的导数。** @eq-isg2-gamma 里 $\Gamma^{\rho}{}_{00}$ 只有 $\rho=1,2$ 非零：
+三项均化为 $F,A,\Omega$ 及其导数，$\theta$ 的依赖全部并入 $s$，公分母取 $4rA^{2}F$。
+
+**$T_1=\partial_\rho\Gamma^{\rho}{}_{00}$。** 记 $Q:=2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'$。@eq-isg2-gamma 中 $\Gamma^{\rho}{}_{00}$ 只有 $\rho=1,2$ 非零：
 
 $$
-\Gamma^{1}{}_{00}=\frac{1}{A}\Bigl(\frac{F'}{2}-rs^{2}\Omega^{2}-r^{2}s^{2}\Omega\Omega'\Bigr),
-\qquad
-\Gamma^{2}{}_{00}=-\tfrac12\Omega^{2}\sin 2\theta.
+\begin{aligned}
+\Gamma^{1}{}_{00}
+&=\frac{1}{A}\Bigl(\frac{F'}{2}-rs^{2}\Omega^{2}-r^{2}s^{2}\Omega\Omega'\Bigr)\\
+&=-\frac{1}{2A}\bigl(2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'\bigr)\\
+&=-\frac{Q}{2A}.
+\end{aligned}
 $$ {#eq-isg2-gamma00}
 
-前者只依赖 $r$，后者只依赖 $\theta$（$F,A,\Omega$ 都只依赖 $r$），用 $\partial_\theta\sin2\theta=2\cos2\theta$ 得
+$$
+\Gamma^{2}{}_{00}=-\tfrac12\Omega^{2}\sin 2\theta.
+$$ {#eq-isg2-gamma00-2}
+
+将 @eq-isg2-gamma00 对 $r$ 求导、将 @eq-isg2-gamma00-2 对 $\theta$ 求导，得
+
+$$
+\begin{aligned}
+\partial_r\Gamma^{1}{}_{00}&=\frac{QA'-A Q'}{2A^{2}},\\
+Q'&=8rs^{2}\Omega\Omega'+2r^{2}s^{2}\Omega'^{2}+2r^{2}s^{2}\Omega\Omega''+2s^{2}\Omega^{2}-F'',\\
+\partial_\theta\Gamma^{2}{}_{00}&=-\tfrac12\Omega^{2}\partial_\theta\sin2\theta
+=-\Omega^{2}\cos2\theta=-\Omega^{2}(1-2s^{2}).
+\end{aligned}
+$$ {#eq-isg2-div00-parts}
+
+两者相加即 $T_1$：
 
 $$
 \partial_\rho\Gamma^{\rho}{}_{00}
 =\partial_r\Gamma^{1}{}_{00}+\partial_\theta\Gamma^{2}{}_{00}
-=\partial_r\Gamma^{1}{}_{00}-\Omega^{2}\cos2\theta .
-$$
+=\frac{QA'-A Q'}{2A^{2}}-\Omega^{2}(1-2s^{2}).
+$$ {#eq-isg2-div00}
 
-**第二项要用到上面由 @eq-isg2-trace-eval 算好的联络的迹。** 由第一项 @eq-isg2-gamma00 所列的 $\Gamma^{1}{}_{00}$、$\Gamma^{2}{}_{00}$，$\Gamma^{\lambda}{}_{00}$ 只有 $\lambda=1,2$ 非零，故 @eq-isg2-R00-split 第二项对 $\lambda$ 的求和相应只有两项，其系数取 @eq-isg2-trace-eval 的值：
-
-$$
-\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}
-=\Gamma^{\rho}{}_{\rho1}\Gamma^{1}{}_{00}+\Gamma^{\rho}{}_{\rho2}\Gamma^{2}{}_{00}
-=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{00}
-+\cot\theta\,\Gamma^{2}{}_{00}.
-$$
-
-**第三项是两组一阶量的乘积。** 在 @eq-isg2-gamma 中，$\Gamma^{\rho}{}_{0\lambda}$ 与 $\Gamma^{\lambda}{}_{\rho0}$ 同时非零的只有三对，且 $\mu\nu$ 对称使每对贡献两次：
-
-$$
--\Gamma^{\rho}{}_{0\lambda}\Gamma^{\lambda}{}_{\rho0}
-=-2\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}
--2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
--2\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}.
-$$
-
-三项都化为 $F,A,\Omega$ 及其导数。通分到 $4rA^{2}F$，分子依次为
+取公分母 $4rA^{2}F$，@eq-isg2-div00 的分子为
 
 $$
 \begin{aligned}
-N_1={}&2r\bigl(2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'\bigr)FA'\\
-&-2r\bigl(2r^{2}s^{2}\Omega\Omega''+2r^{2}s^{2}\Omega'^{2}+8rs^{2}\Omega\Omega'-F''+2s^{2}\Omega^{2}+2A\Omega^{2}-4As^{2}\Omega^{2}\bigr)AF,\\[4pt]
-N_2={}&-r\bigl(2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'\bigr)FA'\\
-&-\bigl(2r^{3}s^{2}\Omega F'\Omega'+8r^{2}s^{2}F\Omega\Omega'+2r^{2}s^{2}\Omega^{2}F'\\
-&\qquad-rF'^{2}-4FF'+8rFs^{2}\Omega^{2}+4rAF\Omega^{2}-4rAFs^{2}\Omega^{2}\bigr)A,\\[4pt]
-N_3={}&-2r\bigl(r^{4}s^{4}\Omega^{2}\Omega'^{2}-r^{2}s^{2}F\Omega'^{2}-2r^{2}s^{2}\Omega F'\Omega'\\
-&\qquad-4rs^{2}F\Omega\Omega'+F'^{2}+4AFs^{2}\Omega^{2}-4AF\Omega^{2}-4Fs^{2}\Omega^{2}\bigr)A.
+N_1&=4rA^{2}F\,\partial_\rho\Gamma^{\rho}{}_{00}\\
+&=2rF(QA'-A Q')-4rA^{2}F\,\Omega^{2}(1-2s^{2})\\
+&=2rQF\,A'-2rAF\bigl[Q'+2A\Omega^{2}(1-2s^{2})\bigr].
+\end{aligned}
+$$ {#eq-isg2-n1}
+
+于是第一项通分后的形态为
+
+$$
+\partial_\rho\Gamma^{\rho}{}_{00}
+=\frac{N_1}{4rA^{2}F}
+=\frac{2rQF\,A'-2rAF\bigl[Q'+2A\Omega^{2}(1-2s^{2})\bigr]}{4rA^{2}F}.
+$$ {#eq-isg2-div00-full}
+
+**$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}$。** 迹由 @eq-isg2-trace-eval 给出；由 @eq-isg2-gamma00 与 @eq-isg2-gamma00-2，$\Gamma^{\lambda}{}_{00}$ 只有 $\lambda=1,2$ 非零，且 $\cot\theta\,\Gamma^{2}{}_{00}=-\Omega^{2}\cos^{2}\theta=-\Omega^{2}(1-s^{2})$。于是
+
+$$
+\begin{aligned}
+T_3&=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{00}
++\cot\theta\,\Gamma^{2}{}_{00}\\
+&=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\frac{-Q}{2A}-\Omega^{2}(1-s^{2}).
 \end{aligned}
 $$
 
-三项相加，$N_1+N_2+N_3$ 除以 $4rA^{2}F$，合并同类项即得 $R_{00}$。下面把其余四个分量的代入与化简逐项写出。
+通分到 $4rA^{2}F$ 得分子
 
-为便于对照，把 @eq-isg2-ricci-def 右端四项依次记作
 $$
-T_1=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma},\quad
-T_2=-\partial_\nu\Gamma^{\rho}{}_{\rho\sigma},\quad
-T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{\nu\sigma},\quad
-T_4=-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
+\begin{aligned}
+N_2={}&-rQF\,A'\\
+&-\bigl(2r^{3}s^{2}\Omega F'\Omega'+8r^{2}s^{2}F\Omega\Omega'+2r^{2}s^{2}\Omega^{2}F'-rF'^{2}-4FF'\\
+&\qquad+8rFs^{2}\Omega^{2}+4rAF\Omega^{2}-4rAFs^{2}\Omega^{2}\bigr)A.
+\end{aligned}
+$$ {#eq-isg2-n2}
+
+**$T_4=-\Gamma^{\rho}{}_{0\lambda}\Gamma^{\lambda}{}_{\rho0}$。** 在 @eq-isg2-gamma 中两组因子同时非零的只有三对，$\mu\nu$ 对称使每对贡献两次；其中第三对 $\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\Omega\sin2\theta)(\Omega\cot\theta)=-\Omega^{2}\cos^{2}\theta=-\Omega^{2}(1-s^{2})$。于是
+
 $$
-稳态与轴对称给出 $\partial_0=\partial_3=0$；由 @eq-isg2-trace-eval，迹只有 $\Gamma^{\rho}{}_{\rho1}$ 与 $\Gamma^{\rho}{}_{\rho2}$ 非零，故 $T_2$ 仅当 $\nu=1,2$ 时非零。上面 $R_{00}$ 的推导即 $T_1+T_3+T_4$ 的展开。展开时反复用到 $\partial_\theta\sin2\theta=2\cos2\theta$、$\cos2\theta=1-2s^{2}$、$\cot^{2}\theta=(1-s^{2})/s^{2}$ 与 $\partial_\theta\cot\theta=-1/s^{2}$。
+\begin{aligned}
+T_4&=-2\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}
+-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
+-2\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}\\
+&=-2\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}
+-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}+2\Omega^{2}(1-s^{2}).
+\end{aligned}
+$$
+
+通分到 $4rA^{2}F$ 得分子
+
+$$
+\begin{aligned}
+N_3={}&-2r\bigl(r^{4}s^{4}\Omega^{2}\Omega'^{2}-r^{2}s^{2}F\Omega'^{2}-2r^{2}s^{2}\Omega F'\Omega'-4rs^{2}F\Omega\Omega'\\
+&\qquad+F'^{2}+4AFs^{2}\Omega^{2}-4AF\Omega^{2}-4Fs^{2}\Omega^{2}\bigr)A.
+\end{aligned}
+$$ {#eq-isg2-n3}
+
+三项分子由 @eq-isg2-n1—@eq-isg2-n3 给出；代入 @eq-isg2-div00-parts 中的 $Q'$，合并同类项后除以 $4rA^{2}F$，即得
+
+$$
+\begin{aligned}
+R_{00}=&\ \frac{1}{4rA^{2}F}\Bigl[
+r\bigl(2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'\bigr)F\,A'\Bigr.\\[3pt]
+&+r\bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega\,F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\bigr)A\\[3pt]
+&+2r\bigl(-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}+F''\bigr)AF\\[3pt]
+&+4rA^{2}F\,s^{2}\Omega^{2}\Bigr]+\frac{F'}{rA},
+\end{aligned}
+$$ {#eq-isg2-R00}
+
+下面沿用 $T_1,\dots,T_4$ 的记号，把其余四个分量的代入与化简逐项写出。
 
 **$R_{03}$**（$\sigma=0,\nu=3$）。$\Gamma^{\rho}{}_{\rho0}=0$ 且 $\partial_3=0$，故 $T_2=0$；$\Gamma^{\lambda}{}_{30}$ 只有 $\lambda=1,2$ 非零，于是
+
 $$
 T_1=\partial_r\Gamma^{1}{}_{03}+\partial_\theta\Gamma^{2}{}_{03},\qquad
 T_3=\Bigl(\tfrac{2}{r}+\tfrac{A'}{2A}+\tfrac{F'}{2F}\Bigr)\Gamma^{1}{}_{03}
 +\cot\theta\,\Gamma^{2}{}_{03}.
 $$
 $T_4$ 中两组因子同时非零的 $(\rho,\lambda)$ 共六对：
+
 $$
 \begin{aligned}
 T_4={}&-\Gamma^{0}{}_{13}\Gamma^{1}{}_{00}
@@ -537,7 +602,8 @@ T_4={}&-\Gamma^{0}{}_{13}\Gamma^{1}{}_{00}
 -\Gamma^{3}{}_{23}\Gamma^{2}{}_{03}.
 \end{aligned}
 $$
-把 @eq-isg2-gamma 代入并展开，三项为
+代入 @eq-isg2-gamma 并展开，得
+
 $$
 \begin{aligned}
 T_1={}&2\Omega s^{2}-\Omega-\frac{\Omega s^{2}}{A}-\frac{2r\Omega' s^{2}}{A}
@@ -552,12 +618,14 @@ $$
 相加时 $\Omega$ 项相消（$-\Omega-\Omega+2\Omega=0$），$\Omega s^{2}$、$\Omega s^{2}/A$ 与 $r\Omega' s^{2}/A$ 各组分别合成 $\Omega s^{2}$、$-\Omega s^{2}/A$ 与 $-2r\Omega' s^{2}/A$，$A'$ 与 $F'$ 的同类项合并后按 $s^{2}/(A^{2}F)$ 通分，即得 @eq-isg2-R03。
 
 **$R_{11}$**（$\sigma=\nu=1$）。此时 $T_2=-\partial_1\Gamma^{\rho}{}_{\rho1}\neq0$，四项都出现。$\Gamma^{\rho}{}_{11}$ 与 $\Gamma^{\lambda}{}_{11}$ 都只有 $\rho,\lambda=1$ 非零，故
+
 $$
 T_1=\partial_r\Gamma^{1}{}_{11},\quad
 T_2=-\partial_r\Bigl(\tfrac{2}{r}+\tfrac{A'}{2A}+\tfrac{F'}{2F}\Bigr),\quad
 T_3=\Bigl(\tfrac{2}{r}+\tfrac{A'}{2A}+\tfrac{F'}{2F}\Bigr)\Gamma^{1}{}_{11}.
 $$
 $T_4$ 中同时非零的六对给出
+
 $$
 T_4=-\Gamma^{0}{}_{01}\Gamma^{0}{}_{01}
 -2\Gamma^{0}{}_{13}\Gamma^{3}{}_{01}
@@ -566,6 +634,7 @@ T_4=-\Gamma^{0}{}_{01}\Gamma^{0}{}_{01}
 -\Gamma^{3}{}_{13}\Gamma^{3}{}_{13}.
 $$
 代入 @eq-isg2-gamma 展开得
+
 $$
 \begin{aligned}
 T_1={}&\frac{A''}{2A}-\frac{A'^{2}}{2A^{2}},\\
@@ -577,16 +646,19 @@ $$
 $T_1+T_2$ 中 $A''$ 与 $A'^{2}$ 项全部相消，$\pm 2/r^{2}$ 在 $T_2,T_4$ 间相消，$A'^{2}/(4A^{2})$ 在 $T_3,T_4$ 间相消，两个 $F'^{2}$ 项合为 $F'^{2}/(4F^{2})$，即得 @eq-isg2-R11。
 
 **$R_{22}$**（$\sigma=\nu=2$）。$\partial_2$ 项出现，$\Gamma^{\lambda}{}_{22}$ 只有 $\lambda=1$ 非零：
+
 $$
 T_1=\partial_r\Gamma^{1}{}_{22},\quad
 T_2=-\partial_\theta\cot\theta=\frac{1}{s^{2}},\quad
 T_3=\Bigl(\tfrac{2}{r}+\tfrac{A'}{2A}+\tfrac{F'}{2F}\Bigr)\Gamma^{1}{}_{22},
 $$
 $T_4$ 只剩三对，
+
 $$
 T_4=-\Gamma^{1}{}_{22}\Gamma^{2}{}_{12}-\Gamma^{2}{}_{12}\Gamma^{1}{}_{22}-\Gamma^{3}{}_{23}\Gamma^{3}{}_{23}.
 $$
 代入展开
+
 $$
 \begin{aligned}
 T_1={}&-\frac{1}{A}+\frac{rA'}{A^{2}},\qquad T_2=\frac{1}{s^{2}},\\
@@ -597,12 +669,14 @@ $$
 四项相加，$1/s^{2}$ 与 $\pm 2/A$ 相消，$rA'/A^{2}-rA'/(2A^{2})$ 合为 $rA'/(2A^{2})$，即得 @eq-isg2-R22。
 
 **$R_{33}$**（$\sigma=\nu=3$）。$\partial_3=0$ 故 $T_2=0$；$\Gamma^{\lambda}{}_{33}$ 有 $\lambda=1,2$ 两个非零分量，于是
+
 $$
 T_1=\partial_r\Gamma^{1}{}_{33}+\partial_\theta\Gamma^{2}{}_{33},\qquad
 T_3=\Bigl(\tfrac{2}{r}+\tfrac{A'}{2A}+\tfrac{F'}{2F}\Bigr)\Gamma^{1}{}_{33}
 +\cot\theta\,\Gamma^{2}{}_{33}.
 $$
 $T_4$ 中同时非零的六对两两相同：
+
 $$
 \begin{aligned}
 T_4={}&-\Gamma^{0}{}_{13}\Gamma^{1}{}_{03}-\Gamma^{1}{}_{03}\Gamma^{0}{}_{13}
@@ -613,6 +687,7 @@ T_4={}&-\Gamma^{0}{}_{13}\Gamma^{1}{}_{03}-\Gamma^{1}{}_{03}\Gamma^{0}{}_{13}
 \end{aligned}
 $$
 代入展开
+
 $$
 \begin{aligned}
 T_1={}&2s^{2}-1-\frac{s^{2}}{A}+\frac{rA's^{2}}{A^{2}},\\
@@ -622,17 +697,7 @@ T_4={}&-2s^{2}+2+\frac{2s^{2}}{A}-\frac{r^{4}s^{4}\Omega'^{2}}{2AF}.
 $$
 相加后常数项相消，$s^{2}$ 组剩 $s^{2}$、$s^{2}/A$ 组剩 $-s^{2}/A$，$A'$ 项合为 $rA's^{2}/(2A^{2})$，按 $s^{2}/(2A^{2}F)$ 通分即得 @eq-isg2-R33。
 
-综上，$5$ 个独立非零分量为
-
-$$
-\begin{aligned}
-R_{00}=&\ \frac{1}{4rA^{2}F}\Bigl[
-r\bigl(2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'\bigr)F\,A'\Bigr.\\[3pt]
-&+r\bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega\,F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\bigr)A\\[3pt]
-&+2r\bigl(-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}+F''\bigr)AF\\[3pt]
-&+4rA^{2}F\,s^{2}\Omega^{2}\Bigr]+\frac{F'}{rA},
-\end{aligned}
-$$ {#eq-isg2-R00}
+综上，五个独立非零分量中 $R_{00}$ 见 @eq-isg2-R00，其余四个为
 
 $$
 \begin{aligned}
