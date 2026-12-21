@@ -252,9 +252,10 @@ $$
 &\partial_2 g_{00}&=-r^{2}\Omega^{2}\sin 2\theta,\\
 \partial_1 g_{03}&=-rs^{2}\bigl(r\Omega'+2\Omega\bigr),
 &\partial_2 g_{03}&=-r^{2}\Omega\sin 2\theta,\\
-\partial_1 g_{11}&=-A',\qquad \partial_1 g_{22}=-2r,
+\partial_1 g_{33}&=-2rs^{2},
 &\partial_2 g_{33}&=-r^{2}\sin 2\theta.\\
-\partial_1 g_{33}&=-2rs^{2}.
+\partial_1 g_{11}&=-A',\\
+\partial_1 g_{22}&=-2r.
 \end{aligned}
 $$ {#eq-isg2-deriv}
 

@@ -426,7 +426,7 @@ $$ {#eq-isd-kn-scaling}
 
 本章在对角约定上把 $K(p)$ 逐点化，得到 3+1 维局域李代数的括号 $[B_i,H]=P_i$、$[B_i,P_j]=\delta_{ij}H/K(p)^{2}$（@eq-isd-lie）；相应地 $\Box_g=K^{-2}\partial_t^{2}-\nabla^{2}$（@eq-isd-kg-cov），特征速度为 $K$。波动方程因此成为变系数方程
 $$
-\partial_t^{2}\psi-K^{2}\nabla^{2}\psi-K^{-1}(\partial_tK)\,\partial_t\psi-K(\partial_iK)\,\partial_i\psi+\frac{m^{2}K^{4}}{\hbar^{2}}\psi=0
+\partial_t^{2}\psi-K^{2}\nabla^{2}\psi-K^{-1}(\partial_tK)\,\partial_t\psi-K(\partial_iK)\,\partial_i\psi+\frac{m^{2}K^{4}}{\hbar^{2}}\psi=0.
 $$
 （@eq-isd-kg），其中两个一阶项由 $K$ 变场带来。
 

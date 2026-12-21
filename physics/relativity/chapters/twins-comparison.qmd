@@ -506,7 +506,7 @@ $$ {#eq-tc-equal-G}
 
 ## 结论 {#sec-tc-conclusion}
 
-本章把同一个双生子实验放在两支之下，并把"配对"作为独立于变换的输入。按映射配对时 $\mathrm{d}s_B/\mathrm{d}s_A=1$（(S1) 与 (M4)，@prp-tc-equal），其推论是一方在本地读出自己的累积值即知另一方；读数增量与坐标时增量不重合（(P3a) 与 (L1)，@prp-tc-coord）。改用全局时间配对，由 $K\to\infty$ 与 (G1) 得 $\mathrm{d}s_B/\mathrm{d}s_A=1$（@eq-tc-ratio-G）；改用本系同时面配对，由 $K=c$ 与 (L1) 得 $1/\gamma_w$（@eq-tc-ratio-L）。只用洛伦兹变换推不出 $\Delta s_A=\Delta s_B$（@eq-tc-key），只用伽利略变换则能推出（@eq-tc-equal-G）。
+本章把同一个双生子实验放在两支之下，并把“配对”作为独立于变换的输入。按映射配对时 $\mathrm{d}s_B/\mathrm{d}s_A=1$（(S1) 与 (M4)，@prp-tc-equal），其推论是一方在本地读出自己的累积值即知另一方；读数增量与坐标时增量不重合（(P3a) 与 (L1)，@prp-tc-coord）。改用全局时间配对，由 $K\to\infty$ 与 (G1) 得 $\mathrm{d}s_B/\mathrm{d}s_A=1$（@eq-tc-ratio-G）；改用本系同时面配对，由 $K=c$ 与 (L1) 得 $1/\gamma_w$（@eq-tc-ratio-L）。只用洛伦兹变换推不出 $\Delta s_A=\Delta s_B$（@eq-tc-key），只用伽利略变换则能推出（@eq-tc-equal-G）。
 
 等线长点的轨迹是校准双曲线（@prp-tc-hyperbola），投影值 $\gamma_w s_0>s_0$ 的差全部来自配对规则（@cor-tc-projection）；两侧累积同为 $80$，同一事件按 A 系同时线配对给 $80/\gamma_w$（@sec-tc-lifespan）。$K\to\infty$ 时双曲线变为水平线，两套配对合一（@sec-tc-galilean-geometry）。协变性不蕴含线长由什么决定：两支都协变，线长的决定方式不同（@prp-tc-covariance）；三个数的差别只来自 $K$ 的取值与配对规则，不来自曲线本身（@sec-tc-inputs）。
 

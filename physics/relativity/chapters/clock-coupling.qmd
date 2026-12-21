@@ -847,7 +847,7 @@ $$ {#eq-alpha-precision}
 
 ## 工具清单 {#sec-cc-conclusion}
 
-本章逐层所用的工具与所得结论可依次陈述如下。背景场层用两类标准场与精确性判据（微分几何）给出静态场／线性场下的路径依赖（@sec-cc-fields）；一形式层用外微分、弗罗贝尼乌斯定理与庞加莱引理定出叶状结构唯一（@prp-exactness、@prp-frobenius、@prp-same-foliation）；规范化层用群作用与模空间、规范条件分离对角不变量与单类别协变量（@prp-gauge-action、@prp-comparables）；射流层用射流丛、余循环与幂级数展开得到"截断即投影"与普适性判据（@prp-truncation、@prp-log-linear、@prp-cocycle）；特殊情形由余循环平凡性判据给出单一刻度／共同改变／类别依赖三分（@sec-cc-degenerations）；变分层用变分法与弗雷德霍姆二择一给出耦合二重出现与隐式可解性（@prp-double-coupling、@prp-jet-tower、@prp-implicit）；算子层用函数演算、斯通定理与正算子值测度给出相容性、重参数化生成元与关系性读数（@prp-reparam、@prp-ordering、@prp-downbounded、@prp-joint-meas、@prp-mt）。
+本章逐层所用的工具与所得结论可依次陈述如下。背景场层用两类标准场与精确性判据（微分几何）给出静态场／线性场下的路径依赖（@sec-cc-fields）；一形式层用外微分、弗罗贝尼乌斯定理与庞加莱引理定出叶状结构唯一（@prp-exactness、@prp-frobenius、@prp-same-foliation）；规范化层用群作用与模空间、规范条件分离对角不变量与单类别协变量（@prp-gauge-action、@prp-comparables）；射流层用射流丛、余循环与幂级数展开得到“截断即投影”与普适性判据（@prp-truncation、@prp-log-linear、@prp-cocycle）；特殊情形由余循环平凡性判据给出单一刻度／共同改变／类别依赖三分（@sec-cc-degenerations）；变分层用变分法与弗雷德霍姆二择一给出耦合二重出现与隐式可解性（@prp-double-coupling、@prp-jet-tower、@prp-implicit）；算子层用函数演算、斯通定理与正算子值测度给出相容性、重参数化生成元与关系性读数（@prp-reparam、@prp-ordering、@prp-downbounded、@prp-joint-meas、@prp-mt）。
 
 三点总结：
 

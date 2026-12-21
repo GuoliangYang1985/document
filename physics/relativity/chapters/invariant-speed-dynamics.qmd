@@ -661,7 +661,7 @@ $$ {#eq-isd-weyl-zero}
 
 本章在标架约定 $g_{\mu\nu}=K^{2}\eta_{\mu\nu}$（@eq-isd-g）下把曲率完全写成 $K$ 的泛函。克里斯托弗尔符号有闭式 $\Gamma=\frac1K(\delta\partial K+\delta\partial K-\eta\,\partial K)$（@eq-isd-gamma），由此得里奇标量 $R=-6\Box_\eta K/K^{3}$（@eq-isd-R）与爱因斯坦张量的通式（@eq-isd-G-u，$u=\ln K$ 形式）。与对角约定不同，此时的时间分量非零：
 $$
-G_{00}=\frac{3(\partial_tK)^{2}+\lVert\nabla K\rVert^{2}}{K^{2}}-\frac{2\nabla^{2}K}{K}\neq0
+G_{00}=\frac{3(\partial_tK)^{2}+\lVert\nabla K\rVert^{2}}{K^{2}}-\frac{2\nabla^{2}K}{K}\neq0.
 $$
 （@eq-isd-G00）。球对称例 $K=K_0+\alpha/r$ 进一步给出 $G_{00}=\dfrac{\alpha^{2}}{r^{2}(K_0r+\alpha)^{2}}>0$（@eq-isd-density）。外加 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度时，即对应 $T_{00}>0$。
 
