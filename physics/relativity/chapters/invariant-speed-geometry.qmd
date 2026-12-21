@@ -178,7 +178,7 @@ r^{2}s^{2}\Omega & F-r^{2}s^{2}\Omega^{2}
 \end{pmatrix},
 $$
 
-逐项读出即下式。
+逐项读出即 @eq-isg2-ginv。
 
 $$
 \begin{aligned}
@@ -195,9 +195,15 @@ $$
 &=\bigl(-r^{2}s^{2}F\bigr)(-A)\bigl(-r^{2}\bigr)
 =-r^{4}AF\,s^{2}.
 \end{aligned}
-$$
+$$ {#eq-isg2-det-eval}
 
-取 $A>0$、$F>0$、$s=\sin\theta\geq0$ 的正根，得 $\sqrt{-g}=r^{2}s\sqrt{AF}$，合写为下式。
+下文把行列式简写为 $g:=\det g$；因它取负值，按通用约定记 $\sqrt{-g}:=\sqrt{|\det g|}$，合写为一条定义
+
+$$
+g:=\det g,\qquad \sqrt{-g}:=\sqrt{|\det g|}.
+$$ {#eq-isg2-g-def}
+
+取 $A>0$、$F>0$、$s=\sin\theta\geq0$ 的正根，得 $\sqrt{-g}=r^{2}s\sqrt{AF}$，代入 @eq-isg2-det-eval 合写为 @eq-isg2-det。
 
 $$
 \det g=-r^{4}AF\,s^{2},\qquad \sqrt{-g}=r^{2}s\,\sqrt{AF}.
@@ -237,12 +243,12 @@ $$
 
 ## 克里斯托弗尔符号的全部非零分量 {#sec-isg2-christoffel}
 
-由
+联络的定义写作
 
 $$
 \Gamma^{\rho}{}_{\mu\nu}=\frac{1}{2}g^{\rho\sigma}
 \bigl(\partial_\mu g_{\nu\sigma}+\partial_\nu g_{\mu\sigma}-\partial_\sigma g_{\mu\nu}\bigr).
-$$
+$$ {#eq-isg2-gamma-def}
 
 在 @eq-isg2-family 所取的族中，$F$、$A$、$\Omega$ 只依赖 $r$，故 $\partial_0 g_{\mu\nu}=\partial_3 g_{\mu\nu}=0$；把 @eq-isg2-g00—@eq-isg2-gij 对 $r$、$\theta$ 求导，非零者只有（用 $\partial_\theta s^{2}=\sin 2\theta$）
 
@@ -259,7 +265,13 @@ $$
 \end{aligned}
 $$ {#eq-isg2-deriv}
 
-记第一类克里斯托弗尔符号 $\Gamma_{\lambda\mu\nu}:=\tfrac12\bigl(\partial_\mu g_{\nu\lambda}+\partial_\nu g_{\mu\lambda}-\partial_\lambda g_{\mu\nu}\bigr)$，则 $\Gamma^{\rho}{}_{\mu\nu}=g^{\rho\lambda}\Gamma_{\lambda\mu\nu}$。由 @eq-isg2-ginv，逆度规在 $\rho=0,3$ 时只在 $(t,\phi)$ 块内非零，$\rho=1,2$ 时各只有一个对角元，故全部计算只需下面四个组合
+记第一类克里斯托弗尔符号
+
+$$
+\Gamma_{\lambda\mu\nu}:=\tfrac12\bigl(\partial_\mu g_{\nu\lambda}+\partial_\nu g_{\mu\lambda}-\partial_\lambda g_{\mu\nu}\bigr).
+$$ {#eq-isg2-gamma1-def}
+
+则 $\Gamma^{\rho}{}_{\mu\nu}=g^{\rho\lambda}\Gamma_{\lambda\mu\nu}$。由 @eq-isg2-ginv，逆度规在 $\rho=0,3$ 时只在 $(t,\phi)$ 块内非零，$\rho=1,2$ 时各只有一个对角元，故全部计算只需下面四个组合
 
 $$
 \begin{aligned}
@@ -271,7 +283,7 @@ $$
 \end{aligned}
 $$ {#eq-isg2-gamma-combo}
 
-由 @eq-isg2-deriv 读出非零的 $\Gamma_{\lambda\mu\nu}$，按 $\lambda$ 分组（对 $\mu\nu$ 对称，只列 $\mu\leq\nu$）
+由 @eq-isg2-gamma1-def 与 @eq-isg2-deriv 读出非零的 $\Gamma_{\lambda\mu\nu}$，按 $\lambda$ 分组（对 $\mu\nu$ 对称，只列 $\mu\leq\nu$）
 
 $$
 \begin{aligned}
@@ -295,7 +307,7 @@ $$
 \end{aligned}
 $$ {#eq-isg2-gamma1}
 
-@eq-isg2-gamma1 里那些相等、反号的关系，原因其实很简单：度规不依赖 $t$ 和 $\phi$，对这两个坐标求导都得到零，第一类克里斯托弗尔符号的三项里便只剩 $-\partial_\lambda g_{\mu\nu}$ 或 $\partial_\mu g_{\nu\lambda}$。比如 $\Gamma_{001}=\tfrac12\partial_1 g_{00}$，正是 $-\Gamma_{100}$；$\Gamma_{301}=\tfrac12\partial_1 g_{03}$，正是 $\Gamma_{013}$。
+@eq-isg2-gamma1 里那些相等、反号的关系，原因其实很简单：度规不依赖 $t$ 和 $\phi$，对这两个坐标求导都得到零，@eq-isg2-gamma1-def 的三项里便只剩 $-\partial_\lambda g_{\mu\nu}$ 或 $\partial_\mu g_{\nu\lambda}$。比如 $\Gamma_{001}=\tfrac12\partial_1 g_{00}$，正是 $-\Gamma_{100}$；$\Gamma_{301}=\tfrac12\partial_1 g_{03}$，正是 $\Gamma_{013}$。
 
 以 $\Gamma^{0}{}_{01}$ 为例，代入 @eq-isg2-gamma-combo 中 $\Gamma^{0}{}_{\mu\nu}$ 的组合；含 $\Omega^{2}$ 的两项相消。$\rho=0$ 支的另一分量同样代入：
 
@@ -409,6 +421,39 @@ R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
 -\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
 $$ {#eq-isg2-ricci-def}
 
+@eq-isg2-ricci-def 的第二、三项都含联络的迹 $\Gamma^{\rho}{}_{\rho\lambda}$，先把它一次算好。把 @eq-isg2-gamma-def 对 $\rho$ 与 $\lambda$ 缩并：第一项与第三项交换哑指标 $\rho\leftrightarrow\sigma$ 后相同，相消；再用 Jacobi 公式 $g^{\rho\sigma}\partial_\lambda g_{\sigma\rho}=\partial_\lambda\ln|\det g|$。由 @eq-isg2-det-eval 的 $\det g<0$，按 @eq-isg2-g-def 的定义 $|\det g|=(\sqrt{-g})^{2}$，得
+
+$$
+\begin{aligned}
+\Gamma^{\rho}{}_{\rho\lambda}
+&=\tfrac12 g^{\rho\sigma}\bigl(\partial_\rho g_{\lambda\sigma}
++\partial_\lambda g_{\rho\sigma}-\partial_\sigma g_{\rho\lambda}\bigr)
+=\tfrac12 g^{\rho\sigma}\partial_\lambda g_{\sigma\rho}\\[3pt]
+&=\tfrac12\partial_\lambda\ln|\det g|
+=\partial_\lambda\ln\sqrt{-g}.
+\end{aligned}
+$$ {#eq-isg2-trace-def}
+
+对本族，由 @eq-isg2-det 的 $\sqrt{-g}=r^{2}s\sqrt{AF}$，先把它展开成对数之和
+
+$$
+\ln\sqrt{-g}=2\ln r+\ln s+\tfrac12\ln A+\tfrac12\ln F,
+$$ {#eq-isg2-ln-det}
+
+其中 $s=\sin\theta$ 只依赖 $\theta$，$A,F$ 只依赖 $r$。把 @eq-isg2-ln-det 对四个坐标依次求导，就是 @eq-isg2-trace-def 的四个分量：$t,\phi$ 方向没有依赖，得零；$r$ 方向只有 $2\ln r$、$\ln A$、$\ln F$ 有贡献；$\theta$ 方向只有 $\ln s$ 有贡献，且 $\partial_\theta s=\cos\theta$。于是
+
+$$
+\begin{aligned}
+\Gamma^{\rho}{}_{\rho0}&=\partial_t\ln\sqrt{-g}=0,\\
+\Gamma^{\rho}{}_{\rho1}&=\partial_r\ln\sqrt{-g}
+=\frac{2}{r}+\frac{1}{2}\frac{A'}{A}+\frac{1}{2}\frac{F'}{F}
+=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F},\\
+\Gamma^{\rho}{}_{\rho2}&=\partial_\theta\ln\sqrt{-g}
+=\frac{\partial_\theta s}{s}=\frac{\cos\theta}{\sin\theta}=\cot\theta,\\
+\Gamma^{\rho}{}_{\rho3}&=\partial_\phi\ln\sqrt{-g}=0.
+\end{aligned}
+$$ {#eq-isg2-trace-eval}
+
 先看 $R_{00}$。把 @eq-isg2-ricci-def 用于 $\sigma=\nu=0$，含 $\partial_0$ 的第二项因稳态消失，余下三项
 
 $$
@@ -433,19 +478,27 @@ $$
 =\partial_r\Gamma^{1}{}_{00}-\Omega^{2}\cos2\theta .
 $$
 
-**第二项要用到联络的迹。** 由 @eq-isg2-det 的 $\sqrt{-g}=r^{2}s\sqrt{AF}$ 及 $\Gamma^{\rho}{}_{\rho\lambda}=\partial_\lambda\ln\sqrt{-g}$，
+**第二项要用到上面算好的联络的迹（@eq-isg2-trace-eval）。** 还要知道 $\Gamma^{\lambda}{}_{00}$ 哪些不为零。由 @eq-isg2-gamma1-def 及稳态条件（$\partial_0 g_{\mu\nu}=0$）给出
 
 $$
-\Gamma^{\rho}{}_{\rho0}=0,\qquad
-\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F},\qquad
-\Gamma^{\rho}{}_{\rho2}=\cot\theta,\qquad
-\Gamma^{\rho}{}_{\rho3}=0.
+\Gamma_{\lambda00}=\tfrac12\bigl(2\partial_0g_{0\lambda}-\partial_\lambda g_{00}\bigr)
+=-\tfrac12\partial_\lambda g_{00}.
 $$
 
-而 $\Gamma^{\lambda}{}_{00}$ 只有 $\lambda=1,2$ 非零，故
+@eq-isg2-g00 的 $g_{00}=F-r^{2}s^{2}\Omega^{2}$ 只依赖 $r,\theta$，故 $\Gamma_{\lambda00}$ 只在 $\lambda=1,2$ 非零；又 @eq-isg2-ginv 的逆度规除 $(t,\phi)$ 块外为对角，$g^{01}=g^{02}=g^{31}=g^{32}=0$，故 $\Gamma^{0}{}_{00}=g^{0\sigma}\Gamma_{\sigma00}=0$、$\Gamma^{3}{}_{00}=0$。剩下的两个分量由 $g^{11}=-1/A$、$g^{22}=-1/r^{2}$ 给出
+
+$$
+\Gamma^{1}{}_{00}=\frac{1}{2A}\partial_r g_{00}
+=\frac{1}{A}\Bigl(\frac{F'}{2}-rs^{2}\Omega^{2}-r^{2}s^{2}\Omega\Omega'\Bigr),\qquad
+\Gamma^{2}{}_{00}=\frac{1}{2r^{2}}\partial_\theta g_{00}
+=-\tfrac12\Omega^{2}\sin2\theta .
+$$ {#eq-isg2-gamma00-deriv}
+
+这与 @eq-isg2-gamma 所列一致。于是 @eq-isg2-ricci-def 第二项对 $\lambda$ 的求和只剩两项（@eq-isg2-trace-eval）：
 
 $$
 \Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}
+=\Gamma^{\rho}{}_{\rho1}\Gamma^{1}{}_{00}+\Gamma^{\rho}{}_{\rho2}\Gamma^{2}{}_{00}
 =\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{00}
 +\cot\theta\,\Gamma^{2}{}_{00}.
 $$
@@ -482,7 +535,7 @@ T_2=-\partial_\nu\Gamma^{\rho}{}_{\rho\sigma},\quad
 T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{\nu\sigma},\quad
 T_4=-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
 $$
-稳态与轴对称给出 $\partial_0=\partial_3=0$；由 @eq-isg2-det 的 $\sqrt{-g}=r^{2}s\sqrt{AF}$，迹只有 $\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}$ 与 $\Gamma^{\rho}{}_{\rho2}=\cot\theta$ 非零，故 $T_2$ 仅当 $\nu=1,2$ 时非零。上面 $R_{00}$ 的推导即 $T_1+T_3+T_4$ 的展开。展开时反复用到 $\partial_\theta\sin2\theta=2\cos2\theta$、$\cos2\theta=1-2s^{2}$、$\cot^{2}\theta=(1-s^{2})/s^{2}$ 与 $\partial_\theta\cot\theta=-1/s^{2}$。
+稳态与轴对称给出 $\partial_0=\partial_3=0$；由 @eq-isg2-trace-eval，迹只有 $\Gamma^{\rho}{}_{\rho1}$ 与 $\Gamma^{\rho}{}_{\rho2}$ 非零，故 $T_2$ 仅当 $\nu=1,2$ 时非零。上面 $R_{00}$ 的推导即 $T_1+T_3+T_4$ 的展开。展开时反复用到 $\partial_\theta\sin2\theta=2\cos2\theta$、$\cos2\theta=1-2s^{2}$、$\cot^{2}\theta=(1-s^{2})/s^{2}$ 与 $\partial_\theta\cot\theta=-1/s^{2}$。
 
 **$R_{03}$**（$\sigma=0,\nu=3$）。$\Gamma^{\rho}{}_{\rho0}=0$ 且 $\partial_3=0$，故 $T_2=0$；$\Gamma^{\lambda}{}_{30}$ 只有 $\lambda=1,2$ 非零，于是
 $$
@@ -624,7 +677,7 @@ $$ {#eq-isg2-R33}
 
 $$
 R=g^{\mu\nu}R_{\mu\nu}.
-$$
+$$ {#eq-isg2-R-def}
 
 代入 @eq-isg2-ginv 与 @eq-isg2-R00—@eq-isg2-R33（注意 $g^{03}\neq0$，故 $R_{03}$ 项亦参与）
 
@@ -646,7 +699,7 @@ $\Omega$ 只通过 $\Omega'^{2}$ 进入 $R$，其本身与二阶导数不出现�
 
 $$
 G_{\mu\nu}=R_{\mu\nu}-\frac{1}{2}R\,g_{\mu\nu}.
-$$
+$$ {#eq-isg2-Einstein-def}
 
 $G_{00}$ 的表达式同时含 $K$ 的梯度与拖曳
 
@@ -866,7 +919,7 @@ $$ {#eq-isg2-weyl}
 
 ### 含拖曳的一般族分量
 
-把 @eq-isg2-gamma 与里奇分量代入 @eq-isg2-weyl 的定义，独立非零分量共 $12$ 个，其余分量由指标对称性与第一比安基恒等式给出。
+把 @eq-isg2-gamma 与 @eq-isg2-R00—@eq-isg2-R33 代入 @eq-isg2-weyl，独立非零分量共 $12$ 个，其余分量由指标对称性与第一比安基恒等式给出。
 
 $$
 \begin{aligned}
@@ -988,7 +1041,7 @@ K(r)=\sqrt{1-\frac{2M}{r}},\qquad
 -\Bigl(1-\frac{2M}{r}\Bigr)^{-1}\mathrm{d}r^{2}-r^{2}\mathrm{d}\Omega^{2}.
 $$
 
-对这一度规 $R_{\mu\nu}=0$（@sec-isg2-derive），缩并得 $R=g^{\mu\nu}R_{\mu\nu}=0$，于是 $G_{\mu\nu}=R_{\mu\nu}-\tfrac12 g_{\mu\nu}R=0$，真空爱因斯坦方程成立。曲率约定见“符号与约定”，一般闭式的推导见 @sec-invariant-speed-dynamics 章 @sec-isd-structure。
+对这一度规 $R_{\mu\nu}=0$（@sec-isg2-derive）；由 @eq-isg2-R-def 得 $R=0$，再由 @eq-isg2-Einstein-def 得 $G_{\mu\nu}=0$，真空爱因斯坦方程成立。曲率约定见“符号与约定”，一般闭式的推导见 @sec-invariant-speed-dynamics 章 @sec-isd-structure。
 
 ```{=latex}
 \newpage
