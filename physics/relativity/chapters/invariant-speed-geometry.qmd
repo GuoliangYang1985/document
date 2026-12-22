@@ -428,27 +428,20 @@ $$ {#eq-isg2-gamma}
 
 ### 定义与记号
 
-里奇张量由联络的一阶导数与二次项组成：
-
-$$
-R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
--\partial_\nu\Gamma^{\rho}{}_{\rho\sigma}
-+\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{\nu\sigma}
--\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
-$$ {#eq-isg2-ricci-def}
+里奇张量由联络的一阶导数与二次项组成，沿用 @eq-ifg-ricci-def 的定义。
 
 先确定哪些分量非零。度规在 $(t,\phi)\mapsto(-t,-\phi)$ 下不变：含 $\mathrm{d}t$ 与 $\mathrm{d}\phi$ 的项中，只有交叉项 $g_{03}\,\mathrm{d}t\,\mathrm{d}\phi$ 的两个微分同时变号，乘积不变；$g_{00}\mathrm{d}t^{2}$ 与 $g_{33}\mathrm{d}\phi^{2}$ 各自变号两次，同样不变。这一变换把 $\partial_t$ 与 $\partial_\phi$ 同时变号，$R_{0i}$ 与 $R_{3i}$（$i=1,2$）随之变号，只能为零。度规又在 $\theta\mapsto\pi-\theta$ 下不变（它只通过 $s^{2}$ 依赖 $\theta$），而这一变换把 $\partial_\theta$ 变号，故 $R_{12}=0$。加上 $R_{\sigma\nu}=R_{\nu\sigma}$，独立的非零分量只剩 $R_{00},R_{03},R_{11},R_{22},R_{33}$ 五个。
 
-五个分量按同一程序计算。把 @eq-isg2-ricci-def 右端四项记作
+五个分量按同一程序计算。把 @eq-ifg-ricci-def 右端四项记作
 
 $$
 \begin{aligned}
-T_1&=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma},&
-T_2&=-\partial_\nu\Gamma^{\rho}{}_{\rho\sigma},\\
-T_3&=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{\nu\sigma},&
-T_4&=-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
+T_1 :&=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma},\\
+T_2 :&=-\partial_\nu\Gamma^{\rho}{}_{\rho\sigma},\\
+T_3 :&=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{\nu\sigma},\\
+T_4 :&=-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
 \end{aligned}
-$$
+$$ {#eq-isg2-ricci-T}
 
 迹 $\Gamma^{\rho}{}_{\rho\lambda}$ 在 $T_2,T_3$ 中公共出现，先一次算好；然后对每个分量指出哪些克里斯托弗尔符号非零，代入 @eq-isg2-gamma 展开并合并同类项。
 
@@ -493,12 +486,9 @@ $$ {#eq-isg2-trace-eval}
 取 $\sigma=\nu=0$。$\nu=0$ 使 $T_2=0$，
 
 $$
-\begin{aligned}
-R_{00}&=T_1+T_3+T_4\\
-&=\partial_\rho\Gamma^{\rho}{}_{00}
+R_{00}=\partial_\rho\Gamma^{\rho}{}_{00}
 +\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}
 -\Gamma^{\rho}{}_{0\lambda}\Gamma^{\lambda}{}_{\rho0}.
-\end{aligned}
 $$ {#eq-isg2-R00-split}
 
 由 @eq-isg2-gamma，$\Gamma^{\rho}{}_{00}$ 只有 $\rho=1,2$ 两个非零分量。把第一个写成
@@ -558,29 +548,22 @@ $$
 =\frac{QA'-2AQ'}{4A^{2}}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A},
 $$ {#eq-isg2-R00-local1}
 
+第二处合并的结果记为 $N1$，再按 @eq-isg2-Qdef 展开 $Q$：
+
 $$
--\frac{QF'}{4AF}+\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}
-=\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}.
+\begin{aligned}
+N1 :&=-\frac{QF'}{4AF}+\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}\\
+&=\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}\\
+&=\frac{1}{4AF}\Bigl(-4r^{4}s^{4}\Omega^{2}\Omega'^{2}-4r^{3}s^{4}\Omega^{3}\Omega'
++4r^{2}s^{2}\Omega F'\Omega'+2rs^{2}\Omega^{2}F'-F'^{2}\Bigr),
+\end{aligned}
 $$ {#eq-isg2-R00-local2}
 
 连同 $T_3$ 中未合并的 $-\frac{Q}{rA}$ 与由 @eq-isg2-R00-omega 得到的 $s^{2}\Omega^{2}$，
 
 $$
-\begin{aligned}
-R_{00}={}&\frac{QA'}{4A^{2}}-\frac{Q'}{2A}-\frac{Q}{rA}+\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}\\
-&+\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Gamma^{3}{}_{01}+s^{2}\Omega^{2}.
-\end{aligned}
+R_{00}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A}-\frac{Q}{rA}+N1+\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Gamma^{3}{}_{01}+s^{2}\Omega^{2}.
 $$ {#eq-isg2-R00-compact}
-
-把 @eq-isg2-R00-local2 的右端按 @eq-isg2-Qdef 展开 $Q$：
-
-$$
-\begin{aligned}
-N1 :&=\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}\\
-&=\frac{1}{4AF}\Bigl(-4r^{4}s^{4}\Omega^{2}\Omega'^{2}-4r^{3}s^{4}\Omega^{3}\Omega'
-+4r^{2}s^{2}\Omega F'\Omega'+2rs^{2}\Omega^{2}F'-F'^{2}\Bigr),
-\end{aligned}
-$$ {#eq-isg2-af1}
 
 把 @eq-isg2-R00-compact 末项中 $\Gamma^{3}{}_{01}$ 含 $1/F$ 的部分由 @eq-isg2-gamma 代入，两个乘积按同一次序展开为
 
@@ -593,31 +576,25 @@ N2 :&=\frac{rs^{2}(r\Omega'+2\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{2AF
 \end{aligned}
 $$ {#eq-isg2-af2}
 
-@eq-isg2-af1 与 @eq-isg2-af2 的同类项合并：
+@eq-isg2-R00-local2 与 @eq-isg2-af2 的同类项合并：
 
 $$
 N1+N2=\frac{1}{4AF}\Bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\Bigr).
 $$ {#eq-isg2-afsum}
 
-把 @eq-isg2-Qdef、@eq-isg2-Qprime 与 $\Gamma^{3}{}_{01}$ 中不含 $1/F$ 的两项代入，左端三项依次记作 $N3,N4,N5$，化为
+把 @eq-isg2-Qdef、@eq-isg2-Qprime 与 $\Gamma^{3}{}_{01}$ 中不含 $1/F$ 的两项代入，左端三项分别化为（第三项记作 $N3$）：
 
 $$
-\begin{aligned}
-N3 :&=-\frac{Q'}{2A}\\
-&=\frac{F''-2r^{2}s^{2}\Omega\Omega''-2r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A},
-\end{aligned}
+-\frac{Q'}{2A}=\frac{F''-2r^{2}s^{2}\Omega\Omega''-2r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A},
 $$
 
 $$
-\begin{aligned}
-N4 :&=-\frac{Q}{rA}\\
-&=\frac{-4rs^{2}\Omega\Omega'-4s^{2}\Omega^{2}}{2A}+\frac{F'}{rA},
-\end{aligned}
+-\frac{Q}{rA}=\frac{-4rs^{2}\Omega\Omega'-4s^{2}\Omega^{2}}{2A}+\frac{F'}{rA},
 $$
 
 $$
 \begin{aligned}
-N5 :&=\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
+N3 :&=\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
 &=\frac{rs^{2}(r\Omega'+2\Omega)}{A}\cdot\frac{r\Omega'+2\Omega}{2r}\\
 &=\frac{s^{2}(r\Omega'+2\Omega)^{2}}{2A}\\
 &=\frac{r^{2}s^{2}\Omega'^{2}+4rs^{2}\Omega\Omega'+4s^{2}\Omega^{2}}{2A}.
@@ -627,10 +604,10 @@ $$
 三个 $1/(2A)$ 分子相加时，$-4rs^{2}\Omega\Omega'$ 与 $+4rs^{2}\Omega\Omega'$、$-4s^{2}\Omega^{2}$ 与 $+4s^{2}\Omega^{2}$ 各自相消，$-2r^{2}s^{2}\Omega'^{2}$ 与 $+r^{2}s^{2}\Omega'^{2}$ 合并为 $-r^{2}s^{2}\Omega'^{2}$，于是
 
 $$
-N3+N4+N5=\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
+-\frac{Q'}{2A}-\frac{Q}{rA}+N3=\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
 $$ {#eq-isg2-Agroup}
 
-把 @eq-isg2-afsum 的 $N1+N2$ 与 @eq-isg2-Agroup 的 $N3+N4+N5$ 两组代回 @eq-isg2-R00-compact，按分母写出，即得
+把 @eq-isg2-afsum 的 $N1+N2$ 与 @eq-isg2-Agroup 的 $-\frac{Q'}{2A}-\frac{Q}{rA}+N3$ 两组代回 @eq-isg2-R00-compact，按分母写出，即得
 
 $$
 \begin{aligned}
@@ -837,6 +814,7 @@ R_{33}=\frac{s^{2}}{2A^{2}F}\Bigl[-r^{4}A\,s^{2}\Omega'^{2}-rA\,F'+rF\,A'+2A^{2}
 $$ {#eq-isg2-R33}
 
 至此五个独立分量 @eq-isg2-R00、@eq-isg2-R03、@eq-isg2-R11、@eq-isg2-R22 与 @eq-isg2-R33 全部得到；下一节把它们缩并为里奇标量。
+
 ## 里奇标量 {#sec-isg2-R}
 
 $$
@@ -943,7 +921,7 @@ $$ {#eq-isg2-gamma-ang}
 
 **(b) 里奇分量 $R_{00}$ 与 $R_{11}$**
 
-把 @eq-isg2-gamma-r、@eq-isg2-gamma-ang 与 @eq-isg2-trace-eval 代入 @eq-isg2-ricci-def，$R_{00}$ 的四项依次为
+把 @eq-isg2-gamma-r、@eq-isg2-gamma-ang 与 @eq-isg2-trace-eval 代入 @eq-ifg-ricci-def，$R_{00}$ 的四项依次为
 
 $$
 \begin{aligned}
