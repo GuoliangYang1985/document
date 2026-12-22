@@ -243,6 +243,10 @@ $$
 
 ## 克里斯托弗尔符号的全部非零分量 {#sec-isg2-christoffel}
 
+联络由度规的一阶导数决定。本节先算出度规导数，再由此定出第一类符号并提升为第二类，最后逐支列出全部非零分量。
+
+### 联络与度规导数
+
 度规给定后，联络由克里斯托弗尔符号给出
 
 $$
@@ -264,6 +268,8 @@ $$
 \partial_1 g_{22}&=-2r.
 \end{aligned}
 $$ {#eq-isg2-deriv}
+
+### 第一类克里斯托弗尔符号
 
 记第一类克里斯托弗尔符号
 
@@ -308,6 +314,8 @@ $$
 $$ {#eq-isg2-gamma1}
 
 稳态与轴对称使度规对 $t$、$\phi$ 的导数为零，@eq-isg2-gamma1-def 的三项里只剩 $-\partial_\lambda g_{\mu\nu}$ 或 $\partial_\mu g_{\nu\lambda}$，由此得到 @eq-isg2-gamma1 中的相等与反号关系。例如 $\Gamma_{001}=\tfrac12\partial_1 g_{00}=-\Gamma_{100}$，$\Gamma_{301}=\tfrac12\partial_1 g_{03}=\Gamma_{013}$。
+
+### 第二类克里斯托弗尔符号
 
 以 $\Gamma^{0}{}_{01}$ 为例，代入 @eq-isg2-gamma-combo 中 $\Gamma^{0}{}_{\mu\nu}$ 的组合；含 $\Omega^{2}$ 的两项相消。$\rho=0$ 支的另一分量同样代入：
 
@@ -375,6 +383,8 @@ $$
 \end{aligned}
 $$
 
+### 全部非零分量
+
 合并 $\mu\nu$ 的对称项，得 $15$ 个非零分量
 
 $$
@@ -414,6 +424,12 @@ $$ {#eq-isg2-gamma}
 
 ## 里奇张量的全部非零分量 {#sec-isg2-ricci}
 
+由联络缩并得到里奇张量。先给出定义与记号，再单算联络的迹，随后逐一计算五个独立分量；$R_{00}$ 项数最多，写得最细，其余四个只列展开与合并结果。
+
+### 定义与记号
+
+里奇张量由联络的一阶导数与二次项组成：
+
 $$
 R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
 -\partial_\nu\Gamma^{\rho}{}_{\rho\sigma}
@@ -421,7 +437,7 @@ R_{\sigma\nu}=\partial_\rho\Gamma^{\rho}{}_{\nu\sigma}
 -\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
 $$ {#eq-isg2-ricci-def}
 
-先确定哪些分量非零。度规在 $(t,\phi)\mapsto(-t,-\phi)$ 下不变：只有 $g_{03}\,\mathrm{d}t\,\mathrm{d}\phi$ 一项含 $t$，其中两个微分同时变号。这一变换把 $\partial_t$ 与 $\partial_\phi$ 同时变号，$R_{0i}$ 与 $R_{3i}$（$i=1,2$）随之变号，只能为零。度规又在 $\theta\mapsto\pi-\theta$ 下不变（它只通过 $s^{2}$ 依赖 $\theta$），而这一变换把 $\partial_\theta$ 变号，故 $R_{12}=0$。加上 $R_{\sigma\nu}=R_{\nu\sigma}$，独立的非零分量只剩 $R_{00},R_{03},R_{11},R_{22},R_{33}$ 五个。
+先确定哪些分量非零。度规在 $(t,\phi)\mapsto(-t,-\phi)$ 下不变：含 $\mathrm{d}t$ 与 $\mathrm{d}\phi$ 的项中，只有交叉项 $g_{03}\,\mathrm{d}t\,\mathrm{d}\phi$ 的两个微分同时变号，乘积不变；$g_{00}\mathrm{d}t^{2}$ 与 $g_{33}\mathrm{d}\phi^{2}$ 各自变号两次，同样不变。这一变换把 $\partial_t$ 与 $\partial_\phi$ 同时变号，$R_{0i}$ 与 $R_{3i}$（$i=1,2$）随之变号，只能为零。度规又在 $\theta\mapsto\pi-\theta$ 下不变（它只通过 $s^{2}$ 依赖 $\theta$），而这一变换把 $\partial_\theta$ 变号，故 $R_{12}=0$。加上 $R_{\sigma\nu}=R_{\nu\sigma}$，独立的非零分量只剩 $R_{00},R_{03},R_{11},R_{22},R_{33}$ 五个。
 
 五个分量按同一程序计算。把 @eq-isg2-ricci-def 右端四项记作
 
@@ -434,9 +450,11 @@ T_4&=-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
 \end{aligned}
 $$
 
-迹 $\Gamma^{\rho}{}_{\rho\lambda}$ 在 $T_2,T_3$ 中公共出现，先一次算好；然后对每个分量指出哪些克里斯托弗尔符号非零，代入 @eq-isg2-gamma 展开并合并同类项。$R_{00}$ 的项数最多，下面写得最细；其余四个分量每项只有两三个因子，只列展开式与合并结果。
+迹 $\Gamma^{\rho}{}_{\rho\lambda}$ 在 $T_2,T_3$ 中公共出现，先一次算好；然后对每个分量指出哪些克里斯托弗尔符号非零，代入 @eq-isg2-gamma 展开并合并同类项。
 
-**联络的迹。** 把 @eq-isg2-gamma-def 的下指标 $\mu$ 与上指标 $\rho$ 缩并、$\nu$ 记作 $\lambda$：第一项与第三项交换哑指标 $\rho\leftrightarrow\sigma$ 后相同，相消；再用 Jacobi 公式 $g^{\rho\sigma}\partial_\lambda g_{\sigma\rho}=\partial_\lambda\ln|\det g|$。由 @eq-isg2-det-eval 的 $\det g<0$，按 @eq-isg2-g-def 的定义 $|\det g|=(\sqrt{-g})^{2}$，得
+### 联络的迹
+
+把 @eq-isg2-gamma-def 的下指标 $\mu$ 与上指标 $\rho$ 缩并、$\nu$ 记作 $\lambda$：第一项与第三项交换哑指标 $\rho\leftrightarrow\sigma$ 后相同，相消；再用 Jacobi 公式 $g^{\rho\sigma}\partial_\lambda g_{\sigma\rho}=\partial_\lambda\ln|\det g|$。由 @eq-isg2-det-eval 的 $\det g<0$，按 @eq-isg2-g-def 的定义 $|\det g|=(\sqrt{-g})^{2}$，得
 
 $$
 \begin{aligned}
@@ -468,23 +486,32 @@ $$
 \end{aligned}
 $$ {#eq-isg2-trace-eval}
 
-由 @eq-isg2-trace-eval，迹只有 $\Gamma^{\rho}{}_{\rho1}$ 与 $\Gamma^{\rho}{}_{\rho2}$ 非零；又 $\partial_0=\partial_3=0$，故 $T_2$ 仅当 $\nu=1,2$ 时非零，$T_1$ 只含对 $r$、$\theta$ 的导数。下文反复用到 $\partial_\theta\sin 2\theta=2\cos 2\theta$、$\cos 2\theta=1-2s^{2}$、$\sin 2\theta=2sc$、$c^{2}=1-s^{2}$（$c=\cos\theta$）、$\cot\theta=c/s$ 与 $\partial_\theta\cot\theta=-1/s^{2}$。
+由 @eq-isg2-trace-eval，迹只有 $\Gamma^{\rho}{}_{\rho1}$ 与 $\Gamma^{\rho}{}_{\rho2}$ 非零；又 $\partial_0=\partial_3=0$，故 $T_2$ 仅当 $\nu=1,2$ 时非零，$T_1$ 只含对 $r$、$\theta$ 的导数。下文反复用到 $\partial_\theta\sin 2\theta=2\cos 2\theta$、$\cos 2\theta=1-2s^{2}$、$\sin 2\theta=2s\cos\theta$、$\cos^{2}\theta=1-s^{2}$、$\cot\theta=\cos\theta/s$ 与 $\partial_\theta\cot\theta=-1/s^{2}$。
 
-**$R_{00}$**（$\sigma=\nu=0$）。$\nu=0$ 使 $T_2=0$，
+### $R_{00}$
+
+取 $\sigma=\nu=0$。$\nu=0$ 使 $T_2=0$，
 
 $$
-R_{00}=T_1+T_3+T_4=\partial_\rho\Gamma^{\rho}{}_{00}
-+\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}
+\begin{aligned}
+R_{00}={}&T_1+T_3+T_4=\partial_\rho\Gamma^{\rho}{}_{00}\\
+&+\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}
 -\Gamma^{\rho}{}_{0\lambda}\Gamma^{\lambda}{}_{\rho0}.
+\end{aligned}
 $$ {#eq-isg2-R00-split}
 
 由 @eq-isg2-gamma，$\Gamma^{\rho}{}_{00}$ 只有 $\rho=1,2$ 两个非零分量。把第一个写成
 
 $$
 \Gamma^{1}{}_{00}=\frac{1}{A}\Bigl(\frac{F'}{2}-rs^{2}\Omega^{2}-r^{2}s^{2}\Omega\Omega'\Bigr)
-=-\frac{Q}{2A},\qquad
-Q:=2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F',
+=-\frac{Q}{2A},
 $$ {#eq-isg2-gamma00}
+
+其中
+
+$$
+Q:=2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F',
+$$ {#eq-isg2-Qdef}
 
 $$
 \Gamma^{2}{}_{00}=-\tfrac12\Omega^{2}\sin 2\theta.
@@ -509,109 +536,97 @@ T_3&=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{00}
 T_4&=-2\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
 -2\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}\\
 &=\frac{\Gamma^{0}{}_{01}Q}{A}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
++2\Omega^{2}(1-s^{2})\\
+&=\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}
++\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Gamma^{3}{}_{01}
 +2\Omega^{2}(1-s^{2}).
 \end{aligned}
 $$
 
-其中 $\cot\theta\,\Gamma^{2}{}_{00}=-\Omega^{2}c^{2}=-\Omega^{2}(1-s^{2})$，$\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\Omega\sin 2\theta)(\Omega\cot\theta)=-\Omega^{2}(1-s^{2})$。三式相加，三个 $\Omega^{2}$ 项先合并：
+其中 $\cot\theta\,\Gamma^{2}{}_{00}=-\Omega^{2}\cos^{2}\theta=-\Omega^{2}(1-s^{2})$，$\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\Omega\sin 2\theta)(\Omega\cot\theta)=-\Omega^{2}(1-s^{2})$。三式相加，三个 $\Omega^{2}$ 项先合并：
 
 $$
 -\Omega^{2}(1-2s^{2})-\Omega^{2}(1-s^{2})+2\Omega^{2}(1-s^{2})
 =s^{2}\Omega^{2}.
 $$
 
-其余各项以 $4rA^{2}F$ 为公分母通分，分子依次记作 $N_1,N_2,N_3$：
+其余各项不设公分母，只在同分母的项之间合并。$T_3$ 的括号展开后，含 $QA'$ 与含 $QF'$ 的项分别落到 $4A^{2}$ 与 $4AF$ 上，两处合并为
+
+$$
+\frac{QA'-AQ'}{2A^{2}}-\frac{QA'}{4A^{2}}
+=\frac{QA'-2AQ'}{4A^{2}}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A},
+$$ {#eq-isg2-R00-local1}
+
+$$
+-\frac{QF'}{4AF}+\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}
+=\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}.
+$$ {#eq-isg2-R00-local2}
+
+连同 $T_3$ 中未合并的 $-\frac{Q}{rA}$ 与前面得到的 $s^{2}\Omega^{2}$，
 
 $$
 \begin{aligned}
-N_1&=4rA^{2}F\,\frac{QA'-AQ'}{2A^{2}}=2rQFA'-2rAFQ',\\
-N_2&=-4rA^{2}F\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\frac{Q}{2A}
-=-rQFA'-(4AF+rAF')Q,\\
-N_3&=4rA^{2}F\Bigl(\frac{\Gamma^{0}{}_{01}Q}{A}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}\Bigr)\\
-&=2rA(F'-r^{2}s^{2}\Omega\Omega')Q
-+4r^{2}AFs^{2}(r\Omega'+2\Omega)\Bigl(\frac{r^{2}s^{2}\Omega^{2}\Omega'}{2F}
-+\frac{\Omega'}{2}-\frac{\Omega F'}{2F}+\frac{\Omega}{r}\Bigr),
+R_{00}={}&\frac{QA'}{4A^{2}}-\frac{Q'}{2A}-\frac{Q}{rA}+\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}\\
+&+\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Gamma^{3}{}_{01}+s^{2}\Omega^{2}.
 \end{aligned}
-$$ {#eq-isg2-n123}
+$$ {#eq-isg2-R00-compact}
 
-末一行代入了 @eq-isg2-gamma 的 $\Gamma^{0}{}_{01}$、$\Gamma^{1}{}_{03}$ 与 $\Gamma^{3}{}_{01}$。先展开 $N_1,N_2$：
+剩下两组要展开。先看 $1/(4AF)$ 组：它由 @eq-isg2-R00-compact 的 $\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}$ 按 @eq-isg2-Qdef 展开 $Q$，以及末项中 $\Gamma^{3}{}_{01}$ 含 $1/F$ 的部分由 @eq-isg2-gamma 代入所得，两个乘积按同一次序展开为
 
 $$
 \begin{aligned}
-N_1={}&2rQFA'-16r^{2}AFs^{2}\Omega\Omega'-4r^{3}AFs^{2}\Omega'^{2}
--4r^{3}AFs^{2}\Omega\Omega''\\
-&-4rAFs^{2}\Omega^{2}+2rAFF'',\\
-N_2={}&-rQFA'+4AFF'-2r^{3}As^{2}F'\Omega\Omega'+rAF'^{2}\\
-&-8r^{2}AFs^{2}\Omega\Omega'-2r^{2}As^{2}F'\Omega^{2}-8rAFs^{2}\Omega^{2}.
+\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}
+={}&\frac{1}{4AF}\Bigl(-4r^{4}s^{4}\Omega^{2}\Omega'^{2}-4r^{3}s^{4}\Omega^{3}\Omega'\\
+&+4r^{2}s^{2}\Omega F'\Omega'+2rs^{2}\Omega^{2}F'-F'^{2}\Bigr),
 \end{aligned}
-$$
-
-再展开 $N_3$。把 $Q$ 写成 $-(F'-2rs^{2}\Omega^{2}-2r^{2}s^{2}\Omega\Omega')$，两个乘积按同一次序排列：
+$$ {#eq-isg2-af1}
 
 $$
 \begin{aligned}
-&2rA(F'-r^{2}s^{2}\Omega\Omega')Q\\
-&\quad=-4r^{5}As^{4}\Omega^{2}\Omega'^{2}-4r^{4}As^{4}\Omega^{3}\Omega'
-+6r^{3}As^{2}F'\Omega\Omega'+4r^{2}As^{2}F'\Omega^{2}-2rAF'^{2},\\
-&4r^{2}AFs^{2}(r\Omega'+2\Omega)\Bigl(\frac{r^{2}s^{2}\Omega^{2}\Omega'}{2F}
-+\frac{\Omega'}{2}-\frac{\Omega F'}{2F}+\frac{\Omega}{r}\Bigr)\\
-&\quad=2r^{5}As^{4}\Omega^{2}\Omega'^{2}+4r^{4}As^{4}\Omega^{3}\Omega'
--2r^{3}As^{2}F'\Omega\Omega'-4r^{2}As^{2}F'\Omega^{2}\\
-&\qquad+2r^{3}AFs^{2}\Omega'^{2}+8r^{2}AFs^{2}\Omega\Omega'+8rAFs^{2}\Omega^{2}.
+\frac{rs^{2}(r\Omega'+2\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{2AF}
+={}&\frac{1}{4AF}\Bigl(2r^{4}s^{4}\Omega^{2}\Omega'^{2}+4r^{3}s^{4}\Omega^{3}\Omega'\\
+&-2r^{2}s^{2}\Omega\Omega'F'-4rs^{2}\Omega^{2}F'\Bigr).
 \end{aligned}
-$$
+$$ {#eq-isg2-af2}
 
-其中 $\Omega^{3}\Omega'$ 与 $F'\Omega^{2}$ 两组相消，其余六项提出公因子 $-2rA$：
+@eq-isg2-af1 与 @eq-isg2-af2 的 $\Omega^{3}\Omega'$ 项相消，其余同类项合并：
 
 $$
 \begin{aligned}
-N_3={}&-2r^{5}As^{4}\Omega^{2}\Omega'^{2}+4r^{3}As^{2}F'\Omega\Omega'-2rAF'^{2}\\
-&+2r^{3}AFs^{2}\Omega'^{2}+8r^{2}AFs^{2}\Omega\Omega'+8rAFs^{2}\Omega^{2}\\
-={}&-2rA\bigl(r^{4}s^{4}\Omega^{2}\Omega'^{2}-2r^{2}s^{2}F'\Omega\Omega'+F'^{2}\\
-&\qquad-r^{2}s^{2}F\Omega'^{2}-4rs^{2}F\Omega\Omega'-4Fs^{2}\Omega^{2}\bigr).
+&\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}
++\frac{rs^{2}(r\Omega'+2\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{2AF}
+={}\\
+&\frac{1}{4AF}\Bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\Bigr).
 \end{aligned}
-$$ {#eq-isg2-n3}
+$$ {#eq-isg2-afsum}
 
-三个分子相加。只出现一次的项直接写出，同类项用括号并在一起：
+再看余下不含 $1/F$ 的一组。把 @eq-isg2-Qdef、@eq-isg2-Qprime 与 $\Gamma^{3}{}_{01}$ 中不含 $1/F$ 的两项代入：
 
 $$
 \begin{aligned}
-N_1+N_2+N_3={}&(2rQFA'-rQFA')+4AFF'-2r^{5}As^{4}\Omega^{2}\Omega'^{2}
--2r^{2}As^{2}F'\Omega^{2}\\
-&-4r^{3}AFs^{2}\Omega\Omega''+2rAFF''\\
-&+(4r^{3}As^{2}F'\Omega\Omega'-2r^{3}As^{2}F'\Omega\Omega')
-+(rAF'^{2}-2rAF'^{2})\\
-&+(2r^{3}AFs^{2}\Omega'^{2}-4r^{3}AFs^{2}\Omega'^{2})\\
-&+(8r^{2}AFs^{2}\Omega\Omega'-16r^{2}AFs^{2}\Omega\Omega'-8r^{2}AFs^{2}\Omega\Omega')\\
-&+(8rAFs^{2}\Omega^{2}-4rAFs^{2}\Omega^{2}-8rAFs^{2}\Omega^{2}).
+-\frac{Q'}{2A}-\frac{Q}{rA}
++\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)
+={}&\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}
+-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
 \end{aligned}
-$$ {#eq-isg2-nsum}
+$$ {#eq-isg2-Agroup}
 
-括号内逐项合并，再按 $A$ 的幂次归并：
-
-$$
-\begin{aligned}
-N_1+N_2+N_3={}&rQFA'+4AFF'\\
-&+r\bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\bigr)A\\
-&+2r\bigl(-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}+F''\bigr)AF.
-\end{aligned}
-$$
-
-除以 $4rA^{2}F$，加回 $s^{2}\Omega^{2}$，并用 $4AFF'/(4rA^{2}F)=F'/(rA)$，即得
+两组代回 @eq-isg2-R00-compact，按分母写出，即得
 
 $$
 \begin{aligned}
-R_{00}=&\ \frac{1}{4rA^{2}F}\Bigl[
-r\bigl(2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'\bigr)F\,A'\Bigr.\\[3pt]
-&+r\bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega\,F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\bigr)A\\[3pt]
-&+2r\bigl(-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}+F''\bigr)AF\\[3pt]
-&\bigl.+4rA^{2}F\,s^{2}\Omega^{2}\Bigr]+\frac{F'}{rA},
+R_{00}={}&\frac{QA'}{4A^{2}}
++\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}\\
+&+\frac{-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}}{4AF}\\
+&+\frac{F'}{rA}+s^{2}\Omega^{2}.
 \end{aligned}
 $$ {#eq-isg2-R00}
 
-其中第一行就是 $rQFA'$ 按 $Q$ 的定义展开的结果；$Q$ 与 $Q'$ 的其余出现都已在 @eq-isg2-nsum 中展开并归入后两行。
+第一项保留 $Q$ 的简写，由 @eq-isg2-Qdef 给出。
 
-**$R_{03}$**（$\sigma=0$，$\nu=3$）。$\Gamma^{\rho}{}_{\rho0}=0$ 与 $\partial_3=0$ 使 $T_2=0$；$\Gamma^{\lambda}{}_{30}$ 只有 $\lambda=1,2$ 非零，
+### $R_{03}$
+
+取 $\sigma=0$，$\nu=3$。$\Gamma^{\rho}{}_{\rho0}=0$ 与 $\partial_3=0$ 使 $T_2=0$；$\Gamma^{\lambda}{}_{30}$ 只有 $\lambda=1,2$ 非零，
 
 $$
 T_1=\partial_r\Gamma^{1}{}_{03}+\partial_\theta\Gamma^{2}{}_{03},\qquad
@@ -668,12 +683,16 @@ R_{03}=&\ \frac{s^{2}}{A^{2}F}\Bigl[
 \end{aligned}
 $$ {#eq-isg2-R03}
 
-**$R_{11}$**（$\sigma=\nu=1$）。$T_2=-\partial_1\Gamma^{\rho}{}_{\rho1}\neq0$，四项都出现。$\Gamma^{\rho}{}_{11}$ 与 $\Gamma^{\lambda}{}_{11}$ 都只有 $\rho,\lambda=1$ 非零，
+### $R_{11}$
+
+取 $\sigma=\nu=1$。$T_2=-\partial_1\Gamma^{\rho}{}_{\rho1}\neq0$，四项都出现。$\Gamma^{\rho}{}_{11}$ 与 $\Gamma^{\lambda}{}_{11}$ 都只有 $\rho,\lambda=1$ 非零，
 
 $$
-T_1=\partial_r\Gamma^{1}{}_{11},\quad
-T_2=-\partial_r\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr),\quad
-T_3=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{11}.
+\begin{aligned}
+T_1&=\partial_r\Gamma^{1}{}_{11},\\
+T_2&=-\partial_r\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr),\\
+T_3&=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{11}.
+\end{aligned}
 $$
 
 $T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 共六对，其中 $(0,3)$ 与 $(3,0)$ 两对给出同一个乘积：
@@ -714,7 +733,9 @@ R_{11}=\frac{r^{2}s^{2}\Omega'^{2}}{2F}-\frac{F''}{2F}+\frac{F'^{2}}{4F^{2}}
 +\frac{A'F'}{4AF}+\frac{A'}{rA}.
 $$ {#eq-isg2-R11}
 
-**$R_{22}$**（$\sigma=\nu=2$）。$\Gamma^{\lambda}{}_{22}$ 只有 $\lambda=1$ 非零，
+### $R_{22}$
+
+取 $\sigma=\nu=2$。$\Gamma^{\lambda}{}_{22}$ 只有 $\lambda=1$ 非零，
 
 $$
 T_1=\partial_r\Gamma^{1}{}_{22},\qquad
@@ -755,7 +776,9 @@ $$
 R_{22}=-\frac{rF'}{2AF}+\frac{rA'}{2A^{2}}+1-\frac{1}{A}.
 $$ {#eq-isg2-R22}
 
-**$R_{33}$**（$\sigma=\nu=3$）。$\partial_3=0$ 使 $T_2=0$；$\Gamma^{\lambda}{}_{33}$ 有 $\lambda=1,2$ 两个非零分量，
+### $R_{33}$
+
+取 $\sigma=\nu=3$。$\partial_3=0$ 使 $T_2=0$；$\Gamma^{\lambda}{}_{33}$ 有 $\lambda=1,2$ 两个非零分量，
 
 $$
 T_1=\partial_r\Gamma^{1}{}_{33}+\partial_\theta\Gamma^{2}{}_{33},\qquad
@@ -795,7 +818,6 @@ R_{33}=\frac{s^{2}}{2A^{2}F}\Bigl[-r^{4}A\,s^{2}\Omega'^{2}-rA\,F'+rF\,A'+2A^{2}
 $$ {#eq-isg2-R33}
 
 至此五个独立分量 @eq-isg2-R00、@eq-isg2-R03、@eq-isg2-R11、@eq-isg2-R22 与 @eq-isg2-R33 全部得到；下一节把它们缩并为里奇标量。
-
 ## 里奇标量 {#sec-isg2-R}
 
 $$
