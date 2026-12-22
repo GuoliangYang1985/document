@@ -494,8 +494,9 @@ $$ {#eq-isg2-trace-eval}
 
 $$
 \begin{aligned}
-R_{00}={}&T_1+T_3+T_4=\partial_\rho\Gamma^{\rho}{}_{00}\\
-&+\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}
+R_{00}&=T_1+T_3+T_4\\
+&=\partial_\rho\Gamma^{\rho}{}_{00}
++\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}
 -\Gamma^{\rho}{}_{0\lambda}\Gamma^{\lambda}{}_{\rho0}.
 \end{aligned}
 $$ {#eq-isg2-R00-split}
@@ -548,7 +549,7 @@ $$
 $$
 -\Omega^{2}(1-2s^{2})-\Omega^{2}(1-s^{2})+2\Omega^{2}(1-s^{2})
 =s^{2}\Omega^{2}.
-$$
+$$ {#eq-isg2-R00-omega}
 
 其余各项不设公分母，只在同分母的项之间合并。$T_3$ 的括号展开后，含 $QA'$ 与含 $QF'$ 的项分别落到 $4A^{2}$ 与 $4AF$ 上，两处合并为
 
@@ -562,7 +563,7 @@ $$
 =\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}.
 $$ {#eq-isg2-R00-local2}
 
-连同 $T_3$ 中未合并的 $-\frac{Q}{rA}$ 与前面得到的 $s^{2}\Omega^{2}$，
+连同 $T_3$ 中未合并的 $-\frac{Q}{rA}$ 与由 @eq-isg2-R00-omega 得到的 $s^{2}\Omega^{2}$，
 
 $$
 \begin{aligned}
@@ -571,47 +572,65 @@ R_{00}={}&\frac{QA'}{4A^{2}}-\frac{Q'}{2A}-\frac{Q}{rA}+\frac{Q(F'-2r^{2}s^{2}\O
 \end{aligned}
 $$ {#eq-isg2-R00-compact}
 
-剩下两组要展开。先看 $1/(4AF)$ 组：它由 @eq-isg2-R00-compact 的 $\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}$ 按 @eq-isg2-Qdef 展开 $Q$，以及末项中 $\Gamma^{3}{}_{01}$ 含 $1/F$ 的部分由 @eq-isg2-gamma 代入所得，两个乘积按同一次序展开为
+把 @eq-isg2-R00-local2 的右端按 @eq-isg2-Qdef 展开 $Q$：
 
 $$
 \begin{aligned}
-\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}
-={}&\frac{1}{4AF}\Bigl(-4r^{4}s^{4}\Omega^{2}\Omega'^{2}-4r^{3}s^{4}\Omega^{3}\Omega'\\
-&+4r^{2}s^{2}\Omega F'\Omega'+2rs^{2}\Omega^{2}F'-F'^{2}\Bigr),
+N1 :&=\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}\\
+&=\frac{1}{4AF}\Bigl(-4r^{4}s^{4}\Omega^{2}\Omega'^{2}-4r^{3}s^{4}\Omega^{3}\Omega'
++4r^{2}s^{2}\Omega F'\Omega'+2rs^{2}\Omega^{2}F'-F'^{2}\Bigr),
 \end{aligned}
 $$ {#eq-isg2-af1}
 
+把 @eq-isg2-R00-compact 末项中 $\Gamma^{3}{}_{01}$ 含 $1/F$ 的部分由 @eq-isg2-gamma 代入，两个乘积按同一次序展开为
+
 $$
 \begin{aligned}
-\frac{rs^{2}(r\Omega'+2\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{2AF}
-={}&\frac{1}{4AF}\Bigl(2r^{4}s^{4}\Omega^{2}\Omega'^{2}+4r^{3}s^{4}\Omega^{3}\Omega'\\
-&-2r^{2}s^{2}\Omega\Omega'F'-4rs^{2}\Omega^{2}F'\Bigr).
+N2 :&=\frac{rs^{2}(r\Omega'+2\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{2AF} \\
+&=\frac{1}{4AF}(2r^{2}s^{2}\Omega'+4rs^{2}\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')\\
+&=\frac{1}{4AF}\Bigl(2r^{4}s^{4}\Omega^{2}\Omega'^{2}+4r^{3}s^{4}\Omega^{3}\Omega'
+-2r^{2}s^{2}\Omega F'\Omega'-4rs^{2}\Omega^{2}F'\Bigr).
 \end{aligned}
 $$ {#eq-isg2-af2}
 
-@eq-isg2-af1 与 @eq-isg2-af2 的 $\Omega^{3}\Omega'$ 项相消，其余同类项合并：
+@eq-isg2-af1 与 @eq-isg2-af2 的同类项合并：
 
 $$
-\begin{aligned}
-&\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}
-+\frac{rs^{2}(r\Omega'+2\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{2AF}
-={}\\
-&\frac{1}{4AF}\Bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\Bigr).
-\end{aligned}
+N1+N2=\frac{1}{4AF}\Bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\Bigr).
 $$ {#eq-isg2-afsum}
 
-再看余下不含 $1/F$ 的一组。把 @eq-isg2-Qdef、@eq-isg2-Qprime 与 $\Gamma^{3}{}_{01}$ 中不含 $1/F$ 的两项代入：
+把 @eq-isg2-Qdef、@eq-isg2-Qprime 与 $\Gamma^{3}{}_{01}$ 中不含 $1/F$ 的两项代入，左端三项依次记作 $N3,N4,N5$，化为
 
 $$
 \begin{aligned}
--\frac{Q'}{2A}-\frac{Q}{rA}
-+\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)
-={}&\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}
--8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
+N3 :&=-\frac{Q'}{2A}\\
+&=\frac{F''-2r^{2}s^{2}\Omega\Omega''-2r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A},
 \end{aligned}
+$$
+
+$$
+\begin{aligned}
+N4 :&=-\frac{Q}{rA}\\
+&=\frac{-4rs^{2}\Omega\Omega'-4s^{2}\Omega^{2}}{2A}+\frac{F'}{rA},
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+N5 :&=\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
+&=\frac{rs^{2}(r\Omega'+2\Omega)}{A}\cdot\frac{r\Omega'+2\Omega}{2r}\\
+&=\frac{s^{2}(r\Omega'+2\Omega)^{2}}{2A}\\
+&=\frac{r^{2}s^{2}\Omega'^{2}+4rs^{2}\Omega\Omega'+4s^{2}\Omega^{2}}{2A}.
+\end{aligned}
+$$
+
+三个 $1/(2A)$ 分子相加时，$-4rs^{2}\Omega\Omega'$ 与 $+4rs^{2}\Omega\Omega'$、$-4s^{2}\Omega^{2}$ 与 $+4s^{2}\Omega^{2}$ 各自相消，$-2r^{2}s^{2}\Omega'^{2}$ 与 $+r^{2}s^{2}\Omega'^{2}$ 合并为 $-r^{2}s^{2}\Omega'^{2}$，于是
+
+$$
+N3+N4+N5=\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
 $$ {#eq-isg2-Agroup}
 
-两组代回 @eq-isg2-R00-compact，按分母写出，即得
+把 @eq-isg2-afsum 的 $N1+N2$ 与 @eq-isg2-Agroup 的 $N3+N4+N5$ 两组代回 @eq-isg2-R00-compact，按分母写出，即得
 
 $$
 \begin{aligned}
