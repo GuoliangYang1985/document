@@ -241,7 +241,7 @@ $$
 
 这恰是闵可夫斯基度规在旋转坐标 $\phi'=\phi+\omega t$ 下的形式，度规平坦，黎曼张量为零，外尔张量随之处处为零。
 
-## 克里斯托弗尔符号的全部非零分量 {#sec-isg2-christoffel}
+## 克里斯托弗尔符号 {#sec-isg2-christoffel}
 
 联络由度规的一阶导数决定。本节先算出度规导数，再由此定出第一类符号并提升为第二类，最后逐支列出全部非零分量。
 
@@ -259,9 +259,9 @@ $$ {#eq-isg2-gamma-def}
 $$
 \begin{aligned}
 \partial_1 g_{00}&=F'-2rs^{2}\Omega^{2}-2r^{2}s^{2}\Omega\Omega',
-&\partial_2 g_{00}&=-r^{2}\Omega^{2}\sin 2\theta,\\
+&\partial_2 g_{00}&=-r^{2}\sin 2\theta\,\Omega^{2},\\
 \partial_1 g_{03}&=-rs^{2}\bigl(r\Omega'+2\Omega\bigr),
-&\partial_2 g_{03}&=-r^{2}\Omega\sin 2\theta,\\
+&\partial_2 g_{03}&=-r^{2}\sin 2\theta\,\Omega,\\
 \partial_1 g_{33}&=-2rs^{2},
 &\partial_2 g_{33}&=-r^{2}\sin 2\theta.\\
 \partial_1 g_{11}&=-A',\\
@@ -295,16 +295,16 @@ $$
 \begin{aligned}
 \lambda=0:\quad
 &\Gamma_{001}=\tfrac12F'-rs^{2}\Omega^{2}-r^{2}s^{2}\Omega\Omega',
-\quad \Gamma_{002}=-\tfrac12r^{2}\Omega^{2}\sin 2\theta,\\
+\quad \Gamma_{002}=-\tfrac12r^{2}\sin 2\theta\,\Omega^{2},\\
 &\Gamma_{013}=-\tfrac12rs^{2}\bigl(r\Omega'+2\Omega\bigr),
-\quad \Gamma_{023}=-\tfrac12r^{2}\Omega\sin 2\theta;\\[3pt]
+\quad \Gamma_{023}=-\tfrac12r^{2}\sin 2\theta\,\Omega;\\[3pt]
 \lambda=1:\quad
 &\Gamma_{100}=-\Gamma_{001},\quad \Gamma_{103}=-\Gamma_{013},
 \quad \Gamma_{111}=-\tfrac12A',\\
 &\Gamma_{122}=r,\quad \Gamma_{133}=rs^{2};\\[3pt]
 \lambda=2:\quad
-&\Gamma_{200}=\tfrac12r^{2}\Omega^{2}\sin 2\theta,
-\quad \Gamma_{203}=\tfrac12r^{2}\Omega\sin 2\theta,\\
+&\Gamma_{200}=\tfrac12r^{2}\sin 2\theta\,\Omega^{2},
+\quad \Gamma_{203}=\tfrac12r^{2}\sin 2\theta\,\Omega,\\
 &\Gamma_{212}=-r,\quad \Gamma_{233}=\tfrac12r^{2}\sin 2\theta;\\[3pt]
 \lambda=3:\quad
 &\Gamma_{301}=\Gamma_{013},\quad \Gamma_{302}=\Gamma_{023},
@@ -343,8 +343,8 @@ $$
 \Gamma^{1}{}_{11}&=-\tfrac{1}{A}\Gamma_{111}=\frac{A'}{2A},\\
 \Gamma^{1}{}_{22}&=-\tfrac{1}{A}\Gamma_{122}=-\frac{r}{A},\\
 \Gamma^{1}{}_{33}&=-\tfrac{1}{A}\Gamma_{133}=-\frac{r\,s^{2}}{A};\\[3pt]
-\Gamma^{2}{}_{00}&=-\tfrac{1}{r^{2}}\Gamma_{200}=-\tfrac12\Omega^{2}\sin 2\theta,\\
-\Gamma^{2}{}_{03}&=-\tfrac{1}{r^{2}}\Gamma_{203}=-\tfrac12\Omega\sin 2\theta,\\
+\Gamma^{2}{}_{00}&=-\tfrac{1}{r^{2}}\Gamma_{200}=-\tfrac12\sin 2\theta\,\Omega^{2},\\
+\Gamma^{2}{}_{03}&=-\tfrac{1}{r^{2}}\Gamma_{203}=-\tfrac12\sin 2\theta\,\Omega,\\
 \Gamma^{2}{}_{12}&=-\tfrac{1}{r^{2}}\Gamma_{212}=\frac{1}{r},\\
 \Gamma^{2}{}_{33}&=-\tfrac{1}{r^{2}}\Gamma_{233}=-\tfrac12\sin 2\theta.
 \end{aligned}
@@ -364,10 +364,10 @@ $$
 \Gamma^{3}{}_{02}
 &=-\tfrac{\Omega}{F}\Gamma_{002}
 +\Bigl(\tfrac{\Omega^{2}}{F}-\tfrac{1}{r^{2}s^{2}}\Bigr)\Gamma_{302}\\
-&=\frac{r^{2}\Omega^{3}\sin 2\theta}{2F}
--\frac{r^{2}\Omega^{3}\sin 2\theta}{2F}
-+\frac{\Omega\sin 2\theta}{2s^{2}}
-=\Omega\cot\theta,\\
+&=\frac{r^{2}\sin 2\theta\,\Omega^{3}}{2F}
+-\frac{r^{2}\sin 2\theta\,\Omega^{3}}{2F}
++\frac{\sin 2\theta\,\Omega}{2s^{2}}
+=\cot\theta\,\Omega,\\
 \Gamma^{3}{}_{13}
 &=-\tfrac{\Omega}{F}\Gamma_{013}
 +\Bigl(\tfrac{\Omega^{2}}{F}-\tfrac{1}{r^{2}s^{2}}\Bigr)\Gamma_{313}\\
@@ -377,8 +377,8 @@ $$
 \Gamma^{3}{}_{23}
 &=-\tfrac{\Omega}{F}\Gamma_{023}
 +\Bigl(\tfrac{\Omega^{2}}{F}-\tfrac{1}{r^{2}s^{2}}\Bigr)\Gamma_{323}\\
-&=\frac{r^{2}\Omega^{2}\sin 2\theta}{2F}
--\frac{r^{2}\Omega^{2}\sin 2\theta}{2F}
+&=\frac{r^{2}\sin 2\theta\,\Omega^{2}}{2F}
+-\frac{r^{2}\sin 2\theta\,\Omega^{2}}{2F}
 +\frac{\sin 2\theta}{2s^{2}}=\cot\theta.
 \end{aligned}
 $$
@@ -404,8 +404,8 @@ $$
 $$
 
 $$
-\Gamma^{2}{}_{00}=-\tfrac12\Omega^{2}\sin 2\theta,\qquad
-\Gamma^{2}{}_{03}=-\tfrac12\Omega\sin 2\theta,\qquad
+\Gamma^{2}{}_{00}=-\tfrac12\sin 2\theta\,\Omega^{2},\qquad
+\Gamma^{2}{}_{03}=-\tfrac12\sin 2\theta\,\Omega,\qquad
 \Gamma^{2}{}_{12}=\frac{1}{r},\qquad
 \Gamma^{2}{}_{33}=-\tfrac12\sin 2\theta,
 $$
@@ -413,7 +413,7 @@ $$
 $$
 \Gamma^{3}{}_{01}=\frac{r^{2}s^{2}\Omega^{2}\Omega'-\Omega\,F'}{2F}
 +\frac{\Omega'}{2}+\frac{\Omega}{r},\qquad
-\Gamma^{3}{}_{02}=\Omega\cot\theta,
+\Gamma^{3}{}_{02}=\cot\theta\,\Omega,
 $$
 
 $$
@@ -423,17 +423,15 @@ $$ {#eq-isg2-gamma}
 
 各分量对下标 $\mu\nu$ 对称，对称项不另列；除上述 $15$ 个外，其余分量均为零。
 
-## 里奇张量的全部非零分量 {#sec-isg2-ricci}
+## 里奇张量 {#sec-isg2-ricci}
 
-由联络缩并得到里奇张量。先给出定义与记号，再单算联络的迹，随后逐一计算五个独立分量；$R_{00}$ 项数最多，写得最细，其余四个只列展开与合并结果。
+里奇张量沿用 @eq-ifg-ricci-def 的定义，可以重写为：
 
-### 定义与记号
+$$
+R_{00}=T_1+T_2+T_3+T_4,
+$$
 
-里奇张量由联络的一阶导数与二次项组成，沿用 @eq-ifg-ricci-def 的定义。
-
-先确定哪些分量非零。度规在 $(t,\phi)\mapsto(-t,-\phi)$ 下不变：含 $\mathrm{d}t$ 与 $\mathrm{d}\phi$ 的项中，只有交叉项 $g_{03}\,\mathrm{d}t\,\mathrm{d}\phi$ 的两个微分同时变号，乘积不变；$g_{00}\mathrm{d}t^{2}$ 与 $g_{33}\mathrm{d}\phi^{2}$ 各自变号两次，同样不变。这一变换把 $\partial_t$ 与 $\partial_\phi$ 同时变号，$R_{0i}$ 与 $R_{3i}$（$i=1,2$）随之变号，只能为零。度规又在 $\theta\mapsto\pi-\theta$ 下不变（它只通过 $s^{2}$ 依赖 $\theta$），而这一变换把 $\partial_\theta$ 变号，故 $R_{12}=0$。加上 $R_{\sigma\nu}=R_{\nu\sigma}$，独立的非零分量只剩 $R_{00},R_{03},R_{11},R_{22},R_{33}$ 五个。
-
-五个分量按同一程序计算。把 @eq-ifg-ricci-def 右端四项记作
+其中
 
 $$
 \begin{aligned}
@@ -444,47 +442,40 @@ T_4 :&=-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\rho\sigma}.
 \end{aligned}
 $$ {#eq-isg2-ricci-T}
 
-迹 $\Gamma^{\rho}{}_{\rho\lambda}$ 在 $T_2,T_3$ 中公共出现，先一次算好；然后对每个分量指出哪些克里斯托弗尔符号非零，代入 @eq-isg2-gamma 展开并合并同类项。
+由 @eq-isg2-g00—@eq-isg2-gij，度规的非零分量只有 $g_{00},g_{03}=g_{30},g_{11},g_{22},g_{33}$，独立的非零分量只剩 $R_{00},R_{03},R_{11},R_{22},R_{33}$ 五个。
 
 ### 联络的迹
 
-把 @eq-isg2-gamma-def 的下指标 $\mu$ 与上指标 $\rho$ 缩并、$\nu$ 记作 $\lambda$：第一项与第三项交换哑指标 $\rho\leftrightarrow\sigma$ 后相同，相消；再用 Jacobi 公式 $g^{\rho\sigma}\partial_\lambda g_{\sigma\rho}=\partial_\lambda\ln|\det g|$。由 @eq-isg2-det-eval 的 $\det g<0$，按 @eq-isg2-g-def 的定义 $|\det g|=(\sqrt{-g})^{2}$，得
+把 @eq-isg2-gamma-def 的下指标 $\mu$ 与上指标 $\rho$ 缩并、$\nu$ 记作 $\lambda$：第一项与第三项交换哑指标 $\rho\leftrightarrow\sigma$ 后相同，相消；再用 Jacobi 公式 $g^{\rho\sigma}\partial_\lambda g_{\sigma\rho}=\partial_\lambda\ln|\det g|$。由 @eq-isg2-det-eval 的 $\det g<0$，按 @eq-isg2-g-def 的定义 $|\det g|=(\sqrt{-g})^{2}$ 得迹的通式，再由 @eq-isg2-det 的 $\sqrt{-g}=r^{2}s\sqrt{AF}$ 展开对数：
 
 $$
 \begin{aligned}
 \Gamma^{\rho}{}_{\rho\lambda}
 &=\tfrac12 g^{\rho\sigma}\bigl(\partial_\rho g_{\lambda\sigma}
-+\partial_\lambda g_{\rho\sigma}-\partial_\sigma g_{\rho\lambda}\bigr)
-=\tfrac12 g^{\rho\sigma}\partial_\lambda g_{\sigma\rho}\\[3pt]
-&=\tfrac12\partial_\lambda\ln|\det g|
-=\partial_\lambda\ln\sqrt{-g}.
++\partial_\lambda g_{\rho\sigma}-\partial_\sigma g_{\rho\lambda}\bigr)\\
+&=\tfrac12 g^{\rho\sigma}\partial_\lambda g_{\sigma\rho}\\
+&=\tfrac12\partial_\lambda\ln|\det g|\\
+&=\partial_\lambda\ln\sqrt{-g},\\
+&=\partial_\lambda(2\ln r+\ln s+\tfrac12\ln A+\tfrac12\ln F).
 \end{aligned}
 $$ {#eq-isg2-trace-def}
 
-对本族，由 @eq-isg2-det 的 $\sqrt{-g}=r^{2}s\sqrt{AF}$，先把它展开成对数之和
-
-$$
-\ln\sqrt{-g}=2\ln r+\ln s+\tfrac12\ln A+\tfrac12\ln F,
-$$ {#eq-isg2-ln-det}
-
-其中 $s=\sin\theta$ 只依赖 $\theta$，$A,F$ 只依赖 $r$。把 @eq-isg2-ln-det 对四个坐标依次求导，就是 @eq-isg2-trace-def 的四个分量：$t,\phi$ 方向没有依赖，得零；$r$ 方向只有 $2\ln r$、$\ln A$、$\ln F$ 有贡献；$\theta$ 方向只有 $\ln s$ 有贡献，且 $\partial_\theta s=\cos\theta$。于是
+把 @eq-isg2-trace-def 末行对四个坐标依次求导，其中 $A,F$ 只依赖 $r$，$t,\phi$ 方向没有依赖，$\Gamma^{\rho}{}_{\rho0}=0$ 与 $\Gamma^{\rho}{}_{\rho3}=0$，非零项有：
 
 $$
 \begin{aligned}
-\Gamma^{\rho}{}_{\rho0}&=\partial_t\ln\sqrt{-g}=0,\\
 \Gamma^{\rho}{}_{\rho1}&=\partial_r\ln\sqrt{-g}
 =\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F},\\
 \Gamma^{\rho}{}_{\rho2}&=\partial_\theta\ln\sqrt{-g}
-=\frac{\partial_\theta s}{s}=\cot\theta,\\
-\Gamma^{\rho}{}_{\rho3}&=\partial_\phi\ln\sqrt{-g}=0.
+=\frac{\partial_\theta s}{s}=\cot\theta.
 \end{aligned}
 $$ {#eq-isg2-trace-eval}
 
-由 @eq-isg2-trace-eval，迹只有 $\Gamma^{\rho}{}_{\rho1}$ 与 $\Gamma^{\rho}{}_{\rho2}$ 非零；又 $\partial_0=\partial_3=0$，故 $T_2$ 仅当 $\nu=1,2$ 时非零，$T_1$ 只含对 $r$、$\theta$ 的导数。下文反复用到 $\partial_\theta\sin 2\theta=2\cos 2\theta$、$\cos 2\theta=1-2s^{2}$、$\sin 2\theta=2s\cos\theta$、$\cos^{2}\theta=1-s^{2}$、$\cot\theta=\cos\theta/s$ 与 $\partial_\theta\cot\theta=-1/s^{2}$。
+由 @eq-isg2-trace-eval $T_2$ 仅当 $\nu=1,2$ 时非零，$T_1$ 只含对 $r$、$\theta$ 的导数。
 
 ### $R_{00}$
 
-取 $\sigma=\nu=0$。由 @eq-isg2-trace-eval 的 $\Gamma^{\rho}{}_{\rho0}=0$ 知 $T_2=0$，于是 $R_{00}=T_1+T_3+T_4$：
+取 $\sigma=\nu=0$， $T_2=0$，于是：
 
 $$
 R_{00}=\partial_\rho\Gamma^{\rho}{}_{00}
@@ -499,42 +490,40 @@ $$
 =-\frac{Q}{2A},
 $$ {#eq-isg2-gamma00}
 
-其中
+$Q$ 和 其对 $r$ 的导数分别为：
 
 $$
 Q:=2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F',
 $$ {#eq-isg2-Qdef}
 
-第二个为
-
-$$
-\Gamma^{2}{}_{00}=-\tfrac12\Omega^{2}\sin 2\theta.
-$$ {#eq-isg2-gamma00-2}
-
-求 $T_1$ 还要用到 $Q$ 对 $r$ 的导数，由 @eq-isg2-Qdef 得
-
 $$
 Q'=8rs^{2}\Omega\Omega'+2r^{2}s^{2}\Omega'^{2}+2r^{2}s^{2}\Omega\Omega''+2s^{2}\Omega^{2}-F''.
 $$ {#eq-isg2-Qprime}
+
+第二个为
+
+$$
+\Gamma^{2}{}_{00}=-\tfrac12\sin 2\theta\,\Omega^{2}.
+$$ {#eq-isg2-gamma00-2}
 
 $T_1=\partial_\rho\Gamma^{\rho}{}_{00}$ 中只有 $\rho=1,2$ 两项非零，代入 @eq-isg2-gamma00、@eq-isg2-gamma00-2 及 @eq-isg2-Qprime，得
 
 $$
 \begin{aligned}
 T_1&=\partial_r\Gamma^{1}{}_{00}+\partial_\theta\Gamma^{2}{}_{00}\\
-&=\frac{QA'-AQ'}{2A^{2}}-\Omega^{2}(1-2s^{2}).
+&=\frac{QA'-AQ'}{2A^{2}}-\cos 2\theta\,\Omega^{2}.
 \end{aligned}
 $$
 
-$T_3$ 中只有 $\lambda=1,2$ 两项有贡献：$\lambda=1$ 时迹为 @eq-isg2-trace-eval 的 $\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}$，$\lambda=2$ 时由 $\Gamma^{\rho}{}_{\rho2}=\cot\theta$ 得 $\cot\theta\,\Gamma^{2}{}_{00}=-\Omega^{2}(1-s^{2})$。代入 @eq-isg2-gamma00，末行把括号按原次序展开：
+$T_3$ 中只有 $\lambda=1,2$ 两项有贡献：$\lambda=1$ 时迹为 @eq-isg2-trace-eval 的 $\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}$，$\lambda=2$ 时由 $\Gamma^{\rho}{}_{\rho2}=\cot\theta$ 得 $\cot\theta\,\Gamma^{2}{}_{00}=-\cos^{2}\theta\,\Omega^{2}$。代入 @eq-isg2-gamma00，末行把括号按原次序展开：
 
 $$
 \begin{aligned}
 T_3&=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{00}
 +\cot\theta\,\Gamma^{2}{}_{00}\\
 &=-\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\frac{Q}{2A}
--\Omega^{2}(1-s^{2})\\
-&=-\frac{Q}{rA}-\frac{QA'}{4A^{2}}-\frac{QF'}{4AF}-\Omega^{2}(1-s^{2}).
+-\cos^{2}\theta\,\Omega^{2}\\
+&=-\frac{Q}{rA}-\frac{QA'}{4A^{2}}-\frac{QF'}{4AF}-\cos^{2}\theta\,\Omega^{2}.
 \end{aligned}
 $$
 
@@ -551,21 +540,21 @@ $$
 =\frac{QA'-2AQ'}{4A^{2}}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A},
 $$ {#eq-isg2-R00-local1}
 
-$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 只有 $(0,1),(1,0),(1,3),(3,1),(2,3),(3,2)$ 六对，两两关于 $\rho\leftrightarrow\lambda$ 对称，故可并作三对二倍项；又 $\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\Omega\sin 2\theta)(\Omega\cot\theta)=-\Omega^{2}(1-s^{2})$。把 @eq-isg2-gamma00、@eq-isg2-gamma 代入（$\Gamma^{3}{}_{01}$ 取通分形式），再把末行中来自 $\Gamma^{3}{}_{01}$ 的两项分别记作 $N_{1}$、$N_{2}$：
+$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 只有 $(0,1),(1,0),(1,3),(3,1),(2,3),(3,2)$ 六对，两两关于 $\rho\leftrightarrow\lambda$ 对称，故可并作三对二倍项；又 $\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\sin 2\theta\,\Omega)(\cot\theta\,\Omega)=-\cos^{2}\theta\,\Omega^{2}$。把 @eq-isg2-gamma00、@eq-isg2-gamma 代入（$\Gamma^{3}{}_{01}$ 取通分形式），再把末行中来自 $\Gamma^{3}{}_{01}$ 的两项分别记作 $N_{1}$、$N_{2}$：
 
 $$
 \begin{aligned}
 T_4&=-2\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
 -2\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}\\
 &=\frac{\Gamma^{0}{}_{01}Q}{A}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
-+2\Omega^{2}(1-s^{2})\\
++2\cos^{2}\theta\,\Omega^{2}\\
 &=\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}
 +\frac{rs^{2}(r\Omega'+2\Omega)}{A}
 \Bigl(\frac{r^{2}s^{2}\Omega^{2}\Omega'-\Omega F'}{2F}
 +\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)
-+2\Omega^{2}(1-s^{2})\\
++2\cos^{2}\theta\,\Omega^{2}\\
 &=\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}+N_{1}+N_{2}
-+2\Omega^{2}(1-s^{2}).
++2\cos^{2}\theta\,\Omega^{2}.
 \end{aligned}
 $$
 
@@ -611,11 +600,11 @@ $$
 =\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
 $$ {#eq-isg2-Agroup}
 
-余下 $T_1$、$T_3$、$T_4$ 各含一个 $\Omega^{2}$ 项，合并为
+$\cos 2\theta=2\cos^{2}\theta-1$，$T_1$、$T_3$、$T_4$ 各含一个 $\Omega^{2}$ 项，合并为
 
 $$
--\Omega^{2}(1-2s^{2})-\Omega^{2}(1-s^{2})+2\Omega^{2}(1-s^{2})
-=s^{2}\Omega^{2}.
+-\cos 2\theta\,\Omega^{2}-\cos^{2}\theta\,\Omega^{2}+2\cos^{2}\theta\,\Omega^{2}
+=\bigl(\cos^{2}\theta-\cos 2\theta\bigr)\Omega^{2}=s^{2}\Omega^{2}.
 $$ {#eq-isg2-R00-omega}
 
 最后把 @eq-isg2-R00-local1、@eq-isg2-Agroup、@eq-isg2-afsum 三组与 @eq-isg2-R00-omega 的 $s^{2}\Omega^{2}$ 按分母顺序汇总：第一行保留 $Q$、$Q'$、$N_{1},N_{2},N_{3}$ 的简写，第二行用 @eq-isg2-Qprime 与各组的展开式写出，即得
@@ -662,13 +651,13 @@ $$
 
 $$
 \begin{aligned}
-T_1={}&2\Omega s^{2}-\Omega-\frac{\Omega s^{2}}{A}-\frac{2r\Omega's^{2}}{A}
-+\frac{rA'\Omega s^{2}}{A^{2}}+\frac{r^{2}A'\Omega's^{2}}{2A^{2}}-\frac{r^{2}s^{2}\Omega''}{2A},\\
-T_3={}&\Omega s^{2}-\Omega-\frac{2\Omega s^{2}}{A}-\frac{r\Omega's^{2}}{A}
--\frac{rA'\Omega s^{2}}{2A^{2}}-\frac{r^{2}A'\Omega's^{2}}{4A^{2}}\\
-&-\frac{rF'\Omega s^{2}}{2AF}-\frac{r^{2}F'\Omega's^{2}}{4AF},\\
-T_4={}&-2\Omega s^{2}+2\Omega+\frac{2\Omega s^{2}}{A}+\frac{r\Omega's^{2}}{A}
-+\frac{r^{2}F'\Omega's^{2}}{2AF}-\frac{r^{4}s^{4}\Omega\Omega'^{2}}{2AF}.
+T_1={}&2s^{2}\Omega-\Omega-\frac{s^{2}\Omega}{A}-\frac{2rs^{2}\Omega'}{A}
++\frac{rA's^{2}\Omega}{A^{2}}+\frac{r^{2}A's^{2}\Omega'}{2A^{2}}-\frac{r^{2}s^{2}\Omega''}{2A},\\
+T_3={}&s^{2}\Omega-\Omega-\frac{2s^{2}\Omega}{A}-\frac{rs^{2}\Omega'}{A}
+-\frac{rA's^{2}\Omega}{2A^{2}}-\frac{r^{2}A's^{2}\Omega'}{4A^{2}}\\
+&-\frac{rF's^{2}\Omega}{2AF}-\frac{r^{2}F's^{2}\Omega'}{4AF},\\
+T_4={}&-2s^{2}\Omega+2\Omega+\frac{2s^{2}\Omega}{A}+\frac{rs^{2}\Omega'}{A}
++\frac{r^{2}F's^{2}\Omega'}{2AF}-\frac{r^{4}s^{4}\Omega\Omega'^{2}}{2AF}.
 \end{aligned}
 $$
 
@@ -676,9 +665,9 @@ $$
 
 $$
 \begin{aligned}
-R_{03}={}&\Omega s^{2}-\frac{\Omega s^{2}}{A}-\frac{2r\Omega's^{2}}{A}
-+\frac{rA'\Omega s^{2}}{2A^{2}}+\frac{r^{2}A'\Omega's^{2}}{4A^{2}}\\
-&-\frac{rF'\Omega s^{2}}{2AF}+\frac{r^{2}F'\Omega's^{2}}{4AF}
+R_{03}={}&s^{2}\Omega-\frac{s^{2}\Omega}{A}-\frac{2rs^{2}\Omega'}{A}
++\frac{rA's^{2}\Omega}{2A^{2}}+\frac{r^{2}A's^{2}\Omega'}{4A^{2}}\\
+&-\frac{rF's^{2}\Omega}{2AF}+\frac{r^{2}F's^{2}\Omega'}{4AF}
 -\frac{r^{2}s^{2}\Omega''}{2A}-\frac{r^{4}s^{4}\Omega\Omega'^{2}}{2AF}.
 \end{aligned}
 $$
@@ -863,11 +852,11 @@ $G_{00}$ 的表达式同时含 $K$ 的梯度与拖曳
 $$
 \begin{aligned}
 G_{00}=\frac{1}{4r^{2}A^{2}F^{2}}\Bigl[
-&-r^{4}A\,\Omega^{2}s^{2}F'^{2}
--r^{4}F\,\Omega^{2}s^{2}A'F'\Bigr.\\[3pt]
-&+2r^{3}\bigl(r\Omega'-\Omega\bigr)F^{2}\Omega\,s^{2}A'\\[3pt]
+&-r^{4}A\,s^{2}\Omega^{2}F'^{2}
+-r^{4}F\,s^{2}\Omega^{2}A'F'\Bigr.\\[3pt]
+&+2r^{3}\bigl(r\Omega'-\Omega\bigr)F^{2}s^{2}\Omega A'\\[3pt]
 &-r^{3}\bigl(4r\Omega\Omega''+r\Omega'^{2}+16\Omega\Omega'\bigr)AF^{2}s^{2}\\[3pt]
-&+r^{3}\bigl(-3r^{3}\Omega s^{2}\Omega'^{2}+2r\Omega F''+2rF'\Omega'+2\Omega F'\bigr)AF\,\Omega\,s^{2}\\[3pt]
+&+r^{3}\bigl(-3r^{3}s^{2}\Omega\Omega'^{2}+2r\Omega F''+2rF'\Omega'+2\Omega F'\bigr)AF\,s^{2}\Omega\\[3pt]
 &+4rF^{3}A'+4A^{2}F^{3}-4AF^{3}\Bigr].
 \end{aligned}
 $$ {#eq-isg2-G00}
@@ -1207,70 +1196,4 @@ $$ {#eq-isg2-Csch2}
 $$
 \boxed{C_{abcd}C^{abcd}=\frac{48M^{2}}{r^{6}}\neq0}.
 $$ {#eq-isg2-I}
-
-补全后的族有非零的外尔张量，潮汐效应与黑洞的真空解因此得以容纳。@sec-invariant-speed-dynamics 章的几何外尔张量恒为零，差别只在于是否放开 $\beta^{i}$ 与 $h_{ij}$。
-
-@fig-isg2-horizon 给出 $K(r)$、$g_{00}$ 与视界位置。
-
-![恒速场 $K(r)$ 与史瓦西视界](images/invariant-speed-horizon.png){#fig-isg2-horizon width=86%}
-
-## 黑洞视界的条件 {#sec-isg2-horizon}
-
-视界条件涉及两个不同的曲面，二者在史瓦西情形重合。
-
-### 两个不同的曲面
-
-由 @eq-isg2-adm
-
-$$
-g_{00}=K^{2}-h_{ij}\beta^{i}\beta^{j}.
-$$
-
-在本章的族中 $h_{ij}\beta^{i}\beta^{j}=r^{2}s^{2}\Omega^{2}=:\lvert\beta\rvert^{2}_{h}$。
-
-**(a) 静止限（无限红移面）**
-
-$$
-g_{00}=0\quad\Longleftrightarrow\quad K^{2}=\lvert\beta\rvert^{2}_{h}\quad\Longleftrightarrow\quad \boxed{\lvert\beta\rvert_{h}=K},
-$$ {#eq-isg2-staticlimit}
-
-即拖曳在空间度规下的模长等于 $K$ 时出现静止限，这条判据只用 $K$ 与 $\beta$ 表述。
-
-**(b) 事件视界**：对稳态轴对称情形，$r=\text{const}$ 的事件视界是零超曲面，位于 $g^{rr}=0$，由 @eq-isg2-ginv 即
-
-$$
-g^{rr}=-\frac{1}{A}=0\quad\Longleftrightarrow\quad \boxed{A^{-1}=0}.
-$$ {#eq-isg2-eventhorizon}
-
-### 史瓦西情形下两者重合
-
-取 $A=1/F$（@eq-isg2-A-inv）。$\Omega=0$ 时 $\lvert\beta\rvert_{h}=0$，由 @eq-isg2-staticlimit 得 $K=0$；@eq-isg2-eventhorizon 给出 $A^{-1}=F=K^{2}=0$，同样得
-
-$$
-K=0.
-$$
-
-两条判据在 $\Omega=0$ 时给出同一个曲面。由 $K^{2}=1-\dfrac{2M}{r}$（@eq-isg2-derive）
-
-$$
-K(r_s)=0\quad\Longrightarrow\quad 1-\frac{2M}{r_s}=0\quad\Longrightarrow\quad r_s=2M.
-$$
-
-恢复量纲（$M\to GM/c^{2}$）
-
-$$
-\boxed{r_s=\frac{2GM}{c^{2}},\qquad K(r)=\sqrt{1-\frac{2GM}{c^{2}r}}}.
-$$ {#eq-isg2-rs}
-
-这就是史瓦西半径，由恒速场 $K$ 的零点给出。
-
-### 视界处的梯度
-
-$$
-\frac{\mathrm{d}K}{\mathrm{d}r}=\frac{M}{r^{2}\sqrt{1-\dfrac{2M}{r}}}.
-$$
-
-在 $r\to r_s=2M$ 处 $K\to0$ 而 $\mathrm{d}K/\mathrm{d}r\to\infty$。按 @eq-tcg-gradient-def 的欧氏空间梯度模定义，$\lVert\nabla K\rVert=|\mathrm{d}K/\mathrm{d}r|$，故视界处恒速场的梯度模无界。
-
-## 量子力学在此背景下不适用 {#sec-isg2-qm}
 
