@@ -411,7 +411,8 @@ $$
 $$
 
 $$
-\Gamma^{3}{}_{01}=\frac{r^{2}s^{2}\Omega^{2}\Omega'}{2F}+\frac{\Omega'}{2}-\frac{\Omega\,F'}{2F}+\frac{\Omega}{r},\qquad
+\Gamma^{3}{}_{01}=\frac{r^{2}s^{2}\Omega^{2}\Omega'-\Omega\,F'}{2F}
++\frac{\Omega'}{2}+\frac{\Omega}{r},\qquad
 \Gamma^{3}{}_{02}=\Omega\cot\theta,
 $$
 
@@ -483,7 +484,7 @@ $$ {#eq-isg2-trace-eval}
 
 ### $R_{00}$
 
-取 $\sigma=\nu=0$。$\nu=0$ 使 $T_2=0$，
+取 $\sigma=\nu=0$。由 @eq-isg2-trace-eval 的 $\Gamma^{\rho}{}_{\rho0}=0$ 知 $T_2=0$，于是 $R_{00}=T_1+T_3+T_4$：
 
 $$
 R_{00}=\partial_\rho\Gamma^{\rho}{}_{00}
@@ -491,7 +492,7 @@ R_{00}=\partial_\rho\Gamma^{\rho}{}_{00}
 -\Gamma^{\rho}{}_{0\lambda}\Gamma^{\lambda}{}_{\rho0}.
 $$ {#eq-isg2-R00-split}
 
-由 @eq-isg2-gamma，$\Gamma^{\rho}{}_{00}$ 只有 $\rho=1,2$ 两个非零分量。把第一个写成
+由 @eq-isg2-gamma，$\Gamma^{\rho}{}_{00}$ 只有 $\rho=1,2$ 两个非零分量。第一个可写成
 
 $$
 \Gamma^{1}{}_{00}=\frac{1}{A}\Bigl(\frac{F'}{2}-rs^{2}\Omega^{2}-r^{2}s^{2}\Omega\Omega'\Bigr)
@@ -504,121 +505,135 @@ $$
 Q:=2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F',
 $$ {#eq-isg2-Qdef}
 
+第二个为
+
 $$
 \Gamma^{2}{}_{00}=-\tfrac12\Omega^{2}\sin 2\theta.
 $$ {#eq-isg2-gamma00-2}
 
-下文还要用到 $Q$ 对 $r$ 的导数
+求 $T_1$ 还要用到 $Q$ 对 $r$ 的导数，由 @eq-isg2-Qdef 得
 
 $$
 Q'=8rs^{2}\Omega\Omega'+2r^{2}s^{2}\Omega'^{2}+2r^{2}s^{2}\Omega\Omega''+2s^{2}\Omega^{2}-F''.
 $$ {#eq-isg2-Qprime}
 
-$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 只有 $(0,1),(1,0),(1,3),(3,1),(2,3),(3,2)$ 六对，两两关于 $\rho\leftrightarrow\lambda$ 对称。把 @eq-isg2-gamma00、@eq-isg2-gamma00-2 与 @eq-isg2-trace-eval 代入四项：
+$T_1=\partial_\rho\Gamma^{\rho}{}_{00}$ 中只有 $\rho=1,2$ 两项非零，代入 @eq-isg2-gamma00、@eq-isg2-gamma00-2 及 @eq-isg2-Qprime，得
 
 $$
 \begin{aligned}
-T_1&=\partial_r\Gamma^{1}{}_{00}+\partial_\theta\Gamma^{2}{}_{00}
-=\frac{QA'-AQ'}{2A^{2}}-\Omega^{2}(1-2s^{2}),\\
-T_3&=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{00}
-+\cot\theta\,\Gamma^{2}{}_{00}
-=-\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\frac{Q}{2A}
--\Omega^{2}(1-s^{2}),\\
-T_4&=-2\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
--2\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}\\
-&=\frac{\Gamma^{0}{}_{01}Q}{A}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
-+2\Omega^{2}(1-s^{2})\\
-&=\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}
-+\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Gamma^{3}{}_{01}
-+2\Omega^{2}(1-s^{2}).
+T_1&=\partial_r\Gamma^{1}{}_{00}+\partial_\theta\Gamma^{2}{}_{00}\\
+&=\frac{QA'-AQ'}{2A^{2}}-\Omega^{2}(1-2s^{2}).
 \end{aligned}
 $$
 
-其中 $\cot\theta\,\Gamma^{2}{}_{00}=-\Omega^{2}\cos^{2}\theta=-\Omega^{2}(1-s^{2})$，$\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\Omega\sin 2\theta)(\Omega\cot\theta)=-\Omega^{2}(1-s^{2})$。三式相加，三个 $\Omega^{2}$ 项先合并：
+$T_3$ 中只有 $\lambda=1,2$ 两项有贡献：$\lambda=1$ 时迹为 @eq-isg2-trace-eval 的 $\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}$，$\lambda=2$ 时由 $\Gamma^{\rho}{}_{\rho2}=\cot\theta$ 得 $\cot\theta\,\Gamma^{2}{}_{00}=-\Omega^{2}(1-s^{2})$。代入 @eq-isg2-gamma00，末行把括号按原次序展开：
 
 $$
--\Omega^{2}(1-2s^{2})-\Omega^{2}(1-s^{2})+2\Omega^{2}(1-s^{2})
-=s^{2}\Omega^{2}.
-$$ {#eq-isg2-R00-omega}
+\begin{aligned}
+T_3&=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{00}
++\cot\theta\,\Gamma^{2}{}_{00}\\
+&=-\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\frac{Q}{2A}
+-\Omega^{2}(1-s^{2})\\
+&=-\frac{Q}{rA}-\frac{QA'}{4A^{2}}-\frac{QF'}{4AF}-\Omega^{2}(1-s^{2}).
+\end{aligned}
+$$
 
-其余各项不设公分母，只在同分母的项之间合并。$T_3$ 的括号展开后，含 $QA'$ 与含 $QF'$ 的项分别落到 $4A^{2}$ 与 $4AF$ 上，两处合并为
+为便于后面按分母合并，先把 $-\frac{Q}{rA}$ 按 @eq-isg2-Qdef 展开：
+
+$$
+-\frac{Q}{rA}=\frac{-4rs^{2}\Omega\Omega'-4s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
+$$ {#eq-isg2-T3expand}
+
+合并时不对所有项通分，只在同分母的项之间进行。$T_1$ 的 $\frac{QA'-AQ'}{2A^{2}}$ 与 $T_3$ 括号展开后的 $-\frac{QA'}{4A^{2}}$ 同落在 $4A^{2}$ 上，合并为
 
 $$
 \frac{QA'-AQ'}{2A^{2}}-\frac{QA'}{4A^{2}}
 =\frac{QA'-2AQ'}{4A^{2}}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A},
 $$ {#eq-isg2-R00-local1}
 
-第二处合并的结果记为 $N1$，再按 @eq-isg2-Qdef 展开 $Q$：
+$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 只有 $(0,1),(1,0),(1,3),(3,1),(2,3),(3,2)$ 六对，两两关于 $\rho\leftrightarrow\lambda$ 对称，故可并作三对二倍项；又 $\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\Omega\sin 2\theta)(\Omega\cot\theta)=-\Omega^{2}(1-s^{2})$。把 @eq-isg2-gamma00、@eq-isg2-gamma 代入（$\Gamma^{3}{}_{01}$ 取通分形式），再把末行中来自 $\Gamma^{3}{}_{01}$ 的两项分别记作 $N_{1}$、$N_{2}$：
 
 $$
 \begin{aligned}
-N1 :&=-\frac{QF'}{4AF}+\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}\\
-&=\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}\\
-&=\frac{1}{4AF}\Bigl(-4r^{4}s^{4}\Omega^{2}\Omega'^{2}-4r^{3}s^{4}\Omega^{3}\Omega'
-+4r^{2}s^{2}\Omega F'\Omega'+2rs^{2}\Omega^{2}F'-F'^{2}\Bigr),
+T_4&=-2\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
+-2\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}\\
+&=\frac{\Gamma^{0}{}_{01}Q}{A}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
++2\Omega^{2}(1-s^{2})\\
+&=\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}
++\frac{rs^{2}(r\Omega'+2\Omega)}{A}
+\Bigl(\frac{r^{2}s^{2}\Omega^{2}\Omega'-\Omega F'}{2F}
++\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)
++2\Omega^{2}(1-s^{2})\\
+&=\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}+N_{1}+N_{2}
++2\Omega^{2}(1-s^{2}).
 \end{aligned}
-$$ {#eq-isg2-R00-local2}
-
-连同 $T_3$ 中未合并的 $-\frac{Q}{rA}$ 与由 @eq-isg2-R00-omega 得到的 $s^{2}\Omega^{2}$，
-
 $$
-R_{00}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A}-\frac{Q}{rA}+N1+\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Gamma^{3}{}_{01}+s^{2}\Omega^{2}.
-$$ {#eq-isg2-R00-compact}
 
-把 @eq-isg2-R00-compact 末项中 $\Gamma^{3}{}_{01}$ 含 $1/F$ 的部分由 @eq-isg2-gamma 代入，两个乘积按同一次序展开为
+$N_{1}$ 是 $T_4$ 中含 $1/F$ 的一项，展开为
 
 $$
 \begin{aligned}
-N2 :&=\frac{rs^{2}(r\Omega'+2\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{2AF} \\
+N_{1} :&=\frac{rs^{2}(r\Omega'+2\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{2AF}\\
 &=\frac{1}{4AF}(2r^{2}s^{2}\Omega'+4rs^{2}\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')\\
 &=\frac{1}{4AF}\Bigl(2r^{4}s^{4}\Omega^{2}\Omega'^{2}+4r^{3}s^{4}\Omega^{3}\Omega'
 -2r^{2}s^{2}\Omega F'\Omega'-4rs^{2}\Omega^{2}F'\Bigr).
 \end{aligned}
 $$ {#eq-isg2-af2}
 
-@eq-isg2-R00-local2 与 @eq-isg2-af2 的同类项合并：
+$N_{2}$ 是其中不含 $1/F$ 的一项，化为 $1/(2A)$ 分母：
 
 $$
-N1+N2=\frac{1}{4AF}\Bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\Bigr).
+N_{2}:=\frac{rs^{2}(r\Omega'+2\Omega)^{2}}{2Ar}
+=\frac{r^{2}s^{2}\Omega'^{2}+4rs^{2}\Omega\Omega'+4s^{2}\Omega^{2}}{2A}.
+$$ {#eq-isg2-N2def}
+
+其余落在 $4AF$ 上的，是 $T_3$ 中含 $F'/(2F)$ 的一项与 $T_4$ 中含 $\Gamma^{0}{}_{01}$ 的一项；两者合并记为 $N_{3}$，再按 @eq-isg2-Qdef 展开 $Q$：
+
+$$
+\begin{aligned}
+N_{3} :&=-\frac{QF'}{4AF}+\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}\\
+&=\frac{Q(F'-2r^{2}s^{2}\Omega\Omega')}{4AF}\\
+&=\frac{1}{4AF}\Bigl(-4r^{4}s^{4}\Omega^{2}\Omega'^{2}-4r^{3}s^{4}\Omega^{3}\Omega'
++4r^{2}s^{2}\Omega F'\Omega'+2rs^{2}\Omega^{2}F'-F'^{2}\Bigr),
+\end{aligned}
+$$ {#eq-isg2-R00-local2}
+
+两者同为 $4AF$ 分母，@eq-isg2-af2 与 @eq-isg2-R00-local2 的同类项合并：
+
+$$
+N_{1}+N_{3}=\frac{1}{4AF}\Bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\Bigr).
 $$ {#eq-isg2-afsum}
 
-把 @eq-isg2-Qdef、@eq-isg2-Qprime 与 $\Gamma^{3}{}_{01}$ 中不含 $1/F$ 的两项代入，左端三项分别化为（第三项记作 $N3$）：
+余下落在 $1/(2A)$ 上的共有三项：@eq-isg2-N2def 的 $N_{2}$、@eq-isg2-T3expand 的 $\frac{-4rs^{2}\Omega\Omega'-4s^{2}\Omega^{2}}{2A}$，以及由 @eq-isg2-Qprime 给出的 $-\frac{Q'}{2A}$。三者的 $1/(2A)$ 分子相加时，$-4rs^{2}\Omega\Omega'$ 与 $+4rs^{2}\Omega\Omega'$、$-4s^{2}\Omega^{2}$ 与 $+4s^{2}\Omega^{2}$ 各自相消，$-2r^{2}s^{2}\Omega'^{2}$ 与 $+r^{2}s^{2}\Omega'^{2}$ 合并为 $-r^{2}s^{2}\Omega'^{2}$，于是
 
 $$
--\frac{Q'}{2A}=\frac{F''-2r^{2}s^{2}\Omega\Omega''-2r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A},
-$$
-
-$$
--\frac{Q}{rA}=\frac{-4rs^{2}\Omega\Omega'-4s^{2}\Omega^{2}}{2A}+\frac{F'}{rA},
-$$
-
-$$
-\begin{aligned}
-N3 :&=\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
-&=\frac{rs^{2}(r\Omega'+2\Omega)}{A}\cdot\frac{r\Omega'+2\Omega}{2r}\\
-&=\frac{s^{2}(r\Omega'+2\Omega)^{2}}{2A}\\
-&=\frac{r^{2}s^{2}\Omega'^{2}+4rs^{2}\Omega\Omega'+4s^{2}\Omega^{2}}{2A}.
-\end{aligned}
-$$
-
-三个 $1/(2A)$ 分子相加时，$-4rs^{2}\Omega\Omega'$ 与 $+4rs^{2}\Omega\Omega'$、$-4s^{2}\Omega^{2}$ 与 $+4s^{2}\Omega^{2}$ 各自相消，$-2r^{2}s^{2}\Omega'^{2}$ 与 $+r^{2}s^{2}\Omega'^{2}$ 合并为 $-r^{2}s^{2}\Omega'^{2}$，于是
-
-$$
--\frac{Q'}{2A}-\frac{Q}{rA}+N3=\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
+-\frac{Q'}{2A}-\frac{Q}{rA}+N_{2}
+=\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
 $$ {#eq-isg2-Agroup}
 
-把 @eq-isg2-afsum 的 $N1+N2$ 与 @eq-isg2-Agroup 的 $-\frac{Q'}{2A}-\frac{Q}{rA}+N3$ 两组代回 @eq-isg2-R00-compact，按分母写出，即得
+余下 $T_1$、$T_3$、$T_4$ 各含一个 $\Omega^{2}$ 项，合并为
+
+$$
+-\Omega^{2}(1-2s^{2})-\Omega^{2}(1-s^{2})+2\Omega^{2}(1-s^{2})
+=s^{2}\Omega^{2}.
+$$ {#eq-isg2-R00-omega}
+
+最后把 @eq-isg2-R00-local1、@eq-isg2-Agroup、@eq-isg2-afsum 三组与 @eq-isg2-R00-omega 的 $s^{2}\Omega^{2}$ 按分母顺序汇总：第一行保留 $Q$、$Q'$、$N_{1},N_{2},N_{3}$ 的简写，第二行用 @eq-isg2-Qprime 与各组的展开式写出，即得
 
 $$
 \begin{aligned}
-R_{00}={}&\frac{QA'}{4A^{2}}
-+\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}\\
-&+\frac{-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}}{4AF}\\
-&+\frac{F'}{rA}+s^{2}\Omega^{2}.
+R_{00}&=\frac{QA'}{4A^{2}}
++\Bigl(-\frac{Q'}{2A}-\frac{Q}{rA}+N_{2}\Bigr)
++\bigl(N_{1}+N_{3}\bigr)+s^{2}\Omega^{2}\\
+&=\frac{QA'}{4A^{2}}
++\frac{F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}}{2A}
++\frac{F'}{rA}\\
+&\quad+\frac{-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}}{4AF}
++s^{2}\Omega^{2}.
 \end{aligned}
 $$ {#eq-isg2-R00}
 
-第一项保留 $Q$ 的简写，由 @eq-isg2-Qdef 给出。
+其中第一项仍保留 $Q$，由 @eq-isg2-Qdef 给出。
 
 ### $R_{03}$
 
