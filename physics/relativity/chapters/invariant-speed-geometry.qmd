@@ -515,12 +515,12 @@ T_1&=\partial_r\Gamma^{1}{}_{00}+\partial_\theta\Gamma^{2}{}_{00}\\
 \end{aligned}
 $$
 
-$T_3$ 中只有 $\lambda=1,2$ 两项有贡献：$\lambda=1$ 时迹为 @eq-isg2-trace-eval 的 $\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}$，$\lambda=2$ 时由 $\Gamma^{\rho}{}_{\rho2}=\cot\theta$ 得 $\cot\theta\,\Gamma^{2}{}_{00}=-\cos^{2}\theta\,\Omega^{2}$。代入 @eq-isg2-gamma00，末行把括号按原次序展开：
+$T_3$ 中只有 $\lambda=1,2$ 两项有贡献，@eq-isg2-trace-eval，$\lambda=1$ 时 $\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}$，$\lambda=2$ 时由 $\Gamma^{\rho}{}_{\rho2}=\cot\theta$ 和 @eq-isg2-gamma00-2 得 $\cot\theta\,\Gamma^{2}{}_{00}=-\cos^{2}\theta\,\Omega^{2}$，代入 @eq-isg2-gamma00，末行把括号按原次序展开：
 
 $$
 \begin{aligned}
-T_3&=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{00}
-+\cot\theta\,\Gamma^{2}{}_{00}\\
+T_3&=\Gamma^{\rho}{}_{\rho1}\Gamma^{1}{}_{00}
++\Gamma^{\rho}{}_{\rho2}\Gamma^{2}{}_{00}\\
 &=-\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\frac{Q}{2A}
 -\cos^{2}\theta\,\Omega^{2}\\
 &=-\frac{Q}{rA}-\frac{QA'}{4A^{2}}-\frac{QF'}{4AF}-\cos^{2}\theta\,\Omega^{2}.
@@ -539,7 +539,7 @@ $$
 \frac{QA'-AQ'}{2A^{2}}-\frac{QA'}{4A^{2}}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A},
 $$ {#eq-isg2-R00-local1}
 
-$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 只有 $(0,1),(1,0),(1,3),(3,1),(2,3),(3,2)$ 六对，两两关于 $\rho\leftrightarrow\lambda$ 对称，故可并作三对二倍项；又 $\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\sin 2\theta\,\Omega)(\cot\theta\,\Omega)=-\cos^{2}\theta\,\Omega^{2}$。把 @eq-isg2-gamma00、@eq-isg2-gamma 代入（$\Gamma^{3}{}_{01}$ 取通分形式），再把末行中来自 $\Gamma^{3}{}_{01}$ 的两项分别记作 $N_{1}$、$N_{2}$：
+$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 只有 $(0,1),(1,0),(1,3),(3,1),(2,3),(3,2)$ 六对，故可并作三对二倍项；又 $\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\sin 2\theta\,\Omega)(\cot\theta\,\Omega)=-\cos^{2}\theta\,\Omega^{2}$。把 @eq-isg2-gamma00、@eq-isg2-gamma 代入（$\Gamma^{3}{}_{01}$ 取通分形式），再把末行中来自 $\Gamma^{3}{}_{01}$ 的两项分别记作 $N_{1}$、$N_{2}$：
 
 $$
 \begin{aligned}
@@ -1262,3 +1262,52 @@ $$
 
 ## 量子力学在此背景下不适用 {#sec-isg2-qm}
 
+本节的结论是否定性的，不是兼容方案。
+
+由上一节，黑洞解满足
+
+$$
+\nabla K\neq0,\qquad \text{且在 } r\to r_s \text{ 处 } \lVert\nabla K\rVert\to\infty,
+$$
+
+而 @sec-wave-mechanics 章已证明，当 $\nabla K\neq0$ 时，从变系数克莱因-戈登方程抽出快变相位 $\theta=-mK^{2}t/\hbar$ 后，@eq-isd-nr-field 的末项
+
+$$
+\frac{4m^{2}K^{2}t^{2}}{\hbar^{2}}\lVert\nabla K\rVert^{2}\varphi.
+$$
+
+在 $K=K_0f$、$K_0\to\infty$ 的极限程序下按 $K_0^{4}$ 增长，该程序不收敛。
+
+两种情形对比如下。
+
+| 条件 | 结论 |
+|---|---|
+| $\nabla K=0$ | 非相对论极限存在，薛定谔方程严格成立；$K\to\infty$ 时可取巴格曼表示 |
+| $\nabla K\neq0$ | 所用极限程序下非相对论极限不收敛，薛定谔方程不由该程序得到 |
+| $r\to r_s$（黑洞视界） | $\lVert\nabla K\rVert\to\infty$，上述发散在该处无界 |
+
+因此在黑洞或任何 $K$ 不均匀的引力背景下，作为非相对论极限产物的那套量子力学结构，不能由本框架的构造直接得到。这一结论的范围是限定的，它否定的是把这套薛定谔结构搬到 $\nabla K\neq0$ 的背景上，不是一般意义上的用量子理论处理引力。弯曲时空上的量子场论不以非相对论极限为前提，本结论不触及它。
+
+在这个范围内，它不是需要修补的困难，而是两个相态的分界：$K$ 均匀且趋于 $\infty$ 的极限方向是量子力学的相，$K$ 不均匀的区域是引力的相，二者由不同的参数区域刻画；本框架不在同一个非均匀背景上把二者耦合。这条边界覆盖哪些陈述、不覆盖哪些陈述，见 @sec-qp-scope-limit 的三层区分。
+
+## 结论 {#sec-isg2-conclusion}
+
+| 命题 | 依据 |
+|---|---|
+| 标架 $=K\times$ 局部洛伦兹变换 $\Longrightarrow$ 共形平坦、外尔$\equiv0$ | @thm-isg2-nogo |
+| 完备分解 $K+\beta^{i}+h_{ij}$ 有 $1+3+6=10$ 个自由度 | @sec-isg2-dof |
+| 非对角项 $g_{03}=-r^{2}s^{2}\Omega$ 来自拖曳 | @eq-isg2-g00 |
+| $K$ 常数、$\beta=0$、$h$ 平坦 $\Longrightarrow$ 闵可夫斯基 $\Longrightarrow$ 全局 $G_\chi$ | @sec-isg2-degenerate |
+| 旋转坐标（$F=A=1$、$\Omega$ 常数）下外尔张量为零 | @sec-isg2-degenerate |
+| 克里斯托弗尔 $15$ 个非零分量 | @eq-isg2-gamma |
+| 里奇 $5$ 个非零分量、里奇标量 | @eq-isg2-R00—@eq-isg2-Rscalar |
+| 爱因斯坦 $5$ 个非零分量，含完整的 $G_{00}$ | @eq-isg2-G00—@eq-isg2-G33 |
+| 外尔一般非零 | @eq-isg2-C0101—@eq-isg2-C2323 |
+| 史瓦西：$R_{\mu\nu}=0$、$G_{\mu\nu}=0$、$C_{abcd}C^{abcd}=48M^{2}/r^{6}$ | @eq-isg2-I |
+| 静止限 $\lvert\beta\rvert_h=K$；事件视界 $A^{-1}=0$ | @eq-isg2-staticlimit、@eq-isg2-eventhorizon |
+| 真空 $\Longrightarrow$ $K^{2}=1-\frac{2M}{r}$，视界 $K=0$ $\Longrightarrow$ $r_s=2M$ | @eq-isg2-derive、@eq-isg2-rs |
+| $\nabla K\neq0$ $\Longrightarrow$ 所用极限程序下非相对论极限不存在 | @sec-isg2-qm |
+
+: 本章各命题及其依据 {#tbl-isg2-conclusion}
+
+恒速场 $K$ 本身只给出 $1$ 个自由度，只能得到外尔$\equiv0$ 的共形几何；把标架完备化（补上拖曳 $\beta^{i}$ 与剪切 $h_{ij}$，$1+3+6=10$）后，外尔张量非零（史瓦西处 $C_{abcd}C^{abcd}=48M^{2}/r^{6}$），并且真空方程直接给出 $K^{2}=1-\frac{2M}{r}$、视界由 $K=0$ 定出为 $r_s=2M$；在同一背景下 $\nabla K\neq0$，本章由非相对论极限导出的那套薛定谔结构不能由同一极限程序得到。本章是同一底座上两条派生路线中引力路线的那一端，量子路线见 @sec-quantum-phase 章。
