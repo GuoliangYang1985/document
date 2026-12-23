@@ -527,17 +527,16 @@ T_3&=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{00}
 \end{aligned}
 $$
 
-为便于后面按分母合并，先把 $-\frac{Q}{rA}$ 按 @eq-isg2-Qdef 展开：
+把 $-\frac{Q}{rA}$ 按 @eq-isg2-Qdef 展开：
 
 $$
 -\frac{Q}{rA}=\frac{-4rs^{2}\Omega\Omega'-4s^{2}\Omega^{2}}{2A}+\frac{F'}{rA}.
 $$ {#eq-isg2-T3expand}
 
-合并时不对所有项通分，只在同分母的项之间进行。$T_1$ 的 $\frac{QA'-AQ'}{2A^{2}}$ 与 $T_3$ 括号展开后的 $-\frac{QA'}{4A^{2}}$ 同落在 $4A^{2}$ 上，合并为
+$T_1$ 的 $\frac{QA'-AQ'}{2A^{2}}$ 与 $T_3$ 括号展开后的 $-\frac{QA'}{4A^{2}}$ 合并为
 
 $$
-\frac{QA'-AQ'}{2A^{2}}-\frac{QA'}{4A^{2}}
-=\frac{QA'-2AQ'}{4A^{2}}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A},
+\frac{QA'-AQ'}{2A^{2}}-\frac{QA'}{4A^{2}}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A},
 $$ {#eq-isg2-R00-local1}
 
 $T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 只有 $(0,1),(1,0),(1,3),(3,1),(2,3),(3,2)$ 六对，两两关于 $\rho\leftrightarrow\lambda$ 对称，故可并作三对二倍项；又 $\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\sin 2\theta\,\Omega)(\cot\theta\,\Omega)=-\cos^{2}\theta\,\Omega^{2}$。把 @eq-isg2-gamma00、@eq-isg2-gamma 代入（$\Gamma^{3}{}_{01}$ 取通分形式），再把末行中来自 $\Gamma^{3}{}_{01}$ 的两项分别记作 $N_{1}$、$N_{2}$：
@@ -1196,4 +1195,70 @@ $$ {#eq-isg2-Csch2}
 $$
 \boxed{C_{abcd}C^{abcd}=\frac{48M^{2}}{r^{6}}\neq0}.
 $$ {#eq-isg2-I}
+
+补全后的族有非零的外尔张量，潮汐效应与黑洞的真空解因此得以容纳。@sec-invariant-speed-dynamics 章的几何外尔张量恒为零，差别只在于是否放开 $\beta^{i}$ 与 $h_{ij}$。
+
+@fig-isg2-horizon 给出 $K(r)$、$g_{00}$ 与视界位置。
+
+![恒速场 $K(r)$ 与史瓦西视界](images/invariant-speed-horizon.png){#fig-isg2-horizon width=86%}
+
+## 黑洞视界的条件 {#sec-isg2-horizon}
+
+视界条件涉及两个不同的曲面，二者在史瓦西情形重合。
+
+### 两个不同的曲面
+
+由 @eq-isg2-adm
+
+$$
+g_{00}=K^{2}-h_{ij}\beta^{i}\beta^{j}.
+$$
+
+在本章的族中 $h_{ij}\beta^{i}\beta^{j}=r^{2}s^{2}\Omega^{2}=:\lvert\beta\rvert^{2}_{h}$。
+
+**(a) 静止限（无限红移面）**
+
+$$
+g_{00}=0\quad\Longleftrightarrow\quad K^{2}=\lvert\beta\rvert^{2}_{h}\quad\Longleftrightarrow\quad \boxed{\lvert\beta\rvert_{h}=K},
+$$ {#eq-isg2-staticlimit}
+
+即拖曳在空间度规下的模长等于 $K$ 时出现静止限，这条判据只用 $K$ 与 $\beta$ 表述。
+
+**(b) 事件视界**：对稳态轴对称情形，$r=\text{const}$ 的事件视界是零超曲面，位于 $g^{rr}=0$，由 @eq-isg2-ginv 即
+
+$$
+g^{rr}=-\frac{1}{A}=0\quad\Longleftrightarrow\quad \boxed{A^{-1}=0}.
+$$ {#eq-isg2-eventhorizon}
+
+### 史瓦西情形下两者重合
+
+取 $A=1/F$（@eq-isg2-A-inv）。$\Omega=0$ 时 $\lvert\beta\rvert_{h}=0$，由 @eq-isg2-staticlimit 得 $K=0$；@eq-isg2-eventhorizon 给出 $A^{-1}=F=K^{2}=0$，同样得
+
+$$
+K=0.
+$$
+
+两条判据在 $\Omega=0$ 时给出同一个曲面。由 $K^{2}=1-\dfrac{2M}{r}$（@eq-isg2-derive）
+
+$$
+K(r_s)=0\quad\Longrightarrow\quad 1-\frac{2M}{r_s}=0\quad\Longrightarrow\quad r_s=2M.
+$$
+
+恢复量纲（$M\to GM/c^{2}$）
+
+$$
+\boxed{r_s=\frac{2GM}{c^{2}},\qquad K(r)=\sqrt{1-\frac{2GM}{c^{2}r}}}.
+$$ {#eq-isg2-rs}
+
+这就是史瓦西半径，由恒速场 $K$ 的零点给出。
+
+### 视界处的梯度
+
+$$
+\frac{\mathrm{d}K}{\mathrm{d}r}=\frac{M}{r^{2}\sqrt{1-\dfrac{2M}{r}}}.
+$$
+
+在 $r\to r_s=2M$ 处 $K\to0$ 而 $\mathrm{d}K/\mathrm{d}r\to\infty$。按 @eq-tcg-gradient-def 的欧氏空间梯度模定义，$\lVert\nabla K\rVert=|\mathrm{d}K/\mathrm{d}r|$，故视界处恒速场的梯度模无界。
+
+## 量子力学在此背景下不适用 {#sec-isg2-qm}
 
