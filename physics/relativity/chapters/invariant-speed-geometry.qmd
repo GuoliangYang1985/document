@@ -455,7 +455,7 @@ $$
 +\partial_\lambda g_{\rho\sigma}-\partial_\sigma g_{\rho\lambda}\bigr)\\
 &=\tfrac12 g^{\rho\sigma}\partial_\lambda g_{\sigma\rho}\\
 &=\tfrac12\partial_\lambda\ln|\det g|\\
-&=\partial_\lambda\ln\sqrt{-g},\\
+&=\partial_\lambda\ln\sqrt{-g}\\
 &=\partial_\lambda(2\ln r+\ln s+\tfrac12\ln A+\tfrac12\ln F).
 \end{aligned}
 $$ {#eq-isg2-trace-def}
@@ -515,14 +515,14 @@ T_1&=\partial_r\Gamma^{1}{}_{00}+\partial_\theta\Gamma^{2}{}_{00}\\
 \end{aligned}
 $$
 
-$T_3$ 中只有 $\lambda=1,2$ 两项有贡献，@eq-isg2-trace-eval，$\lambda=1$ 时 $\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}$，$\lambda=2$ 时由 $\Gamma^{\rho}{}_{\rho2}=\cot\theta$ 和 @eq-isg2-gamma00-2 得 $\cot\theta\,\Gamma^{2}{}_{00}=-\cos^{2}\theta\,\Omega^{2}$，代入 @eq-isg2-gamma00，末行把括号按原次序展开：
+$T_3$ 中只有 $\lambda=1,2$ 两项有贡献，@eq-isg2-trace-eval，$\lambda=1$ 时 $\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}$，$\lambda=2$ 时 $\Gamma^{\rho}{}_{\rho2}=\cot\theta$，代入 @eq-isg2-gamma00 和 @eq-isg2-gamma00-2 后展开：
 
 $$
 \begin{aligned}
 T_3&=\Gamma^{\rho}{}_{\rho1}\Gamma^{1}{}_{00}
 +\Gamma^{\rho}{}_{\rho2}\Gamma^{2}{}_{00}\\
 &=-\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\frac{Q}{2A}
--\cos^{2}\theta\,\Omega^{2}\\
+-\cot\theta(\tfrac12\sin 2\theta\,\Omega^{2})\\
 &=-\frac{Q}{rA}-\frac{QA'}{4A^{2}}-\frac{QF'}{4AF}-\cos^{2}\theta\,\Omega^{2}.
 \end{aligned}
 $$
@@ -539,14 +539,14 @@ $$
 \frac{QA'-AQ'}{2A^{2}}-\frac{QA'}{4A^{2}}=\frac{QA'}{4A^{2}}-\frac{Q'}{2A},
 $$ {#eq-isg2-R00-local1}
 
-$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 只有 $(0,1),(1,0),(1,3),(3,1),(2,3),(3,2)$ 六对，故可并作三对二倍项；又 $\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}=(-\tfrac12\sin 2\theta\,\Omega)(\cot\theta\,\Omega)=-\cos^{2}\theta\,\Omega^{2}$。把 @eq-isg2-gamma00、@eq-isg2-gamma 代入（$\Gamma^{3}{}_{01}$ 取通分形式），再把末行中来自 $\Gamma^{3}{}_{01}$ 的两项分别记作 $N_{1}$、$N_{2}$：
+$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 只有 $(0,1),(1,0),(1,3),(3,1),(2,3),(3,2)$ 六对，故可并作三对二倍项。把 @eq-isg2-gamma00、@eq-isg2-gamma 代入，再把 $-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}$ 简写为 $N_{1}+N_{2}$：
 
 $$
 \begin{aligned}
 T_4&=-2\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
 -2\Gamma^{2}{}_{03}\Gamma^{3}{}_{02}\\
-&=\frac{\Gamma^{0}{}_{01}Q}{A}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
-+2\cos^{2}\theta\,\Omega^{2}\\
+&=\frac{\Gamma^{0}{}_{01}Q}{A}+\frac{rs^{2}(r\Omega'+2\Omega)}{A}\Gamma^{3}{}_{01}
++2(\tfrac12\sin 2\theta\,\Omega)(\cot\theta\,\Omega)\\
 &=\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}
 +\frac{rs^{2}(r\Omega'+2\Omega)}{A}
 \Bigl(\frac{r^{2}s^{2}\Omega^{2}\Omega'-\Omega F'}{2F}
@@ -557,7 +557,7 @@ T_4&=-2\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}
 \end{aligned}
 $$
 
-$N_{1}$ 是 $T_4$ 中含 $1/F$ 的一项，展开为
+$N_{1}$ 是 $-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}$ 中含 $1/F$ 的一项，展开为：
 
 $$
 \begin{aligned}
@@ -568,7 +568,7 @@ N_{1} :&=\frac{rs^{2}(r\Omega'+2\Omega)(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{
 \end{aligned}
 $$ {#eq-isg2-af2}
 
-$N_{2}$ 是其中不含 $1/F$ 的一项，化为 $1/(2A)$ 分母：
+$N_{2}$ 是 $-2\Gamma^{1}{}_{03}\Gamma^{3}{}_{01}$ 中不含 $1/F$ 的一项，展开为：
 
 $$
 N_{2}:=\frac{rs^{2}(r\Omega'+2\Omega)^{2}}{2Ar}
