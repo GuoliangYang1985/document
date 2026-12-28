@@ -625,7 +625,7 @@ $$ {#eq-isg2-R00}
 
 ### $R_{03}$
 
-在 @eq-isg2-ricci-Tsum 与 @eq-isg2-ricci-T 中取 $\sigma=0,\nu=3$，$T_2=0$，于是：
+在 @eq-isg2-ricci-Tsum 与 @eq-isg2-ricci-T 中取 $\sigma=0,\nu=3$；由 @eq-isg2-trace-eval，$T_2=0$，于是：
 
 $$
 R_{03}=\partial_\rho\Gamma^{\rho}{}_{03}
@@ -669,21 +669,16 @@ $$ {#eq-isg2-R03-T3}
 
 **(c) $T_4=-\Gamma^{\rho}{}_{3\lambda}\Gamma^{\lambda}{}_{\rho0}$**
 
-$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 共六对；由 @eq-isg2-gamma 的 $\Gamma^{2}{}_{03}=\Omega\,\Gamma^{2}{}_{33}$ 与 $\Gamma^{3}{}_{02}=\Omega\,\Gamma^{3}{}_{23}$，$(2,3)$ 与 $(3,2)$ 两项相等，合并为一项：
-
-$$
-T_4=-\Gamma^{0}{}_{13}\Gamma^{1}{}_{00}
--\Gamma^{1}{}_{03}\Gamma^{0}{}_{01}
--\Gamma^{1}{}_{33}\Gamma^{3}{}_{01}
--\Gamma^{3}{}_{13}\Gamma^{1}{}_{03}
--2\Gamma^{2}{}_{33}\Gamma^{3}{}_{02}.
-$$ {#eq-isg2-R03-T4pairs}
-
-把 @eq-isg2-gamma 的分量与 @eq-isg2-gamma00 的 $\Gamma^{1}{}_{00}=-Q/(2A)$ 代入 @eq-isg2-R03-T4pairs，其中 $\Gamma^{3}{}_{01}$ 由 @eq-isg2-gamma 代入、$Q$ 保留为 @eq-isg2-Qdef 的记号：
+$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 共六对；由 @eq-isg2-gamma 的 $\Gamma^{2}{}_{03}=\Omega\,\Gamma^{2}{}_{33}$ 与 $\Gamma^{3}{}_{02}=\Omega\,\Gamma^{3}{}_{23}$，$(2,3)$ 与 $(3,2)$ 两项相等，合并为一项。再由 @eq-isg2-gamma 的分量与 @eq-isg2-gamma00 的 $\Gamma^{1}{}_{00}=-Q/(2A)$ 代入（$Q$ 保留为 @eq-isg2-Qdef 的记号），得
 
 $$
 \begin{aligned}
-T_4={}&-\frac{r^{2}s^{2}\Omega'Q}{4AF}
+T_4={}&-\Gamma^{0}{}_{13}\Gamma^{1}{}_{00}
+-\Gamma^{1}{}_{03}\Gamma^{0}{}_{01}
+-\Gamma^{1}{}_{33}\Gamma^{3}{}_{01}
+-\Gamma^{3}{}_{13}\Gamma^{1}{}_{03}
+-2\Gamma^{2}{}_{33}\Gamma^{3}{}_{02}\\
+={}&-\frac{r^{2}s^{2}\Omega'Q}{4AF}
 +\frac{rs^{2}(r\Omega'+2\Omega)(F'-r^{2}s^{2}\Omega\Omega')}{4AF}
 +\frac{rs^{2}}{A}\Bigl(\frac{r^{2}s^{2}\Omega^{2}\Omega'-\Omega F'}{2F}
 +\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
@@ -693,7 +688,7 @@ T_4={}&-\frac{r^{2}s^{2}\Omega'Q}{4AF}
 \end{aligned}
 $$ {#eq-isg2-R03-T4sub}
 
-把 @eq-isg2-R03-T4sub 按是否含 $1/F$ 分成两组：含 $1/F$ 的四项统一通分到 $4AF$，记为 $M_{1}$；不含 $1/F$ 的两项与裸项合为 $M_{2}$。先把 $M_{1}$ 第三项的分母 $2AF$ 补成 $4AF$，再由 @eq-isg2-Qdef 代入 $Q$ 并乘开四个括号，得
+把 @eq-isg2-R03-T4sub 第三、第四两项的括号各按是否含 $1/F$ 拆开：含 $1/F$ 的四支（含前两项）统一通分到 $4AF$，记为 $M_{1}$；不含 $1/F$ 的两支合为 $M_{2}$，裸项 $2\cos^{2}\theta\,\Omega$ 留待最后相加。先把 $M_{1}$ 第三项的分母 $2AF$ 补成 $4AF$，再由 @eq-isg2-Qdef 代入 $Q$ 并乘开四个括号，得
 
 $$
 \begin{aligned}
@@ -715,21 +710,20 @@ $$
 M_{1}=\frac{r^{2}F's^{2}\Omega'-r^{4}s^{4}\Omega\Omega'^{2}}{2AF}.
 $$ {#eq-isg2-R03-M1}
 
-不含 $1/F$ 的两项与裸项落在一起，通分到 $2A$ 后相加：
+不含 $1/F$ 的两项通分到 $2A$ 后相加：
 
 $$
 \begin{aligned}
 M_{2}:={}&\frac{rs^{2}}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)
-+\frac{1}{r}\cdot\frac{rs^{2}(r\Omega'+2\Omega)}{2A}
-+2\cos^{2}\theta\,\Omega\\
-={}&\frac{s^{2}(r\Omega'+2\Omega)}{A}+2\cos^{2}\theta\,\Omega.
++\frac{1}{r}\cdot\frac{rs^{2}(r\Omega'+2\Omega)}{2A}\\
+={}&\frac{s^{2}(r\Omega'+2\Omega)}{A}.
 \end{aligned}
 $$ {#eq-isg2-R03-M2}
 
-@eq-isg2-R03-M1 与 @eq-isg2-R03-M2 相加即得
+@eq-isg2-R03-M1 与 @eq-isg2-R03-M2 相加，再补上裸项 $2\cos^{2}\theta\,\Omega$，即得
 
 $$
-T_4=M_{1}+M_{2}=\frac{s^{2}(r\Omega'+2\Omega)}{A}
+T_4=\frac{s^{2}(r\Omega'+2\Omega)}{A}
 +\frac{r^{2}F's^{2}\Omega'-r^{4}s^{4}\Omega\Omega'^{2}}{2AF}
 +2\cos^{2}\theta\,\Omega.
 $$ {#eq-isg2-R03-T4}
