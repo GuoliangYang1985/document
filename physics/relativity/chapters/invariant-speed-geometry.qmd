@@ -855,42 +855,66 @@ $$ {#eq-isg2-R11}
 
 ### $R_{22}$
 
-取 $\sigma=\nu=2$。$\Gamma^{\lambda}{}_{22}$ 只有 $\lambda=1$ 非零，
+在 @eq-isg2-ricci-Tsum 与 @eq-isg2-ricci-T 中取 $\sigma=\nu=2$；由 @eq-isg2-trace-eval 的 $\Gamma^{\rho}{}_{\rho2}=\cot\theta$，$T_2=-\partial_\theta\cot\theta\neq0$，故四项都出现：
 
 $$
-T_1=\partial_r\Gamma^{1}{}_{22},\qquad
-T_2=-\partial_\theta\cot\theta=\frac{1}{s^{2}},\qquad
-T_3=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Gamma^{1}{}_{22}.
-$$
+R_{22}=\partial_\rho\Gamma^{\rho}{}_{22}
+-\partial_2\Gamma^{\rho}{}_{\rho2}
++\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{22}
+-\Gamma^{\rho}{}_{2\lambda}\Gamma^{\lambda}{}_{\rho2}.
+$$ {#eq-isg2-R22-split}
 
-$T_4$ 中两个因子同时非零的只有三对，
+@eq-isg2-R22-split 右端四项按 @eq-isg2-ricci-T 分别为 $T_1=\partial_\rho\Gamma^{\rho}{}_{22}$、$T_2=-\partial_2\Gamma^{\rho}{}_{\rho2}$、$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{22}$、$T_4=-\Gamma^{\rho}{}_{2\lambda}\Gamma^{\lambda}{}_{\rho2}$。四项各自展开后按分母归类相加。
 
-$$
-T_4=-\Gamma^{1}{}_{22}\Gamma^{2}{}_{12}-\Gamma^{2}{}_{12}\Gamma^{1}{}_{22}
--\Gamma^{3}{}_{23}\Gamma^{3}{}_{23}.
-$$
+**(a) $T_1$、$T_2$ 与 $T_3$**
 
-代入 @eq-isg2-gamma 展开，
+由 @eq-isg2-gamma，$\Gamma^{\rho}{}_{22}$ 只有 $\rho=1$ 非零，$\Gamma^{1}{}_{22}=-r/A$，故 $T_1$ 只剩 $\rho=1$、$T_3$ 只剩 $\lambda=1$；$T_2$ 中的 $\partial_2=\partial_\theta$，迹由 @eq-isg2-trace-eval 给出（$\Gamma^{\rho}{}_{\rho1}=\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}$、$\Gamma^{\rho}{}_{\rho2}=\cot\theta$、$\Gamma^{\rho}{}_{\rho0}=\Gamma^{\rho}{}_{\rho3}=0$）。代入并用商法则与 $\partial_\theta\cot\theta=-1/s^{2}$ 逐项求导、相乘，得
 
 $$
 \begin{aligned}
-T_1={}&-\frac{1}{A}+\frac{rA'}{A^{2}},&
-T_2={}&\frac{1}{s^{2}},\\
-T_3={}&-\frac{2}{A}-\frac{rF'}{2AF}-\frac{rA'}{2A^{2}},&
-T_4={}&1-\frac{1}{s^{2}}+\frac{2}{A}.
+T_1&=\partial_r\Gamma^{1}{}_{22}
+=\partial_r\Bigl(-\frac{r}{A}\Bigr)
+=-\frac{1}{A}+\frac{rA'}{A^{2}},\\
+T_2&=-\partial_\theta\Gamma^{\rho}{}_{\rho2}
+=-\partial_\theta\cot\theta
+=\frac{1}{s^{2}},\\
+T_3&=\Gamma^{\rho}{}_{\rho1}\Gamma^{1}{}_{22}
+=\Bigl(\frac{2}{r}+\frac{A'}{2A}+\frac{F'}{2F}\Bigr)\Bigl(-\frac{r}{A}\Bigr)\\
+&=-\frac{2}{A}-\frac{rA'}{2A^{2}}-\frac{rF'}{2AF}.
 \end{aligned}
-$$
+$$ {#eq-isg2-R22-T123}
 
-$T_2$ 与 $T_4$ 中的 $1/s^{2}$ 项相消，$T_1$ 与 $T_3$ 中的两个 $A'$ 项合为一项：
+**(b) $T_4=-\Gamma^{\rho}{}_{2\lambda}\Gamma^{\lambda}{}_{\rho2}$**
+
+$T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 由 @eq-isg2-gamma 的支撑集给出，只有 $(1,2)$、$(2,1)$、$(3,3)$ 三对；由各分量对下标的对称性 $\Gamma^{\rho}{}_{\mu\nu}=\Gamma^{\rho}{}_{\nu\mu}$，前两对给出同一个乘积，
+
+$$
+\begin{aligned}
+T_4={}&-\Gamma^{1}{}_{22}\Gamma^{2}{}_{12}
+-\Gamma^{2}{}_{12}\Gamma^{1}{}_{22}
+-\Gamma^{3}{}_{23}\Gamma^{3}{}_{23}\\
+={}&-2\Gamma^{1}{}_{22}\Gamma^{2}{}_{12}-\Gamma^{3}{}_{23}\Gamma^{3}{}_{23}.
+\end{aligned}
+$$ {#eq-isg2-R22-T4pairs}
+
+把 @eq-isg2-gamma 的 $\Gamma^{1}{}_{22}=-r/A$、$\Gamma^{2}{}_{12}=1/r$、$\Gamma^{3}{}_{23}=\cot\theta$ 代入 @eq-isg2-R22-T4pairs，并用 $\cot^{2}\theta=(1-s^{2})/s^{2}$，得
+
+$$
+T_4=\frac{2}{A}-\cot^{2}\theta=1-\frac{1}{s^{2}}+\frac{2}{A}.
+$$ {#eq-isg2-R22-T4}
+
+**(c) 四项合并**
+
+@eq-isg2-R22-T123 与 @eq-isg2-R22-T4 相加。为使同分母项就地相消，把四项分成 $T_1+T_3$ 与 $T_2+T_4$ 两组：$T_2$ 与 $T_4$ 中的 $\pm 1/s^{2}$ 相消，$T_1$ 与 $T_3$ 中的 $\frac{rA'}{A^{2}}$ 与 $-\frac{rA'}{2A^{2}}$ 合为 $\frac{rA'}{2A^{2}}$，两个 $-\frac{1}{A}$ 与 $-\frac{2}{A}$ 合为 $-\frac{3}{A}$，得
 
 $$
 \begin{aligned}
 T_1+T_3&=-\frac{3}{A}-\frac{rF'}{2AF}+\frac{rA'}{2A^{2}},\\
 T_2+T_4&=1+\frac{2}{A}.
 \end{aligned}
-$$
+$$ {#eq-isg2-R22-sum}
 
-两式相加，即得
+@eq-isg2-R22-sum 两式相加，$-\frac{3}{A}$ 与 $\frac{2}{A}$ 合为 $-\frac{1}{A}$，即得
 
 $$
 R_{22}=-\frac{rF'}{2AF}+\frac{rA'}{2A^{2}}+1-\frac{1}{A}.
