@@ -622,7 +622,13 @@ $$ {#eq-ricci-matrix-full}
 
 ### 里奇标量
 
-将里奇张量与逆度规 $g^{\mu\nu}$ 缩并，得里奇标量 $R$。代入 @eq-ifg-g-contra、@eq-ifg-R00 与 @eq-ifg-Rij，缩并的贡献只来自时间分量与空间分量两部分：
+将里奇张量与逆度规 $g^{\mu\nu}$ 缩并，定义里奇标量
+
+$$
+R=g^{\mu\nu}R_{\mu\nu}.
+$$ {#eq-ifg-R-def}
+
+由 @eq-ifg-R-def 代入 @eq-ifg-g-contra、@eq-ifg-R00 与 @eq-ifg-Rij；因逆度规对角，缩并的贡献只来自时间分量与空间分量两部分：
 
 $$
 \begin{aligned}

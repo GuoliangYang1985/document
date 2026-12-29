@@ -1004,7 +1004,79 @@ $$
 R=g^{\mu\nu}R_{\mu\nu}.
 $$ {#eq-isg2-R-def}
 
-代入 @eq-isg2-ginv 与 @eq-isg2-R00—@eq-isg2-R33；因 $g^{03}\neq0$，$R_{03}$ 项亦参与
+由 @eq-isg2-ginv，逆度规只有 $00$、$03=30$、$11$、$22$、$33$ 非零；$R_{\mu\nu}$ 对称，故 @eq-isg2-R-def 的缩并只涉及 @eq-isg2-R00—@eq-isg2-R33 的五个独立分量，且因 $g^{03}\neq0$，$R_{03}$ 以二倍出现：
+
+$$
+R=g^{00}R_{00}+2g^{03}R_{03}+g^{11}R_{11}+g^{22}R_{22}+g^{33}R_{33}.
+$$ {#eq-isg2-R-split}
+
+把 @eq-isg2-ginv 的分量代入 @eq-isg2-R-split，并将 $g^{00}$、$g^{03}$、$g^{33}$ 中含 $1/F$ 的三项归在一起，得
+
+$$
+R=\frac{R_{00}-2\Omega R_{03}+\Omega^{2}R_{33}}{F}
+-\frac{R_{11}}{A}-\frac{R_{22}}{r^{2}}-\frac{R_{33}}{r^{2}s^{2}}.
+$$ {#eq-isg2-R-ginv}
+
+@eq-isg2-R-ginv 右端分成两块：记 $N=R_{00}-2\Omega R_{03}+\Omega^{2}R_{33}$，$S=-R_{11}/A-R_{22}/r^{2}-R_{33}/(r^{2}s^{2})$，则 $R=N/F+S$。下面分别计算。
+
+### $0$–$3$ 块的缩并 $N$
+
+把 @eq-isg2-R00、@eq-isg2-R03 与 @eq-isg2-R33 代入 $N$，并由 @eq-isg2-Qdef 展开 $Q$；按分母分为 $1/A$、$1/A^{2}$、$1/(AF)$ 与不含 $A$ 四组，每组内通分后合并：
+
+$$
+\begin{aligned}
+&\frac{1}{2A}\Bigl[
+\bigl(F''-2r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-8rs^{2}\Omega\Omega'-2s^{2}\Omega^{2}+2F'/r\bigr)\\
+&\qquad+\bigl(2r^{2}s^{2}\Omega\Omega''+8rs^{2}\Omega\Omega'+4s^{2}\Omega^{2}\bigr)-2s^{2}\Omega^{2}\Bigr]
+=\frac{F''}{2A}-\frac{r^{2}s^{2}\Omega'^{2}}{2A}+\frac{F'}{rA},\\[3pt]
+&\frac{A'}{4A^{2}}\Bigl[
+\bigl(2r^{2}s^{2}\Omega\Omega'+2rs^{2}\Omega^{2}-F'\bigr)
+-\bigl(2r^{2}s^{2}\Omega\Omega'+4rs^{2}\Omega^{2}\bigr)+2rs^{2}\Omega^{2}\Bigr]
+=-\frac{A'F'}{4A^{2}},\\[3pt]
+&\frac{1}{4AF}\Bigl[
+\bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\bigr)\\
+&\qquad+\bigl(-2r^{2}s^{2}\Omega F'\Omega'+4rs^{2}\Omega^{2}F'+4r^{4}s^{4}\Omega^{2}\Omega'^{2}\bigr)\\
+&\qquad-\bigl(2rs^{2}\Omega^{2}F'+2r^{4}s^{4}\Omega^{2}\Omega'^{2}\bigr)\Bigr]
+=-\frac{F'^{2}}{4AF},\\[3pt]
+&s^{2}\Omega^{2}-2s^{2}\Omega^{2}+s^{2}\Omega^{2}=0.
+\end{aligned}
+$$ {#eq-isg2-R-Ngroups}
+
+四组中含 $\Omega$、$\Omega''$、$\Omega^{2}$ 的项逐组相消：$1/A$ 组的 $\Omega\Omega''$ 为 $-2+2=0$、$\Omega\Omega'$ 为 $-8+8=0$、$\Omega^{2}$ 为 $-2+4-2=0$；$1/A^{2}$ 组的 $\Omega\Omega'$ 与 $\Omega^{2}$ 分别为 $+2-2=0$、$2-4+2=0$；$1/(AF)$ 组的 $\Omega^{2}\Omega'^{2}$ 为 $-2+4-2=0$、$\Omega F'\Omega'$ 为 $+2-2=0$、$\Omega^{2}F'$ 为 $-2+4-2=0$；不含 $A$ 的一组系数为 $1-2+1=0$。@eq-isg2-R-Ngroups 的四个结果相加，得
+
+$$
+N=\frac{F''}{2A}-\frac{r^{2}s^{2}\Omega'^{2}}{2A}+\frac{F'}{rA}
+-\frac{A'F'}{4A^{2}}-\frac{F'^{2}}{4AF}.
+$$ {#eq-isg2-R-N}
+
+由 @eq-isg2-R-N 除以 $F$，按分母归类得
+
+$$
+\frac{N}{F}=\frac{F''}{2AF}-\frac{F'^{2}}{4AF^{2}}-\frac{A'F'}{4A^{2}F}
++\frac{F'}{rAF}-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}.
+$$ {#eq-isg2-R-NF}
+
+### 空间对角块的缩并 $S$
+
+把 @eq-isg2-R11、@eq-isg2-R22 与 @eq-isg2-R33 代入 $S$，三块各写一行：
+
+$$
+\begin{aligned}
+S={}&\Bigl(-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}+\frac{F''}{2AF}-\frac{F'^{2}}{4AF^{2}}
+-\frac{A'F'}{4A^{2}F}-\frac{A'}{rA^{2}}\Bigr)\\
+&+\Bigl(\frac{F'}{2rAF}-\frac{A'}{2rA^{2}}-\frac{1}{r^{2}}+\frac{1}{r^{2}A}\Bigr)\\
+&+\Bigl(\frac{1}{r^{2}A}-\frac{A'}{2rA^{2}}+\frac{F'}{2rAF}
++\frac{r^{2}s^{2}\Omega'^{2}}{2AF}-\frac{1}{r^{2}}\Bigr)\\
+={}&\frac{F''}{2AF}-\frac{F'^{2}}{4AF^{2}}-\frac{A'F'}{4A^{2}F}
++\frac{F'}{rAF}-\frac{2A'}{rA^{2}}-\frac{2}{r^{2}}+\frac{2}{r^{2}A}.
+\end{aligned}
+$$ {#eq-isg2-R-S}
+
+其中 $\pm\frac{r^{2}s^{2}\Omega'^{2}}{2AF}$ 相消，两个 $\frac{F'}{2rAF}$ 合为 $\frac{F'}{rAF}$，$\frac{1}{rA^{2}}$ 层的三个 $A'$ 项合为 $-\frac{2A'}{rA^{2}}$，两个 $1/r^{2}$ 项与两个 $1/(r^{2}A)$ 项分别合为 $-\frac{2}{r^{2}}$ 与 $\frac{2}{r^{2}A}$。
+
+### 两块相加
+
+@eq-isg2-R-NF 与 @eq-isg2-R-S 相加：前式的 $\frac{F''}{2AF}$、$-\frac{F'^{2}}{4AF^{2}}$、$-\frac{A'F'}{4A^{2}F}$、$\frac{F'}{rAF}$ 与后式中同分母的四项逐一相同，各合为二倍；余下的 $-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}$ 与 $-\frac{2A'}{rA^{2}}$、$-\frac{2}{r^{2}}$、$\frac{2}{r^{2}A}$ 直接保留。按分母归类即得
 
 $$
 \boxed{R=
@@ -1018,7 +1090,7 @@ $$
 +\frac{2}{r^{2}A}}.
 $$ {#eq-isg2-Rscalar}
 
-$R$ 只通过 $\Omega'^{2}$ 依赖拖曳，$\Omega$ 本身与 $\Omega''$ 均不出现。
+$R$ 只通过 $\Omega'^{2}$ 依赖拖曳，$\Omega$ 本身与 $\Omega''$ 均不出现；由 @eq-isg2-R-Ngroups 可见，它们分别在各分母层内相消。
 
 ## 爱因斯坦张量的全部非零分量 {#sec-isg2-einstein}
 
