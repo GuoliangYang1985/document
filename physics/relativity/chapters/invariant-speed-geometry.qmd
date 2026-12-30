@@ -575,7 +575,7 @@ N_{2}:=\frac{rs^{2}(r\Omega'+2\Omega)^{2}}{2Ar}
 =\frac{r^{2}s^{2}\Omega'^{2}+4rs^{2}\Omega\Omega'+4s^{2}\Omega^{2}}{2A}.
 $$ {#eq-isg2-N2def}
 
-其余落在 $4AF$ 上的，是 $T_3$ 中含 $F'/(2F)$ 的一项与 $T_4$ 中含 $\Gamma^{0}{}_{01}$ 的一项；两者合并记为 $N_{3}$，再按 @eq-isg2-Qdef 展开 $Q$：
+$T_3$ 中含 $F'/(2F)$ 的一项与 $T_4$ 中含 $\Gamma^{0}{}_{01}$ 的一项合并记为 $N_{3}$，再由 @eq-isg2-Qdef 展开 $Q$：
 
 $$
 \begin{aligned}
@@ -586,13 +586,13 @@ N_{3} :&=-\frac{QF'}{4AF}+\frac{Q(F'-r^{2}s^{2}\Omega\Omega')}{2AF}\\
 \end{aligned}
 $$ {#eq-isg2-R00-local2}
 
-两者同为 $4AF$ 分母，@eq-isg2-af2 与 @eq-isg2-R00-local2 的同类项合并：
+@eq-isg2-af2 与 @eq-isg2-R00-local2 的同类项合并：
 
 $$
 N_{1}+N_{3}=\frac{1}{4AF}\Bigl(-2r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{2}s^{2}\Omega F'\Omega'-2rs^{2}\Omega^{2}F'-F'^{2}\Bigr).
 $$ {#eq-isg2-afsum}
 
-余下落在 $1/(2A)$ 上的共有三项：@eq-isg2-N2def 的 $N_{2}$、@eq-isg2-T3expand 的 $\frac{-4rs^{2}\Omega\Omega'-4s^{2}\Omega^{2}}{2A}$，以及由 @eq-isg2-Qprime 给出的 $-\frac{Q'}{2A}$。三者的 $1/(2A)$ 分子相加时，$-4rs^{2}\Omega\Omega'$ 与 $+4rs^{2}\Omega\Omega'$、$-4s^{2}\Omega^{2}$ 与 $+4s^{2}\Omega^{2}$ 各自相消，$-2r^{2}s^{2}\Omega'^{2}$ 与 $+r^{2}s^{2}\Omega'^{2}$ 合并为 $-r^{2}s^{2}\Omega'^{2}$，于是
+余下的三项为 @eq-isg2-N2def 的 $N_{2}$、@eq-isg2-T3expand 的 $\frac{-4rs^{2}\Omega\Omega'-4s^{2}\Omega^{2}}{2A}$ 与由 @eq-isg2-Qprime 给出的 $-\frac{Q'}{2A}$。相加时，$-4rs^{2}\Omega\Omega'$ 与 $+4rs^{2}\Omega\Omega'$、$-4s^{2}\Omega^{2}$ 与 $+4s^{2}\Omega^{2}$ 各自相消，$-2r^{2}s^{2}\Omega'^{2}$ 与 $+r^{2}s^{2}\Omega'^{2}$ 合并为 $-r^{2}s^{2}\Omega'^{2}$，于是
 
 $$
 -\frac{Q'}{2A}-\frac{Q}{rA}+N_{2}
@@ -606,7 +606,7 @@ $$
 =\bigl(\cos^{2}\theta-\cos 2\theta\bigr)\Omega^{2}=s^{2}\Omega^{2}.
 $$ {#eq-isg2-R00-omega}
 
-最后把 @eq-isg2-R00-local1、@eq-isg2-Agroup、@eq-isg2-afsum 三组与 @eq-isg2-R00-omega 的 $s^{2}\Omega^{2}$ 按分母顺序汇总：第一行保留 $Q$、$Q'$、$N_{1},N_{2},N_{3}$ 的简写，第二行用 @eq-isg2-Qprime 与各组的展开式写出，即得
+把 @eq-isg2-R00-local1、@eq-isg2-Agroup、@eq-isg2-afsum 与 @eq-isg2-R00-omega 的结果相加，并用 @eq-isg2-Qprime 与上述展开式写出，即得
 
 $$
 \begin{aligned}
@@ -633,7 +633,7 @@ R_{03}=\partial_\rho\Gamma^{\rho}{}_{03}
 -\Gamma^{\rho}{}_{3\lambda}\Gamma^{\lambda}{}_{\rho0}.
 $$ {#eq-isg2-R03-split}
 
-@eq-isg2-R03-split 右端三项按 @eq-isg2-ricci-T 分别为 $T_1=\partial_\rho\Gamma^{\rho}{}_{03}$、$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{03}$、$T_4=-\Gamma^{\rho}{}_{3\lambda}\Gamma^{\lambda}{}_{\rho0}$。三项各自展开后按分母归类相加。
+@eq-isg2-R03-split 右端三项按 @eq-isg2-ricci-T 分别为 $T_1=\partial_\rho\Gamma^{\rho}{}_{03}$、$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{03}$、$T_4=-\Gamma^{\rho}{}_{3\lambda}\Gamma^{\lambda}{}_{\rho0}$。
 
 **(a) $T_1=\partial_\rho\Gamma^{\rho}{}_{03}$**
 
@@ -688,7 +688,7 @@ T_4={}&-\Gamma^{0}{}_{13}\Gamma^{1}{}_{00}
 \end{aligned}
 $$ {#eq-isg2-R03-T4sub}
 
-把 @eq-isg2-R03-T4sub 第三、第四两项的括号各按是否含 $1/F$ 拆开：含 $1/F$ 的四支（含前两项）统一通分到 $4AF$，记为 $M_{1}$；不含 $1/F$ 的两支合为 $M_{2}$，裸项 $2\cos^{2}\theta\,\Omega$ 留待最后相加。先把 $M_{1}$ 第三项的分母 $2AF$ 补成 $4AF$，再由 @eq-isg2-Qdef 代入 $Q$ 并乘开四个括号，得
+把 @eq-isg2-R03-T4sub 第三、第四两项的括号各按是否含 $1/F$ 拆开：含 $1/F$ 的四支（含前两项）统一通分到 $4AF$，记为 $M_{1}$；不含 $1/F$ 的两支合为 $M_{2}$，$2\cos^{2}\theta\,\Omega$ 留待最后相加。先把 $M_{1}$ 第三项的分母 $2AF$ 补成 $4AF$，再由 @eq-isg2-Qdef 代入 $Q$ 并乘开四个括号，得
 
 $$
 \begin{aligned}
@@ -720,7 +720,7 @@ M_{2}:={}&\frac{rs^{2}}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)
 \end{aligned}
 $$ {#eq-isg2-R03-M2}
 
-@eq-isg2-R03-M1 与 @eq-isg2-R03-M2 相加，再补上裸项 $2\cos^{2}\theta\,\Omega$，即得
+@eq-isg2-R03-M1 与 @eq-isg2-R03-M2 相加，再补上 $2\cos^{2}\theta\,\Omega$，即得
 
 $$
 T_4=\frac{s^{2}(r\Omega'+2\Omega)}{A}
@@ -730,7 +730,7 @@ $$ {#eq-isg2-R03-T4}
 
 **(d) 三项合并**
 
-@eq-isg2-R03-T1、@eq-isg2-R03-T3、@eq-isg2-R03-T4 三式相加。把各项按分母分成 $1/A$、$1/A^{2}$、$1/(AF)$ 与不含 $A$ 的四组，每组内的合并为：
+@eq-isg2-R03-T1、@eq-isg2-R03-T3、@eq-isg2-R03-T4 三式相加：
 
 $$
 \begin{aligned}
@@ -749,7 +749,7 @@ $$
 \end{aligned}
 $$ {#eq-isg2-R03-groups}
 
-其中 $1/A$ 组的后两项整体相消；$1/A^{2}$ 组系数 $\tfrac12-\tfrac14=\tfrac14$；$1/(AF)$ 组把 $-\frac{s^{2}F'(r^{2}\Omega'+2r\Omega)}{4AF}$ 展开后，$r^{2}s^{2}F'\Omega'$ 的系数 $-\tfrac14+\tfrac12=\tfrac14$，再统一通分到 $4AF$；不含 $A$ 的一组用 $\cos 2\theta=2\cos^{2}\theta-1$。@eq-isg2-R03-groups 的四个结果相加即得
+其中 $\pm\frac{s^{2}(r\Omega'+2\Omega)}{A}$ 相消；$1/A^{2}$ 两项系数 $\tfrac12-\tfrac14=\tfrac14$；$-\frac{s^{2}F'(r^{2}\Omega'+2r\Omega)}{4AF}$ 展开后，$r^{2}s^{2}F'\Omega'$ 的系数 $-\tfrac14+\tfrac12=\tfrac14$，再统一通分到 $4AF$；三角项用 $\cos 2\theta=2\cos^{2}\theta-1$。@eq-isg2-R03-groups 的四个结果相加即得
 
 $$
 \begin{aligned}
@@ -771,7 +771,7 @@ R_{11}=\partial_\rho\Gamma^{\rho}{}_{11}
 -\Gamma^{\rho}{}_{1\lambda}\Gamma^{\lambda}{}_{\rho1}.
 $$ {#eq-isg2-R11-split}
 
-@eq-isg2-R11-split 右端四项按 @eq-isg2-ricci-T 分别为 $T_1=\partial_\rho\Gamma^{\rho}{}_{11}$、$T_2=-\partial_1\Gamma^{\rho}{}_{\rho1}$、$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{11}$、$T_4=-\Gamma^{\rho}{}_{1\lambda}\Gamma^{\lambda}{}_{\rho1}$。四项各自展开后按分母归类相加。
+@eq-isg2-R11-split 右端四项按 @eq-isg2-ricci-T 分别为 $T_1=\partial_\rho\Gamma^{\rho}{}_{11}$、$T_2=-\partial_1\Gamma^{\rho}{}_{\rho1}$、$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{11}$、$T_4=-\Gamma^{\rho}{}_{1\lambda}\Gamma^{\lambda}{}_{\rho1}$。
 
 **(a) $T_1$、$T_2$ 与 $T_3$**
 
@@ -809,7 +809,7 @@ $$ {#eq-isg2-R11-T4sub}
 
 **(c) $T_4$ 的展开**
 
-把 @eq-isg2-R11-T4sub 中含 $\Omega$ 的三项记为 $M$，按分母分成 $1/(4F^{2})$、$1/(2F)$ 与裸项三层，层内通分后相加；余下的 $-\frac{A'^{2}}{4A^{2}}$ 与 $-\frac{1}{r^{2}}$ 另行保留。乘开三个括号，得
+把 @eq-isg2-R11-T4sub 中含 $\Omega$ 的三项记为 $M$，通分后相加；余下的 $-\frac{A'^{2}}{4A^{2}}$ 与 $-\frac{1}{r^{2}}$ 另行保留。乘开三个括号，得
 
 $$
 \begin{aligned}
@@ -827,7 +827,7 @@ M:={}&-\Bigl(\frac{F'-r^{2}s^{2}\Omega\Omega'}{2F}\Bigr)^{2}
 \end{aligned}
 $$ {#eq-isg2-R11-Mexp}
 
-@eq-isg2-R11-Mexp 中 $1/(4F^{2})$ 层的 $r^{4}s^{4}\Omega^{2}\Omega'^{2}$ 系数为 $-1+2-1=0$、$r^{2}s^{2}\Omega\Omega' F'$ 为 $+2-2=0$；$1/(2F)$ 层的 $\pm\frac{rs^{2}\Omega\Omega'}{F}$ 相消，只余 $\frac{r^{2}s^{2}\Omega'^{2}}{2F}$ 与裸项 $-\frac{1}{r^{2}}$。与 @eq-isg2-R11-T4sub 余下的两项相加，两个 $1/r^{2}$ 项合为 $-\frac{2}{r^{2}}$，得
+@eq-isg2-R11-Mexp 中 $r^{4}s^{4}\Omega^{2}\Omega'^{2}$ 的系数为 $-1+2-1=0$、$r^{2}s^{2}\Omega\Omega' F'$ 为 $+2-2=0$；$\pm\frac{rs^{2}\Omega\Omega'}{F}$ 相消，只余 $\frac{r^{2}s^{2}\Omega'^{2}}{2F}$ 与 $-\frac{1}{r^{2}}$。与 @eq-isg2-R11-T4sub 余下的两项相加，两个 $1/r^{2}$ 项合为 $-\frac{2}{r^{2}}$，得
 
 $$
 T_4=-\frac{2}{r^{2}}+\frac{r^{2}s^{2}\Omega'^{2}}{2F}
@@ -836,7 +836,7 @@ $$ {#eq-isg2-R11-T4}
 
 **(d) 四项合并**
 
-@eq-isg2-R11-T123 与 @eq-isg2-R11-T4 相加。把四项分成 $T_1+T_2$ 与 $T_3+T_4$ 两组，前者的 $A''$、$A'^{2}$ 项与后者的 $A'^{2}$ 项各自相消：
+@eq-isg2-R11-T123 与 @eq-isg2-R11-T4 相加，$A''$、$A'^{2}$ 项各自相消：
 
 $$
 \begin{aligned}
@@ -846,7 +846,7 @@ T_3+T_4&=-\frac{2}{r^{2}}+\frac{r^{2}s^{2}\Omega'^{2}}{2F}-\frac{F'^{2}}{4F^{2}}
 \end{aligned}
 $$ {#eq-isg2-R11-sum}
 
-@eq-isg2-R11-sum 两式相加，$\pm 2/r^{2}$ 相消，$\frac{F'^{2}}{2F^{2}}$ 与 $-\frac{F'^{2}}{4F^{2}}$ 合为 $\frac{F'^{2}}{4F^{2}}$，按分母归类即得
+@eq-isg2-R11-sum 两式相加，$\pm 2/r^{2}$ 相消，$\frac{F'^{2}}{2F^{2}}$ 与 $-\frac{F'^{2}}{4F^{2}}$ 合为 $\frac{F'^{2}}{4F^{2}}$，得
 
 $$
 R_{11}=\frac{r^{2}s^{2}\Omega'^{2}}{2F}-\frac{F''}{2F}+\frac{F'^{2}}{4F^{2}}
@@ -864,7 +864,7 @@ R_{22}=\partial_\rho\Gamma^{\rho}{}_{22}
 -\Gamma^{\rho}{}_{2\lambda}\Gamma^{\lambda}{}_{\rho2}.
 $$ {#eq-isg2-R22-split}
 
-@eq-isg2-R22-split 右端四项按 @eq-isg2-ricci-T 分别为 $T_1=\partial_\rho\Gamma^{\rho}{}_{22}$、$T_2=-\partial_2\Gamma^{\rho}{}_{\rho2}$、$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{22}$、$T_4=-\Gamma^{\rho}{}_{2\lambda}\Gamma^{\lambda}{}_{\rho2}$。四项各自展开后按分母归类相加。
+@eq-isg2-R22-split 右端四项按 @eq-isg2-ricci-T 分别为 $T_1=\partial_\rho\Gamma^{\rho}{}_{22}$、$T_2=-\partial_2\Gamma^{\rho}{}_{\rho2}$、$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{22}$、$T_4=-\Gamma^{\rho}{}_{2\lambda}\Gamma^{\lambda}{}_{\rho2}$。
 
 **(a) $T_1$、$T_2$ 与 $T_3$**
 
@@ -905,7 +905,7 @@ $$ {#eq-isg2-R22-T4}
 
 **(c) 四项合并**
 
-@eq-isg2-R22-T123 与 @eq-isg2-R22-T4 相加。为使同分母项就地相消，把四项分成 $T_1+T_3$ 与 $T_2+T_4$ 两组：$T_2$ 与 $T_4$ 中的 $\pm 1/s^{2}$ 相消，$T_1$ 与 $T_3$ 中的 $\frac{rA'}{A^{2}}$ 与 $-\frac{rA'}{2A^{2}}$ 合为 $\frac{rA'}{2A^{2}}$，两个 $-\frac{1}{A}$ 与 $-\frac{2}{A}$ 合为 $-\frac{3}{A}$，得
+@eq-isg2-R22-T123 与 @eq-isg2-R22-T4 相加：$T_2$ 与 $T_4$ 中的 $\pm 1/s^{2}$ 相消，$T_1$ 与 $T_3$ 中的 $\frac{rA'}{A^{2}}$ 与 $-\frac{rA'}{2A^{2}}$ 合为 $\frac{rA'}{2A^{2}}$，两个 $-\frac{1}{A}$ 与 $-\frac{2}{A}$ 合为 $-\frac{3}{A}$，得
 
 $$
 \begin{aligned}
@@ -930,7 +930,7 @@ R_{33}=\partial_\rho\Gamma^{\rho}{}_{33}
 -\Gamma^{\rho}{}_{3\lambda}\Gamma^{\lambda}{}_{\rho3}.
 $$ {#eq-isg2-R33-split}
 
-@eq-isg2-R33-split 右端三项按 @eq-isg2-ricci-T 分别为 $T_1=\partial_\rho\Gamma^{\rho}{}_{33}$、$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{33}$、$T_4=-\Gamma^{\rho}{}_{3\lambda}\Gamma^{\lambda}{}_{\rho3}$。三项各自展开后按分母归类相加。
+@eq-isg2-R33-split 右端三项按 @eq-isg2-ricci-T 分别为 $T_1=\partial_\rho\Gamma^{\rho}{}_{33}$、$T_3=\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{33}$、$T_4=-\Gamma^{\rho}{}_{3\lambda}\Gamma^{\lambda}{}_{\rho3}$。
 
 **(a) $T_1$ 与 $T_3$**
 
@@ -989,7 +989,7 @@ $$ {#eq-isg2-R33-T4}
 
 **(c) 三项合并**
 
-@eq-isg2-R33-T13 与 @eq-isg2-R33-T4 相加。$T_3$ 与 $T_4$ 中的 $\pm\frac{2s^{2}}{A}$ 相消，两个 $A'$ 项合为 $\frac{rA's^{2}}{2A^{2}}$；最后由 $\cos 2\theta=2\cos^{2}\theta-1$，末尾的三角项 $-\cos 2\theta-\cos^{2}\theta+2\cos^{2}\theta=(\cos^{2}\theta-\cos 2\theta)=s^{2}$，按分母归类并合并同分母项得
+@eq-isg2-R33-T13 与 @eq-isg2-R33-T4 相加。$T_3$ 与 $T_4$ 中的 $\pm\frac{2s^{2}}{A}$ 相消，两个 $A'$ 项合为 $\frac{rA's^{2}}{2A^{2}}$；最后由 $\cos 2\theta=2\cos^{2}\theta-1$，末尾的三角项 $-\cos 2\theta-\cos^{2}\theta+2\cos^{2}\theta=(\cos^{2}\theta-\cos 2\theta)=s^{2}$，得
 
 $$
 R_{33}=-\frac{s^{2}}{A}+\frac{rA's^{2}}{2A^{2}}
@@ -1010,7 +1010,7 @@ $$
 R=g^{00}R_{00}+2g^{03}R_{03}+g^{11}R_{11}+g^{22}R_{22}+g^{33}R_{33}.
 $$ {#eq-isg2-R-split}
 
-把 @eq-isg2-ginv 的分量代入 @eq-isg2-R-split，并将 $g^{00}$、$g^{03}$、$g^{33}$ 中含 $1/F$ 的三项归在一起，得
+把 @eq-isg2-ginv 的分量代入 @eq-isg2-R-split，得
 
 $$
 R=\frac{R_{00}-2\Omega R_{03}+\Omega^{2}R_{33}}{F}
@@ -1021,7 +1021,7 @@ $$ {#eq-isg2-R-ginv}
 
 ### $0$–$3$ 块的缩并 $N$
 
-把 @eq-isg2-R00、@eq-isg2-R03 与 @eq-isg2-R33 代入 $N$，并由 @eq-isg2-Qdef 展开 $Q$；按分母分为 $1/A$、$1/A^{2}$、$1/(AF)$ 与不含 $A$ 四组，每组内通分后合并：
+把 @eq-isg2-R00、@eq-isg2-R03 与 @eq-isg2-R33 代入 $N$，并由 @eq-isg2-Qdef 展开 $Q$，通分合并：
 
 $$
 \begin{aligned}
@@ -1042,18 +1042,18 @@ $$
 \end{aligned}
 $$ {#eq-isg2-R-Ngroups}
 
-四组中含 $\Omega$、$\Omega''$、$\Omega^{2}$ 的项逐组相消：$1/A$ 组的 $\Omega\Omega''$ 为 $-2+2=0$、$\Omega\Omega'$ 为 $-8+8=0$、$\Omega^{2}$ 为 $-2+4-2=0$；$1/A^{2}$ 组的 $\Omega\Omega'$ 与 $\Omega^{2}$ 分别为 $+2-2=0$、$2-4+2=0$；$1/(AF)$ 组的 $\Omega^{2}\Omega'^{2}$ 为 $-2+4-2=0$、$\Omega F'\Omega'$ 为 $+2-2=0$、$\Omega^{2}F'$ 为 $-2+4-2=0$；不含 $A$ 的一组系数为 $1-2+1=0$。@eq-isg2-R-Ngroups 的四个结果相加，得
+@eq-isg2-R-Ngroups 中含 $\Omega$、$\Omega''$、$\Omega^{2}$ 的项依次相消：$\Omega\Omega''$ 为 $-2+2=0$、$\Omega\Omega'$ 为 $-8+8=0$、$\Omega^{2}$ 为 $-2+4-2=0$；$\Omega\Omega'$ 与 $\Omega^{2}$ 分别为 $+2-2=0$、$2-4+2=0$；$\Omega^{2}\Omega'^{2}$ 为 $-2+4-2=0$、$\Omega F'\Omega'$ 为 $+2-2=0$、$\Omega^{2}F'$ 为 $-2+4-2=0$；末行 $s^{2}\Omega^{2}$ 的系数为 $1-2+1=0$。四个结果相加，得
 
 $$
 N=\frac{F''}{2A}-\frac{r^{2}s^{2}\Omega'^{2}}{2A}+\frac{F'}{rA}
 -\frac{A'F'}{4A^{2}}-\frac{F'^{2}}{4AF}.
 $$ {#eq-isg2-R-N}
 
-由 @eq-isg2-R-N 除以 $F$，按分母归类得
+由 @eq-isg2-R-N 除以 $F$，得
 
 $$
-\frac{N}{F}=\frac{F''}{2AF}-\frac{F'^{2}}{4AF^{2}}-\frac{A'F'}{4A^{2}F}
-+\frac{F'}{rAF}-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}.
+\frac{N}{F}=\frac{F''}{2AF}-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}
++\frac{F'}{rAF}-\frac{F'^{2}}{4AF^{2}}-\frac{A'F'}{4A^{2}F}.
 $$ {#eq-isg2-R-NF}
 
 ### 空间对角块的缩并 $S$
@@ -1072,11 +1072,11 @@ S={}&\Bigl(-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}+\frac{F''}{2AF}-\frac{F'^{2}}{4AF^
 \end{aligned}
 $$ {#eq-isg2-R-S}
 
-其中 $\pm\frac{r^{2}s^{2}\Omega'^{2}}{2AF}$ 相消，两个 $\frac{F'}{2rAF}$ 合为 $\frac{F'}{rAF}$，$\frac{1}{rA^{2}}$ 层的三个 $A'$ 项合为 $-\frac{2A'}{rA^{2}}$，两个 $1/r^{2}$ 项与两个 $1/(r^{2}A)$ 项分别合为 $-\frac{2}{r^{2}}$ 与 $\frac{2}{r^{2}A}$。
+其中 $\pm\frac{r^{2}s^{2}\Omega'^{2}}{2AF}$ 相消，两个 $\frac{F'}{2rAF}$ 合为 $\frac{F'}{rAF}$，三个 $A'$ 项合为 $-\frac{2A'}{rA^{2}}$，两个 $1/r^{2}$ 项与两个 $1/(r^{2}A)$ 项分别合为 $-\frac{2}{r^{2}}$ 与 $\frac{2}{r^{2}A}$。
 
 ### 两块相加
 
-@eq-isg2-R-NF 与 @eq-isg2-R-S 相加：前式的 $\frac{F''}{2AF}$、$-\frac{F'^{2}}{4AF^{2}}$、$-\frac{A'F'}{4A^{2}F}$、$\frac{F'}{rAF}$ 与后式中同分母的四项逐一相同，各合为二倍；余下的 $-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}$ 与 $-\frac{2A'}{rA^{2}}$、$-\frac{2}{r^{2}}$、$\frac{2}{r^{2}A}$ 直接保留。按分母归类即得
+@eq-isg2-R-NF 与 @eq-isg2-R-S 相加：$\frac{F''}{2AF}$、$-\frac{F'^{2}}{4AF^{2}}$、$-\frac{A'F'}{4A^{2}F}$、$\frac{F'}{rAF}$ 各出现两次，合为二倍；$-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}$、$-\frac{2A'}{rA^{2}}$、$-\frac{2}{r^{2}}$、$\frac{2}{r^{2}A}$ 直接保留，得
 
 $$
 \boxed{R=
@@ -1090,7 +1090,7 @@ $$
 +\frac{2}{r^{2}A}}.
 $$ {#eq-isg2-Rscalar}
 
-$R$ 只通过 $\Omega'^{2}$ 依赖拖曳，$\Omega$ 本身与 $\Omega''$ 均不出现；由 @eq-isg2-R-Ngroups 可见，它们分别在各分母层内相消。
+$R$ 只通过 $\Omega'^{2}$ 依赖拖曳，$\Omega$ 本身与 $\Omega''$ 均不出现；由 @eq-isg2-R-Ngroups 可见，它们分别相消。
 
 ## 爱因斯坦张量的全部非零分量 {#sec-isg2-einstein}
 
@@ -1098,48 +1098,200 @@ $$
 G_{\mu\nu}=R_{\mu\nu}-\frac{1}{2}R\,g_{\mu\nu}.
 $$ {#eq-isg2-Einstein-def}
 
-$G_{00}$ 的表达式同时含 $K$ 的梯度与拖曳
+度规的非零分量由 @eq-isg2-g00 与 @eq-isg2-gij 给出，里奇张量的非零分量由 @eq-isg2-R00—@eq-isg2-R33 给出，两者都只有 $00$、$03$、$11$、$22$、$33$ 五组指标；$R$ 由 @eq-isg2-Rscalar 给出。故 $G_{\mu\nu}$ 也只有这五个非零分量，且五者共用同一个 $R$。以下按 $00$、$03$、$11$、$22$、$33$ 的次序逐个计算：每一分量的第二项由 @eq-isg2-Rscalar 的八项乘上相应的 $-\frac{1}{2}g_{\mu\nu}$ 得到，与对应的 $R_{\mu\nu}$ 相加。
+
+### $G_{00}$
+
+在 @eq-isg2-Einstein-def 中取 $\mu=\nu=0$，由 @eq-isg2-g00 的 $g_{00}=F-r^{2}s^{2}\Omega^{2}$ 得
+
+$$
+G_{00}=R_{00}-\frac{R}{2}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr).
+$$ {#eq-isg2-G00-split}
+
+**(a) $-\frac{R}{2}g_{00}$ 的展开**
+
+把 @eq-isg2-Rscalar 的八项分别乘上 $-\frac{1}{2}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，得
 
 $$
 \begin{aligned}
-G_{00}=\frac{1}{4r^{2}A^{2}F^{2}}\Bigl[
-&-r^{4}A\,s^{2}\Omega^{2}F'^{2}
--r^{4}F\,s^{2}\Omega^{2}A'F'\Bigr.\\[3pt]
-&+2r^{3}\bigl(r\Omega'-\Omega\bigr)F^{2}s^{2}\Omega A'\\[3pt]
-&-r^{3}\bigl(4r\Omega\Omega''+r\Omega'^{2}+16\Omega\Omega'\bigr)AF^{2}s^{2}\\[3pt]
-&+r^{3}\bigl(-3r^{3}s^{2}\Omega\Omega'^{2}+2r\Omega F''+2rF'\Omega'+2\Omega F'\bigr)AF\,s^{2}\Omega\\[3pt]
-&+4rF^{3}A'+4A^{2}F^{3}-4AF^{3}\Bigr].
+-\frac{R}{2}g_{00}={}&\frac{F}{r^{2}}-\frac{F}{r^{2}A}+\frac{FA'}{rA^{2}}-s^{2}\Omega^{2}\\
+&-\frac{F''}{2A}+\frac{s^{2}\Omega^{2}}{A}-\frac{F'}{rA}+\frac{r^{2}s^{2}\Omega'^{2}}{4A}\\
+&+\frac{F'^{2}}{4AF}+\frac{rs^{2}\Omega^{2}F'}{AF}+\frac{r^{2}s^{2}\Omega^{2}F''}{2AF}
+-\frac{r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4AF}\\
+&+\frac{A'F'}{4A^{2}}-\frac{rs^{2}\Omega^{2}A'}{A^{2}}
+-\frac{r^{2}s^{2}\Omega^{2}A'F'}{4A^{2}F}
+-\frac{r^{2}s^{2}\Omega^{2}F'^{2}}{4AF^{2}}.
+\end{aligned}
+$$ {#eq-isg2-G00-halfR}
+
+**(b) 与 $R_{00}$ 相加**
+
+@eq-isg2-R00 的首项仍含 $Q$，由 @eq-isg2-Qdef 展开为
+
+$$
+\frac{QA'}{4A^{2}}=\frac{r^{2}s^{2}\Omega A'\Omega'}{2A^{2}}
++\frac{rs^{2}\Omega^{2}A'}{2A^{2}}-\frac{A'F'}{4A^{2}}.
+$$ {#eq-isg2-G00-Qexp}
+
+把 @eq-isg2-R00 代入 @eq-isg2-G00-split，与 @eq-isg2-G00-halfR 相加：$\pm s^{2}\Omega^{2}$ 相消；$\pm\frac{F''}{2A}$、$\pm\frac{s^{2}\Omega^{2}}{A}$、$\pm\frac{F'}{rA}$ 各自相消，$\frac{r^{2}s^{2}\Omega'^{2}}{4A}$ 与 $-\frac{r^{2}s^{2}\Omega'^{2}}{2A}$ 合为 $-\frac{r^{2}s^{2}\Omega'^{2}}{4A}$；$\pm\frac{A'F'}{4A^{2}}$ 相消，$-\frac{rs^{2}\Omega^{2}A'}{A^{2}}$ 与 $\frac{rs^{2}\Omega^{2}A'}{2A^{2}}$ 合为 $-\frac{rs^{2}\Omega^{2}A'}{2A^{2}}$；$\pm\frac{F'^{2}}{4AF}$ 相消，$\frac{rs^{2}\Omega^{2}F'}{AF}$ 与 $-\frac{rs^{2}\Omega^{2}F'}{2AF}$ 合为 $\frac{rs^{2}\Omega^{2}F'}{2AF}$，$-\frac{r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4AF}$ 与 $-\frac{r^{4}s^{4}\Omega^{2}\Omega'^{2}}{2AF}$ 合为 $-\frac{3r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4AF}$。其余各项直接保留，得
+
+$$
+\begin{aligned}
+G_{00}={}&\frac{F}{r^{2}}-\frac{F}{r^{2}A}+\frac{FA'}{rA^{2}}
+-\frac{r^{2}s^{2}\Omega'^{2}}{4A}-\frac{r^{2}s^{2}\Omega\Omega''}{A}-\frac{4rs^{2}\Omega\Omega'}{A}\\
+&-\frac{rs^{2}\Omega^{2}A'}{2A^{2}}+\frac{r^{2}s^{2}\Omega A'\Omega'}{2A^{2}}
++\frac{rs^{2}\Omega^{2}F'}{2AF}+\frac{r^{2}s^{2}\Omega^{2}F''}{2AF}
++\frac{r^{2}s^{2}\Omega F'\Omega'}{2AF}\\
+&-\frac{3r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4AF}
+-\frac{r^{2}s^{2}\Omega^{2}F'^{2}}{4AF^{2}}
+-\frac{r^{2}s^{2}\Omega^{2}A'F'}{4A^{2}F}.
 \end{aligned}
 $$ {#eq-isg2-G00}
 
-以 $F=K^{2}$、$F'=2KK'$、$F''=2K'^{2}+2KK''$ 代入，$G_{00}$ 即由恒速场 $K$ 及其一、二阶导数表出。$G_{00}$ 一般不为零，例如 @eq-isg2-G00 中的 $-4AF^{3}+4A^{2}F^{3}=4AF^{3}(A-1)$ 一项在 $A\neq1$（存在径向剪切）时不为零。
+以 $F=K^{2}$、$F'=2KK'$、$F''=2K'^{2}+2KK''$ 代入，$G_{00}$ 即由恒速场 $K$ 及其一、二阶导数表出。$G_{00}$ 一般不为零，例如 @eq-isg2-G00 中的 $\frac{F}{r^{2}}-\frac{F}{r^{2}A}=\frac{F(A-1)}{r^{2}A}$ 在 $A\neq1$（存在径向剪切）时不为零。
 
-其余非零分量为
+### $G_{03}$
+
+在 @eq-isg2-Einstein-def 中取 $\mu=0,\nu=3$，由 @eq-isg2-gij 的 $g_{03}=-r^{2}s^{2}\Omega$ 得
+
+$$
+G_{03}=R_{03}-\frac{R}{2}g_{03}=R_{03}+\frac{R}{2}r^{2}s^{2}\Omega.
+$$ {#eq-isg2-G03-split}
+
+**(a) $-\frac{R}{2}g_{03}$ 的展开**
+
+把 @eq-isg2-Rscalar 的八项分别乘上 $\frac{1}{2}r^{2}s^{2}\Omega$，得
 
 $$
 \begin{aligned}
-G_{03}=\frac{r\,s^{2}}{4A^{2}F^{2}}\Bigl[
-&-3r^{3}AF s^{2}\Omega\,\Omega'^{2}-2rAF^{2}\Omega''+2rAF\Omega F''+rAF\,F'\Omega'\Bigr.\\[3pt]
-&-rA\Omega F'^{2}+rF^{2}A'\Omega'-rF\Omega A'F'\\[3pt]
-&-8AF^{2}\Omega'+2AF\Omega F'-2F^{2}\Omega A'\Bigr],
+-\frac{R}{2}g_{03}={}&-s^{2}\Omega+\frac{s^{2}\Omega}{A}
++\frac{rs^{2}\Omega F'}{AF}+\frac{r^{2}s^{2}\Omega F''}{2AF}
+-\frac{r^{4}s^{4}\Omega\Omega'^{2}}{4AF}\\
+&-\frac{rs^{2}\Omega A'}{A^{2}}-\frac{r^{2}s^{2}\Omega A'F'}{4A^{2}F}
+-\frac{r^{2}s^{2}\Omega F'^{2}}{4AF^{2}}.
+\end{aligned}
+$$ {#eq-isg2-G03-halfR}
+
+**(b) 与 $R_{03}$ 相加**
+
+把 @eq-isg2-R03 展开，与 @eq-isg2-G03-halfR 相加：$\pm s^{2}\Omega$ 相消；$\pm\frac{s^{2}\Omega}{A}$ 相消，余 $-\frac{r^{2}s^{2}\Omega''}{2A}$ 与 $-\frac{2rs^{2}\Omega'}{A}$；$-\frac{rs^{2}\Omega A'}{A^{2}}$ 与 $\frac{rs^{2}\Omega A'}{2A^{2}}$ 合为 $-\frac{rs^{2}\Omega A'}{2A^{2}}$，另有 $\frac{r^{2}s^{2}A'\Omega'}{4A^{2}}$；$\frac{rs^{2}\Omega F'}{AF}$ 与 $-\frac{rs^{2}\Omega F'}{2AF}$ 合为 $\frac{rs^{2}\Omega F'}{2AF}$，$-\frac{r^{4}s^{4}\Omega\Omega'^{2}}{4AF}$ 与 $-\frac{r^{4}s^{4}\Omega\Omega'^{2}}{2AF}$ 合为 $-\frac{3r^{4}s^{4}\Omega\Omega'^{2}}{4AF}$，另有 $\frac{r^{2}s^{2}F'\Omega'}{4AF}$；$\frac{r^{2}s^{2}\Omega F''}{2AF}$、$-\frac{r^{2}s^{2}\Omega F'^{2}}{4AF^{2}}$ 与 $-\frac{r^{2}s^{2}\Omega A'F'}{4A^{2}F}$ 直接保留，得
+
+$$
+\begin{aligned}
+G_{03}={}&-\frac{2rs^{2}\Omega'}{A}-\frac{r^{2}s^{2}\Omega''}{2A}
+-\frac{rs^{2}\Omega A'}{2A^{2}}+\frac{r^{2}s^{2}A'\Omega'}{4A^{2}}\\
+&+\frac{rs^{2}\Omega F'}{2AF}+\frac{r^{2}s^{2}\Omega F''}{2AF}
++\frac{r^{2}s^{2}F'\Omega'}{4AF}-\frac{3r^{4}s^{4}\Omega\Omega'^{2}}{4AF}\\
+&-\frac{r^{2}s^{2}\Omega F'^{2}}{4AF^{2}}
+-\frac{r^{2}s^{2}\Omega A'F'}{4A^{2}F}.
 \end{aligned}
 $$ {#eq-isg2-G03}
 
+### $G_{11}$
+
+在 @eq-isg2-Einstein-def 中取 $\mu=\nu=1$，由 @eq-isg2-gij 的 $g_{11}=-A$ 得
+
 $$
-G_{11}=\frac{1}{r^{2}F}\left(\frac{r^{4}s^{2}\Omega'^{2}}{4}+rF'-AF+F\right),
+G_{11}=R_{11}+\frac{R}{2}A.
+$$ {#eq-isg2-G11-split}
+
+**(a) $-\frac{R}{2}g_{11}$ 的展开**
+
+把 @eq-isg2-Rscalar 的八项分别乘上 $\frac{1}{2}A$，得
+
+$$
+\begin{aligned}
+-\frac{R}{2}g_{11}={}&\frac{1}{r^{2}}-\frac{A}{r^{2}}-\frac{A'}{rA}\\
+&+\frac{F''}{2F}+\frac{F'}{rF}-\frac{r^{2}s^{2}\Omega'^{2}}{4F}
+-\frac{F'^{2}}{4F^{2}}-\frac{A'F'}{4AF}.
+\end{aligned}
+$$ {#eq-isg2-G11-halfR}
+
+**(b) 与 $R_{11}$ 相加**
+
+@eq-isg2-R11 与 @eq-isg2-G11-halfR 相加，$\pm\frac{F''}{2F}$、$\pm\frac{F'^{2}}{4F^{2}}$、$\pm\frac{A'F'}{4AF}$、$\pm\frac{A'}{rA}$ 逐对相消，$\frac{r^{2}s^{2}\Omega'^{2}}{2F}$ 与 $-\frac{r^{2}s^{2}\Omega'^{2}}{4F}$ 合为 $\frac{r^{2}s^{2}\Omega'^{2}}{4F}$；$\frac{1}{r^{2}}$、$-\frac{A}{r^{2}}$、$\frac{F'}{rF}$ 直接保留，故
+
+$$
+G_{11}=\frac{1}{r^{2}}-\frac{A}{r^{2}}+\frac{F'}{rF}
++\frac{r^{2}s^{2}\Omega'^{2}}{4F}.
 $$ {#eq-isg2-G11}
 
-$$
-G_{22}=-\frac{r}{4A^{2}F^{2}}\Bigl[
-r\bigl(r^{2}s^{2}\Omega'^{2}-2F''\bigr)AF+rA\,F'^{2}+rF\,A'F'-2AF\,F'+2F^{2}A'
-\Bigr],
-$$ {#eq-isg2-G22}
+### $G_{22}$
+
+在 @eq-isg2-Einstein-def 中取 $\mu=\nu=2$，由 @eq-isg2-gij 的 $g_{22}=-r^{2}$ 得
 
 $$
-G_{33}=\frac{r\,s^{2}}{4A^{2}F^{2}}\Bigl[
--3r^{3}AFs^{2}\Omega'^{2}+2rAF F''-rA\,F'^{2}-rF\,A'F'+2AF\,F'-2F^{2}A'
-\Bigr].
+G_{22}=R_{22}+\frac{R}{2}r^{2}.
+$$ {#eq-isg2-G22-split}
+
+**(a) $-\frac{R}{2}g_{22}$ 的展开**
+
+把 @eq-isg2-Rscalar 的八项分别乘上 $\frac{1}{2}r^{2}$，得
+
+$$
+\begin{aligned}
+-\frac{R}{2}g_{22}={}&-1+\frac{1}{A}+\frac{rF'}{AF}+\frac{r^{2}F''}{2AF}
+-\frac{r^{4}s^{2}\Omega'^{2}}{4AF}\\
+&-\frac{rA'}{A^{2}}-\frac{r^{2}A'F'}{4A^{2}F}-\frac{r^{2}F'^{2}}{4AF^{2}}.
+\end{aligned}
+$$ {#eq-isg2-G22-halfR}
+
+**(b) 与 $R_{22}$ 相加**
+
+@eq-isg2-R22 的四项与 @eq-isg2-G22-halfR 相加：$\pm1$ 与 $\pm\frac{1}{A}$ 相消；$-\frac{rA'}{A^{2}}$ 与 $\frac{rA'}{2A^{2}}$ 合为 $-\frac{rA'}{2A^{2}}$，$\frac{rF'}{AF}$ 与 $-\frac{rF'}{2AF}$ 合为 $\frac{rF'}{2AF}$；$\frac{r^{2}F''}{2AF}$、$-\frac{r^{2}A'F'}{4A^{2}F}$、$-\frac{r^{2}F'^{2}}{4AF^{2}}$ 与 $-\frac{r^{4}s^{2}\Omega'^{2}}{4AF}$ 直接保留，得
+
+$$
+\begin{aligned}
+G_{22}={}&-\frac{rA'}{2A^{2}}+\frac{rF'}{2AF}+\frac{r^{2}F''}{2AF}
+-\frac{r^{4}s^{2}\Omega'^{2}}{4AF}\\
+&-\frac{r^{2}F'^{2}}{4AF^{2}}-\frac{r^{2}A'F'}{4A^{2}F}.
+\end{aligned}
+$$ {#eq-isg2-G22}
+
+### $G_{33}$
+
+在 @eq-isg2-Einstein-def 中取 $\mu=\nu=3$，由 @eq-isg2-gij 的 $g_{33}=-r^{2}s^{2}$ 得
+
+$$
+G_{33}=R_{33}+\frac{R}{2}r^{2}s^{2}.
+$$ {#eq-isg2-G33-split}
+
+**(a) $-\frac{R}{2}g_{33}$ 的展开**
+
+把 @eq-isg2-Rscalar 的八项分别乘上 $\frac{1}{2}r^{2}s^{2}$，得
+
+$$
+\begin{aligned}
+-\frac{R}{2}g_{33}={}&-s^{2}+\frac{s^{2}}{A}+\frac{rs^{2}F'}{AF}+\frac{r^{2}s^{2}F''}{2AF}
+-\frac{r^{4}s^{4}\Omega'^{2}}{4AF}\\
+&-\frac{rs^{2}A'}{A^{2}}-\frac{r^{2}s^{2}A'F'}{4A^{2}F}
+-\frac{r^{2}s^{2}F'^{2}}{4AF^{2}}.
+\end{aligned}
+$$ {#eq-isg2-G33-halfR}
+
+由 @eq-isg2-gij 的 $g_{33}=s^{2}g_{22}$，@eq-isg2-G33-halfR 即 @eq-isg2-G22-halfR 乘上 $s^{2}$。
+
+**(b) 与 $R_{33}$ 相加**
+
+把 @eq-isg2-R33 展开，与 @eq-isg2-G33-halfR 相加：$\pm s^{2}$ 与 $\pm\frac{s^{2}}{A}$ 相消；$-\frac{rs^{2}A'}{A^{2}}$ 与 $\frac{rs^{2}A'}{2A^{2}}$ 合为 $-\frac{rs^{2}A'}{2A^{2}}$，$\frac{rs^{2}F'}{AF}$ 与 $-\frac{rs^{2}F'}{2AF}$ 合为 $\frac{rs^{2}F'}{2AF}$，$-\frac{r^{4}s^{4}\Omega'^{2}}{4AF}$ 与 $-\frac{r^{4}s^{4}\Omega'^{2}}{2AF}$ 合为 $-\frac{3r^{4}s^{4}\Omega'^{2}}{4AF}$；$\frac{r^{2}s^{2}F''}{2AF}$、$-\frac{r^{2}s^{2}A'F'}{4A^{2}F}$ 与 $-\frac{r^{2}s^{2}F'^{2}}{4AF^{2}}$ 直接保留，得
+
+$$
+\begin{aligned}
+G_{33}={}&-\frac{rs^{2}A'}{2A^{2}}+\frac{rs^{2}F'}{2AF}+\frac{r^{2}s^{2}F''}{2AF}
+-\frac{3r^{4}s^{4}\Omega'^{2}}{4AF}\\
+&-\frac{r^{2}s^{2}F'^{2}}{4AF^{2}}-\frac{r^{2}s^{2}A'F'}{4A^{2}F}.
+\end{aligned}
 $$ {#eq-isg2-G33}
+
+由 @eq-isg2-R22 与 @eq-isg2-R33，$R_{33}=s^{2}R_{22}-\frac{r^{4}s^{4}\Omega'^{2}}{2AF}$；再与 $g_{33}=s^{2}g_{22}$ 合并，得两个分量的完整关系
+
+$$
+G_{33}=s^{2}G_{22}-\frac{r^{4}s^{4}\Omega'^{2}}{2AF}.
+$$ {#eq-isg2-G33-G22}
+
+即 @eq-isg2-G33 与 $s^{2}$ 倍的 @eq-isg2-G22 只差一个拖曳项，$\Omega'^{2}$ 的系数由 $-\frac{1}{4}$ 变为 $-\frac{3}{4}$。
+
+至此五个独立分量 @eq-isg2-G00—@eq-isg2-G33 全部得到；下一节取 $\Omega=0$，用真空方程定出 $A$ 与 $F$。
 
 若外加爱因斯坦方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度，则 $T_{00}=G_{00}/\kappa$，@eq-isg2-G00 给出它的完整表达式。不加这一假设时，@eq-isg2-G00 只是爱因斯坦张量 $00$ 分量的几何表达式。
 
