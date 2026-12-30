@@ -1133,7 +1133,7 @@ $$
 +\frac{rs^{2}\Omega^{2}A'}{2A^{2}}-\frac{A'F'}{4A^{2}}.
 $$ {#eq-isg2-G00-Qexp}
 
-把 @eq-isg2-R00 代入 @eq-isg2-G00-split，与 @eq-isg2-G00-halfR 相加：$\pm s^{2}\Omega^{2}$ 相消；$\pm\frac{F''}{2A}$、$\pm\frac{s^{2}\Omega^{2}}{A}$、$\pm\frac{F'}{rA}$ 各自相消，$\frac{r^{2}s^{2}\Omega'^{2}}{4A}$ 与 $-\frac{r^{2}s^{2}\Omega'^{2}}{2A}$ 合为 $-\frac{r^{2}s^{2}\Omega'^{2}}{4A}$；$\pm\frac{A'F'}{4A^{2}}$ 相消，$-\frac{rs^{2}\Omega^{2}A'}{A^{2}}$ 与 $\frac{rs^{2}\Omega^{2}A'}{2A^{2}}$ 合为 $-\frac{rs^{2}\Omega^{2}A'}{2A^{2}}$；$\pm\frac{F'^{2}}{4AF}$ 相消，$\frac{rs^{2}\Omega^{2}F'}{AF}$ 与 $-\frac{rs^{2}\Omega^{2}F'}{2AF}$ 合为 $\frac{rs^{2}\Omega^{2}F'}{2AF}$，$-\frac{r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4AF}$ 与 $-\frac{r^{4}s^{4}\Omega^{2}\Omega'^{2}}{2AF}$ 合为 $-\frac{3r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4AF}$。其余各项直接保留，得
+把 @eq-isg2-R00 代入 @eq-isg2-G00-split，与 @eq-isg2-G00-halfR 相加，得
 
 $$
 \begin{aligned}
@@ -1152,7 +1152,7 @@ $$ {#eq-isg2-G00}
 
 ### $G_{03}$
 
-在 @eq-isg2-Einstein-def 中取 $\mu=0,\nu=3$，由 @eq-isg2-gij 的 $g_{03}=-r^{2}s^{2}\Omega$ 得
+在 @eq-isg2-Einstein-def 中取 $\mu=0,\nu=3$，由 @eq-isg2-g00 的 $g_{03}=-r^{2}s^{2}\Omega$ 得
 
 $$
 G_{03}=R_{03}-\frac{R}{2}g_{03}=R_{03}+\frac{R}{2}r^{2}s^{2}\Omega.
@@ -1164,17 +1164,17 @@ $$ {#eq-isg2-G03-split}
 
 $$
 \begin{aligned}
--\frac{R}{2}g_{03}={}&-s^{2}\Omega+\frac{s^{2}\Omega}{A}
+-\frac{R}{2}g_{03}={}&\frac{s^{2}\Omega}{A}
 +\frac{rs^{2}\Omega F'}{AF}+\frac{r^{2}s^{2}\Omega F''}{2AF}
 -\frac{r^{4}s^{4}\Omega\Omega'^{2}}{4AF}\\
 &-\frac{rs^{2}\Omega A'}{A^{2}}-\frac{r^{2}s^{2}\Omega A'F'}{4A^{2}F}
--\frac{r^{2}s^{2}\Omega F'^{2}}{4AF^{2}}.
+-\frac{r^{2}s^{2}\Omega F'^{2}}{4AF^{2}}-s^{2}\Omega.
 \end{aligned}
 $$ {#eq-isg2-G03-halfR}
 
 **(b) 与 $R_{03}$ 相加**
 
-把 @eq-isg2-R03 展开，与 @eq-isg2-G03-halfR 相加：$\pm s^{2}\Omega$ 相消；$\pm\frac{s^{2}\Omega}{A}$ 相消，余 $-\frac{r^{2}s^{2}\Omega''}{2A}$ 与 $-\frac{2rs^{2}\Omega'}{A}$；$-\frac{rs^{2}\Omega A'}{A^{2}}$ 与 $\frac{rs^{2}\Omega A'}{2A^{2}}$ 合为 $-\frac{rs^{2}\Omega A'}{2A^{2}}$，另有 $\frac{r^{2}s^{2}A'\Omega'}{4A^{2}}$；$\frac{rs^{2}\Omega F'}{AF}$ 与 $-\frac{rs^{2}\Omega F'}{2AF}$ 合为 $\frac{rs^{2}\Omega F'}{2AF}$，$-\frac{r^{4}s^{4}\Omega\Omega'^{2}}{4AF}$ 与 $-\frac{r^{4}s^{4}\Omega\Omega'^{2}}{2AF}$ 合为 $-\frac{3r^{4}s^{4}\Omega\Omega'^{2}}{4AF}$，另有 $\frac{r^{2}s^{2}F'\Omega'}{4AF}$；$\frac{r^{2}s^{2}\Omega F''}{2AF}$、$-\frac{r^{2}s^{2}\Omega F'^{2}}{4AF^{2}}$ 与 $-\frac{r^{2}s^{2}\Omega A'F'}{4A^{2}F}$ 直接保留，得
+把 @eq-isg2-R03 展开，与 @eq-isg2-G03-halfR 相加，得
 
 $$
 \begin{aligned}
