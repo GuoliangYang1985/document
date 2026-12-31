@@ -673,12 +673,12 @@ $T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 共六对；由 @eq-isg2-g
 
 $$
 \begin{aligned}
-T_4={}&-\Gamma^{0}{}_{13}\Gamma^{1}{}_{00}
+T_4&=-\Gamma^{0}{}_{13}\Gamma^{1}{}_{00}
 -\Gamma^{1}{}_{03}\Gamma^{0}{}_{01}
 -\Gamma^{1}{}_{33}\Gamma^{3}{}_{01}
 -\Gamma^{3}{}_{13}\Gamma^{1}{}_{03}
 -2\Gamma^{2}{}_{33}\Gamma^{3}{}_{02}\\
-={}&-\frac{r^{2}s^{2}\Omega'Q}{4AF}
+&=-\frac{r^{2}s^{2}\Omega'Q}{4AF}
 +\frac{rs^{2}(r\Omega'+2\Omega)(F'-r^{2}s^{2}\Omega\Omega')}{4AF}
 +\frac{rs^{2}}{A}\Bigl(\frac{r^{2}s^{2}\Omega^{2}\Omega'-\Omega F'}{2F}
 +\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
@@ -692,11 +692,11 @@ $$ {#eq-isg2-R03-T4sub}
 
 $$
 \begin{aligned}
-M_{1}:={}&-\frac{r^{2}s^{2}\Omega'Q}{4AF}
+M_{1}&:=-\frac{r^{2}s^{2}\Omega'Q}{4AF}
 +\frac{rs^{2}(r\Omega'+2\Omega)(F'-r^{2}s^{2}\Omega\Omega')}{4AF}\\
 &+\frac{rs^{2}(r^{2}s^{2}\Omega^{2}\Omega'-\Omega F')}{2AF}
 +\frac{r^{3}s^{4}\Omega\Omega'(r\Omega'+2\Omega)}{4AF}\\
-={}&\frac{1}{4AF}\Bigl[
+&=\frac{1}{4AF}\Bigl[
 \bigl(-2r^{4}s^{4}\Omega\Omega'^{2}-2r^{3}s^{4}\Omega^{2}\Omega'+r^{2}s^{2}F'\Omega'\bigr)\\
 &+\bigl(-r^{4}s^{4}\Omega\Omega'^{2}-2r^{3}s^{4}\Omega^{2}\Omega'+r^{2}s^{2}F'\Omega'+2rs^{2}\Omega F'\bigr)\\
 &+\bigl(2r^{3}s^{4}\Omega^{2}\Omega'-2rs^{2}\Omega F'\bigr)
@@ -714,9 +714,9 @@ $$ {#eq-isg2-R03-M1}
 
 $$
 \begin{aligned}
-M_{2}:={}&\frac{rs^{2}}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)
+M_{2}&:=\frac{rs^{2}}{A}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)
 +\frac{1}{r}\cdot\frac{rs^{2}(r\Omega'+2\Omega)}{2A}\\
-={}&\frac{s^{2}(r\Omega'+2\Omega)}{A}.
+&=\frac{s^{2}(r\Omega'+2\Omega)}{A}.
 \end{aligned}
 $$ {#eq-isg2-R03-M2}
 
@@ -753,7 +753,7 @@ $$ {#eq-isg2-R03-groups}
 
 $$
 \begin{aligned}
-R_{03}={}&-\frac{s^{2}(r^{2}\Omega''+4r\Omega'+2\Omega)}{2A}
+R_{03}&=-\frac{s^{2}(r^{2}\Omega''+4r\Omega'+2\Omega)}{2A}
 +\frac{s^{2}A'(r^{2}\Omega'+2r\Omega)}{4A^{2}}\\
 &+\frac{s^{2}\bigl(r^{2}F'\Omega'-2r\Omega F'-2r^{4}s^{2}\Omega\Omega'^{2}\bigr)}{4AF}
 +s^{2}\Omega.
@@ -794,12 +794,12 @@ $T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 共六对；由 @eq-isg2-g
 
 $$
 \begin{aligned}
-T_4={}&-\Gamma^{0}{}_{01}\Gamma^{0}{}_{01}
+T_4&=-\Gamma^{0}{}_{01}\Gamma^{0}{}_{01}
 -2\Gamma^{0}{}_{13}\Gamma^{3}{}_{01}
 -\Gamma^{1}{}_{11}\Gamma^{1}{}_{11}
 -\Gamma^{2}{}_{12}\Gamma^{2}{}_{12}
 -\Gamma^{3}{}_{13}\Gamma^{3}{}_{13}\\
-={}&-\Bigl(\frac{F'-r^{2}s^{2}\Omega\Omega'}{2F}\Bigr)^{2}
+&=-\Bigl(\frac{F'-r^{2}s^{2}\Omega\Omega'}{2F}\Bigr)^{2}
 +\frac{r^{2}s^{2}\Omega'}{F}\Bigl(\frac{r^{2}s^{2}\Omega^{2}\Omega'-\Omega F'}{2F}
 +\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
 &-\frac{A'^{2}}{4A^{2}}-\frac{1}{r^{2}}
@@ -813,17 +813,17 @@ $$ {#eq-isg2-R11-T4sub}
 
 $$
 \begin{aligned}
-M:={}&-\Bigl(\frac{F'-r^{2}s^{2}\Omega\Omega'}{2F}\Bigr)^{2}
+M&:=-\Bigl(\frac{F'-r^{2}s^{2}\Omega\Omega'}{2F}\Bigr)^{2}
 +\frac{r^{2}s^{2}\Omega'}{F}\Bigl(\frac{r^{2}s^{2}\Omega^{2}\Omega'-\Omega F'}{2F}
 +\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
 &-\Bigl(\frac{r^{2}s^{2}\Omega\Omega'}{2F}+\frac{1}{r}\Bigr)^{2}\\
-={}&\frac{1}{4F^{2}}\Bigl[
+&=\frac{1}{4F^{2}}\Bigl[
 \bigl(-F'^{2}+2r^{2}s^{2}\Omega F'\Omega'-r^{4}s^{4}\Omega^{2}\Omega'^{2}\bigr)\\
 &+\bigl(2r^{4}s^{4}\Omega^{2}\Omega'^{2}-2r^{2}s^{2}\Omega F'\Omega'\bigr)
 -r^{4}s^{4}\Omega^{2}\Omega'^{2}\Bigr]\\
 &+\frac{r^{2}s^{2}\Omega'^{2}}{2F}+\frac{rs^{2}\Omega\Omega'}{F}
 -\frac{rs^{2}\Omega\Omega'}{F}-\frac{1}{r^{2}}\\
-={}&\frac{r^{2}s^{2}\Omega'^{2}}{2F}-\frac{F'^{2}}{4F^{2}}-\frac{1}{r^{2}}.
+&=\frac{r^{2}s^{2}\Omega'^{2}}{2F}-\frac{F'^{2}}{4F^{2}}-\frac{1}{r^{2}}.
 \end{aligned}
 $$ {#eq-isg2-R11-Mexp}
 
@@ -890,10 +890,10 @@ $T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 由 @eq-isg2-gamma 的支�
 
 $$
 \begin{aligned}
-T_4={}&-\Gamma^{1}{}_{22}\Gamma^{2}{}_{12}
+T_4&=-\Gamma^{1}{}_{22}\Gamma^{2}{}_{12}
 -\Gamma^{2}{}_{12}\Gamma^{1}{}_{22}
 -\Gamma^{3}{}_{23}\Gamma^{3}{}_{23}\\
-={}&-2\Gamma^{1}{}_{22}\Gamma^{2}{}_{12}-\Gamma^{3}{}_{23}\Gamma^{3}{}_{23}.
+&=-2\Gamma^{1}{}_{22}\Gamma^{2}{}_{12}-\Gamma^{3}{}_{23}\Gamma^{3}{}_{23}.
 \end{aligned}
 $$ {#eq-isg2-R22-T4pairs}
 
@@ -954,13 +954,13 @@ $T_4$ 中两个因子同时非零的 $(\rho,\lambda)$ 由 @eq-isg2-gamma 的支�
 
 $$
 \begin{aligned}
-T_4={}&-\Gamma^{0}{}_{13}\Gamma^{1}{}_{03}
+T_4&=-\Gamma^{0}{}_{13}\Gamma^{1}{}_{03}
 -\Gamma^{1}{}_{03}\Gamma^{0}{}_{13}
 -\Gamma^{1}{}_{33}\Gamma^{3}{}_{13}
 -\Gamma^{3}{}_{13}\Gamma^{1}{}_{33}\\
 &-\Gamma^{2}{}_{33}\Gamma^{3}{}_{23}
 -\Gamma^{3}{}_{23}\Gamma^{2}{}_{33}\\
-={}&-2\Gamma^{0}{}_{13}\Gamma^{1}{}_{03}
+&=-2\Gamma^{0}{}_{13}\Gamma^{1}{}_{03}
 -2\Gamma^{1}{}_{33}\Gamma^{3}{}_{13}
 -2\Gamma^{2}{}_{33}\Gamma^{3}{}_{23}.
 \end{aligned}
@@ -970,12 +970,12 @@ $$ {#eq-isg2-R33-T4pairs}
 
 $$
 \begin{aligned}
-T_4={}&-2\Bigl(-\frac{r^{2}s^{2}\Omega'}{2F}\Bigr)
+T_4&=-2\Bigl(-\frac{r^{2}s^{2}\Omega'}{2F}\Bigr)
 \Bigl(-\frac{rs^{2}(r\Omega'+2\Omega)}{2A}\Bigr)\\
 &-2\Bigl(-\frac{rs^{2}}{A}\Bigr)
 \Bigl(\frac{r^{2}s^{2}\Omega\Omega'}{2F}+\frac{1}{r}\Bigr)
 -2\Bigl(-\tfrac12\sin2\theta\Bigr)\cot\theta\\
-={}&-\frac{r^{3}s^{4}\Omega'(r\Omega'+2\Omega)}{2AF}
+&=-\frac{r^{3}s^{4}\Omega'(r\Omega'+2\Omega)}{2AF}
 +\frac{r^{3}s^{4}\Omega\Omega'}{AF}
 +\frac{2s^{2}}{A}+2\cos^{2}\theta.
 \end{aligned}
@@ -1063,12 +1063,12 @@ $$ {#eq-isg2-R-NF}
 
 $$
 \begin{aligned}
-S={}&\Bigl(-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}+\frac{F''}{2AF}-\frac{F'^{2}}{4AF^{2}}
+S&=\Bigl(-\frac{r^{2}s^{2}\Omega'^{2}}{2AF}+\frac{F''}{2AF}-\frac{F'^{2}}{4AF^{2}}
 -\frac{A'F'}{4A^{2}F}-\frac{A'}{A^{2}r}\Bigr)\\
 &+\Bigl(\frac{F'}{2AFr}-\frac{A'}{2A^{2}r}-\frac{1}{r^{2}}+\frac{1}{Ar^{2}}\Bigr)\\
 &+\Bigl(\frac{1}{Ar^{2}}-\frac{A'}{2A^{2}r}+\frac{F'}{2AFr}
 +\frac{r^{2}s^{2}\Omega'^{2}}{2AF}-\frac{1}{r^{2}}\Bigr)\\
-={}&\frac{F''}{2AF}-\frac{A'F'}{4A^{2}F}-\frac{F'^{2}}{4AF^{2}}
+&=\frac{F''}{2AF}-\frac{A'F'}{4A^{2}F}-\frac{F'^{2}}{4AF^{2}}
 -\frac{2A'}{A^{2}r}+\frac{F'}{AFr}-\frac{2}{r^{2}}+\frac{2}{Ar^{2}}.
 \end{aligned}
 $$ {#eq-isg2-R-S}
@@ -1108,13 +1108,11 @@ $$
 G_{00}=R_{00}-\frac{R}{2}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr).
 $$ {#eq-isg2-G00-split}
 
-**(a) $-\frac{R}{2}g_{00}$ 的展开**
-
 把 @eq-isg2-Rscalar 的八项分别乘上 $-\frac{1}{2}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，得
 
 $$
 \begin{aligned}
--\frac{R}{2}g_{00}={}&-\frac{F''}{2A}+\frac{r^{2}s^{2}\Omega'^{2}}{4A}+\frac{s^{2}\Omega^{2}}{A}\\
+-\frac{R}{2}g_{00}&=-\frac{F''}{2A}+\frac{r^{2}s^{2}\Omega'^{2}}{4A}+\frac{s^{2}\Omega^{2}}{A}\\
 &+\frac{A'F'}{4A^{2}}-\frac{A'rs^{2}\Omega^{2}}{A^{2}}\\
 &+\frac{F'rs^{2}\Omega^{2}}{AF}+\frac{F'^{2}}{4AF}
 +\frac{F''r^{2}s^{2}\Omega^{2}}{2AF}-\frac{r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4AF}\\
@@ -1124,8 +1122,6 @@ $$
 +\frac{F}{r^{2}}-\frac{F}{Ar^{2}}-s^{2}\Omega^{2}.
 \end{aligned}
 $$ {#eq-isg2-G00-halfR}
-
-**(b) 与 $R_{00}$ 相加**
 
 @eq-isg2-R00 的首项仍含 $Q$，由 @eq-isg2-Qdef 展开为
 
@@ -1138,7 +1134,7 @@ $$ {#eq-isg2-G00-Qexp}
 
 $$
 \begin{aligned}
-G_{00}={}&-\frac{4rs^{2}\Omega\Omega'}{A}-\frac{r^{2}s^{2}\Omega\Omega''}{A}-\frac{r^{2}s^{2}\Omega'^{2}}{4A}\\
+G_{00}&=-\frac{4rs^{2}\Omega\Omega'}{A}-\frac{r^{2}s^{2}\Omega\Omega''}{A}-\frac{r^{2}s^{2}\Omega'^{2}}{4A}\\
 &-\frac{A'rs^{2}\Omega^{2}}{2A^{2}}+\frac{A'r^{2}s^{2}\Omega\Omega'}{2A^{2}}\\
 &+\frac{F'rs^{2}\Omega^{2}}{2AF}+\frac{F'r^{2}s^{2}\Omega\Omega'}{2AF}
 +\frac{F''r^{2}s^{2}\Omega^{2}}{2AF}-\frac{3r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4AF}\\
@@ -1158,13 +1154,11 @@ $$
 G_{03}=R_{03}-\frac{R}{2}g_{03}=R_{03}+\frac{R}{2}r^{2}s^{2}\Omega.
 $$ {#eq-isg2-G03-split}
 
-**(a) $-\frac{R}{2}g_{03}$ 的展开**
-
 把 @eq-isg2-Rscalar 的八项分别乘上 $\frac{1}{2}r^{2}s^{2}\Omega$，得
 
 $$
 \begin{aligned}
--\frac{R}{2}g_{03}={}&\frac{s^{2}\Omega}{A}
+-\frac{R}{2}g_{03}&=\frac{s^{2}\Omega}{A}
 +\frac{F'rs^{2}\Omega}{AF}+\frac{F''r^{2}s^{2}\Omega}{2AF}
 -\frac{r^{4}s^{4}\Omega\Omega'^{2}}{4AF}\\
 &-\frac{A'rs^{2}\Omega}{A^{2}}-\frac{F'^{2}r^{2}s^{2}\Omega}{4AF^{2}}
@@ -1172,13 +1166,11 @@ $$
 \end{aligned}
 $$ {#eq-isg2-G03-halfR}
 
-**(b) 与 $R_{03}$ 相加**
-
 把 @eq-isg2-R03 展开，与 @eq-isg2-G03-halfR 相加，得
 
 $$
 \begin{aligned}
-G_{03}={}&-\frac{2rs^{2}\Omega'}{A}-\frac{r^{2}s^{2}\Omega''}{2A}\\
+G_{03}&=-\frac{2rs^{2}\Omega'}{A}-\frac{r^{2}s^{2}\Omega''}{2A}\\
 &-\frac{A'rs^{2}\Omega}{2A^{2}}+\frac{A'r^{2}s^{2}\Omega'}{4A^{2}}\\
 &+\frac{F'rs^{2}\Omega}{2AF}+\frac{F'r^{2}s^{2}\Omega'}{4AF}
 +\frac{F''r^{2}s^{2}\Omega}{2AF}-\frac{3r^{4}s^{4}\Omega\Omega'^{2}}{4AF}\\
@@ -1195,21 +1187,15 @@ $$
 G_{11}=R_{11}+\frac{R}{2}A.
 $$ {#eq-isg2-G11-split}
 
-**(a) $-\frac{R}{2}g_{11}$ 的展开**
-
 把 @eq-isg2-Rscalar 的八项分别乘上 $\frac{1}{2}A$，得
 
 $$
-\begin{aligned}
--\frac{R}{2}g_{11}={}&\frac{F''}{2F}-\frac{r^{2}s^{2}\Omega'^{2}}{4F}-\frac{A'F'}{4AF}\\
-&-\frac{F'^{2}}{4F^{2}}-\frac{A'}{Ar}+\frac{F'}{Fr}
+-\frac{R}{2}g_{11}=\frac{F''}{2F}-\frac{r^{2}s^{2}\Omega'^{2}}{4F}-\frac{A'F'}{4AF}
+-\frac{F'^{2}}{4F^{2}}-\frac{A'}{Ar}+\frac{F'}{Fr}
 -\frac{A}{r^{2}}+\frac{1}{r^{2}}.
-\end{aligned}
 $$ {#eq-isg2-G11-halfR}
 
-**(b) 与 $R_{11}$ 相加**
-
-@eq-isg2-R11 与 @eq-isg2-G11-halfR 相加，$\pm\frac{F''}{2F}$、$\pm\frac{F'^{2}}{4F^{2}}$、$\pm\frac{A'F'}{4AF}$、$\pm\frac{A'}{Ar}$ 逐对相消，$\frac{r^{2}s^{2}\Omega'^{2}}{2F}$ 与 $-\frac{r^{2}s^{2}\Omega'^{2}}{4F}$ 合为 $\frac{r^{2}s^{2}\Omega'^{2}}{4F}$；$\frac{1}{r^{2}}$、$-\frac{A}{r^{2}}$、$\frac{F'}{Fr}$ 直接保留，故
+@eq-isg2-R11 与 @eq-isg2-G11-halfR 相加，得
 
 $$
 G_{11}=\frac{r^{2}s^{2}\Omega'^{2}}{4F}
@@ -1224,28 +1210,20 @@ $$
 G_{22}=R_{22}+\frac{R}{2}r^{2}.
 $$ {#eq-isg2-G22-split}
 
-**(a) $-\frac{R}{2}g_{22}$ 的展开**
-
 把 @eq-isg2-Rscalar 的八项分别乘上 $\frac{1}{2}r^{2}$，得
 
 $$
-\begin{aligned}
--\frac{R}{2}g_{22}={}&\frac{1}{A}-\frac{A'r}{A^{2}}\\
-&+\frac{F'r}{AF}+\frac{F''r^{2}}{2AF}-\frac{r^{4}s^{2}\Omega'^{2}}{4AF}\\
-&-\frac{A'F'r^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}}{4AF^{2}}-1.
-\end{aligned}
+-\frac{R}{2}g_{22}=\frac{1}{A}-\frac{A'r}{A^{2}}
++\frac{F'r}{AF}+\frac{F''r^{2}}{2AF}-\frac{r^{4}s^{2}\Omega'^{2}}{4AF}
+-\frac{A'F'r^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}}{4AF^{2}}-1.
 $$ {#eq-isg2-G22-halfR}
 
-**(b) 与 $R_{22}$ 相加**
-
-@eq-isg2-R22 的四项与 @eq-isg2-G22-halfR 相加：$\pm1$ 与 $\pm\frac{1}{A}$ 相消；$-\frac{A'r}{A^{2}}$ 与 $\frac{A'r}{2A^{2}}$ 合为 $-\frac{A'r}{2A^{2}}$，$\frac{F'r}{AF}$ 与 $-\frac{F'r}{2AF}$ 合为 $\frac{F'r}{2AF}$；$\frac{F''r^{2}}{2AF}$、$-\frac{A'F'r^{2}}{4A^{2}F}$、$-\frac{F'^{2}r^{2}}{4AF^{2}}$ 与 $-\frac{r^{4}s^{2}\Omega'^{2}}{4AF}$ 直接保留，得
+@eq-isg2-R22 的四项与 @eq-isg2-G22-halfR 相加，得
 
 $$
-\begin{aligned}
-G_{22}={}&-\frac{A'r}{2A^{2}}+\frac{F'r}{2AF}+\frac{F''r^{2}}{2AF}
+G_{22}=-\frac{A'r}{2A^{2}}+\frac{F'r}{2AF}+\frac{F''r^{2}}{2AF}
 -\frac{r^{4}s^{2}\Omega'^{2}}{4AF}\\
-&-\frac{A'F'r^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}}{4AF^{2}}.
-\end{aligned}
+-\frac{A'F'r^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}}{4AF^{2}}.
 $$ {#eq-isg2-G22}
 
 ### $G_{33}$
@@ -1256,13 +1234,11 @@ $$
 G_{33}=R_{33}+\frac{R}{2}r^{2}s^{2}.
 $$ {#eq-isg2-G33-split}
 
-**(a) $-\frac{R}{2}g_{33}$ 的展开**
-
 把 @eq-isg2-Rscalar 的八项分别乘上 $\frac{1}{2}r^{2}s^{2}$，得
 
 $$
 \begin{aligned}
--\frac{R}{2}g_{33}={}&\frac{s^{2}}{A}-\frac{A'rs^{2}}{A^{2}}\\
+-\frac{R}{2}g_{33}&=\frac{s^{2}}{A}-\frac{A'rs^{2}}{A^{2}}\\
 &+\frac{F'rs^{2}}{AF}+\frac{F''r^{2}s^{2}}{2AF}-\frac{r^{4}s^{4}\Omega'^{2}}{4AF}\\
 &-\frac{A'F'r^{2}s^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}s^{2}}{4AF^{2}}-s^{2}.
 \end{aligned}
@@ -1270,13 +1246,11 @@ $$ {#eq-isg2-G33-halfR}
 
 由 @eq-isg2-gij 的 $g_{33}=s^{2}g_{22}$，@eq-isg2-G33-halfR 即 @eq-isg2-G22-halfR 乘上 $s^{2}$。
 
-**(b) 与 $R_{33}$ 相加**
-
 把 @eq-isg2-R33 展开，与 @eq-isg2-G33-halfR 相加：$\pm s^{2}$ 与 $\pm\frac{s^{2}}{A}$ 相消；$-\frac{A'rs^{2}}{A^{2}}$ 与 $\frac{A'rs^{2}}{2A^{2}}$ 合为 $-\frac{A'rs^{2}}{2A^{2}}$，$\frac{F'rs^{2}}{AF}$ 与 $-\frac{F'rs^{2}}{2AF}$ 合为 $\frac{F'rs^{2}}{2AF}$，$-\frac{r^{4}s^{4}\Omega'^{2}}{4AF}$ 与 $-\frac{r^{4}s^{4}\Omega'^{2}}{2AF}$ 合为 $-\frac{3r^{4}s^{4}\Omega'^{2}}{4AF}$；$\frac{F''r^{2}s^{2}}{2AF}$、$-\frac{A'F'r^{2}s^{2}}{4A^{2}F}$ 与 $-\frac{F'^{2}r^{2}s^{2}}{4AF^{2}}$ 直接保留，得
 
 $$
 \begin{aligned}
-G_{33}={}&-\frac{A'rs^{2}}{2A^{2}}+\frac{F'rs^{2}}{2AF}+\frac{F''r^{2}s^{2}}{2AF}
+G_{33}&=-\frac{A'rs^{2}}{2A^{2}}+\frac{F'rs^{2}}{2AF}+\frac{F''r^{2}s^{2}}{2AF}
 -\frac{3r^{4}s^{4}\Omega'^{2}}{4AF}\\
 &-\frac{A'F'r^{2}s^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}s^{2}}{4AF^{2}}.
 \end{aligned}
