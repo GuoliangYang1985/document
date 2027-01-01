@@ -1237,23 +1237,17 @@ $$ {#eq-isg2-G33-split}
 把 @eq-isg2-Rscalar 的八项分别乘上 $\frac{1}{2}r^{2}s^{2}$，得
 
 $$
-\begin{aligned}
--\frac{R}{2}g_{33}&=\frac{s^{2}}{A}-\frac{A'rs^{2}}{A^{2}}\\
-&+\frac{F'rs^{2}}{AF}+\frac{F''r^{2}s^{2}}{2AF}-\frac{r^{4}s^{4}\Omega'^{2}}{4AF}\\
-&-\frac{A'F'r^{2}s^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}s^{2}}{4AF^{2}}-s^{2}.
-\end{aligned}
+-\frac{R}{2}g_{33}=\frac{s^{2}}{A}-\frac{A'rs^{2}}{A^{2}}
++\frac{F'rs^{2}}{AF}+\frac{F''r^{2}s^{2}}{2AF}-\frac{r^{4}s^{4}\Omega'^{2}}{4AF}
+-\frac{A'F'r^{2}s^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}s^{2}}{4AF^{2}}-s^{2}.
 $$ {#eq-isg2-G33-halfR}
 
-由 @eq-isg2-gij 的 $g_{33}=s^{2}g_{22}$，@eq-isg2-G33-halfR 即 @eq-isg2-G22-halfR 乘上 $s^{2}$。
-
-把 @eq-isg2-R33 展开，与 @eq-isg2-G33-halfR 相加：$\pm s^{2}$ 与 $\pm\frac{s^{2}}{A}$ 相消；$-\frac{A'rs^{2}}{A^{2}}$ 与 $\frac{A'rs^{2}}{2A^{2}}$ 合为 $-\frac{A'rs^{2}}{2A^{2}}$，$\frac{F'rs^{2}}{AF}$ 与 $-\frac{F'rs^{2}}{2AF}$ 合为 $\frac{F'rs^{2}}{2AF}$，$-\frac{r^{4}s^{4}\Omega'^{2}}{4AF}$ 与 $-\frac{r^{4}s^{4}\Omega'^{2}}{2AF}$ 合为 $-\frac{3r^{4}s^{4}\Omega'^{2}}{4AF}$；$\frac{F''r^{2}s^{2}}{2AF}$、$-\frac{A'F'r^{2}s^{2}}{4A^{2}F}$ 与 $-\frac{F'^{2}r^{2}s^{2}}{4AF^{2}}$ 直接保留，得
+由 @eq-isg2-gij 的 $g_{33}=s^{2}g_{22}$，@eq-isg2-G33-halfR 即 @eq-isg2-G22-halfR 乘上 $s^{2}$。把 @eq-isg2-R33 展开，与 @eq-isg2-G33-halfR 相加，得
 
 $$
-\begin{aligned}
-G_{33}&=-\frac{A'rs^{2}}{2A^{2}}+\frac{F'rs^{2}}{2AF}+\frac{F''r^{2}s^{2}}{2AF}
--\frac{3r^{4}s^{4}\Omega'^{2}}{4AF}\\
-&-\frac{A'F'r^{2}s^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}s^{2}}{4AF^{2}}.
-\end{aligned}
+G_{33}=-\frac{A'rs^{2}}{2A^{2}}+\frac{F'rs^{2}}{2AF}+\frac{F''r^{2}s^{2}}{2AF}
+-\frac{3r^{4}s^{4}\Omega'^{2}}{4AF}
+-\frac{A'F'r^{2}s^{2}}{4A^{2}F}-\frac{F'^{2}r^{2}s^{2}}{4AF^{2}}.
 $$ {#eq-isg2-G33}
 
 由 @eq-isg2-R22 与 @eq-isg2-R33，$R_{33}=s^{2}R_{22}-\frac{r^{4}s^{4}\Omega'^{2}}{2AF}$；再与 $g_{33}=s^{2}g_{22}$ 合并，得两个分量的完整关系
@@ -1262,11 +1256,7 @@ $$
 G_{33}=-\frac{r^{4}s^{4}\Omega'^{2}}{2AF}+s^{2}G_{22}.
 $$ {#eq-isg2-G33-G22}
 
-即 @eq-isg2-G33 与 $s^{2}$ 倍的 @eq-isg2-G22 只差一个拖曳项，$\Omega'^{2}$ 的系数由 $-\frac{1}{4}$ 变为 $-\frac{3}{4}$。
-
-至此五个独立分量 @eq-isg2-G00—@eq-isg2-G33 全部得到；下一节取 $\Omega=0$，用真空方程定出 $A$ 与 $F$。
-
-若外加爱因斯坦方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度，则 $T_{00}=G_{00}/\kappa$，@eq-isg2-G00 给出它的完整表达式。不加这一假设时，@eq-isg2-G00 只是爱因斯坦张量 $00$ 分量的几何表达式。
+即 @eq-isg2-G33 与 $s^{2}$ 倍的 @eq-isg2-G22 只差一个拖曳项。至此五个独立分量 @eq-isg2-G00—@eq-isg2-G33 全部得到。若外加爱因斯坦方程 $G_{\mu\nu}=\kappa T_{\mu\nu}$ 并把 $T_{00}$ 读作能量密度，则 $T_{00}=G_{00}/\kappa$，@eq-isg2-G00 给出它的完整表达式。
 
 ## 真空方程定出史瓦西解 {#sec-isg2-derive}
 
@@ -1276,88 +1266,49 @@ $$
 \mathrm{d}s^{2}=F\mathrm{d}t^{2}-A\mathrm{d}r^{2}-r^{2}\mathrm{d}\theta^{2}-r^{2}s^{2}\mathrm{d}\phi^{2}.
 $$ {#eq-isg2-static}
 
-$F$ 与 $A$ 为 $r$ 的待定函数，由真空场方程定出。以下先写出克里斯托弗尔符号，再由 $R_{00}$ 与 $R_{11}$ 定出 $A$ 与 $F$ 的关系，然后由 $R_{22}$ 定出 $F$，最后核对其余分量。推导在 $F\neq0$、$A\neq0$ 的区域内进行。
+$F$ 与 $A$ 为 $r$ 的待定函数，由真空场方程定出。静态特例不必重推曲率：@eq-isg2-R00、@eq-isg2-R11 与 @eq-isg2-R22 已给出一般族的里奇分量，令 $\Omega=0$ 即得。以下先写出静态特例的三个分量，再由 $R_{00}$ 与 $R_{11}$ 定出 $A$ 与 $F$ 的关系，随后由 $R_{22}$ 定出 $F$，最后核对其余分量。推导在 $F\neq0$、$A\neq0$ 的区域内进行。
 
-**(a) 克里斯托弗尔符号**
+### 静态特例的里奇分量
 
-在 @eq-isg2-gamma 中令 $\Omega=0$，含 $\Omega$、$\Omega'$ 的分量全部消失，余下 $9$ 个：
-
-$$
-\Gamma^{0}{}_{01}=\frac{F'}{2F},\qquad
-\Gamma^{1}{}_{00}=\frac{F'}{2A},\qquad
-\Gamma^{1}{}_{11}=\frac{A'}{2A},\qquad
-\Gamma^{1}{}_{22}=-\frac{r}{A},\qquad
-\Gamma^{1}{}_{33}=-\frac{rs^{2}}{A},
-$$ {#eq-isg2-gamma-r}
+在 @eq-isg2-R00 中令 $\Omega=0$：由 @eq-isg2-Qdef，$Q=-F'$；右端其余各项（含 $N_{1}$、$N_{2}$、$N_{3}$ 与 $s^{2}\Omega^{2}$）都含 $\Omega$ 或 $\Omega'$，全部为零，得
 
 $$
-\Gamma^{2}{}_{12}=\frac{1}{r},\qquad
-\Gamma^{2}{}_{33}=-\tfrac12\sin 2\theta,\qquad
-\Gamma^{3}{}_{13}=\frac{1}{r},\qquad
-\Gamma^{3}{}_{23}=\cot\theta.
-$$ {#eq-isg2-gamma-ang}
-
-联络的迹不含 $\Omega$，@eq-isg2-trace-eval 在 $\Omega=0$ 时原样适用，后文直接引用。
-
-**(b) 里奇分量 $R_{00}$ 与 $R_{11}$**
-
-把 @eq-isg2-gamma-r、@eq-isg2-gamma-ang 与 @eq-isg2-trace-eval 代入 @eq-ifg-ricci-def，$R_{00}$ 的四项依次为
-
-$$
-\begin{aligned}
-\partial_{\rho}\Gamma^{\rho}{}_{00}&=\Bigl(\frac{F'}{2A}\Bigr)'=\frac{F''}{2A}-\frac{A'F'}{2A^{2}},\\
--\partial_{0}\Gamma^{\rho}{}_{\rho 0}&=0,\\
-\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{00}&=\Bigl(\frac{A'}{2A}+\frac{F'}{2F}+\frac{2}{r}\Bigr)\frac{F'}{2A}
-=\frac{A'F'}{4A^{2}}+\frac{F'^{2}}{4AF}+\frac{F'}{Ar},\\
--\Gamma^{\rho}{}_{0\lambda}\Gamma^{\lambda}{}_{\rho 0}&=-\Gamma^{0}{}_{01}\Gamma^{1}{}_{00}-\Gamma^{1}{}_{00}\Gamma^{0}{}_{10}=-\frac{F'^{2}}{2AF}.
-\end{aligned}
-$$ {#eq-isg2-R00-terms}
-
-四项相加，$A'F'$ 项剩 $-\frac{A'F'}{4A^{2}}$，$F'^{2}$ 项剩 $-\frac{F'^{2}}{4AF}$，得
-
-$$
-R_{00}=\frac{F''}{2A}-\frac{A'F'}{4A^{2}}-\frac{F'^{2}}{4AF}+\frac{F'}{Ar},
+R_{00}=\frac{F''}{2A}-\frac{A'F'}{4A^{2}}-\frac{F'^{2}}{4AF}+\frac{F'}{Ar}.
 $$ {#eq-isg2-R00-static}
 
-与 @eq-isg2-R00 令 $\Omega=0$ 的结果一致。两端乘以 $A$ 得
+把 @eq-isg2-R00-static 两端乘以 $A$，使 $F''$、$A'F'$、$F'^{2}$ 的系数与下面 @eq-isg2-FR11 中的对应系数只差符号：
 
 $$
 A R_{00}=\frac{F''}{2}-\frac{A'F'}{4A}-\frac{F'^{2}}{4F}+\frac{F'}{r}.
 $$ {#eq-isg2-AR00}
 
-同样，$R_{11}$ 的四项依次为
+在 @eq-isg2-R11 中令 $\Omega=0$，唯一的 $\Omega$ 项 $\frac{r^{2}s^{2}\Omega'^{2}}{2F}$ 消失，得
 
 $$
-\begin{aligned}
-\partial_{\rho}\Gamma^{\rho}{}_{11}&=\Bigl(\frac{A'}{2A}\Bigr)'=\frac{A''}{2A}-\frac{A'^{2}}{2A^{2}},\\
--\partial_{1}\Gamma^{\rho}{}_{\rho 1}&=-\frac{A''}{2A}+\frac{A'^{2}}{2A^{2}}-\frac{F''}{2F}+\frac{F'^{2}}{2F^{2}}+\frac{2}{r^{2}},\\
-\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{11}&=\Bigl(\frac{A'}{2A}+\frac{F'}{2F}+\frac{2}{r}\Bigr)\frac{A'}{2A}
-=\frac{A'^{2}}{4A^{2}}+\frac{A'F'}{4AF}+\frac{A'}{Ar},\\
--\Gamma^{\rho}{}_{1\lambda}\Gamma^{\lambda}{}_{\rho 1}&=-\Bigl(\frac{F'^{2}}{4F^{2}}+\frac{A'^{2}}{4A^{2}}+\frac{1}{r^{2}}+\frac{1}{r^{2}}\Bigr).
-\end{aligned}
-$$ {#eq-isg2-R11-terms}
-
-四项相加，含 $A''$、$A'^{2}$、$r^{-2}$ 的项全部消去，得
-
-$$
-R_{11}=-\frac{F''}{2F}+\frac{A'F'}{4AF}+\frac{F'^{2}}{4F^{2}}+\frac{A'}{Ar},
+R_{11}=-\frac{F''}{2F}+\frac{A'F'}{4AF}+\frac{F'^{2}}{4F^{2}}+\frac{A'}{Ar}.
 $$ {#eq-isg2-R11-static}
 
-与 @eq-isg2-R11 令 $\Omega=0$ 的结果一致。两端乘以 $F$ 得
+把 @eq-isg2-R11-static 两端乘以 $F$：
 
 $$
 F R_{11}=-\frac{F''}{2}+\frac{A'F'}{4A}+\frac{F'^{2}}{4F}+\frac{A'F}{Ar}.
 $$ {#eq-isg2-FR11}
 
-**(c) 真空方程定出 $A$ 与 $F$ 的关系**
-
-@eq-isg2-AR00 与 @eq-isg2-FR11 中，$F''$、$F'^{2}$、$A'F'$ 的对应项符号相反，相加后全部消去：
+@eq-isg2-R22 不含 $\Omega$，$\Omega=0$ 时原样适用：
 
 $$
-A R_{00}+F R_{11}=\frac{F'}{r}+\frac{A'F}{Ar}=\frac{AF'+FA'}{Ar}=\frac{(AF)'}{Ar}.
+R_{22}=-\frac{1}{A}+\frac{A'r}{2A^{2}}-\frac{F'r}{2AF}+1.
+$$ {#eq-isg2-R22-static}
+
+### 真空方程定出 $A$ 与 $F$ 的关系
+
+@eq-isg2-AR00 与 @eq-isg2-FR11 中，$\frac{F''}{2}$ 与 $-\frac{F''}{2}$、$-\frac{A'F'}{4A}$ 与 $\frac{A'F'}{4A}$、$-\frac{F'^{2}}{4F}$ 与 $\frac{F'^{2}}{4F}$ 三对对应项符号相反，相加后全部消去：
+
+$$
+A R_{00}+F R_{11}=\frac{F'}{r}+\frac{A'F}{Ar}=\frac{AF'+A'F}{Ar}=\frac{(AF)'}{Ar}.
 $$ {#eq-isg2-AF}
 
-真空要求 $R_{\mu\nu}=0$，故左端为零，而 $rA\neq0$，于是
+真空要求 $R_{\mu\nu}=0$，故 @eq-isg2-AF 左端为零，而 $Ar\neq0$，于是
 
 $$
 (AF)'=0\quad\Longleftrightarrow\quad AF=C,
@@ -1369,35 +1320,17 @@ $$
 A=\frac{1}{F}.
 $$ {#eq-isg2-A-inv}
 
-这一步用到两项底座之外的输入：真空场方程与渐近平直条件。
+这一步引入前面的几何构造之外的两项输入：真空场方程与渐近平直条件。
 
-**(d) 里奇分量 $R_{22}$ 定出 $F$**
+### $R_{22}$ 定出 $F$
 
-$R_{22}$ 的四项依次为
-
-$$
-\begin{aligned}
-\partial_{\rho}\Gamma^{\rho}{}_{22}&=\Bigl(-\frac{r}{A}\Bigr)'=-\frac{1}{A}+\frac{A'r}{A^{2}},\\
--\partial_{2}\Gamma^{\rho}{}_{\rho 2}&=-\frac{\mathrm{d}}{\mathrm{d}\theta}\cot\theta=\frac{1}{s^{2}},\\
-\Gamma^{\rho}{}_{\rho\lambda}\Gamma^{\lambda}{}_{22}&=\Bigl(\frac{A'}{2A}+\frac{F'}{2F}+\frac{2}{r}\Bigr)\Bigl(-\frac{r}{A}\Bigr)
-=-\frac{2}{A}-\frac{A'r}{2A^{2}}-\frac{F'r}{2AF},\\
--\Gamma^{\rho}{}_{2\lambda}\Gamma^{\lambda}{}_{\rho 2}&=-\Gamma^{3}{}_{23}\Gamma^{3}{}_{32}=-\cot^{2}\theta.
-\end{aligned}
-$$ {#eq-isg2-R22-terms}
-
-四项相加，并用 $\frac{1}{s^{2}}-\cot^{2}\theta=1$，得
+把 @eq-isg2-A-inv 代入 @eq-isg2-R22-static：由 $A=\frac{1}{F}$ 得 $A'=-\frac{F'}{F^{2}}$，于是 $-\frac{1}{A}=-F$、$\frac{A'r}{2A^{2}}=-\frac{F'r}{2}$、$-\frac{F'r}{2AF}=-\frac{F'r}{2}$，得
 
 $$
-R_{22}=-\frac{1}{A}+\frac{A'r}{2A^{2}}-\frac{F'r}{2AF}+1,
-$$ {#eq-isg2-R22-static}
-
-与 @eq-isg2-R22 令 $\Omega=0$ 的结果一致。代入 @eq-isg2-A-inv 及 $A'=-F'/F^{2}$，前两项各为 $-\frac{F'r}{2}$，末项为 $-F$：
-
-$$
-R_{22}=-F-rF'+1.
+R_{22}=-F-F'r+1.
 $$ {#eq-isg2-R22-F}
 
-真空要求其为零，等价于 $(rF)'=1$；积分得 $rF=r+B$，即
+真空要求 $R_{22}=0$，即 $(Fr)'=1$，两边对 $r$ 积分得 $Fr=\int 1\,\mathrm{d}r=r+B$，即
 
 $$
 F=\frac{B}{r}+1.
@@ -1409,17 +1342,23 @@ $$
 \boxed{F=K^{2}=1-\frac{2M}{r}}.
 $$ {#eq-isg2-derive}
 
-**(e) 其余分量**
+### 其余分量
 
-$\Omega=0$ 时 @eq-isg2-R03 为零；@eq-isg2-R33 令 $\Omega=0$ 后为
+$\Omega=0$ 时 @eq-isg2-R03 的每一项都含 $\Omega$ 或其导数，故 $R_{03}=0$。@eq-isg2-R33 令 $\Omega=0$ 后为
 
 $$
-R_{33}=s^{2}\Bigl(-\frac{F'r}{2AF}+\frac{A'r}{2A^{2}}+1-\frac{1}{A}\Bigr)=s^{2}R_{22},
+R_{33}=s^{2}\Bigl(-\frac{1}{A}+\frac{A'r}{2A^{2}}-\frac{F'r}{2AF}+1\Bigr)=s^{2}R_{22},
 $$ {#eq-isg2-R33-static}
 
-随 $R_{22}$ 一同为零。至此里奇张量的 $5$ 个独立分量全部为零，@eq-isg2-static 满足真空方程。
+即 @eq-isg2-R22-static 乘以 $s^{2}$，随 $R_{22}$ 一同为零。至此 $R_{00}$、$R_{03}$、$R_{11}$、$R_{22}$、$R_{33}$ 全部为零，@eq-isg2-static 满足真空方程。
 
-所得度规即史瓦西度规，@eq-isg2-static 中的两个函数至此全部定出。这一结果也说明了 $K$ 在本章计算族中的身份。由 $h_{rr}=A=1/F=1/K^{2}$ 且 $\beta^{i}=0$，代入 @sec-isg2-dof 的坐标速度公式，径向坐标速度大小为 $K/\sqrt{h_{rr}}=K^{2}=1-\frac{2M}{r}$，而不是 $K$：$K$ 是时移函数，即静止钟的读数速率；只有 $h_{ij}=\delta_{ij}$ 时它才等于坐标速度，而局域零锥速度恒为 $1$。
+把 @eq-isg2-derive 与 @eq-isg2-A-inv 代回 @eq-isg2-static，得其具体形式
+
+$$
+\mathrm{d}s^{2}=\Bigl(1-\frac{2M}{r}\Bigr)\mathrm{d}t^{2}-\Bigl(1-\frac{2M}{r}\Bigr)^{-1}\mathrm{d}r^{2}-r^{2}\mathrm{d}\theta^{2}-r^{2}s^{2}\mathrm{d}\phi^{2}.
+$$ {#eq-isg2-schwarzschild}
+
+即史瓦西度规。这一结果也说明了 $K$ 在本章计算族中的身份。由 $h_{rr}=A=1/F=1/K^{2}$ 且 $\beta^{i}=0$，代入 @sec-isg2-dof 的坐标速度公式，径向坐标速度大小为 $K/\sqrt{h_{rr}}=K^{2}=1-\frac{2M}{r}$，而不是 $K$：$K$ 是时移函数，即静止钟的读数速率；只有 $h_{ij}=\delta_{ij}$ 时它才等于坐标速度，而局域零锥速度恒为 $1$。
 
 ## 外尔张量非零的证明 {#sec-isg2-weyl}
 
@@ -1533,18 +1472,10 @@ $$
 
 ### 史瓦西解的外尔张量 {#sec-isg2-schwarzschild}
 
-取 @eq-isg2-derive 与 @eq-isg2-A-inv 的结果
+取 @eq-isg2-schwarzschild 与 @eq-isg2-derive 的结果
 
 $$
-\Omega=0,\qquad F=1-\frac{2M}{r},\qquad A=\frac{1}{F}=\left(1-\frac{2M}{r}\right)^{-1},
-$$
-
-即
-
-$$
-K(r)=\sqrt{1-\frac{2M}{r}},\qquad
-\mathrm{d}s^{2}=\Bigl(1-\frac{2M}{r}\Bigr)\mathrm{d}t^{2}
--\Bigl(1-\frac{2M}{r}\Bigr)^{-1}\mathrm{d}r^{2}-r^{2}\mathrm{d}\Omega^{2}.
+\Omega=0,\qquad F=1-\frac{2M}{r},\qquad A=\frac{1}{F}=\left(1-\frac{2M}{r}\right)^{-1},\qquad K(r)=\sqrt{1-\frac{2M}{r}}.
 $$
 
 对这一度规 $R_{\mu\nu}=0$（@sec-isg2-derive）；由 @eq-isg2-R-def 得 $R=0$，再由 @eq-isg2-Einstein-def 得 $G_{\mu\nu}=0$，真空爱因斯坦方程成立。曲率约定见“符号与约定”，一般闭式的推导见 @sec-invariant-speed-dynamics 章 @sec-isd-structure。
