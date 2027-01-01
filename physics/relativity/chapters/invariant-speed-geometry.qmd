@@ -1362,9 +1362,11 @@ $$ {#eq-isg2-schwarzschild}
 
 ## 外尔张量非零的证明 {#sec-isg2-weyl}
 
-补上剪切与拖曳之后，外尔张量不再恒为零。
+@sec-isg2-nogo 已证明，只有 $K$ 一个自由度的标架给出共形平坦几何，外尔张量恒为零；@sec-isg2-derive 则由真空方程定出了史瓦西解。本节补上曲率层面的判据：先写出四维外尔张量的定义，再把一般族已有的曲率量代入，得到 $10$ 个独立分量，最后在史瓦西解上算出外尔不变量，确认它不恒为零。
 
 ### 外尔张量的定义
+
+黎曼张量的无迹部分为
 
 $$
 C_{abcd}=R_{abcd}
@@ -1372,119 +1374,123 @@ C_{abcd}=R_{abcd}
 +\frac{R}{6}\bigl(g_{ac}g_{db}-g_{ad}g_{cb}\bigr).
 $$ {#eq-isg2-weyl}
 
+式中 $R_{abcd}=g_{ae}R^{e}{}_{bcd}$，由 @eq-isg2-gamma-def 的联络构造；$R_{ab}$ 沿用 @eq-ifg-ricci-def 的定义，其分量见 @eq-isg2-R00—@eq-isg2-R33；$R$ 由 @eq-isg2-R-def 缩并给出，其值见 @eq-isg2-Rscalar。
+
+$C_{abcd}$ 对每对指标反对称、对两对指标交换对称，并满足第一比安基恒等式；缩并 $C^{a}{}_{bad}=0$，故它不含里奇张量所携带的信息，只描述真空中仍可残留的潮汐曲率。真空中 $R_{\mu\nu}=0$ 蕴含 $R=0$，@eq-isg2-weyl 退化为 $C_{abcd}=R_{abcd}$：里奇平坦不等于平坦，曲率全部落在外尔张量中。
+
 ### 含拖曳的一般族分量
 
-把 @eq-isg2-gamma 与 @eq-isg2-R00—@eq-isg2-R33 代入 @eq-isg2-weyl，得 $10$ 个独立分量（四维外尔张量的独立分量数），其余分量由指标对称性与第一比安基恒等式给出。
+@eq-isg2-gamma 给出第二类克里斯托弗尔符号的全部非零分量，@eq-isg2-R00—@eq-isg2-R33 给出里奇张量的五个独立分量，度规及其逆由 @eq-isg2-g00、@eq-isg2-gij 与 @eq-isg2-ginv 给出。把它们与 @eq-isg2-Rscalar 一并代入 @eq-isg2-weyl，即得四维外尔张量的 $10$ 个独立分量；其余分量由上述对称性与第一比安基恒等式给出。以下按指标对的次序逐式列出，各式的公共分母已提到方括号外；各式在 $F\neq0$、$A\neq0$、$r\neq0$ 的区域内成立，@sec-isg2-schwarzschild 的六个分量还要求 $r\neq2M$。
+
+先列含 $01$ 指标对的四式：
 
 $$
 \begin{aligned}
-C_{0101}=\frac{1}{24AF^{2}r^{2}}\Bigl[- 8 A F^{3} + 8 A^{2} F^{3} - 4 r F^{3} A' \\
-- 4 r^{2} A F^{2} F'' + 2 r^{2} A F {F'}^{2} + 2 r^{2} F^{2} A' F' + 4 r A F^{2} F' + r^{4}s^{2} A \Omega^{2} {F'}^{2} \\
-- 4 r^{2}s^{2} A F^{2} \Omega^{2} - 2 r^{3}s^{2} F^{2} \Omega^{2} A' + 4 r^{2}s^{2} A^{2} F^{2} \Omega^{2} + 8 r^{4}s^{2} A F^{2} {\Omega'}^{2} \\
-+ r^{4}s^{2} F \Omega^{2} A' F' - 6 r^{4}s^{2} F^{2} \Omega A' \Omega' - 2 r^{4}s^{2} A F \Omega^{2} F'' + 2 r^{3}s^{2} A F \Omega^{2} F' \\
-+ 4 r^{6}s^{4} A F \Omega^{2} {\Omega'}^{2} + 12 r^{4}s^{2} A F^{2} \Omega \Omega'' + 24 r^{3}s^{2} A F^{2} \Omega \Omega' - 6 r^{4}s^{2} A F \Omega F' \Omega'\Bigr],
+C_{0101}={}&\frac{1}{24AF^{2}r^{2}}\Bigl[-8 A F^{3} +8 A^{2} F^{3} -4 r F^{3} A'\\
+&-4 r^{2} A F^{2} F'' +2 r^{2} A F F'^{2} +2 r^{2} F^{2} A' F' +4 r A F^{2} F' +r^{4}s^{2} A \Omega^{2} F'^{2}\\
+&-4 r^{2}s^{2} A F^{2} \Omega^{2} -2 r^{3}s^{2} F^{2} \Omega^{2} A' +4 r^{2}s^{2} A^{2} F^{2} \Omega^{2} +8 r^{4}s^{2} A F^{2} \Omega'^{2}\\
+&+r^{4}s^{2} F \Omega^{2} A' F' -6 r^{4}s^{2} F^{2} \Omega A' \Omega' -2 r^{4}s^{2} A F \Omega^{2} F'' +2 r^{3}s^{2} A F \Omega^{2} F'\\
+&+4 r^{6}s^{4} A F \Omega^{2} \Omega'^{2} +12 r^{4}s^{2} A F^{2} \Omega \Omega'' +24 r^{3}s^{2} A F^{2} \Omega \Omega' -6 r^{4}s^{2} A F \Omega F' \Omega'\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C0101}
 
 $$
-\begin{aligned}
-C_{0102}=\tfrac32 r^{2}\sin\theta\cos\theta \Omega \Omega',
-\end{aligned}
+C_{0102}=\tfrac32 r^{2}\sin\theta\cos\theta \Omega \Omega'.
 $$ {#eq-isg2-C0102}
 
 $$
 \begin{aligned}
-C_{0113}=\frac{1}{24AF^{2}}\Bigl[- 4 s^{2} A^{2} F^{2} \Omega + 4 s^{2} A F^{2} \Omega \\
-- r^{2}s^{2} A \Omega {F'}^{2} - 12 r s^{2} A F^{2} \Omega' - 6 r^{2}s^{2} A F^{2} \Omega'' + 2 r s^{2} F^{2} \Omega A' + 3 r^{2}s^{2} F^{2} A' \Omega' \\
-- r^{2}s^{2} F \Omega A' F' - 4 r^{4}s^{4} A F \Omega {\Omega'}^{2} - 2 r s^{2} A F \Omega F' \\
-+ 2 r^{2}s^{2} A F \Omega F'' + 3 r^{2}s^{2} A F F' \Omega'\Bigr],
+C_{0113}={}&\frac{1}{24AF^{2}}\Bigl[-4 s^{2} A^{2} F^{2} \Omega +4 s^{2} A F^{2} \Omega\\
+&-r^{2}s^{2} A \Omega F'^{2} -12 r s^{2} A F^{2} \Omega' -6 r^{2}s^{2} A F^{2} \Omega'' +2 r s^{2} F^{2} \Omega A' +3 r^{2}s^{2} F^{2} A' \Omega'\\
+&-r^{2}s^{2} F \Omega A' F' -4 r^{4}s^{4} A F \Omega \Omega'^{2} -2 r s^{2} A F \Omega F'\\
+&+2 r^{2}s^{2} A F \Omega F'' +3 r^{2}s^{2} A F F' \Omega'\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C0113}
 
 $$
-\begin{aligned}
-C_{0123}=- r^{2}\sin\theta\cos\theta \Omega',\qquad C_{0213}=-C_{0312}=-\tfrac12r^{2}\sin\theta\cos\theta \Omega',
-\end{aligned}
+C_{0123}=-r^{2}\sin\theta\cos\theta \Omega',\qquad C_{0213}=-C_{0312}=-\tfrac12 r^{2}\sin\theta\cos\theta \Omega'.
 $$ {#eq-isg2-C0123}
 
-三者满足第一比安基恒等式 $C_{0123}-C_{0213}+C_{0312}=0$。
+@eq-isg2-C0123 的三个分量满足第一比安基恒等式 $C_{0123}-C_{0213}+C_{0312}=0$，另两个分量由外尔对称性与该恒等式给出；$C_{0123}$ 与 @eq-isg2-C0102、@eq-isg2-C0113 都与 $\Omega$ 或 $\Omega'$ 成正比，$\Omega=0$ 时一并消失。
+
+再列其余六式：
 
 $$
 \begin{aligned}
-C_{0202}=\frac{1}{24A^{2}F^{2}}\Bigl[- 4 A^{2} F^{3} + 4 A F^{3} + 2 r F^{3} A' \\
-- r^{2} A F {F'}^{2} - r^{2} F^{2} A' F' - 2 r A F^{2} F' + 2 r^{2} A F^{2} F'' - 8 r^{2}s^{2} A^{2} F^{2} \Omega^{2} \\
-- 4 r^{4}s^{2} A F^{2} {\Omega'}^{2} - 2 r^{4}s^{2} A \Omega^{2} {F'}^{2} + 4 r^{3}s^{2} F^{2} \Omega^{2} A' + 8 r^{2}s^{2} A F^{2} \Omega^{2} \\
-- 24 r^{3}s^{2} A F^{2} \Omega \Omega' - 12 r^{4}s^{2} A F^{2} \Omega \Omega'' - 8 r^{6}s^{4} A F \Omega^{2} {\Omega'}^{2} - 4 r^{3}s^{2} A F \Omega^{2} F' \\
-- 2 r^{4}s^{2} F \Omega^{2} A' F' + 4 r^{4}s^{2} A F \Omega^{2} F'' + 6 r^{4}s^{2} F^{2} \Omega A' \Omega' + 6 r^{4}s^{2} A F \Omega F' \Omega'\Bigr],
+C_{0202}={}&\frac{1}{24A^{2}F^{2}}\Bigl[-4 A^{2} F^{3} +4 A F^{3} +2 r F^{3} A'\\
+&-r^{2} A F F'^{2} -r^{2} F^{2} A' F' -2 r A F^{2} F' +2 r^{2} A F^{2} F'' -8 r^{2}s^{2} A^{2} F^{2} \Omega^{2}\\
+&-4 r^{4}s^{2} A F^{2} \Omega'^{2} -2 r^{4}s^{2} A \Omega^{2} F'^{2} +4 r^{3}s^{2} F^{2} \Omega^{2} A' +8 r^{2}s^{2} A F^{2} \Omega^{2}\\
+&-24 r^{3}s^{2} A F^{2} \Omega \Omega' -12 r^{4}s^{2} A F^{2} \Omega \Omega'' -8 r^{6}s^{4} A F \Omega^{2} \Omega'^{2} -4 r^{3}s^{2} A F \Omega^{2} F'\\
+&-2 r^{4}s^{2} F \Omega^{2} A' F' +4 r^{4}s^{2} A F \Omega^{2} F'' +6 r^{4}s^{2} F^{2} \Omega A' \Omega' +6 r^{4}s^{2} A F \Omega F' \Omega'\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C0202}
 
 $$
 \begin{aligned}
-C_{0223}=\frac{1}{24A^{2}F^{2}}\Bigl[- 8 r^{2}s^{2} A F^{2} \Omega - 4 r^{3}s^{2} F^{2} \Omega A' \\
-- 3 r^{4}s^{2} F^{2} A' \Omega' + 2 r^{4}s^{2} A \Omega {F'}^{2} + 6 r^{4}s^{2} A F^{2} \Omega'' + 8 r^{2}s^{2} A^{2} F^{2} \Omega \\
-+ 12 r^{3}s^{2} A F^{2} \Omega' - 4 r^{4}s^{2} A F \Omega F'' - 3 r^{4}s^{2} A F F' \Omega' + 2 r^{4}s^{2} F \Omega A' F' \\
-+ 4 r^{3}s^{2} A F \Omega F' + 8 r^{6}s^{4} A F \Omega {\Omega'}^{2}\Bigr],
+C_{0223}={}&\frac{1}{24A^{2}F^{2}}\Bigl[-8 r^{2}s^{2} A F^{2} \Omega -4 r^{3}s^{2} F^{2} \Omega A'\\
+&-3 r^{4}s^{2} F^{2} A' \Omega' +2 r^{4}s^{2} A \Omega F'^{2} +6 r^{4}s^{2} A F^{2} \Omega'' +8 r^{2}s^{2} A^{2} F^{2} \Omega\\
+&+12 r^{3}s^{2} A F^{2} \Omega' -4 r^{4}s^{2} A F \Omega F'' -3 r^{4}s^{2} A F F' \Omega' +2 r^{4}s^{2} F \Omega A' F'\\
+&+4 r^{3}s^{2} A F \Omega F' +8 r^{6}s^{4} A F \Omega \Omega'^{2}\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C0223}
 
 $$
 \begin{aligned}
-C_{0303}=\frac{1}{24A^{2}F}\Bigl[- 4 s^{2} A^{2} F^{2} + 4 s^{2} A F^{2} \\
-- r^{2}s^{2} A {F'}^{2} + 2 r s^{2} F^{2} A' - r^{2}s^{2} F A' F' - 2 r s^{2} A F F' \\
-+ 2 r^{2}s^{2} A F F'' - 4 r^{4}s^{4} A F {\Omega'}^{2}\Bigr],
+C_{0303}={}&\frac{1}{24A^{2}F}\Bigl[-4 s^{2} A^{2} F^{2} +4 s^{2} A F^{2}\\
+&-r^{2}s^{2} A F'^{2} +2 r s^{2} F^{2} A' -r^{2}s^{2} F A' F' -2 r s^{2} A F F'\\
+&+2 r^{2}s^{2} A F F'' -4 r^{4}s^{4} A F \Omega'^{2}\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C0303}
 
 $$
 \begin{aligned}
-C_{1212}=\frac{1}{24AF^{2}}\Bigl[- 4 A F^{2} + 4 A^{2} F^{2} + r^{2} A {F'}^{2} \\
-- 2 r F^{2} A' + r^{2} F A' F' - 2 r^{2} A F F'' + 2 r A F F' + 4 r^{4}s^{2} A F {\Omega'}^{2}\Bigr],
+C_{1212}={}&\frac{1}{24AF^{2}}\Bigl[-4 A F^{2} +4 A^{2} F^{2} +r^{2} A F'^{2}\\
+&-2 r F^{2} A' +r^{2} F A' F' -2 r^{2} A F F'' +2 r A F F' +4 r^{4}s^{2} A F \Omega'^{2}\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C1212}
 
 $$
 \begin{aligned}
-C_{1313}=\frac{1}{24AF^{2}}\Bigl[- 4 s^{2} A F^{2} + 4 s^{2} A^{2} F^{2} \\
-+ r^{2}s^{2} A {F'}^{2} - 2 r s^{2} F^{2} A' + r^{2}s^{2} F A' F' - 2 r^{2}s^{2} A F F'' \\
-+ 2 r s^{2} A F F' + 4 r^{4}s^{4} A F {\Omega'}^{2}\Bigr],
+C_{1313}={}&\frac{1}{24AF^{2}}\Bigl[-4 s^{2} A F^{2} +4 s^{2} A^{2} F^{2}\\
+&+r^{2}s^{2} A F'^{2} -2 r s^{2} F^{2} A' +r^{2}s^{2} F A' F' -2 r^{2}s^{2} A F F''\\
+&+2 r s^{2} A F F' +4 r^{4}s^{4} A F \Omega'^{2}\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C1313}
 
 $$
 \begin{aligned}
-C_{2323}=\frac{1}{12A^{2}F^{2}}\Bigl[- r^{4}s^{2} A {F'}^{2} - 4 r^{2}s^{2} A^{2} F^{2} \\
-+ 2 r^{3}s^{2} F^{2} A' + 4 r^{2}s^{2} A F^{2} - r^{4}s^{2} F A' F' - 2 r^{3}s^{2} A F F' \\
-+ 2 r^{4}s^{2} A F F'' - 4 r^{6}s^{4} A F {\Omega'}^{2}\Bigr].
+C_{2323}={}&\frac{1}{12A^{2}F^{2}}\Bigl[-r^{4}s^{2} A F'^{2} -4 r^{2}s^{2} A^{2} F^{2}\\
+&+2 r^{3}s^{2} F^{2} A' +4 r^{2}s^{2} A F^{2} -r^{4}s^{2} F A' F' -2 r^{3}s^{2} A F F'\\
+&+2 r^{4}s^{2} A F F'' -4 r^{6}s^{4} A F \Omega'^{2}\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C2323}
 
-这些分量一般不为零。例如取 $A=1$、$\Omega=0$，由 @eq-isg2-C0303 得
+其中 @eq-isg2-C0223 同样与 $\Omega$ 或 $\Omega'$ 成正比，$\Omega=0$ 时消失；余下的六个 $C_{abab}$ 型分量在 $\Omega=0$ 时仍一般非零。取 $A=1$（此时 $A'=0$）且 $\Omega=0$，由 @eq-isg2-C0303 得
 
 $$
 C_{0303}=\frac{s^{2}}{24F}\Bigl[2r^{2}FF''-r^{2}F'^{2}-2rFF'\Bigr]
 =\frac{rs^{2}}{24F}\Bigl(2rFF''-rF'^{2}-2FF'\Bigr).
 $$
 
-只要 $F$ 非常数，此式一般不为零。
+只要 $F$ 非常数，此式一般不为零；$F=K^{2}$ 随 $r$ 变化正是 @sec-isg2-derive 的情形。
 
-各式另可用平坦情形核对。取 $F=A=1$、$\Omega$ 为常数，即旋转坐标（@sec-isg2-degenerate），度规平坦，各式必为零。以 @eq-isg2-C0101 为例，此时含 $F'$、$F''$、$A'$、$\Omega'$、$\Omega''$ 的项全部消失，余下的 $-8AF^{3}+8A^{2}F^{3}$ 与 $-4r^{2}s^{2}AF^{2}\Omega^{2}+4r^{2}s^{2}A^{2}F^{2}\Omega^{2}$ 两组各自为零。
+平坦情形可作一致性核对。取 $F=A=1$、$\Omega$ 为常数，即 @sec-isg2-degenerate 的旋转坐标，度规平坦，各式必为零。以 @eq-isg2-C0101 为例，此时含 $F'$、$F''$、$A'$、$\Omega'$、$\Omega''$ 的项全部消失，余下的 $-8AF^{3}+8A^{2}F^{3}$ 与 $-4r^{2}s^{2}AF^{2}\Omega^{2}+4r^{2}s^{2}A^{2}F^{2}\Omega^{2}$ 两组各自为零。
 
 ### 史瓦西解的外尔张量 {#sec-isg2-schwarzschild}
 
-取 @eq-isg2-schwarzschild 与 @eq-isg2-derive 的结果
+由 @eq-isg2-static、@eq-isg2-A-inv 与 @eq-isg2-derive，得
 
 $$
 \Omega=0,\qquad F=1-\frac{2M}{r},\qquad A=\frac{1}{F}=\left(1-\frac{2M}{r}\right)^{-1},\qquad K(r)=\sqrt{1-\frac{2M}{r}}.
 $$
 
-对这一度规 $R_{\mu\nu}=0$（@sec-isg2-derive）；由 @eq-isg2-R-def 得 $R=0$，再由 @eq-isg2-Einstein-def 得 $G_{\mu\nu}=0$，真空爱因斯坦方程成立。曲率约定见“符号与约定”，一般闭式的推导见 @sec-invariant-speed-dynamics 章 @sec-isd-structure。
+对这一度规 $R_{\mu\nu}=0$（@sec-isg2-derive）；由 @eq-isg2-R-def 得 $R=0$，再由 @eq-isg2-Einstein-def 得 $G_{\mu\nu}=0$，真空爱因斯坦方程成立；又由 @eq-isg2-weyl 得 $C_{abcd}=R_{abcd}$。曲率约定见“符号与约定”，一般闭式的推导见 @sec-invariant-speed-dynamics 章 @sec-isd-structure。
 
 ```{=latex}
 \newpage
 ```
 
-代入 @eq-isg2-C0101—@eq-isg2-C2323，含 $\Omega$ 的分量为零，其余六个分量的值为
+把这三个条件代入 @eq-isg2-C0101—@eq-isg2-C2323：与 $\Omega$ 或 $\Omega'$ 成正比的分量为零，余下六个 $C_{abab}$ 型分量为
 
 $$
 C_{0101}=\frac{2M}{r^{3}},\qquad
@@ -1498,15 +1504,31 @@ C_{1313}=\frac{Ms^{2}}{r-2M},\qquad
 C_{2323}=-2Mrs^{2}.
 $$ {#eq-isg2-Csch2}
 
-外尔不变量为
+由 @eq-isg2-static 与 @eq-isg2-ginv，度规对角，$g^{00}=\frac{1}{F}$、$g^{11}=-F$、$g^{22}=-\frac{1}{r^{2}}$、$g^{33}=-\frac{1}{r^{2}s^{2}}$，于是 $C^{abcd}=g^{aa}g^{bb}g^{cc}g^{dd}C_{abcd}$（本段起，成对重复的指标均不对指标求和）。此时非零分量只有上述六个 $C_{abab}$ 型，其余由对称性与第一比安基恒等式给出；每个 $C_{abab}$ 对应 $(abab)$、$(abba)$、$(baab)$、$(baba)$ 四个排列，缩并中各贡献一次 $\bigl(g^{aa}g^{bb}C_{abab}\bigr)^{2}$，故
+
+$$
+C_{abcd}C^{abcd}=4\sum_{a<b}\bigl(g^{aa}g^{bb}C_{abab}\bigr)^{2}.
+$$
+
+把 @eq-isg2-Csch1 与 @eq-isg2-Csch2 代入，得六个 $g^{aa}g^{bb}C_{abab}$ 值
+
+$$
+\begin{aligned}
+g^{00}g^{11}C_{0101}&=-\frac{2M}{r^{3}},\qquad &g^{00}g^{22}C_{0202}&=\frac{M}{r^{3}},\\
+g^{00}g^{33}C_{0303}&=\frac{M}{r^{3}},\qquad &g^{11}g^{22}C_{1212}&=\frac{M}{r^{3}},\\
+g^{11}g^{33}C_{1313}&=\frac{M}{r^{3}},\qquad &g^{22}g^{33}C_{2323}&=-\frac{2M}{r^{3}}.
+\end{aligned}
+$$
+
+六个值只有 $\frac{2M}{r^{3}}$ 与 $\frac{M}{r^{3}}$ 两种大小，平方和为 $(4+1+1+1+1+4)\frac{M^{2}}{r^{6}}=\frac{12M^{2}}{r^{6}}$，故
 
 $$
 \boxed{C_{abcd}C^{abcd}=\frac{48M^{2}}{r^{6}}\neq0}.
 $$ {#eq-isg2-I}
 
-补全后的族有非零的外尔张量，潮汐效应与黑洞的真空解因此得以容纳。@sec-invariant-speed-dynamics 章的几何外尔张量恒为零，差别只在于是否放开 $\beta^{i}$ 与 $h_{ij}$。
+$M\neq0$ 时该不变量在 $r>0$ 处处非零，且随 $r\to\infty$ 趋于零，@eq-isg2-schwarzschild 因而是渐近平直而非平坦的真空解。补全后的族有非零的外尔张量，潮汐效应与黑洞的真空解由此得以容纳；@sec-invariant-speed-dynamics 章的几何外尔张量恒为零，差别只在于是否放开 $\beta^{i}$ 与 $h_{ij}$。
 
-@fig-isg2-horizon 给出 $K(r)$、$g_{00}$ 与视界位置。
+@fig-isg2-horizon 给出 $K(r)$、$g_{00}$ 与视界位置，视界条件在下一节讨论。
 
 ![恒速场 $K(r)$ 与史瓦西视界](images/invariant-speed-horizon.png){#fig-isg2-horizon width=86%}
 
