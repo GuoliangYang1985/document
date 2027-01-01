@@ -424,7 +424,7 @@ R^{\rho}{}_{\sigma\mu\nu}
 -\partial_\nu\Gamma^{\rho}{}_{\mu\sigma}
 +\Gamma^{\rho}{}_{\mu\lambda}\Gamma^{\lambda}{}_{\nu\sigma}
 -\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\mu\sigma}.
-$$
+$$ {#eq-ifg-riemann-def}
 
 里奇张量是它关于上标与第三个下标的缩并，$R_{\sigma\nu}=R^{\rho}{}_{\sigma\rho\nu}$，即
 

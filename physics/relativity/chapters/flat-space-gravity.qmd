@@ -200,7 +200,7 @@ $$
 \Gamma^{\lambda}{}_{\mu\nu}=\Gamma^{(1)\lambda}{}_{\mu\nu}+O(h^{2}).
 $$ {#eq-lin-christoffel}
 
-黎曼张量 $R^{\lambda}{}_{\sigma\mu\nu}=\partial_{\mu}\Gamma^{\lambda}{}_{\nu\sigma}-\partial_{\nu}\Gamma^{\lambda}{}_{\mu\sigma}+\Gamma^{\lambda}{}_{\mu\kappa}\Gamma^{\kappa}{}_{\nu\sigma}-\Gamma^{\lambda}{}_{\nu\kappa}\Gamma^{\kappa}{}_{\mu\sigma}$ 对 $\Gamma$ 是二次的，故 $\Gamma\Gamma$ 项是 $O(h^{2})$，一阶项只来自 $\partial\Gamma$
+按 @eq-ifg-riemann-def，黎曼张量对 $\Gamma$ 是二次的，故 $\Gamma\Gamma$ 项是 $O(h^{2})$，一阶项只来自 $\partial\Gamma$
 
 $$
 \begin{aligned}
