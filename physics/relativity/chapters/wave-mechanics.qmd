@@ -311,11 +311,11 @@ $$ {#eq-isd-nr-lappsi}
 
 $$
 \begin{aligned}
-0={}& \frac{1}{K^{2}}\partial_t^{2}\psi
+0&= \frac{1}{K^{2}}\partial_t^{2}\psi
 -\frac{1}{K}\,\partial_iK\,\partial_i\psi
 -\nabla^{2}\psi
 +\frac{m^{2}K^{2}}{\hbar^{2}}\,\psi\\
-={}& e^{i\theta}\Biggl[
+&= e^{i\theta}\Biggl[
 \biggl(\frac{1}{K^{2}}\partial_t^{2}\varphi
 -\frac{2im}{\hbar}\,\partial_t\varphi
 -\frac{m^{2}K^{2}}{\hbar^{2}}\,\varphi\biggr)\\

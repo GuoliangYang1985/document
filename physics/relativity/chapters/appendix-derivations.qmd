@@ -1,10 +1,10 @@
 # 第 6 章的补充推导 {#sec-appA}
 
-本附录收录正文中只给结果、推导从略的式子的完整推导。各节开头列出所用的正文式，推导只引用正文已建立的标签，不引入新的物理输入；正文相应式子旁注明本附录的节号。
+本附录收录正文中只给结果、推导从略的式子的完整推导。
 
 ## $C_{0101}$ 的推导 {#sec-appA-weyl}
 
-本节完成 @eq-isg2-C0101 的逐步推导。所用输入全部来自正文：度规 @eq-isg2-g00、@eq-isg2-gij 与逆度规 @eq-isg2-ginv，克里斯托弗尔符号 @eq-isg2-gamma（定义见 @eq-isg2-gamma-def），里奇分量 @eq-isg2-R00、@eq-isg2-R11（$Q$ 的展开见 @eq-isg2-Qdef），里奇标量 @eq-isg2-Rscalar，外尔张量定义 @eq-isg2-weyl，黎曼张量定义 @eq-ifg-riemann-def。
+本节完成 @eq-isg2-C0101 的逐步推导。
 
 **(a) 由定义分块** 在 @eq-isg2-weyl 中取 $a=c=0$、$b=d=1$。由 @eq-isg2-g00 与 @eq-isg2-gij，$g_{01}=g_{10}=0$，故里奇括号只剩 $g_{00}R_{11}$ 与 $g_{11}R_{00}$，标量括号只剩 $g_{00}g_{11}$：
 
@@ -34,9 +34,9 @@ $$ {#eq-isg2-Riem-101}
 
 $$
 \begin{aligned}
-R^{0}{}_{101}={}&-\partial_{1}\Gamma^{0}{}_{01}+\Gamma^{0}{}_{01}\Gamma^{1}{}_{11}
+R^{0}{}_{101}&=-\partial_{1}\Gamma^{0}{}_{01}+\Gamma^{0}{}_{01}\Gamma^{1}{}_{11}
 -\bigl(\Gamma^{0}{}_{01}\bigr)^{2}-\Gamma^{0}{}_{13}\Gamma^{3}{}_{01},\\
-R^{3}{}_{101}={}&-\partial_{1}\Gamma^{3}{}_{01}+\Gamma^{3}{}_{01}\Gamma^{1}{}_{11}
+R^{3}{}_{101}&=-\partial_{1}\Gamma^{3}{}_{01}+\Gamma^{3}{}_{01}\Gamma^{1}{}_{11}
 -\Gamma^{3}{}_{01}\Gamma^{0}{}_{01}-\Gamma^{3}{}_{13}\Gamma^{3}{}_{01}.
 \end{aligned}
 $$ {#eq-isg2-Riem-0101-parts}
@@ -50,43 +50,41 @@ $$
 $$
 \begin{aligned}
 U:&=F'-r^{2}s^{2}\Omega\Omega',\\
-V:&=r^{2}s^{2}\Omega^{2}\Omega'-\Omega F',\\
-U'&=F''-2rs^{2}\Omega\Omega'-r^{2}s^{2}\bigl(\Omega'^{2}+\Omega\Omega''\bigr),\\
-V'&=2rs^{2}\Omega^{2}\Omega'+r^{2}s^{2}\bigl(2\Omega\Omega'^{2}+\Omega^{2}\Omega''\bigr)-F'\Omega'-\Omega F''.
+V:&=-F'\Omega+r^{2}s^{2}\Omega^{2}\Omega',\\
+U'&=F''-2rs^{2}\Omega\Omega'-r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2},\\
+V'&=-F'\Omega'-F''\Omega+2rs^{2}\Omega^{2}\Omega'+2r^{2}s^{2}\Omega\Omega'^{2}+r^{2}s^{2}\Omega^{2}\Omega''.
 \end{aligned}
 $$ {#eq-isg2-UV-def}
 
-**$R^{0}{}_{101}$ 的代入。** @eq-isg2-Riem-0101-parts 第一式的四项分别为
+**$R^{0}{}_{101}$ 的代入。** 把 @eq-isg2-UV-def 的 $U$、$U'$、$V$ 代入 @eq-isg2-Riem-0101-parts 第一式的四项，化为
 $$
 \begin{aligned}
--\partial_{1}\Gamma^{0}{}_{01}&=-\frac{1}{2}\partial_{r}\frac{U}{F}=\frac{UF'-FU'}{2F^{2}},\qquad
-\Gamma^{0}{}_{01}\Gamma^{1}{}_{11}=\frac{UA'}{4AF},\\
--\bigl(\Gamma^{0}{}_{01}\bigr)^{2}&=-\frac{U^{2}}{4F^{2}},\qquad
--\Gamma^{0}{}_{13}\Gamma^{3}{}_{01}=\frac{r^{2}s^{2}\Omega'}{2F}\Bigl(\frac{V}{2F}+\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr).
+-\partial_{1}\Gamma^{0}{}_{01}&=-\frac{1}{2}\partial_{r}\frac{U}{F}=\frac{UF'-FU'}{2F^{2}}\\
+&=\frac{-F''+2rs^{2}\Omega\Omega'+r^{2}s^{2}\Omega\Omega''+r^{2}s^{2}\Omega'^{2}}{2F}+\frac{-F'r^{2}s^{2}\Omega\Omega'+F'^{2}}{2F^{2}},\\
+\Gamma^{0}{}_{01}\Gamma^{1}{}_{11}&=\frac{A'U}{4AF}=\frac{A'F'-A'r^{2}s^{2}\Omega\Omega'}{4AF},\\
+-\bigl(\Gamma^{0}{}_{01}\bigr)^{2}&=-\frac{U^{2}}{4F^{2}}=\frac{2F'r^{2}s^{2}\Omega\Omega'-F'^{2}-r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4F^{2}},\\
+-\Gamma^{0}{}_{13}\Gamma^{3}{}_{01}&=\frac{r^{2}s^{2}\Omega'}{2F}\Bigl(\frac{V}{2F}+\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
+&=\frac{2rs^{2}\Omega\Omega'+r^{2}s^{2}\Omega'^{2}}{4F}+\frac{-F'r^{2}s^{2}\Omega\Omega'+r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4F^{2}}.
 \end{aligned}
 $$
-通分到 $4AF^{2}$，分子为
-$$
-N_{0}=2A\bigl(UF'-FU'\bigr)+FUA'-AU^{2}+r^{2}s^{2}A\Omega'V+r^{2}s^{2}AF\Omega'^{2}+2rs^{2}AF\Omega\Omega';
-$$
-后两块已是单项式，把 @eq-isg2-UV-def 的 $U$、$V$、$U'$ 代入前四块，展开为
+四式相加，同分母的项合并，得
 $$
 \begin{aligned}
-2A(UF'-FU')={}&2AF'^{2}-2AFF''+2r^{2}s^{2}AF\Omega'^{2}-2r^{2}s^{2}A\Omega F'\Omega'\\
-&+2r^{2}s^{2}AF\Omega\Omega''+4rs^{2}AF\Omega\Omega',\\
-FUA'={}&FA'F'-r^{2}s^{2}F\Omega A'\Omega',\\
--AU^{2}={}&-AF'^{2}+2r^{2}s^{2}A\Omega F'\Omega'-r^{4}s^{4}A\Omega^{2}\Omega'^{2},\\
-r^{2}s^{2}A\Omega'V={}&-r^{2}s^{2}A\Omega F'\Omega'+r^{4}s^{4}A\Omega^{2}\Omega'^{2}.
-\end{aligned}
-$$
-把六块相加，得
-$$
-\begin{aligned}
-R^{0}{}_{101}={}&\frac{1}{4AF^{2}}\Bigl[A F'^{2} +F A' F' -2 A F F''\\
-&+3 r^{2}s^{2} A F \Omega'^{2} -r^{2}s^{2} F \Omega A' \Omega' -r^{2}s^{2} A \Omega F' \Omega'\\
-&+2 r^{2}s^{2} A F \Omega \Omega'' +6 rs^{2} A F \Omega \Omega'\Bigr].
+R^{0}{}_{101}&=\frac{A'F'-A'r^{2}s^{2}\Omega\Omega'}{4AF}\\
+&+\frac{-2F''+6rs^{2}\Omega\Omega'+2r^{2}s^{2}\Omega\Omega''+3r^{2}s^{2}\Omega'^{2}}{4F}\\
+&+\frac{-F'r^{2}s^{2}\Omega\Omega'+F'^{2}}{4F^{2}}.
 \end{aligned}
 $$ {#eq-isg2-R0-101-exp}
+
+把 @eq-isg2-g00 的 $g_{00}=F-r^{2}s^{2}\Omega^{2}$ 乘入 @eq-isg2-R0-101-exp，同分母的项合并，得
+$$
+\begin{aligned}
+g_{00}R^{0}{}_{101}&=\frac{-2F''+6rs^{2}\Omega\Omega'+2r^{2}s^{2}\Omega\Omega''+3r^{2}s^{2}\Omega'^{2}}{4}+\frac{A'F'-A'r^{2}s^{2}\Omega\Omega'}{4A}\\
+&+\frac{-A'F'r^{2}s^{2}\Omega^{2}+A'r^{4}s^{4}\Omega^{3}\Omega'}{4AF}\\
+&+\frac{-F'r^{2}s^{2}\Omega\Omega'+F'^{2}+2F''r^{2}s^{2}\Omega^{2}-6r^{3}s^{4}\Omega^{3}\Omega'-3r^{4}s^{4}\Omega^{2}\Omega'^{2}-2r^{4}s^{4}\Omega^{3}\Omega''}{4F}\\
+&+\frac{F'r^{4}s^{4}\Omega^{3}\Omega'-F'^{2}r^{2}s^{2}\Omega^{2}}{4F^{2}}.
+\end{aligned}
+$$ {#eq-isg2-g00-R0-101}
 
 **$R^{3}{}_{101}$ 的代入。** @eq-isg2-Riem-0101-parts 第二式的后三项含公因子 $\Gamma^{3}{}_{01}$，而由 $U+r^{2}s^{2}\Omega\Omega'=F'$，
 $$
@@ -94,99 +92,112 @@ $$
 =\frac{A'}{2A}-\frac{U+r^{2}s^{2}\Omega\Omega'}{2F}-\frac{1}{r}
 =\frac{A'}{2A}-\frac{F'}{2F}-\frac{1}{r},
 $$
-故
+记
 $$
-R^{3}{}_{101}=-\partial_{r}\Gamma^{3}{}_{01}+\Gamma^{3}{}_{01}\Bigl(\frac{A'}{2A}-\frac{F'}{2F}-\frac{1}{r}\Bigr).
-$$
-记 $L:=\Omega'/2+\Omega/r$，则 $\Gamma^{3}{}_{01}=V/(2F)+L$，其中 $V'$ 由 @eq-isg2-UV-def 给出。代入后 $R^{3}{}_{101}$ 分成含 $V$ 与含 $L$ 两块，公共分母为 $4rAF^{2}$。
-
-$V$ 块：$-\partial_{r}(V/(2F))=\frac{VF'-FV'}{2F^{2}}$ 通分给出 $2rA(VF'-FV')$；$\frac{V}{2F}\bigl(\frac{A'}{2A}-\frac{F'}{2F}-\frac{1}{r}\bigr)$ 通分给出 $rFVA'-rAVF'-2AFV$。故 $V$ 块的分子为
-$$
-N_{V}=2rA\bigl(VF'-FV'\bigr)+rFVA'-rAVF'-2AFV;
-$$
-把 @eq-isg2-UV-def 的 $V$、$V'$ 代入，四块分别展开为
+L:=\frac{\Omega'}{2}+\frac{\Omega}{r},
+$$ {#eq-isg2-L-def}
+则 $\Gamma^{3}{}_{01}=V/(2F)+L$，故
 $$
 \begin{aligned}
-2rA(VF'-FV')={}&-2rA\Omega F'^{2}+2rAFF'\Omega'+2rAF\Omega F''+2r^{3}s^{2}A\Omega^{2}F'\Omega'\\
-&-4r^{2}s^{2}AF\Omega^{2}\Omega'-4r^{3}s^{2}AF\Omega\Omega'^{2}-2r^{3}s^{2}AF\Omega^{2}\Omega'',\\
-rFVA'={}&-rF\Omega A'F'+r^{3}s^{2}F\Omega^{2}A'\Omega',\\
--rAVF'={}&rA\Omega F'^{2}-r^{3}s^{2}A\Omega^{2}F'\Omega',\\
--2AFV={}&-2r^{2}s^{2}AF\Omega^{2}\Omega'+2AF\Omega F'.
+R^{3}{}_{101}&=-\partial_{r}\Gamma^{3}{}_{01}+\Gamma^{3}{}_{01}\Bigl(\frac{A'}{2A}-\frac{F'}{2F}-\frac{1}{r}\Bigr)\\
+&=-\partial_{r}\Bigl(\frac{V}{2F}+L\Bigr)+\Bigl(\frac{V}{2F}+L\Bigr)\Bigl(\frac{A'}{2A}-\frac{F'}{2F}-\frac{1}{r}\Bigr)\\
+&=\Bigl[-\partial_{r}\frac{V}{2F}+\frac{V}{2F}\Bigl(\frac{A'}{2A}-\frac{F'}{2F}-\frac{1}{r}\Bigr)\Bigr]\\
+&\quad+\Bigl[L\Bigl(\frac{A'}{2A}-\frac{F'}{2F}\Bigr)-\partial_{r}L-\frac{L}{r}\Bigr].
 \end{aligned}
 $$
-四块相加，得
+两个方括号依次为 $V$ 块与 $L$ 块，记作 $R^{3}{}_{101}\big|_{V}$ 与 $R^{3}{}_{101}\big|_{L}$，其中 $V$ 与 $V'$ 见 @eq-isg2-UV-def。
+
+$V$ 块的两支为
 $$
 \begin{aligned}
-N_{V}={}&-rA\Omega F'^{2}+2rAFF'\Omega'-rF\Omega A'F'+2AF\Omega F'+2rAF\Omega F''\\
-&+r^{3}s^{2}F\Omega^{2}A'\Omega'+r^{3}s^{2}A\Omega^{2}F'\Omega'-6r^{2}s^{2}AF\Omega^{2}\Omega'\\
-&-4r^{3}s^{2}AF\Omega\Omega'^{2}-2r^{3}s^{2}AF\Omega^{2}\Omega''.
+-\partial_{r}\frac{V}{2F}&=\frac{VF'-FV'}{2F^{2}}\\
+&=\frac{F'\Omega'+F''\Omega-2rs^{2}\Omega^{2}\Omega'-2r^{2}s^{2}\Omega\Omega'^{2}-r^{2}s^{2}\Omega^{2}\Omega''}{2F}+\frac{F'r^{2}s^{2}\Omega^{2}\Omega'-F'^{2}\Omega}{2F^{2}},
+\end{aligned}
+$$
+$$
+\begin{aligned}
+\frac{V}{2F}\Bigl(\frac{A'}{2A}-\frac{F'}{2F}-\frac{1}{r}\Bigr)&=\frac{-A'F'\Omega+A'r^{2}s^{2}\Omega^{2}\Omega'}{4AF}-\frac{rs^{2}\Omega^{2}\Omega'}{2F}\\
+&+\frac{F'\Omega}{2Fr}+\frac{-F'r^{2}s^{2}\Omega^{2}\Omega'+F'^{2}\Omega}{4F^{2}},
+\end{aligned}
+$$
+两支相加，同分母的项合并，得
+$$
+\begin{aligned}
+R^{3}{}_{101}\big|_{V}&=\frac{-A'F'\Omega+A'r^{2}s^{2}\Omega^{2}\Omega'}{4AF}\\
+&+\frac{F'\Omega'+F''\Omega-3rs^{2}\Omega^{2}\Omega'-2r^{2}s^{2}\Omega\Omega'^{2}-r^{2}s^{2}\Omega^{2}\Omega''}{2F}\\
+&+\frac{F'\Omega}{2Fr}+\frac{F'r^{2}s^{2}\Omega^{2}\Omega'-F'^{2}\Omega}{4F^{2}}.
 \end{aligned}
 $$
 
-$L$ 块：由 $\partial_{r}L=\Omega''/2+\Omega'/r-\Omega/r^{2}$，两支通分到 $4rAF^{2}$ 分别为
+$L$ 块把 @eq-isg2-L-def 代入，展开并合并同类项：
 $$
 \begin{aligned}
-4rAF^{2}\cdot(-\partial_{r}L)&=-2rAF^{2}\Omega''-4AF^{2}\Omega'+\frac{4AF^{2}\Omega}{r},\\
-4rAF^{2}\cdot L\Bigl(\frac{A'}{2A}-\frac{F'}{2F}-\frac{1}{r}\Bigr)&=rF^{2}A'\Omega'+2F^{2}\Omega A'-rAF\Omega'F'-2AF\Omega F'\\
-&\quad -2AF^{2}\Omega'-\frac{4AF^{2}\Omega}{r}.
+R^{3}{}_{101}\big|_{L}=&L\Bigl(\frac{A'}{2A}-\frac{F'}{2F}\Bigr)-\partial_{r}L-\frac{L}{r}\\
+=&\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\Bigl(\frac{A'}{2A}-\frac{F'}{2F}\Bigr)-\partial_{r}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)-\frac{1}{r}\Bigl(\frac{\Omega'}{2}+\frac{\Omega}{r}\Bigr)\\
+=&\frac{A'\Omega'}{4A}+\frac{A'\Omega}{2Ar}-\frac{F'\Omega'}{4F}-\frac{F'\Omega}{2Fr}-\frac{\Omega''}{2}-\frac{\Omega'}{r}+\frac{\Omega}{r^{2}}-\frac{\Omega'}{2r}-\frac{\Omega}{r^{2}}\\
+=&-\frac{\Omega''}{2}+\frac{A'\Omega'}{4A}+\frac{A'\Omega}{2Ar}-\frac{F'\Omega'}{4F}-\frac{F'\Omega}{2Fr}-\frac{3\Omega'}{2r}.
 \end{aligned}
 $$
 
-两行相加：$\pm\frac{4AF^{2}\Omega}{r}$ 相消，$-4AF^{2}\Omega'-2AF^{2}\Omega'=-6AF^{2}\Omega'$，得
-$$
-N_{L}=-6AF^{2}\Omega'+2F^{2}\Omega A'+rF^{2}A'\Omega'-2rAF^{2}\Omega''-rAFF'\Omega'-2AF\Omega F'.
-$$
-
-相加时 $2AF\Omega F'$ 与 $-2AF\Omega F'$ 相消，$2rAFF'\Omega'$ 与 $-rAFF'\Omega'$ 合并为 $rAFF'\Omega'$，其余各项保留，得
+两块相加，即 $R^{3}{}_{101}=R^{3}{}_{101}\big|_{V}+R^{3}{}_{101}\big|_{L}$，同分母的项合并，得
 $$
 \begin{aligned}
-R^{3}{}_{101}={}&\frac{1}{4rAF^{2}}\Bigl[-6 A F^{2} \Omega' +2 F^{2} \Omega A' +r F^{2} A' \Omega'\\
-&-r A \Omega F'^{2} -2 r A F^{2} \Omega'' +r A F F' \Omega'\\
-&-r F \Omega A' F' +2 r A F \Omega F'' +r^{3}s^{2} F \Omega^{2} A' \Omega'\\
-&+r^{3}s^{2} A \Omega^{2} F' \Omega' -6 r^{2}s^{2} A F \Omega^{2} \Omega' -4 r^{3}s^{2} A F \Omega \Omega'^{2} -2 r^{3}s^{2} A F \Omega^{2} \Omega''\Bigr].
+R^{3}{}_{101}&=-\frac{\Omega''}{2}+\frac{A'\Omega'}{4A}+\frac{-A'F'\Omega+A'r^{2}s^{2}\Omega^{2}\Omega'}{4AF}+\frac{A'\Omega}{2Ar}\\
+&+\frac{F'\Omega'+2F''\Omega-6rs^{2}\Omega^{2}\Omega'-4r^{2}s^{2}\Omega\Omega'^{2}-2r^{2}s^{2}\Omega^{2}\Omega''}{4F}\\
+&+\frac{F'r^{2}s^{2}\Omega^{2}\Omega'-F'^{2}\Omega}{4F^{2}}-\frac{3\Omega'}{2r}.
 \end{aligned}
 $$ {#eq-isg2-R3-101-exp}
 
-再乘 @eq-isg2-R0101-decomp 的 $g_{00}$ 与 $g_{03}$ 相加：$r^{4}s^{4}\Omega^{2}\Omega'^{2}$ 等同类项合并后，通分（分母 $4AF$）得黎曼块
-
+再由 @eq-isg2-g00 取 $g_{03}=-r^{2}s^{2}\Omega$，乘入 @eq-isg2-R3-101-exp，同分母的项合并，得
 $$
 \begin{aligned}
-R_{0101}={}&\frac{1}{4AF}\Bigl[A F'^{2} +F A' F' -2 A F F''\\
-&+r^{4}s^{4} A \Omega^{2} \Omega'^{2} -2 rs^{2} F \Omega^{2} A' +3 r^{2}s^{2} A F \Omega'^{2}\\
-&-2 r^{2}s^{2} F \Omega A' \Omega' -2 r^{2}s^{2} A \Omega F' \Omega' +4 r^{2}s^{2} A F \Omega \Omega'' +12 rs^{2} A F \Omega \Omega'\Bigr].
+g_{03}R^{3}{}_{101}&=\frac{3rs^{2}\Omega\Omega'+r^{2}s^{2}\Omega\Omega''}{2}-\frac{2A'rs^{2}\Omega^{2}+A'r^{2}s^{2}\Omega\Omega'}{4A}\\
+&+\frac{A'F'r^{2}s^{2}\Omega^{2}-A'r^{4}s^{4}\Omega^{3}\Omega'}{4AF}\\
+&+\frac{-F'r^{2}s^{2}\Omega\Omega'-2F''r^{2}s^{2}\Omega^{2}+6r^{3}s^{4}\Omega^{3}\Omega'+4r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{4}s^{4}\Omega^{3}\Omega''}{4F}\\
+&+\frac{-F'r^{4}s^{4}\Omega^{3}\Omega'+F'^{2}r^{2}s^{2}\Omega^{2}}{4F^{2}}.
+\end{aligned}
+$$
+由 @eq-isg2-R0101-decomp，把 @eq-isg2-g00-R0-101 与上式相加，同分母的项合并，得黎曼块
+$$
+\begin{aligned}
+R_{0101}&=\frac{-2F''+12rs^{2}\Omega\Omega'+4r^{2}s^{2}\Omega\Omega''+3r^{2}s^{2}\Omega'^{2}}{4}+\frac{A'F'-2A'rs^{2}\Omega^{2}-2A'r^{2}s^{2}\Omega\Omega'}{4A}\\
+&+\frac{-2F'r^{2}s^{2}\Omega\Omega'+F'^{2}+r^{4}s^{4}\Omega^{2}\Omega'^{2}}{4F}.
 \end{aligned}
 $$ {#eq-isg2-R0101}
 
 **(c) 里奇块** 由 $g_{11}=-A$ 与 $g_{00}=F-r^{2}s^{2}\Omega^{2}$，
-
 $$
 -\frac{1}{2}\bigl(g_{00}R_{11}+g_{11}R_{00}\bigr)
 =-\frac{1}{2}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)R_{11}+\frac{A}{2}R_{00}.
 $$
 
-把 @eq-isg2-R11 与 @eq-isg2-R00 代入，其中 $R_{00}$ 首项的 $Q$ 由 @eq-isg2-Qdef 展开，逐项相乘并通分（分母 $8rAF^{2}$），得
-
+把 @eq-isg2-R11 与 @eq-isg2-R00 代入，其中 $R_{00}$ 首项的 $Q$ 由 @eq-isg2-Qdef 展开，逐项相乘，同分母的项合并，得
 $$
 \begin{aligned}
--\frac{1}{2}\bigl(g_{00}R_{11}+g_{11}R_{00}\bigr)
-={}&\frac{1}{8rAF^{2}}\Bigl[-4 F^{3} A' +4 A F^{2} F' -2 r F^{2} A' F' -2 r A F F'^{2}\\
-&+4 r A F^{2} F'' +r^{3}s^{2} A \Omega^{2} F'^{2} -4 rs^{2} A F^{2} \Omega^{2} -4 r^{3}s^{2} A F^{2} \Omega'^{2}\\
-&+4 rs^{2} A^{2} F^{2} \Omega^{2} +6 r^{2}s^{2} F^{2} \Omega^{2} A' +r^{3}s^{2} F \Omega^{2} A' F' -16 r^{2}s^{2} A F^{2} \Omega \Omega'\\
-&-4 r^{3}s^{2} A F^{2} \Omega \Omega'' -2 r^{2}s^{2} A F \Omega^{2} F' -2 r^{3}s^{2} A F \Omega^{2} F''\\
-&\quad +2 r^{3}s^{2} F^{2} \Omega A' \Omega' +2 r^{3}s^{2} A F \Omega F' \Omega'\Bigr].
+-\frac{1}{2}\bigl(g_{00}R_{11}+g_{11}R_{00}\bigr)&=\frac{As^{2}\Omega^{2}+F''-4rs^{2}\Omega\Omega'-r^{2}s^{2}\Omega\Omega''-r^{2}s^{2}\Omega'^{2}-s^{2}\Omega^{2}}{2}\\
+&+\frac{-A'F'+3A'rs^{2}\Omega^{2}+A'r^{2}s^{2}\Omega\Omega'}{4A}+\frac{A'F'r^{2}s^{2}\Omega^{2}}{8AF}\\
+&-\frac{A'F}{2Ar}+\frac{-F'rs^{2}\Omega^{2}+F'r^{2}s^{2}\Omega\Omega'-F'^{2}-F''r^{2}s^{2}\Omega^{2}}{4F}\\
+&+\frac{F'^{2}r^{2}s^{2}\Omega^{2}}{8F^{2}}+\frac{F'}{2r}.
 \end{aligned}
 $$ {#eq-isg2-C0101-ricci}
 
-**(d) 标量块** 由 $g_{00}g_{11}=-A\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，把 @eq-isg2-Rscalar 的八项分别乘上 $-\frac{A}{6}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，通分（分母 $12r^{2}AF^{2}$），得
-
+**(d) 标量块** 由 $g_{00}g_{11}=-A\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，把 @eq-isg2-Rscalar 的八项分别乘上 $-\frac{A}{6}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，同分母的项合并，得
 $$
 \begin{aligned}
-\frac{R}{6}g_{00}g_{11}
-={}&\frac{1}{12r^{2}AF^{2}}\Bigl[-4 A F^{3} +4 A^{2} F^{3} +4 r F^{3} A' +r^{2} F^{2} A' F'\\
-&+r^{2} A F F'^{2} -4 r A F^{2} F' -2 r^{2} A F^{2} F'' +r^{4}s^{2} A F^{2} \Omega'^{2}\\
-&-r^{4}s^{2} A \Omega^{2} F'^{2} -4 r^{3}s^{2} F^{2} \Omega^{2} A' -4 r^{2}s^{2} A^{2} F^{2} \Omega^{2} +4 r^{2}s^{2} A F^{2} \Omega^{2}\\
-&-r^{4}s^{2} F \Omega^{2} A' F' -r^{6}s^{4} A F \Omega^{2} \Omega'^{2} +2 r^{4}s^{2} A F \Omega^{2} F'' +4 r^{3}s^{2} A F \Omega^{2} F'\Bigr].
+\frac{R}{6}g_{00}g_{11}&=\frac{-4As^{2}\Omega^{2}-2F''+r^{2}s^{2}\Omega'^{2}+4s^{2}\Omega^{2}}{12}\\
+&+\frac{A'F'-4A'rs^{2}\Omega^{2}}{12A}-\frac{A'F'r^{2}s^{2}\Omega^{2}}{12AF}+\frac{A'F}{3Ar}\\
+&+\frac{4F'rs^{2}\Omega^{2}+F'^{2}+2F''r^{2}s^{2}\Omega^{2}-r^{4}s^{4}\Omega^{2}\Omega'^{2}}{12F}-\frac{F'^{2}r^{2}s^{2}\Omega^{2}}{12F^{2}}-\frac{F'}{3r}\\
+&+\frac{AF-F}{3r^{2}}.
 \end{aligned}
 $$ {#eq-isg2-C0101-scalar}
 
-**(e) 三块合并** 三块分母 $4AF$、$8rAF^{2}$ 与 $12r^{2}AF^{2}$ 的最小公分母为 $24AF^{2}r^{2}$，补齐因子依次为 $6Fr^{2}$、$3r$ 与 $2$。把 @eq-isg2-R0101、@eq-isg2-C0101-ricci 与 @eq-isg2-C0101-scalar 各乘补齐因子后相加，逐项合并同类项：$F''$ 项为 $-12+12-4=-4$，$A'F'$ 项与 $F'^{2}$ 项均为 $6-6+2=2$，$r^{4}s^{2}AF^{2}\Omega'^{2}$ 项为 $18-12+2=8$，其余各项同样合并，共得 $20$ 项，即 @eq-isg2-C0101。
+**(e) 三块合并** 把 @eq-isg2-R0101、@eq-isg2-C0101-ricci 与 @eq-isg2-C0101-scalar 按分母分组相加，同分母的项合并，得：
+$$
+\begin{aligned}
+C_{0101}&=\frac{As^{2}\Omega^{2}-F''+6rs^{2}\Omega\Omega'+3r^{2}s^{2}\Omega\Omega''+2r^{2}s^{2}\Omega'^{2}-s^{2}\Omega^{2}}{6}\\
+&+\frac{A'F'-A'rs^{2}\Omega^{2}-3A'r^{2}s^{2}\Omega\Omega'}{12A}+\frac{A'F'r^{2}s^{2}\Omega^{2}}{24AF}-\frac{A'F}{6Ar}\\
+&+\frac{F'rs^{2}\Omega^{2}-3F'r^{2}s^{2}\Omega\Omega'+F'^{2}-F''r^{2}s^{2}\Omega^{2}+2r^{4}s^{4}\Omega^{2}\Omega'^{2}}{12F}\\
+&+\frac{F'^{2}r^{2}s^{2}\Omega^{2}}{24F^{2}}+\frac{F'}{6r}+\frac{AF-F}{3r^{2}}.
+\end{aligned}
+$$
+与正文 @eq-isg2-C0101 一致：该式把此和写成公分母 $24AF^{2}r^{2}$ 的单分式。

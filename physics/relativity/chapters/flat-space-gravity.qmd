@@ -255,7 +255,7 @@ $$ {#eq-lin-gauge-invariance}
 $$
 \begin{aligned}
 2R^{(1)}_{\mu\nu\rho\sigma}[u]
-={}&\partial_{\nu}\partial_{\rho}\partial_{\mu}\xi_{\sigma}
+&=\partial_{\nu}\partial_{\rho}\partial_{\mu}\xi_{\sigma}
 +\partial_{\nu}\partial_{\rho}\partial_{\sigma}\xi_{\mu}
 +\partial_{\mu}\partial_{\sigma}\partial_{\nu}\xi_{\rho}
 +\partial_{\mu}\partial_{\sigma}\partial_{\rho}\xi_{\nu}\\
@@ -263,7 +263,7 @@ $$
 -\partial_{\mu}\partial_{\rho}\partial_{\sigma}\xi_{\nu}
 -\partial_{\nu}\partial_{\sigma}\partial_{\mu}\xi_{\rho}
 -\partial_{\nu}\partial_{\sigma}\partial_{\rho}\xi_{\mu}\\
-={}&0.
+&=0.
 \end{aligned}
 $$ {#eq-gauge-invariance-expansion}
 
@@ -354,7 +354,7 @@ $$
 $$
 \begin{aligned}
 E_{\mu\nu}[u]
-={}&a\left(\partial_{\mu}\xi_{\nu}+\partial_{\nu}\xi_{\mu}\right)
+&=a\left(\partial_{\mu}\xi_{\nu}+\partial_{\nu}\xi_{\mu}\right)
 +2g\,\eta_{\mu\nu}\,\partial\cdot\xi
 +(b+c)\left(\partial_{\mu}\partial^{2}\xi_{\nu}+\partial_{\nu}\partial^{2}\xi_{\mu}\right)\\
 &+2(c+d)\,\partial_{\mu}\partial_{\nu}(\partial\cdot\xi)

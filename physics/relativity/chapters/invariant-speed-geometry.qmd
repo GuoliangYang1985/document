@@ -1386,7 +1386,7 @@ $C_{abcd}$ 对每对指标反对称、对两对指标交换对称，并满足第
 
 $$
 \begin{aligned}
-C_{0101}={}&\frac{1}{24AF^{2}r^{2}}\Bigl[-8 A F^{3} +8 A^{2} F^{3} -4 r F^{3} A'\\
+C_{0101}&=\frac{1}{24AF^{2}r^{2}}\Bigl[-8 A F^{3} +8 A^{2} F^{3} -4 r F^{3} A'\\
 &-4 r^{2} A F^{2} F'' +2 r^{2} A F F'^{2} +2 r^{2} F^{2} A' F' +4 r A F^{2} F' +r^{4}s^{2} A \Omega^{2} F'^{2}\\
 &-4 r^{2}s^{2} A F^{2} \Omega^{2} -2 r^{3}s^{2} F^{2} \Omega^{2} A' +4 r^{2}s^{2} A^{2} F^{2} \Omega^{2} +8 r^{4}s^{2} A F^{2} \Omega'^{2}\\
 &+r^{4}s^{2} F \Omega^{2} A' F' -6 r^{4}s^{2} F^{2} \Omega A' \Omega' -2 r^{4}s^{2} A F \Omega^{2} F'' +2 r^{3}s^{2} A F \Omega^{2} F'\\
@@ -1400,7 +1400,7 @@ $$ {#eq-isg2-C0102}
 
 $$
 \begin{aligned}
-C_{0113}={}&\frac{1}{24AF^{2}}\Bigl[-4 s^{2} A^{2} F^{2} \Omega +4 s^{2} A F^{2} \Omega\\
+C_{0113}&=\frac{1}{24AF^{2}}\Bigl[-4 s^{2} A^{2} F^{2} \Omega +4 s^{2} A F^{2} \Omega\\
 &-r^{2}s^{2} A \Omega F'^{2} -12 r s^{2} A F^{2} \Omega' -6 r^{2}s^{2} A F^{2} \Omega'' +2 r s^{2} F^{2} \Omega A' +3 r^{2}s^{2} F^{2} A' \Omega'\\
 &-r^{2}s^{2} F \Omega A' F' -4 r^{4}s^{4} A F \Omega \Omega'^{2} -2 r s^{2} A F \Omega F'\\
 &+2 r^{2}s^{2} A F \Omega F'' +3 r^{2}s^{2} A F F' \Omega'\Bigr].
@@ -1417,7 +1417,7 @@ $$ {#eq-isg2-C0123}
 
 $$
 \begin{aligned}
-C_{0202}={}&\frac{1}{24A^{2}F^{2}}\Bigl[-4 A^{2} F^{3} +4 A F^{3} +2 r F^{3} A'\\
+C_{0202}&=\frac{1}{24A^{2}F^{2}}\Bigl[-4 A^{2} F^{3} +4 A F^{3} +2 r F^{3} A'\\
 &-r^{2} A F F'^{2} -r^{2} F^{2} A' F' -2 r A F^{2} F' +2 r^{2} A F^{2} F'' -8 r^{2}s^{2} A^{2} F^{2} \Omega^{2}\\
 &-4 r^{4}s^{2} A F^{2} \Omega'^{2} -2 r^{4}s^{2} A \Omega^{2} F'^{2} +4 r^{3}s^{2} F^{2} \Omega^{2} A' +8 r^{2}s^{2} A F^{2} \Omega^{2}\\
 &-24 r^{3}s^{2} A F^{2} \Omega \Omega' -12 r^{4}s^{2} A F^{2} \Omega \Omega'' -8 r^{6}s^{4} A F \Omega^{2} \Omega'^{2} -4 r^{3}s^{2} A F \Omega^{2} F'\\
@@ -1427,7 +1427,7 @@ $$ {#eq-isg2-C0202}
 
 $$
 \begin{aligned}
-C_{0223}={}&\frac{1}{24A^{2}F^{2}}\Bigl[-8 r^{2}s^{2} A F^{2} \Omega -4 r^{3}s^{2} F^{2} \Omega A'\\
+C_{0223}&=\frac{1}{24A^{2}F^{2}}\Bigl[-8 r^{2}s^{2} A F^{2} \Omega -4 r^{3}s^{2} F^{2} \Omega A'\\
 &-3 r^{4}s^{2} F^{2} A' \Omega' +2 r^{4}s^{2} A \Omega F'^{2} +6 r^{4}s^{2} A F^{2} \Omega'' +8 r^{2}s^{2} A^{2} F^{2} \Omega\\
 &+12 r^{3}s^{2} A F^{2} \Omega' -4 r^{4}s^{2} A F \Omega F'' -3 r^{4}s^{2} A F F' \Omega' +2 r^{4}s^{2} F \Omega A' F'\\
 &+4 r^{3}s^{2} A F \Omega F' +8 r^{6}s^{4} A F \Omega \Omega'^{2}\Bigr].
@@ -1436,7 +1436,7 @@ $$ {#eq-isg2-C0223}
 
 $$
 \begin{aligned}
-C_{0303}={}&\frac{1}{24A^{2}F}\Bigl[-4 s^{2} A^{2} F^{2} +4 s^{2} A F^{2}\\
+C_{0303}&=\frac{1}{24A^{2}F}\Bigl[-4 s^{2} A^{2} F^{2} +4 s^{2} A F^{2}\\
 &-r^{2}s^{2} A F'^{2} +2 r s^{2} F^{2} A' -r^{2}s^{2} F A' F' -2 r s^{2} A F F'\\
 &+2 r^{2}s^{2} A F F'' -4 r^{4}s^{4} A F \Omega'^{2}\Bigr].
 \end{aligned}
@@ -1444,14 +1444,14 @@ $$ {#eq-isg2-C0303}
 
 $$
 \begin{aligned}
-C_{1212}={}&\frac{1}{24AF^{2}}\Bigl[-4 A F^{2} +4 A^{2} F^{2} +r^{2} A F'^{2}\\
+C_{1212}&=\frac{1}{24AF^{2}}\Bigl[-4 A F^{2} +4 A^{2} F^{2} +r^{2} A F'^{2}\\
 &-2 r F^{2} A' +r^{2} F A' F' -2 r^{2} A F F'' +2 r A F F' +4 r^{4}s^{2} A F \Omega'^{2}\Bigr].
 \end{aligned}
 $$ {#eq-isg2-C1212}
 
 $$
 \begin{aligned}
-C_{1313}={}&\frac{1}{24AF^{2}}\Bigl[-4 s^{2} A F^{2} +4 s^{2} A^{2} F^{2}\\
+C_{1313}&=\frac{1}{24AF^{2}}\Bigl[-4 s^{2} A F^{2} +4 s^{2} A^{2} F^{2}\\
 &+r^{2}s^{2} A F'^{2} -2 r s^{2} F^{2} A' +r^{2}s^{2} F A' F' -2 r^{2}s^{2} A F F''\\
 &+2 r s^{2} A F F' +4 r^{4}s^{4} A F \Omega'^{2}\Bigr].
 \end{aligned}
@@ -1459,7 +1459,7 @@ $$ {#eq-isg2-C1313}
 
 $$
 \begin{aligned}
-C_{2323}={}&\frac{1}{12A^{2}F^{2}}\Bigl[-r^{4}s^{2} A F'^{2} -4 r^{2}s^{2} A^{2} F^{2}\\
+C_{2323}&=\frac{1}{12A^{2}F^{2}}\Bigl[-r^{4}s^{2} A F'^{2} -4 r^{2}s^{2} A^{2} F^{2}\\
 &+2 r^{3}s^{2} F^{2} A' +4 r^{2}s^{2} A F^{2} -r^{4}s^{2} F A' F' -2 r^{3}s^{2} A F F'\\
 &+2 r^{4}s^{2} A F F'' -4 r^{6}s^{4} A F \Omega'^{2}\Bigr].
 \end{aligned}
