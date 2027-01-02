@@ -156,8 +156,9 @@ g_{03}R^{3}{}_{101}&=\frac{3rs^{2}\Omega\Omega'+r^{2}s^{2}\Omega\Omega''}{2}-\fr
 &+\frac{-F'r^{2}s^{2}\Omega\Omega'-2F''r^{2}s^{2}\Omega^{2}+6r^{3}s^{4}\Omega^{3}\Omega'+4r^{4}s^{4}\Omega^{2}\Omega'^{2}+2r^{4}s^{4}\Omega^{3}\Omega''}{4F}\\
 &+\frac{-F'r^{4}s^{4}\Omega^{3}\Omega'+F'^{2}r^{2}s^{2}\Omega^{2}}{4F^{2}}.
 \end{aligned}
-$$
-由 @eq-isg2-R0101-decomp，把 @eq-isg2-g00-R0-101 与上式相加，同分母的项合并，得黎曼块
+$$ {#eq-isg2-g03-R3-101}
+
+由 @eq-isg2-R0101-decomp，把 @eq-isg2-g00-R0-101 与 @eq-isg2-g03-R3-101 相加，得黎曼块
 $$
 \begin{aligned}
 R_{0101}&=\frac{-2F''+12rs^{2}\Omega\Omega'+4r^{2}s^{2}\Omega\Omega''+3r^{2}s^{2}\Omega'^{2}}{4}+\frac{A'F'-2A'rs^{2}\Omega^{2}-2A'r^{2}s^{2}\Omega\Omega'}{4A}\\
@@ -165,7 +166,7 @@ R_{0101}&=\frac{-2F''+12rs^{2}\Omega\Omega'+4r^{2}s^{2}\Omega\Omega''+3r^{2}s^{2
 \end{aligned}
 $$ {#eq-isg2-R0101}
 
-**(c) 里奇块** 由 $g_{11}=-A$ 与 $g_{00}=F-r^{2}s^{2}\Omega^{2}$，
+**(c) 里奇块** 由 @eq-isg2-gij 的 $g_{11}=-A$ 与 @eq-isg2-g00 的 $g_{00}=F-r^{2}s^{2}\Omega^{2}$，
 $$
 -\frac{1}{2}\bigl(g_{00}R_{11}+g_{11}R_{00}\bigr)
 =-\frac{1}{2}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)R_{11}+\frac{A}{2}R_{00}.
@@ -181,7 +182,7 @@ $$
 \end{aligned}
 $$ {#eq-isg2-C0101-ricci}
 
-**(d) 标量块** 由 $g_{00}g_{11}=-A\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，把 @eq-isg2-Rscalar 的八项分别乘上 $-\frac{A}{6}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，同分母的项合并，得
+**(d) 标量块** 由 @eq-isg2-g00 与 @eq-isg2-gij，$g_{00}g_{11}=-A\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，把 @eq-isg2-Rscalar 的八项分别乘上 $-\frac{A}{6}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，同分母的项合并，得
 $$
 \begin{aligned}
 \frac{R}{6}g_{00}g_{11}&=\frac{-4As^{2}\Omega^{2}-2F''+r^{2}s^{2}\Omega'^{2}+4s^{2}\Omega^{2}}{12}\\
