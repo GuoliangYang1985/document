@@ -1382,97 +1382,7 @@ $C_{abcd}$ 对每对指标反对称、对两对指标交换对称，并满足第
 
 @eq-isg2-gamma 给出第二类克里斯托弗尔符号的全部非零分量，@eq-isg2-R00—@eq-isg2-R33 给出里奇张量的五个独立分量，度规及其逆由 @eq-isg2-g00、@eq-isg2-gij 与 @eq-isg2-ginv 给出。把它们与 @eq-isg2-Rscalar 一并代入 @eq-isg2-weyl，即得四维外尔张量的 $10$ 个独立分量；其余分量由上述对称性与第一比安基恒等式给出。以下按指标对的次序逐式列出，各式在 $F\neq0$、$A\neq0$、$r\neq0$ 的区域内成立，@sec-isg2-schwarzschild 的六个分量还要求 $r\neq2M$。
 
-**(a) 由定义分块** 在 @eq-isg2-weyl 中取 $a=c=0$、$b=d=1$。由 @eq-isg2-g00 与 @eq-isg2-gij，$g_{01}=g_{10}=0$，故里奇括号只剩 $g_{00}R_{11}$ 与 $g_{11}R_{00}$，标量括号只剩 $g_{00}g_{11}$：
-
-$$
-C_{0101}=R_{0101}
--\frac{1}{2}\bigl(g_{00}R_{11}+g_{11}R_{00}\bigr)
-+\frac{R}{6}g_{00}g_{11}.
-$$ {#eq-isg2-C0101-split}
-
-右端 $R_{00}$、$R_{11}$ 与 $R$ 分别由 @eq-isg2-R00、@eq-isg2-R11 与 @eq-isg2-Rscalar 给出，只有全下指标黎曼张量 $R_{0101}$ 尚未算出。下面把三项依次称为黎曼块、里奇块与标量块。
-
-**(b) 黎曼块** 由 $R_{abcd}=g_{ae}R^{e}{}_{bcd}$，$g_{0e}$ 只有 $e=0,3$ 非零（@eq-isg2-g00），故
-
-$$
-R_{0101}=g_{00}R^{0}{}_{101}+g_{03}R^{3}{}_{101}.
-$$ {#eq-isg2-R0101-decomp}
-
-黎曼张量按 @eq-ifg-riemann-def 取，联络由 @eq-isg2-gamma-def 给出。取 $\sigma=1$、$\mu=0$、$\nu=1$，由稳态性 $\partial_{0}=0$ 得
-
-$$
-R^{e}{}_{101}=-\partial_{1}\Gamma^{e}{}_{01}
-+\Gamma^{e}{}_{0\kappa}\Gamma^{\kappa}{}_{11}
--\Gamma^{e}{}_{1\kappa}\Gamma^{\kappa}{}_{01}.
-$$ {#eq-isg2-Riem-101}
-
-由 @eq-isg2-gamma 的支撑集，$\kappa$ 求和中 $\Gamma^{\kappa}{}_{11}$ 只有 $\kappa=1$、$\Gamma^{\kappa}{}_{01}$ 只有 $\kappa=0,3$，故 @eq-isg2-Riem-101 中 $\kappa$ 只有 $0,1,3$ 三项非零：
-
-$$
-\begin{aligned}
-R^{0}{}_{101}={}&-\partial_{1}\Gamma^{0}{}_{01}+\Gamma^{0}{}_{01}\Gamma^{1}{}_{11}
--\bigl(\Gamma^{0}{}_{01}\bigr)^{2}-\Gamma^{0}{}_{13}\Gamma^{3}{}_{01},\\
-R^{3}{}_{101}={}&-\partial_{1}\Gamma^{3}{}_{01}+\Gamma^{3}{}_{01}\Gamma^{1}{}_{11}
--\Gamma^{3}{}_{01}\Gamma^{0}{}_{01}-\Gamma^{3}{}_{13}\Gamma^{3}{}_{01}.
-\end{aligned}
-$$ {#eq-isg2-Riem-0101-parts}
-
-把 @eq-isg2-gamma 的 $\Gamma^{0}{}_{01}$、$\Gamma^{0}{}_{13}$、$\Gamma^{1}{}_{11}$、$\Gamma^{3}{}_{01}$ 与 $\Gamma^{3}{}_{13}$ 代入，对 $r$ 求导并各自通分（分母依次为 $4AF^{2}$ 与 $4rAF^{2}$），得
-
-$$
-\begin{aligned}
-R^{0}{}_{101}={}&\frac{1}{4AF^{2}}\Bigl[A F'^{2} +F A' F' -2 A F F''\\
-&+3 r^{2}s^{2} A F \Omega'^{2} -r^{2}s^{2} F \Omega A' \Omega' -r^{2}s^{2} A \Omega F' \Omega'\\
-&+2 r^{2}s^{2} A F \Omega \Omega'' +6 rs^{2} A F \Omega \Omega'\Bigr],\\[4pt]
-R^{3}{}_{101}={}&\frac{1}{4rAF^{2}}\Bigl[-6 A F^{2} \Omega' +2 F^{2} \Omega A' +r F^{2} A' \Omega'\\
-&-r A \Omega F'^{2} -2 r A F^{2} \Omega'' +r A F F' \Omega'\\
-&-r F \Omega A' F' +2 r A F \Omega F'' +r^{3}s^{2} F \Omega^{2} A' \Omega'\\
-&+r^{3}s^{2} A \Omega^{2} F' \Omega' -6 r^{2}s^{2} A F \Omega^{2} \Omega' -4 r^{3}s^{2} A F \Omega \Omega'^{2} -2 r^{3}s^{2} A F \Omega^{2} \Omega''\Bigr].
-\end{aligned}
-$$ {#eq-isg2-R-101-exp}
-
-再乘 @eq-isg2-R0101-decomp 的 $g_{00}$ 与 $g_{03}$ 相加：$r^{4}s^{4}\Omega^{2}\Omega'^{2}$ 等同类项合并后，通分（分母 $4AF$）得黎曼块
-
-$$
-\begin{aligned}
-R_{0101}={}&\frac{1}{4AF}\Bigl[A F'^{2} +F A' F' -2 A F F''\\
-&+r^{4}s^{4} A \Omega^{2} \Omega'^{2} -2 rs^{2} F \Omega^{2} A' +3 r^{2}s^{2} A F \Omega'^{2}\\
-&-2 r^{2}s^{2} F \Omega A' \Omega' -2 r^{2}s^{2} A \Omega F' \Omega' +4 r^{2}s^{2} A F \Omega \Omega'' +12 rs^{2} A F \Omega \Omega'\Bigr].
-\end{aligned}
-$$ {#eq-isg2-R0101}
-
-**(c) 里奇块** 由 $g_{11}=-A$ 与 $g_{00}=F-r^{2}s^{2}\Omega^{2}$，
-
-$$
--\frac{1}{2}\bigl(g_{00}R_{11}+g_{11}R_{00}\bigr)
-=-\frac{1}{2}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)R_{11}+\frac{A}{2}R_{00}.
-$$
-
-把 @eq-isg2-R11 与 @eq-isg2-R00 代入，其中 $R_{00}$ 首项的 $Q$ 由 @eq-isg2-Qdef 展开，逐项相乘并通分（分母 $8rAF^{2}$），得
-
-$$
-\begin{aligned}
--\frac{1}{2}\bigl(g_{00}R_{11}+g_{11}R_{00}\bigr)
-={}&\frac{1}{8rAF^{2}}\Bigl[-4 F^{3} A' +4 A F^{2} F' -2 r F^{2} A' F' -2 r A F F'^{2}\\
-&+4 r A F^{2} F'' +r^{3}s^{2} A \Omega^{2} F'^{2} -4 rs^{2} A F^{2} \Omega^{2} -4 r^{3}s^{2} A F^{2} \Omega'^{2}\\
-&+4 rs^{2} A^{2} F^{2} \Omega^{2} +6 r^{2}s^{2} F^{2} \Omega^{2} A' +r^{3}s^{2} F \Omega^{2} A' F' -16 r^{2}s^{2} A F^{2} \Omega \Omega'\\
-&-4 r^{3}s^{2} A F^{2} \Omega \Omega'' -2 r^{2}s^{2} A F \Omega^{2} F' -2 r^{3}s^{2} A F \Omega^{2} F'' +2 r^{3}s^{2} F^{2} \Omega A' \Omega' +2 r^{3}s^{2} A F \Omega F' \Omega'\Bigr].
-\end{aligned}
-$$ {#eq-isg2-C0101-ricci}
-
-**(d) 标量块** 由 $g_{00}g_{11}=-A\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，把 @eq-isg2-Rscalar 的八项分别乘上 $-\frac{A}{6}\bigl(F-r^{2}s^{2}\Omega^{2}\bigr)$，通分（分母 $12r^{2}AF^{2}$），得
-
-$$
-\begin{aligned}
-\frac{R}{6}g_{00}g_{11}
-={}&\frac{1}{12r^{2}AF^{2}}\Bigl[-4 A F^{3} +4 A^{2} F^{3} +4 r F^{3} A' +r^{2} F^{2} A' F'\\
-&+r^{2} A F F'^{2} -4 r A F^{2} F' -2 r^{2} A F^{2} F'' +r^{4}s^{2} A F^{2} \Omega'^{2}\\
-&-r^{4}s^{2} A \Omega^{2} F'^{2} -4 r^{3}s^{2} F^{2} \Omega^{2} A' -4 r^{2}s^{2} A^{2} F^{2} \Omega^{2} +4 r^{2}s^{2} A F^{2} \Omega^{2}\\
-&-r^{4}s^{2} F \Omega^{2} A' F' -r^{6}s^{4} A F \Omega^{2} \Omega'^{2} +2 r^{4}s^{2} A F \Omega^{2} F'' +4 r^{3}s^{2} A F \Omega^{2} F'\Bigr].
-\end{aligned}
-$$ {#eq-isg2-C0101-scalar}
-
-**(e) 三块合并** 三块分母 $4AF$、$8rAF^{2}$ 与 $12r^{2}AF^{2}$ 的最小公分母为 $24AF^{2}r^{2}$，补齐因子依次为 $6Fr^{2}$、$3r$ 与 $2$。把 @eq-isg2-R0101、@eq-isg2-C0101-ricci 与 @eq-isg2-C0101-scalar 各乘补齐因子后相加，逐项合并同类项：$F''$ 项为 $-12+12-4=-4$，$A'F'$ 项与 $F'^{2}$ 项均为 $6-6+2=2$，$r^{4}s^{2}AF^{2}\Omega'^{2}$ 项为 $18-12+2=8$，其余各项同样合并，共得 $20$ 项，即 @eq-isg2-C0101。
+以 $C_{0101}$ 为代表元，代入路径是：由定义把它分解为黎曼块 $R_{0101}$、里奇块 $-\frac{1}{2}\bigl(g_{00}R_{11}+g_{11}R_{00}\bigr)$ 与标量块 $\frac{R}{6}g_{00}g_{11}$ 三块；黎曼块经 $R_{abcd}=g_{ae}R^{e}{}_{bcd}$ 降为 $R^{0}{}_{101}$ 与 $R^{3}{}_{101}$ 两支；三块通分到公共分母 $24AF^{2}r^{2}$ 后逐项合并同类项。这一推导的逐步展开见附录 A.1，其余九个分量由同一程序得出。
 
 $$
 \begin{aligned}
@@ -1558,8 +1468,8 @@ $$ {#eq-isg2-C2323}
 其中 @eq-isg2-C0223 同样与 $\Omega$ 或 $\Omega'$ 成正比，$\Omega=0$ 时消失；余下的六个 $C_{abab}$ 型分量在 $\Omega=0$ 时仍一般非零。取 $A=1$（此时 $A'=0$）且 $\Omega=0$，由 @eq-isg2-C0303 得
 
 $$
-C_{0303}=\frac{s^{2}}{24F}\Bigl[2r^{2}FF''-r^{2}F'^{2}-2rFF'\Bigr]
-=\frac{rs^{2}}{24F}\Bigl(2rFF''-rF'^{2}-2FF'\Bigr).
+C_{0303}=\frac{s^{2}}{24F}\Bigl[-r^{2}F'^{2}-2rFF'+2r^{2}FF''\Bigr]
+=\frac{rs^{2}}{24F}\Bigl(-rF'^{2}-2FF'+2rFF''\Bigr).
 $$
 
 只要 $F$ 非常数，此式一般不为零；$F=K^{2}$ 随 $r$ 变化正是 @sec-isg2-derive 的情形。

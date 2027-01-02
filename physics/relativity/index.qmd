@@ -33,9 +33,9 @@ $\chi$ 由常数升级为慢度场之后，逐点的 $G_{\chi(p)}$ 仍成群，�
 ::: {.author-note}
 **作者**：杨国梁· 济南
 
-**时间**：2026年12月
+**时间**：2027年1月
 
-**版本**：2.2
+**版本**：2.3
 
 **新版网址**：<https://github.com/GuoliangYang1985/document/tree/main/physics/relativity/_book>
 

@@ -6,7 +6,7 @@ project:
 book:
   title: "理论测量的边界"
   author: "杨国梁"
-  version: "2.2"
+  version: "2.3"
   downloads: pdf
   cover-image: cover/front-cover-a4.png
   cover-image-alt: "理论测量的边界封面"
@@ -43,6 +43,9 @@ book:
     - chapters/glossary.qmd
     - chapters/term-index.qmd
     - chapters/references.qmd
+
+  appendices:
+    - chapters/appendix-derivations.qmd
 
 csl: csl/china-national-standard-gb-t-7714-2015-numeric.csl
 bibliography: chapters/references.bib
